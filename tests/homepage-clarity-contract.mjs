@@ -88,7 +88,7 @@ assert.equal(verifyHomepageContent(html, html).assets.length, 9);
 assert.throws(() => verifyHomepageContent(html.replace("immersive-20260902-2\"", "old\""), html));
 assert.throws(() => verifyHomepageContent(html.replace("Alege informația de care ai nevoie", "Ce oferă FABER și cum verifică informația"), html));
 assert.throws(() => verifyHomepageContent(html.replace("data-homepage-method-indicator", "data-old-indicator"), html));
-assert.throws(() => verifyHomepageContent(html.replace("homepage-decision-flow.js?v=20260902-2", "homepage-decision-flow.js?v=20260901-1"), html));
+assert.throws(() => verifyHomepageContent(html.replace("homepage-decision-flow.js?v=20261129-1", "homepage-decision-flow.js?v=20260901-1"), html));
 assert.throws(() => verifyHomepageContent(html.replace("data-program-scene=", "data-old-scene="), html));
 assert.throws(() => verifyHomepageContent(html.replace("data-immersive-style", "data-old-style"), html));
 assert.throws(() => verifyHomepageContent(html.replace('id="contact-triage-form"', 'id="old-form"'), html));

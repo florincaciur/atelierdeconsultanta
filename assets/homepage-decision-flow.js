@@ -100,7 +100,14 @@
         status.textContent = `${options.statusLabel} ${activeIndex + 1} din ${frames.length}: ${labelAt(activeIndex)}`;
       }
 
-      if (config.focusTab) tabs[activeIndex].focus({ preventScroll: true });
+      const activeTab = tabs[activeIndex];
+      if (config.focusTab) activeTab.focus({ preventScroll: true });
+      if (config.interaction && config.interaction !== "auto" && tablist.scrollWidth > tablist.clientWidth) {
+        const tabBounds = activeTab.getBoundingClientRect();
+        const listBounds = tablist.getBoundingClientRect();
+        if (tabBounds.left < listBounds.left) tablist.scrollLeft += tabBounds.left - listBounds.left;
+        if (tabBounds.right > listBounds.right) tablist.scrollLeft += tabBounds.right - listBounds.right;
+      }
       if (config.interaction) reportInteraction(config.interaction);
       root.dispatchEvent(new CustomEvent("faber:sequence-change", {
         detail: { index: activeIndex, interaction: config.interaction }

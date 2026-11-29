@@ -115,6 +115,15 @@ try {
     assert.notEqual(methodTransition.sparkTransform, "none", "accentul sculpturii trebuie poziționat pe etapa activă");
     await page.waitForTimeout(560);
     assert.equal(await page.locator("[data-homepage-method-frame]").evaluateAll((frames) => frames.filter((frame) => Number.parseFloat(getComputedStyle(frame).opacity) > .01).length), 1);
+    const methodTabs = page.locator("[data-homepage-method-tab]");
+    await methodTabs.nth(1).press("End");
+    assert.equal(await methodTabs.last().getAttribute("aria-selected"), "true");
+    const focusedTabIsVisible = await methodTabs.last().evaluate((tab) => {
+      const bounds = tab.getBoundingClientRect();
+      const tablist = tab.parentElement.getBoundingClientRect();
+      return document.activeElement === tab && bounds.left >= tablist.left - 1 && bounds.right <= tablist.right + 1;
+    });
+    assert(focusedTabIsVisible, "etapa selectată cu tastatura trebuie să fie vizibilă în lista de etape");
     await page.locator("[data-homepage-explorer-next]").click();
     assert.match((await page.locator("[data-homepage-explorer-status]").textContent()).trim(), /^Secțiunea 2 din 4:/);
     assert.equal(await page.locator("[data-homepage-explorer-frame]").evaluateAll((frames) => frames.filter((node) => getComputedStyle(node).display !== "none").length), 1);
