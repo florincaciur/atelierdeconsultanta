@@ -69,73 +69,69 @@
     },
     {
       "route": "/femeia-antreprenor-2026",
-      "primaryIntent": "verificarea poziției dosarului din ediția 2024 și a unei eventuale ediții noi",
+      "primaryIntent": "Ghid, eligibilitate și calendar pentru Femeia Antreprenor",
       "primaryQuery": "Femeia Antreprenor 2024",
       "secondaryQueries": [
-        "Femeia Antreprenor 2026",
-        "ordine evaluare Femeia Antreprenor",
-        "punctaj Femeia Antreprenor"
+        "Femeia Antreprenor 2024 – lista finală și căutare RUE",
+        "Femeia Antreprenor"
       ],
-      "title": "Femeia Antreprenor 2024: ordinea finală la evaluare",
-      "description": "Caută în MINIMIS numărul RUE și punctajul din ordinea finală a ediției 2024. O nouă sesiune pentru 2026 rămâne neconfirmată.",
-      "ogTitle": "Femeia Antreprenor 2024: ordinea finală la evaluare",
-      "ogDescription": "Caută în MINIMIS numărul RUE și punctajul din ordinea finală a ediției 2024. O nouă sesiune pentru 2026 rămâne neconfirmată.",
+      "title": "Femeia Antreprenor 2024 – lista finală și căutare RUE",
+      "description": "Verifică punctajul și poziția din ordinea finală a ediției 2024 în platforma MINIMIS. Pentru o ediție nouă, urmărește anunțul ministerului.",
+      "ogTitle": "Femeia Antreprenor 2024 – lista finală și căutare RUE",
+      "ogDescription": "Verifică punctajul și poziția din ordinea finală a ediției 2024 în platforma MINIMIS. Pentru o ediție nouă, urmărește anunțul ministerului.",
       "sourceOfTruth": [
         "config/seo-programs.json#programs",
         "https://minimis.imm.gov.ro/fa2024/ordine_evaluare"
       ],
-      "factualStatus": "unknown",
-      "lastReviewed": "2026-11-25",
-      "notes": "MINIMIS publică ordinea finală la evaluare pentru ediția 2024. O ediție nouă trebuie confirmată prin anunțul oficial.",
+      "factualStatus": "approved",
+      "lastReviewed": "2026-11-29",
+      "notes": "Metadate corelate cu pagina programului și cu documentele finanțatorului.",
       "publicationState": "public",
       "programStatus": "apel_inchis",
       "statusLabel": "Apel 2024 închis – este publicată ordinea finală la evaluare"
     },
     {
       "route": "/afir-autoconsum-agroalimentar",
-      "primaryIntent": "condițiile tehnice și documentele pentru schema AFIR de energie pentru autoconsum",
-      "primaryQuery": "AFIR Autoconsum 2026",
+      "primaryIntent": "Ghid, eligibilitate și calendar pentru AFIR Autoconsum Agroalimentar",
+      "primaryQuery": "AFIR Autoconsum Agro-Alim",
       "secondaryQueries": [
-        "fotovoltaice AFIR autoconsum",
-        "stocare AFIR energie",
-        "70% autoconsum AFIR",
-        "ghid energie AFIR 2026"
+        "AFIR Autoconsum Agro-Alim – ghid V7 și selecție",
+        "AFIR Autoconsum Agroalimentar"
       ],
-      "title": "AFIR Autoconsum Agro-Alim 2026: apel în curs de contractare",
-      "description": "Consultă ghidul AFIR V7 pentru autoconsum agroalimentar. Depunerile s-au încheiat, iar raportul din 3 noiembrie privește componenta solară de peste 1 MW.",
-      "ogTitle": "AFIR Autoconsum Agro-Alim 2026: apel în curs de contractare",
-      "ogDescription": "Consultă ghidul AFIR V7 pentru autoconsum agroalimentar. Depunerile s-au încheiat, iar raportul din 3 noiembrie privește componenta solară de peste 1 MW.",
+      "title": "AFIR Autoconsum Agro-Alim – ghid V7 și selecție",
+      "description": "Consultă ghidul V7 pentru autoconsum în agricultură și industria alimentară. Vezi raportul AFIR pentru proiectele solare de peste 1 MW.",
+      "ogTitle": "AFIR Autoconsum Agro-Alim – ghid V7 și selecție",
+      "ogDescription": "Consultă ghidul V7 pentru autoconsum în agricultură și industria alimentară. Vezi raportul AFIR pentru proiectele solare de peste 1 MW.",
       "sourceOfTruth": [
         "config/seo-programs.json#programs",
         "https://www.afir.ro/rapoarte/rapoarte-feadr/selectie/"
       ],
-      "factualStatus": "closed",
-      "lastReviewed": "2026-11-10",
-      "notes": "Contractarea privește proiectele selectate și notificate de AFIR. Raportul final din 3 noiembrie 2026 se referă la componenta solar peste 1 MW; nu confirmă semnarea tuturor contractelor și nu redeschide depunerea.",
+      "factualStatus": "approved",
+      "lastReviewed": "2026-11-29",
+      "notes": "Metadate corelate cu pagina programului și cu documentele finanțatorului.",
       "publicationState": "public",
       "programStatus": "apel_inchis",
-      "statusLabel": "Apel în curs de contractare – depunerea proiectelor s-a încheiat"
+      "statusLabel": "Depunerea s-a încheiat · rapoarte AFIR pe componente"
     },
     {
       "route": "/investitii-modernizarea-microintreprinderilor-apel-2",
-      "primaryIntent": "verificarea condițiilor Apelului 2 pentru modernizarea microîntreprinderilor din Nord-Est",
-      "primaryQuery": "modernizarea microîntreprinderilor Apel 2 Nord-Est",
+      "primaryIntent": "Ghid, eligibilitate și calendar pentru Modernizarea microîntreprinderilor – Apel 2",
+      "primaryQuery": "Modernizarea microîntreprinderilor Nord-Est",
       "secondaryQueries": [
-        "POR ADR Nord-Est",
-        "apel 2 microîntreprinderi Nord-Est",
-        "investiții microîntreprinderi ADR Nord-Est"
+        "Modernizarea microîntreprinderilor Nord-Est – Apelul 2",
+        "Modernizarea microîntreprinderilor – Apel 2"
       ],
-      "title": "Modernizarea microîntreprinderilor – Apel 2 închis (2026)",
-      "description": "Apelul 2 Nord-Est s-a închis la 28 octombrie 2026. Consultă grila oficială și simulatorul pentru a verifica pragul de 70 de puncte.",
-      "ogTitle": "Modernizarea microîntreprinderilor – Apel 2 închis (2026)",
-      "ogDescription": "Apelul 2 Nord-Est s-a închis la 28 octombrie 2026. Consultă grila oficială și simulatorul pentru a verifica pragul de 70 de puncte.",
+      "title": "Modernizarea microîntreprinderilor Nord-Est – Apelul 2",
+      "description": "Consultă ghidul ADR Nord-Est și simulatorul de punctaj pentru granturi de 100.000–300.000 EUR. Sesiunea s-a încheiat la 28 octombrie 2026.",
+      "ogTitle": "Modernizarea microîntreprinderilor Nord-Est – Apelul 2",
+      "ogDescription": "Consultă ghidul ADR Nord-Est și simulatorul de punctaj pentru granturi de 100.000–300.000 EUR. Sesiunea s-a încheiat la 28 octombrie 2026.",
       "sourceOfTruth": [
         "config/seo-programs.json#programs",
         "https://regionordest.ro/prioritatea-1/modernizare-microintreprinderi/"
       ],
-      "factualStatus": "closed",
-      "lastReviewed": "2026-11-10",
-      "notes": "Sesiunea s-a încheiat la 28 octombrie 2026. Informațiile rămân utile pentru evaluare și pregătirea documentelor; o eventuală relansare necesită anunț oficial.",
+      "factualStatus": "approved",
+      "lastReviewed": "2026-11-29",
+      "notes": "Metadate corelate cu pagina programului și cu documentele finanțatorului.",
       "publicationState": "public",
       "programStatus": "apel_inchis",
       "statusLabel": "Apel închis – sesiunea 28 septembrie–28 octombrie 2026"
@@ -163,24 +159,23 @@
     },
     {
       "route": "/e-move",
-      "primaryIntent": "verificarea ghidului final, eligibilității și calendarului e-MOVE RO, Submăsura 3",
+      "primaryIntent": "Ghid, eligibilitate și calendar pentru e-MOVE RO",
       "primaryQuery": "e-MOVE RO Submăsura 3",
       "secondaryQueries": [
-        "finanțare stații publice de încărcare",
-        "e-MOVE RO 2026–2027",
-        "e-MOVE RO stocare"
+        "e-MOVE RO Submăsura 3 – ghid, punctaj și depunere",
+        "e-MOVE RO"
       ],
-      "title": "e-MOVE RO 2026–2027 – Submăsura 3, stații de încărcare",
-      "description": "Apel e-MOVE RO de 77 mil. EUR pentru stații publice, energie regenerabilă și stocare. Depuneri 2 dec. 2026 – 15 ian. 2027. Vezi ghidul și eligibilitatea.",
-      "ogTitle": "e-MOVE RO 2026–2027 – Submăsura 3, stații de încărcare",
-      "ogDescription": "Apel e-MOVE RO de 77 mil. EUR pentru stații publice, energie regenerabilă și stocare. Depuneri 2 dec. 2026 – 15 ian. 2027. Vezi ghidul și eligibilitatea.",
+      "title": "e-MOVE RO Submăsura 3 – ghid, punctaj și depunere",
+      "description": "Apelul de 77 milioane EUR finanțează stații publice, producție regenerabilă și baterii. Depunerea este programată între 2 decembrie și 15 ianuarie.",
+      "ogTitle": "e-MOVE RO Submăsura 3 – ghid, punctaj și depunere",
+      "ogDescription": "Apelul de 77 milioane EUR finanțează stații publice, producție regenerabilă și baterii. Depunerea este programată între 2 decembrie și 15 ianuarie.",
       "sourceOfTruth": [
         "config/seo-programs.json#programs",
         "https://fonduri.mt.ro/documente-si-publicatii/finantari-fm/scheme-de-ajutor-de-stat/schema-de-ajutor-de-stat-5/apeluri-de-proiecte"
       ],
       "factualStatus": "approved",
       "lastReviewed": "2026-11-29",
-      "notes": "Datele de depunere sunt cele din calendarul apelului aprobat prin OMTI nr. 1.218/2026.",
+      "notes": "Metadate corelate cu pagina programului și cu documentele finanțatorului.",
       "publicationState": "public",
       "programStatus": "ghid_aprobat_nedeschis",
       "statusLabel": "Submăsura 3 programată · 2 decembrie 2026 – 15 ianuarie 2027"
@@ -361,21 +356,23 @@
     },
     {
       "route": "/start-up-nation-2026-plan-de-afaceri",
-      "title": "Plan de afaceri Start-Up Nation 2026: structură | FABER",
-      "description": "Vezi cum corelezi activitatea, piața, veniturile și locurile de muncă în planul de afaceri Start-Up Nation. Verifică bugetul înainte de depunere.",
-      "ogTitle": "Plan de afaceri Start-Up Nation 2026: structură | FABER",
-      "ogDescription": "Vezi cum corelezi activitatea, piața, veniturile și locurile de muncă în planul de afaceri Start-Up Nation. Verifică bugetul înainte de depunere.",
-      "primaryQuery": "plan de afaceri Start Up Nation 2026",
-      "primaryIntent": "plan de afaceri Start Up Nation 2026",
+      "title": "Plan de afaceri Start-Up Nation – buget și locuri de muncă",
+      "description": "Pregătește planul firmei pe baza cererii de finanțare. Leagă investiția, clienții și estimarea veniturilor de cheltuieli și locurile de muncă.",
+      "ogTitle": "Plan de afaceri Start-Up Nation – buget și locuri de muncă",
+      "ogDescription": "Pregătește planul firmei pe baza cererii de finanțare. Leagă investiția, clienții și estimarea veniturilor de cheltuieli și locurile de muncă.",
+      "primaryQuery": "Plan de afaceri Start-Up Nation",
+      "primaryIntent": "Condiții și documente pentru Start-Up Nation",
       "secondaryQueries": [
-        "plan de afaceri Start Up Nation 2026"
+        "Plan de afaceri Start-Up Nation – buget și locuri de muncă",
+        "Start-Up Nation"
       ],
       "sourceOfTruth": [
-        "start-up-nation-2026-plan-de-afaceri/index.html"
+        "config/seo-programs.json#programs",
+        "https://economie.gov.ro/sesiunea-sun-editia-a-4-a-se-apropie-de-final-peste-16-000-persoane-au-finalizat-cursurile-de-formare-antreprenoriala/"
       ],
-      "factualStatus": "evergreen_service_scope_verified",
-      "lastReviewed": "2026-11-05",
-      "notes": "Revizie a intenției de căutare și a livrabilelor; fără promisiuni de finanțare."
+      "factualStatus": "approved",
+      "lastReviewed": "2026-11-29",
+      "notes": "Metadatele reflectă tema ghidului și ediția programului acolo unde aceasta este relevantă."
     },
     {
       "route": "/consultant-fonduri-europene-imm",
@@ -412,6 +409,955 @@
       "factualStatus": "evergreen_service_scope_verified",
       "lastReviewed": "2026-11-05",
       "notes": "Revizie a intenției de căutare și a livrabilelor; fără promisiuni de finanțare."
+    },
+    {
+      "route": "/fonduri-regionale",
+      "primaryIntent": "Ghid, eligibilitate și calendar pentru Fonduri regionale",
+      "primaryQuery": "Fonduri regionale 2021–2027",
+      "secondaryQueries": [
+        "Fonduri regionale 2021–2027 – ADR și apeluri MySMIS",
+        "Fonduri regionale"
+      ],
+      "title": "Fonduri regionale 2021–2027 – ADR și apeluri MySMIS",
+      "description": "Găsește ADR-ul după județ și consultă ghidul și calendarul apelului regional. Verifică unde trebuie realizată investiția și cine poate depune.",
+      "ogTitle": "Fonduri regionale 2021–2027 – ADR și apeluri MySMIS",
+      "ogDescription": "Găsește ADR-ul după județ și consultă ghidul și calendarul apelului regional. Verifică unde trebuie realizată investiția și cine poate depune.",
+      "sourceOfTruth": [
+        "config/seo-programs.json#programs",
+        "https://resurse.mysmis2021.gov.ro/ords/repo_bo/r/mysmis-2021/finantari-programe-2021-2027"
+      ],
+      "factualStatus": "approved",
+      "lastReviewed": "2026-11-29",
+      "notes": "Metadate corelate cu pagina programului și cu documentele finanțatorului.",
+      "publicationState": "public",
+      "programStatus": "calendar_estimativ",
+      "statusLabel": "Programe active – statutul și calendarul se verifică pentru fiecare apel"
+    },
+    {
+      "route": "/dr12-afir",
+      "primaryIntent": "Ghid, eligibilitate și calendar pentru DR12 AFIR",
+      "primaryQuery": "DR-12 AFIR 2026",
+      "secondaryQueries": [
+        "DR-12 AFIR 2026 – ghid, criterii și calculator de punctaj",
+        "DR12 AFIR"
+      ],
+      "title": "DR-12 AFIR 2026 – ghid, criterii și calculator de punctaj",
+      "description": "Consultă ghidul DR-12 și verifică punctajul proiectului. AFIR a închis Alte sectoare pe 11 noiembrie și Sector zootehnic pe 24 noiembrie 2026.",
+      "ogTitle": "DR-12 AFIR 2026 – ghid, criterii și calculator de punctaj",
+      "ogDescription": "Consultă ghidul DR-12 și verifică punctajul proiectului. AFIR a închis Alte sectoare pe 11 noiembrie și Sector zootehnic pe 24 noiembrie 2026.",
+      "sourceOfTruth": [
+        "config/seo-programs.json#programs",
+        "https://www.afir.ro/domenii-de-interventie/detalii-si-anexe-dr-12/"
+      ],
+      "factualStatus": "approved",
+      "lastReviewed": "2026-11-29",
+      "notes": "Metadate corelate cu pagina programului și cu documentele finanțatorului.",
+      "publicationState": "public",
+      "programStatus": "apel_inchis",
+      "statusLabel": "Apel închis — fonduri epuizate la ambele componente"
+    },
+    {
+      "route": "/dr14",
+      "primaryIntent": "Ghid, eligibilitate și calendar pentru DR14 AFIR",
+      "primaryQuery": "DR-14 AFIR 2026",
+      "secondaryQueries": [
+        "DR-14 AFIR 2026 – eligibilitate, SO și punctaj",
+        "DR14 AFIR"
+      ],
+      "title": "DR-14 AFIR 2026 – eligibilitate, SO și punctaj",
+      "description": "Ghidul DR-14 pentru ferme mici explică pragurile SO, grantul de până la 50.000 EUR și punctajul. Vezi datele de închidere pe componente.",
+      "ogTitle": "DR-14 AFIR 2026 – eligibilitate, SO și punctaj",
+      "ogDescription": "Ghidul DR-14 pentru ferme mici explică pragurile SO, grantul de până la 50.000 EUR și punctajul. Vezi datele de închidere pe componente.",
+      "sourceOfTruth": [
+        "config/seo-programs.json#programs",
+        "https://depunerepspac.afir.ro/Sesiune/Lista"
+      ],
+      "factualStatus": "approved",
+      "lastReviewed": "2026-11-29",
+      "notes": "Metadate corelate cu pagina programului și cu documentele finanțatorului.",
+      "publicationState": "public",
+      "programStatus": "apel_inchis",
+      "statusLabel": "Apel închis — depunerile s-au încheiat la 16 noiembrie 2026"
+    },
+    {
+      "route": "/dr18",
+      "primaryIntent": "Ghid, eligibilitate și calendar pentru DR18 AFIR",
+      "primaryQuery": "DR-18 AFIR 2026",
+      "secondaryQueries": [
+        "DR-18 AFIR 2026 – flori, plante medicinale și aromatice",
+        "DR18 AFIR"
+      ],
+      "title": "DR-18 AFIR 2026 – flori, plante medicinale și aromatice",
+      "description": "Consultă ghidul DR-18 pentru floricultură și plante medicinale sau aromatice. Sprijinul ajungea la 100.000 EUR pe proiect. Sesiunea s-a încheiat.",
+      "ogTitle": "DR-18 AFIR 2026 – flori, plante medicinale și aromatice",
+      "ogDescription": "Consultă ghidul DR-18 pentru floricultură și plante medicinale sau aromatice. Sprijinul ajungea la 100.000 EUR pe proiect. Sesiunea s-a încheiat.",
+      "sourceOfTruth": [
+        "config/seo-programs.json#programs",
+        "https://www.afir.ro/instrumente/sesiuni/sesiuni-primire-proiecte/"
+      ],
+      "factualStatus": "approved",
+      "lastReviewed": "2026-11-29",
+      "notes": "Metadate corelate cu pagina programului și cu documentele finanțatorului.",
+      "publicationState": "public",
+      "programStatus": "apel_inchis",
+      "statusLabel": "Apel închis — depunerile s-au încheiat la 16 noiembrie 2026"
+    },
+    {
+      "route": "/start-up-nation-2026",
+      "primaryIntent": "Ghid, eligibilitate și calendar pentru Start-Up Nation",
+      "primaryQuery": "Start-Up Nation 2026",
+      "secondaryQueries": [
+        "Start-Up Nation 2026 – cursuri până pe 30 decembrie",
+        "Start-Up Nation"
+      ],
+      "title": "Start-Up Nation 2026 – cursuri până pe 30 decembrie",
+      "description": "Înscrierile la cursurile gratuite Start-Up Nation continuă până la 30 decembrie 2026, ora 20:00. Vezi condițiile ediției 2024 și etapa de finanțare.",
+      "ogTitle": "Start-Up Nation 2026 – cursuri până pe 30 decembrie",
+      "ogDescription": "Înscrierile la cursurile gratuite Start-Up Nation continuă până la 30 decembrie 2026, ora 20:00. Vezi condițiile ediției 2024 și etapa de finanțare.",
+      "sourceOfTruth": [
+        "config/seo-programs.json#programs",
+        "https://economie.gov.ro/start-up-nation-inscrierile-la-cursurile-gratuite-de-formare-antreprenoriala-continua-pana-la-finalul-anului-peste-8-600-de-aplicanti-inscrisi-cu-succes/"
+      ],
+      "factualStatus": "approved",
+      "lastReviewed": "2026-11-29",
+      "notes": "Metadate corelate cu pagina programului și cu documentele finanțatorului.",
+      "publicationState": "public",
+      "programStatus": "apel_inchis",
+      "statusLabel": "Cursuri până la 30 decembrie · prima sesiune pentru firme închisă"
+    },
+    {
+      "route": "/digitalizare-imm",
+      "primaryIntent": "Ghid, eligibilitate și calendar pentru Digitalizare IMM",
+      "primaryQuery": "Digitalizare IMM PNRR",
+      "secondaryQueries": [
+        "Digitalizare IMM PNRR – implementare și documente",
+        "Digitalizare IMM"
+      ],
+      "title": "Digitalizare IMM PNRR – implementare și documente",
+      "description": "Apelul PNRR pentru digitalizarea IMM-urilor s-a încheiat. Pentru proiectele contractate, consultă ordinele MIPE, regulile de recepție și indicatorii.",
+      "ogTitle": "Digitalizare IMM PNRR – implementare și documente",
+      "ogDescription": "Apelul PNRR pentru digitalizarea IMM-urilor s-a încheiat. Pentru proiectele contractate, consultă ordinele MIPE, regulile de recepție și indicatorii.",
+      "sourceOfTruth": [
+        "config/seo-programs.json#programs",
+        "https://mfe.gov.ro/pnrr-ordinul-nr-607-28-04-2026-pentru-modificarea-ghidului-solicitantului-digitalizarea-imm-urilor-grant-de-pana-la-100-000-euro-pe-intreprindere-care-sa-sprijine-imm-urile-in-adoptarea-tehnologii/"
+      ],
+      "factualStatus": "approved",
+      "lastReviewed": "2026-11-29",
+      "notes": "Metadate corelate cu pagina programului și cu documentele finanțatorului.",
+      "publicationState": "public",
+      "programStatus": "apel_inchis",
+      "statusLabel": "Apel PNRR închis · documente pentru proiectele contractate"
+    },
+    {
+      "route": "/fondul-de-modernizare-finantari-energie-fotovoltaice-autoconsum",
+      "primaryIntent": "Ghid, eligibilitate și calendar pentru Fondul pentru Modernizare – autoconsum",
+      "primaryQuery": "Fondul pentru Modernizare",
+      "secondaryQueries": [
+        "Fondul pentru Modernizare – autoconsum pentru firme",
+        "Fondul pentru Modernizare – autoconsum"
+      ],
+      "title": "Fondul pentru Modernizare – autoconsum pentru firme",
+      "description": "Compară apelurile încheiate PFM/320 și PFM/527. Vezi cum se verifică pragul de 70% pentru autoconsum și ce documente susțin proiectul.",
+      "ogTitle": "Fondul pentru Modernizare – autoconsum pentru firme",
+      "ogDescription": "Compară apelurile încheiate PFM/320 și PFM/527. Vezi cum se verifică pragul de 70% pentru autoconsum și ce documente susțin proiectul.",
+      "sourceOfTruth": [
+        "config/seo-programs.json#programs",
+        "https://resurse.mysmis2021.gov.ro/ords/repo_bo/r/mysmis-2021/finantari-programe-2021-2027"
+      ],
+      "factualStatus": "approved",
+      "lastReviewed": "2026-11-29",
+      "notes": "Metadate corelate cu pagina programului și cu documentele finanțatorului.",
+      "publicationState": "public",
+      "programStatus": "apel_inchis",
+      "statusLabel": "Apeluri finalizate în MySMIS – depunerea nu este deschisă"
+    },
+    {
+      "route": "/fondul-modernizare-energie-regenerabila-2026",
+      "primaryIntent": "Ghid, eligibilitate și calendar pentru Fondul pentru Modernizare – energie regenerabilă",
+      "primaryQuery": "Energie regenerabilă",
+      "secondaryQueries": [
+        "Energie regenerabilă – Fondul pentru Modernizare PFM/322",
+        "Fondul pentru Modernizare – energie regenerabilă"
+      ],
+      "title": "Energie regenerabilă – Fondul pentru Modernizare PFM/322",
+      "description": "Vezi tehnologiile finanțate și cerințele de racordare ale apelului PFM/322 pentru producerea energiei. MySMIS afișează apelul finalizat.",
+      "ogTitle": "Energie regenerabilă – Fondul pentru Modernizare PFM/322",
+      "ogDescription": "Vezi tehnologiile finanțate și cerințele de racordare ale apelului PFM/322 pentru producerea energiei. MySMIS afișează apelul finalizat.",
+      "sourceOfTruth": [
+        "config/seo-programs.json#programs",
+        "https://resurse.mysmis2021.gov.ro/ords/repo_bo/r/mysmis-2021/finantari-programe-2021-2027"
+      ],
+      "factualStatus": "approved",
+      "lastReviewed": "2026-11-29",
+      "notes": "Metadate corelate cu pagina programului și cu documentele finanțatorului.",
+      "publicationState": "public",
+      "programStatus": "apel_inchis",
+      "statusLabel": "Apeluri finalizate în MySMIS – depunerea nu este deschisă"
+    },
+    {
+      "route": "/autoconsum-public-fotovoltaice-institutii-publice",
+      "primaryIntent": "Ghid, eligibilitate și calendar pentru PC1 – Autoconsum entități publice",
+      "primaryQuery": "Autoconsum public PC1",
+      "secondaryQueries": [
+        "Autoconsum public PC1 – fotovoltaice și stocare AFIR",
+        "PC1 – Autoconsum entități publice"
+      ],
+      "title": "Autoconsum public PC1 – fotovoltaice și stocare AFIR",
+      "description": "PC1 a finanțat panouri fotovoltaice cu baterii pentru entități publice. Consultă ghidul AFIR și condițiile sesiunii încheiate pe 20 noiembrie.",
+      "ogTitle": "Autoconsum public PC1 – fotovoltaice și stocare AFIR",
+      "ogDescription": "PC1 a finanțat panouri fotovoltaice cu baterii pentru entități publice. Consultă ghidul AFIR și condițiile sesiunii încheiate pe 20 noiembrie.",
+      "sourceOfTruth": [
+        "config/seo-programs.json#programs",
+        "https://www.afir.ro/domenii-de-interventie/detalii-si-anexe-producere-energie-pentru-autoconsum-beneficiari-publici/"
+      ],
+      "factualStatus": "approved",
+      "lastReviewed": "2026-11-29",
+      "notes": "Metadate corelate cu pagina programului și cu documentele finanțatorului.",
+      "publicationState": "public",
+      "programStatus": "apel_inchis",
+      "statusLabel": "Apel închis — termenul anunțat a fost 20 noiembrie 2026"
+    },
+    {
+      "route": "/fondul-modernizare-pc1-stocare-entitati-publice",
+      "primaryIntent": "Ghid, eligibilitate și calendar pentru PC1 – Stocare entități publice",
+      "primaryQuery": "Stocare PC1 pentru entități publice",
+      "secondaryQueries": [
+        "Stocare PC1 pentru entități publice – baterii și ghid AFIR",
+        "PC1 – Stocare entități publice"
+      ],
+      "title": "Stocare PC1 pentru entități publice – baterii și ghid AFIR",
+      "description": "Consultă ghidul PC1 pentru baterii conectate la instalații regenerabile existente ale entităților publice. Depunerea s-a încheiat pe 20 noiembrie.",
+      "ogTitle": "Stocare PC1 pentru entități publice – baterii și ghid AFIR",
+      "ogDescription": "Consultă ghidul PC1 pentru baterii conectate la instalații regenerabile existente ale entităților publice. Depunerea s-a încheiat pe 20 noiembrie.",
+      "sourceOfTruth": [
+        "config/seo-programs.json#programs",
+        "https://www.afir.ro/domenii-de-interventie/detalii-si-anexe-stocare-energie-regenerabila-beneficiari-publici/"
+      ],
+      "factualStatus": "approved",
+      "lastReviewed": "2026-11-29",
+      "notes": "Metadate corelate cu pagina programului și cu documentele finanțatorului.",
+      "publicationState": "public",
+      "programStatus": "apel_inchis",
+      "statusLabel": "Apel închis — termenul anunțat a fost 20 noiembrie 2026"
+    },
+    {
+      "route": "/pro-infra",
+      "primaryIntent": "Ghid, eligibilitate și calendar pentru PRO INFRA",
+      "primaryQuery": "PRO INFRA",
+      "secondaryQueries": [
+        "PRO INFRA – ajutor pentru utilaje eficiente energetic",
+        "PRO INFRA"
+      ],
+      "title": "PRO INFRA – ajutor pentru utilaje eficiente energetic",
+      "description": "Consultă schema PRO INFRA pentru producătorii de materiale de infrastructură. Bugetul este de 100 milioane EUR, cu până la 15 milioane EUR pe beneficiar.",
+      "ogTitle": "PRO INFRA – ajutor pentru utilaje eficiente energetic",
+      "ogDescription": "Consultă schema PRO INFRA pentru producătorii de materiale de infrastructură. Bugetul este de 100 milioane EUR, cu până la 15 milioane EUR pe beneficiar.",
+      "sourceOfTruth": [
+        "config/seo-programs.json#programs",
+        "https://legislatie.just.ro/Public/DetaliiDocument/306916"
+      ],
+      "factualStatus": "approved",
+      "lastReviewed": "2026-11-29",
+      "notes": "Metadate corelate cu pagina programului și cu documentele finanțatorului.",
+      "publicationState": "public",
+      "programStatus": "ghid_aprobat_nedeschis",
+      "statusLabel": "Schemă aprobată · calendar de depunere neanunțat"
+    },
+    {
+      "route": "/apeluri-gal",
+      "primaryIntent": "Ghid, eligibilitate și calendar pentru Apeluri GAL",
+      "primaryQuery": "Apeluri GAL active",
+      "secondaryQueries": [
+        "Apeluri GAL active – caută sesiunea locală în AFIR",
+        "Apeluri GAL"
+      ],
+      "title": "Apeluri GAL active – caută sesiunea locală în AFIR",
+      "description": "Găsește apelurile GAL după comună și intervenție. Verifică în platforma AFIR termenul, teritoriul, beneficiarii și anexele fiecărui apel local.",
+      "ogTitle": "Apeluri GAL active – caută sesiunea locală în AFIR",
+      "ogDescription": "Găsește apelurile GAL după comună și intervenție. Verifică în platforma AFIR termenul, teritoriul, beneficiarii și anexele fiecărui apel local.",
+      "sourceOfTruth": [
+        "config/seo-programs.json#programs",
+        "https://gal.afir.ro/"
+      ],
+      "factualStatus": "approved",
+      "lastReviewed": "2026-11-29",
+      "notes": "Metadate corelate cu pagina programului și cu documentele finanțatorului.",
+      "publicationState": "public",
+      "programStatus": "calendar_estimativ",
+      "statusLabel": "Apeluri locale active – statutul și termenul se verifică pentru fiecare GAL"
+    },
+    {
+      "route": "/gal-afir",
+      "primaryIntent": "Ghid, eligibilitate și calendar pentru GAL-AFIR / LEADER",
+      "primaryQuery": "GAL AFIR și DR-36 LEADER",
+      "secondaryQueries": [
+        "GAL AFIR și DR-36 LEADER – ghidul proiectelor locale",
+        "GAL-AFIR / LEADER"
+      ],
+      "title": "GAL AFIR și DR-36 LEADER – ghidul proiectelor locale",
+      "description": "Vezi cum funcționează DR-36 LEADER și ce acte cere GAL-ul. Consultă ghidul local și manualul AFIR aplicabil apelului tău.",
+      "ogTitle": "GAL AFIR și DR-36 LEADER – ghidul proiectelor locale",
+      "ogDescription": "Vezi cum funcționează DR-36 LEADER și ce acte cere GAL-ul. Consultă ghidul local și manualul AFIR aplicabil apelului tău.",
+      "sourceOfTruth": [
+        "config/seo-programs.json#programs",
+        "https://gal.afir.ro/"
+      ],
+      "factualStatus": "approved",
+      "lastReviewed": "2026-11-29",
+      "notes": "Metadate corelate cu pagina programului și cu documentele finanțatorului.",
+      "publicationState": "public",
+      "programStatus": "calendar_estimativ",
+      "statusLabel": "Apelurile și termenele se verifică separat pentru fiecare GAL"
+    },
+    {
+      "route": "/pocidif-21",
+      "primaryIntent": "Ghid, eligibilitate și calendar pentru PoCIDIF 2.1",
+      "primaryQuery": "PoCIDIF 2.1",
+      "secondaryQueries": [
+        "PoCIDIF 2.1 – granturi pentru inovare TIC și punctaj",
+        "PoCIDIF 2.1"
+      ],
+      "title": "PoCIDIF 2.1 – granturi pentru inovare TIC și punctaj",
+      "description": "Vezi ce servicii, aplicații și produse accepta PoCIDIF 2.1 pentru IMM-uri TIC. Consultă condițiile și grila sesiunii încheiate pe 30 octombrie.",
+      "ogTitle": "PoCIDIF 2.1 – granturi pentru inovare TIC și punctaj",
+      "ogDescription": "Vezi ce servicii, aplicații și produse accepta PoCIDIF 2.1 pentru IMM-uri TIC. Consultă condițiile și grila sesiunii încheiate pe 30 octombrie.",
+      "sourceOfTruth": [
+        "config/seo-programs.json#programs",
+        "https://mfe.gov.ro/ghiduri_pocidif/pocidif-ghidul-solicitantului-dezvoltarea-de-noi-servicii-aplicatii-produse-prin-inovare-si-adoptarea-de-tehnologii-avansate-2/"
+      ],
+      "factualStatus": "approved",
+      "lastReviewed": "2026-11-29",
+      "notes": "Metadate corelate cu pagina programului și cu documentele finanțatorului.",
+      "publicationState": "public",
+      "programStatus": "apel_inchis",
+      "statusLabel": "Apel închis – depuneri încheiate la 30 octombrie 2026"
+    },
+    {
+      "route": "/pnrr",
+      "primaryIntent": "Ghid, eligibilitate și calendar pentru PNRR",
+      "primaryQuery": "PNRR România",
+      "secondaryQueries": [
+        "PNRR România – componente, proiecte și implementare",
+        "PNRR"
+      ],
+      "title": "PNRR România – componente, proiecte și implementare",
+      "description": "Consultă componentele PNRR și tabloul de bord oficial. Verifică apelul, contractul și termenele de implementare aplicabile proiectului tău.",
+      "ogTitle": "PNRR România – componente, proiecte și implementare",
+      "ogDescription": "Consultă componentele PNRR și tabloul de bord oficial. Verifică apelul, contractul și termenele de implementare aplicabile proiectului tău.",
+      "sourceOfTruth": [
+        "config/seo-programs.json#programs",
+        "https://mfe.gov.ro/pnrr-dashboard/"
+      ],
+      "factualStatus": "approved",
+      "lastReviewed": "2026-11-29",
+      "notes": "Metadate corelate cu pagina programului și cu documentele finanțatorului.",
+      "publicationState": "public",
+      "programStatus": "calendar_estimativ",
+      "statusLabel": "Program în implementare – statutul se verifică pentru fiecare componentă și apel"
+    },
+    {
+      "route": "/diaspora-investeste-acasa",
+      "primaryIntent": "Ghid, eligibilitate și calendar pentru Diaspora Investește Acasă",
+      "primaryQuery": "Diaspora Investește Acasă",
+      "secondaryQueries": [
+        "Diaspora Investește Acasă – grant, credit și garanție BID",
+        "Diaspora Investește Acasă"
+      ],
+      "title": "Diaspora Investește Acasă – grant, credit și garanție BID",
+      "description": "Programul aprobat combină creditul cu garanție BID cu un grant de până la 200.000 EUR. Vezi condițiile și unde se publică băncile partenere.",
+      "ogTitle": "Diaspora Investește Acasă – grant, credit și garanție BID",
+      "ogDescription": "Programul aprobat combină creditul cu garanție BID cu un grant de până la 200.000 EUR. Vezi condițiile și unde se publică băncile partenere.",
+      "sourceOfTruth": [
+        "config/seo-programs.json#programs",
+        "https://www.bidromania.eu/produse/garantii/diaspora-investeste-acasa"
+      ],
+      "factualStatus": "approved",
+      "lastReviewed": "2026-11-29",
+      "notes": "Metadate corelate cu pagina programului și cu documentele finanțatorului.",
+      "publicationState": "public",
+      "programStatus": "ghid_aprobat_nedeschis",
+      "statusLabel": "Program aprobat – în curs de operaționalizare la BID"
+    },
+    {
+      "route": "/e-drive",
+      "primaryIntent": "Ghid, eligibilitate și calendar pentru e-DRIVE",
+      "primaryQuery": "e-DRIVE",
+      "secondaryQueries": [
+        "e-DRIVE – vehicule eligibile și proiectele de ghid",
+        "e-DRIVE"
+      ],
+      "title": "e-DRIVE – vehicule eligibile și proiectele de ghid",
+      "description": "Compară Măsura 1 pentru flotele IMM și Măsura 2 pentru transportatori de pasageri. Consultarea ghidurilor s-a încheiat pe 18 noiembrie.",
+      "ogTitle": "e-DRIVE – vehicule eligibile și proiectele de ghid",
+      "ogDescription": "Compară Măsura 1 pentru flotele IMM și Măsura 2 pentru transportatori de pasageri. Consultarea ghidurilor s-a încheiat pe 18 noiembrie.",
+      "sourceOfTruth": [
+        "config/seo-programs.json#programs",
+        "https://fonduri.mt.ro/transparenta/consultare-publica/fondul-pentru-modernizare/fm-mti-demareaza-procesul-de-consultare-publica-pentru-ghidurile-solicitantului-aferente-masurilor-1-si-2-ale-schemei-e-drive"
+      ],
+      "factualStatus": "approved",
+      "lastReviewed": "2026-11-29",
+      "notes": "Metadate corelate cu pagina programului și cu documentele finanțatorului.",
+      "publicationState": "public",
+      "programStatus": "consultare_publica",
+      "statusLabel": "Proiecte de ghid publicate · calendar de depunere neanunțat"
+    },
+    {
+      "route": "/e-mobility",
+      "primaryIntent": "Ghid, eligibilitate și calendar pentru e-Mobility RO",
+      "primaryQuery": "e-Mobility RO Submăsura 1",
+      "secondaryQueries": [
+        "e-Mobility RO Submăsura 1 – ghid și harta CNAIR",
+        "e-Mobility RO"
+      ],
+      "title": "e-Mobility RO Submăsura 1 – ghid și harta CNAIR",
+      "description": "Apelul pentru stații pe rețeaua rutieră eligibilă s-a încheiat pe 27 noiembrie 2026. Vezi ghidul și harta CNAIR pentru verificarea locației.",
+      "ogTitle": "e-Mobility RO Submăsura 1 – ghid și harta CNAIR",
+      "ogDescription": "Apelul pentru stații pe rețeaua rutieră eligibilă s-a încheiat pe 27 noiembrie 2026. Vezi ghidul și harta CNAIR pentru verificarea locației.",
+      "sourceOfTruth": [
+        "config/seo-programs.json#programs",
+        "https://resurse.mysmis2021.gov.ro/ords/repo_bo/r/mysmis-2021/finantari-programe-2021-2027"
+      ],
+      "factualStatus": "approved",
+      "lastReviewed": "2026-11-29",
+      "notes": "Metadate corelate cu pagina programului și cu documentele finanțatorului.",
+      "publicationState": "public",
+      "programStatus": "apel_inchis",
+      "statusLabel": "Submăsura 1 închisă · termen 27 noiembrie 2026"
+    },
+    {
+      "route": "/fondul-modernizare-pc1-stocare",
+      "primaryIntent": "Ghid, eligibilitate și calendar pentru PC1 Stocare stand-alone",
+      "primaryQuery": "PC1 Stocare stand-alone",
+      "secondaryQueries": [
+        "PC1 Stocare stand-alone – baterii și limitele grantului",
+        "PC1 Stocare stand-alone"
+      ],
+      "title": "PC1 Stocare stand-alone – baterii și limitele grantului",
+      "description": "Apelul pentru baterii stand-alone s-a încheiat la 15 noiembrie 2026. Consultă ghidul și limitele de 15 milioane EUR pe firmă și 69.000 EUR/MWh.",
+      "ogTitle": "PC1 Stocare stand-alone – baterii și limitele grantului",
+      "ogDescription": "Apelul pentru baterii stand-alone s-a încheiat la 15 noiembrie 2026. Consultă ghidul și limitele de 15 milioane EUR pe firmă și 69.000 EUR/MWh.",
+      "sourceOfTruth": [
+        "config/seo-programs.json#programs",
+        "https://energie.gov.ro/lansare-apel-sprijinirea-investitiilor-in-dezvoltarea-instalatiilor-autonome-stand-alone-de-stocare-in-baterii-a-energiei-electrice-cu-finantare-din-fondul-pentru-modernizare-p/"
+      ],
+      "factualStatus": "approved",
+      "lastReviewed": "2026-11-29",
+      "notes": "Metadate corelate cu pagina programului și cu documentele finanțatorului.",
+      "publicationState": "public",
+      "programStatus": "apel_inchis",
+      "statusLabel": "Apel închis — termenul prelungit a fost 15 noiembrie 2026"
+    },
+    {
+      "route": "/programul-tranzitie-justa",
+      "primaryIntent": "Ghid, eligibilitate și calendar pentru Programul Tranziție Justă",
+      "primaryQuery": "Programul Tranziție Justă",
+      "secondaryQueries": [
+        "Programul Tranziție Justă – apeluri pe județe în MySMIS",
+        "Programul Tranziție Justă"
+      ],
+      "title": "Programul Tranziție Justă – apeluri pe județe în MySMIS",
+      "description": "Consultă apelurile PTJ după județ, prioritate și tipul investiției. Verifică teritoriul, solicitanții și calendarul în ghidul apelului din MySMIS.",
+      "ogTitle": "Programul Tranziție Justă – apeluri pe județe în MySMIS",
+      "ogDescription": "Consultă apelurile PTJ după județ, prioritate și tipul investiției. Verifică teritoriul, solicitanții și calendarul în ghidul apelului din MySMIS.",
+      "sourceOfTruth": [
+        "config/seo-programs.json#programs",
+        "https://resurse.mysmis2021.gov.ro/ords/repo_bo/r/mysmis-2021/finantari-programe-2021-2027"
+      ],
+      "factualStatus": "approved",
+      "lastReviewed": "2026-11-29",
+      "notes": "Metadate corelate cu pagina programului și cu documentele finanțatorului.",
+      "publicationState": "public",
+      "programStatus": "calendar_estimativ",
+      "statusLabel": "Program în implementare – statutul se verifică pentru fiecare apel în MySMIS"
+    },
+    {
+      "route": "/fondul-de-modernizare",
+      "primaryIntent": "Ghid, eligibilitate și calendar pentru Fondul pentru Modernizare",
+      "primaryQuery": "Fondul pentru Modernizare",
+      "secondaryQueries": [
+        "Fondul pentru Modernizare – apeluri pentru energie și transport",
+        "Fondul pentru Modernizare"
+      ],
+      "title": "Fondul pentru Modernizare – apeluri pentru energie și transport",
+      "description": "Explorează finanțările pentru producție de energie, autoconsum, stocare și transport. Verifică în MySMIS codul, beneficiarii și stadiul fiecărui apel.",
+      "ogTitle": "Fondul pentru Modernizare – apeluri pentru energie și transport",
+      "ogDescription": "Explorează finanțările pentru producție de energie, autoconsum, stocare și transport. Verifică în MySMIS codul, beneficiarii și stadiul fiecărui apel.",
+      "sourceOfTruth": [
+        "config/seo-programs.json#programs",
+        "https://resurse.mysmis2021.gov.ro/ords/repo_bo/r/mysmis-2021/finantari-programe-2021-2027"
+      ],
+      "factualStatus": "approved",
+      "lastReviewed": "2026-11-29",
+      "notes": "Metadate corelate cu pagina programului și cu documentele finanțatorului.",
+      "publicationState": "public",
+      "programStatus": "calendar_estimativ",
+      "statusLabel": "Program în implementare – statutul se verifică pentru fiecare apel în MySMIS"
+    },
+    {
+      "route": "/digitalizare-imm-regiunea-centru-apel-2",
+      "primaryIntent": "Ghid, eligibilitate și calendar pentru Digitalizare IMM Regiunea Centru – Apel 2",
+      "primaryQuery": "Digitalizare IMM Centru",
+      "secondaryQueries": [
+        "Digitalizare IMM Centru – Apelul 2, ghid și grant",
+        "Digitalizare IMM Regiunea Centru – Apel 2"
+      ],
+      "title": "Digitalizare IMM Centru – Apelul 2, ghid și grant",
+      "description": "Granturi de 15.000–200.000 EUR pentru digitalizare în Regiunea Centru. Consultă ghidul cu corrigendum. Depuneri din 2 decembrie 2026.",
+      "ogTitle": "Digitalizare IMM Centru – Apelul 2, ghid și grant",
+      "ogDescription": "Granturi de 15.000–200.000 EUR pentru digitalizare în Regiunea Centru. Consultă ghidul cu corrigendum. Depuneri din 2 decembrie 2026.",
+      "sourceOfTruth": [
+        "config/seo-programs.json#programs",
+        "https://www.regiocentru.ro/actiuni/2-2-intreprinderi-digitale-pentru-o-economie-avansata-apel-2/"
+      ],
+      "factualStatus": "approved",
+      "lastReviewed": "2026-11-29",
+      "notes": "Metadate corelate cu pagina programului și cu documentele finanțatorului.",
+      "publicationState": "public",
+      "programStatus": "ghid_aprobat_nedeschis",
+      "statusLabel": "Depuneri programate între 2 decembrie 2026 și 2 februarie 2027"
+    },
+    {
+      "route": "/sme-eco-tech",
+      "primaryIntent": "Ghid, eligibilitate și calendar pentru SME Eco-Tech",
+      "primaryQuery": "SME Eco-Tech 2026",
+      "secondaryQueries": [
+        "SME Eco-Tech 2026 – coduri CAEN, grant și credit",
+        "SME Eco-Tech"
+      ],
+      "title": "SME Eco-Tech 2026 – coduri CAEN, grant și credit",
+      "description": "Înscrierile SME Eco-Tech se încheie la 30 decembrie 2026, ora 20:00. Verifică activitatea eligibilă, grantul de până la 267.240 lei și creditul.",
+      "ogTitle": "SME Eco-Tech 2026 – coduri CAEN, grant și credit",
+      "ogDescription": "Înscrierile SME Eco-Tech se încheie la 30 decembrie 2026, ora 20:00. Verifică activitatea eligibilă, grantul de până la 267.240 lei și creditul.",
+      "sourceOfTruth": [
+        "config/seo-programs.json#programs",
+        "https://economie.gov.ro/termenul-de-inscriere-in-cadrul-programului-sme-eco-tech-se-prelungeste-pana-la-30-decembrie-2026/"
+      ],
+      "factualStatus": "approved",
+      "lastReviewed": "2026-11-29",
+      "notes": "Metadate corelate cu pagina programului și cu documentele finanțatorului.",
+      "publicationState": "public",
+      "programStatus": "apel_deschis",
+      "statusLabel": "Înscrieri până la 30 decembrie 2026, ora 20:00"
+    },
+    {
+      "route": "/dr-12-afir-instalarea-tinerilor-fermieri",
+      "primaryIntent": "Condiții și documente pentru DR12 AFIR",
+      "primaryQuery": "DR-12 sau DR-30 AFIR",
+      "secondaryQueries": [
+        "DR-12 sau DR-30 AFIR – consolidare și instalare",
+        "DR12 AFIR"
+      ],
+      "title": "DR-12 sau DR-30 AFIR – consolidare și instalare",
+      "description": "Compară sprijinul pentru consolidarea fermei prin DR-12 cu instalarea tinerilor fermieri prin DR-30. Verifică diferențele de eligibilitate și documente.",
+      "ogTitle": "DR-12 sau DR-30 AFIR – consolidare și instalare",
+      "ogDescription": "Compară sprijinul pentru consolidarea fermei prin DR-12 cu instalarea tinerilor fermieri prin DR-30. Verifică diferențele de eligibilitate și documente.",
+      "sourceOfTruth": [
+        "config/seo-programs.json#programs",
+        "https://www.afir.ro/domenii-de-interventie/detalii-si-anexe-dr-12/"
+      ],
+      "factualStatus": "approved",
+      "lastReviewed": "2026-11-29",
+      "notes": "Metadatele reflectă tema ghidului și ediția programului acolo unde aceasta este relevantă."
+    },
+    {
+      "route": "/dr-14-afir-conditii-eligibilitate-greseli-frecvente",
+      "primaryIntent": "Condiții și documente pentru DR14 AFIR",
+      "primaryQuery": "DR-14 AFIR",
+      "secondaryQueries": [
+        "DR-14 AFIR – praguri SO și greșeli care duc la respingere",
+        "DR14 AFIR"
+      ],
+      "title": "DR-14 AFIR – praguri SO și greșeli care duc la respingere",
+      "description": "Verifică pragurile SO, componenta aleasă și documentele din ghidul DR-14. Vezi ce greșeli pot afecta punctajul sau eligibilitatea unei ferme mici.",
+      "ogTitle": "DR-14 AFIR – praguri SO și greșeli care duc la respingere",
+      "ogDescription": "Verifică pragurile SO, componenta aleasă și documentele din ghidul DR-14. Vezi ce greșeli pot afecta punctajul sau eligibilitatea unei ferme mici.",
+      "sourceOfTruth": [
+        "config/seo-programs.json#programs",
+        "https://depunerepspac.afir.ro/Sesiune/Lista"
+      ],
+      "factualStatus": "approved",
+      "lastReviewed": "2026-11-29",
+      "notes": "Metadatele reflectă tema ghidului și ediția programului acolo unde aceasta este relevantă."
+    },
+    {
+      "route": "/blog-afir-fotovoltaice-ferme-2026",
+      "primaryIntent": "Condiții și documente pentru AFIR Autoconsum Agroalimentar",
+      "primaryQuery": "Fotovoltaice AFIR pentru ferme",
+      "secondaryQueries": [
+        "Fotovoltaice AFIR pentru ferme – consum și dimensionare",
+        "AFIR Autoconsum Agroalimentar"
+      ],
+      "title": "Fotovoltaice AFIR pentru ferme – consum și dimensionare",
+      "description": "Corelează consumul fermei cu producția, racordarea și echipamentele. Consultă ghidul AFIR pentru autoconsum în agricultură și industria alimentară.",
+      "ogTitle": "Fotovoltaice AFIR pentru ferme – consum și dimensionare",
+      "ogDescription": "Corelează consumul fermei cu producția, racordarea și echipamentele. Consultă ghidul AFIR pentru autoconsum în agricultură și industria alimentară.",
+      "sourceOfTruth": [
+        "config/seo-programs.json#programs",
+        "https://www.afir.ro/rapoarte/rapoarte-feadr/selectie/"
+      ],
+      "factualStatus": "approved",
+      "lastReviewed": "2026-11-29",
+      "notes": "Metadatele reflectă tema ghidului și ediția programului acolo unde aceasta este relevantă."
+    },
+    {
+      "route": "/cheltuieli-eligibile-digitalizare-imm",
+      "primaryIntent": "Condiții și documente pentru Digitalizare IMM",
+      "primaryQuery": "Cheltuieli eligibile în proiectele de digitalizare IMM",
+      "secondaryQueries": [
+        "Cheltuieli eligibile în proiectele de digitalizare IMM",
+        "Digitalizare IMM"
+      ],
+      "title": "Cheltuieli eligibile în proiectele de digitalizare IMM",
+      "description": "Verifică în ghidul apelului cum se justifică software-ul, echipamentele IT, serviciile cloud și instruirea. Vezi documentele care susțin bugetul.",
+      "ogTitle": "Cheltuieli eligibile în proiectele de digitalizare IMM",
+      "ogDescription": "Verifică în ghidul apelului cum se justifică software-ul, echipamentele IT, serviciile cloud și instruirea. Vezi documentele care susțin bugetul.",
+      "sourceOfTruth": [
+        "config/seo-programs.json#programs",
+        "https://mfe.gov.ro/pnrr-ordinul-nr-607-28-04-2026-pentru-modificarea-ghidului-solicitantului-digitalizarea-imm-urilor-grant-de-pana-la-100-000-euro-pe-intreprindere-care-sa-sprijine-imm-urile-in-adoptarea-tehnologii/"
+      ],
+      "factualStatus": "approved",
+      "lastReviewed": "2026-11-29",
+      "notes": "Metadatele reflectă tema ghidului și ediția programului acolo unde aceasta este relevantă."
+    },
+    {
+      "route": "/cheltuieli-eligibile-pocidif-21",
+      "primaryIntent": "Condiții și documente pentru PoCIDIF 2.1",
+      "primaryQuery": "PoCIDIF 2.1",
+      "secondaryQueries": [
+        "PoCIDIF 2.1 – cheltuieli pentru software, hardware și CDI",
+        "PoCIDIF 2.1"
+      ],
+      "title": "PoCIDIF 2.1 – cheltuieli pentru software, hardware și CDI",
+      "description": "Consultă regulile PoCIDIF 2.1 pentru personal, echipamente, cercetare și servicii. Vezi cum se justifică fiecare cost în bugetul proiectului.",
+      "ogTitle": "PoCIDIF 2.1 – cheltuieli pentru software, hardware și CDI",
+      "ogDescription": "Consultă regulile PoCIDIF 2.1 pentru personal, echipamente, cercetare și servicii. Vezi cum se justifică fiecare cost în bugetul proiectului.",
+      "sourceOfTruth": [
+        "config/seo-programs.json#programs",
+        "https://mfe.gov.ro/ghiduri_pocidif/pocidif-ghidul-solicitantului-dezvoltarea-de-noi-servicii-aplicatii-produse-prin-inovare-si-adoptarea-de-tehnologii-avansate-2/"
+      ],
+      "factualStatus": "approved",
+      "lastReviewed": "2026-11-29",
+      "notes": "Metadatele reflectă tema ghidului și ediția programului acolo unde aceasta este relevantă."
+    },
+    {
+      "route": "/cod-caen-start-up-nation-2026",
+      "primaryIntent": "Condiții și documente pentru Start-Up Nation",
+      "primaryQuery": "Coduri CAEN Start-Up Nation",
+      "secondaryQueries": [
+        "Coduri CAEN Start-Up Nation – eligibilitate și punctaj",
+        "Start-Up Nation"
+      ],
+      "title": "Coduri CAEN Start-Up Nation – eligibilitate și punctaj",
+      "description": "Verifică activitatea finanțată, autorizarea la locul investiției și punctajul prevăzut în procedura ediției 2024. Consultă condițiile din MINIMIS.",
+      "ogTitle": "Coduri CAEN Start-Up Nation – eligibilitate și punctaj",
+      "ogDescription": "Verifică activitatea finanțată, autorizarea la locul investiției și punctajul prevăzut în procedura ediției 2024. Consultă condițiile din MINIMIS.",
+      "sourceOfTruth": [
+        "config/seo-programs.json#programs",
+        "https://economie.gov.ro/sesiunea-sun-editia-a-4-a-se-apropie-de-final-peste-16-000-persoane-au-finalizat-cursurile-de-formare-antreprenoriala/"
+      ],
+      "factualStatus": "approved",
+      "lastReviewed": "2026-11-29",
+      "notes": "Metadatele reflectă tema ghidului și ediția programului acolo unde aceasta este relevantă."
+    },
+    {
+      "route": "/documente-punctaj-pocidif-21",
+      "primaryIntent": "Condiții și documente pentru PoCIDIF 2.1",
+      "primaryQuery": "Punctaj PoCIDIF 2.1",
+      "secondaryQueries": [
+        "Punctaj PoCIDIF 2.1 – grilă, praguri și documente",
+        "PoCIDIF 2.1"
+      ],
+      "title": "Punctaj PoCIDIF 2.1 – grilă, praguri și documente",
+      "description": "Vezi cum se acorda punctajul PoCIDIF 2.1 și ce documente susțin echipa, bugetul și indicatorii. Consultă pragurile din grila oficială.",
+      "ogTitle": "Punctaj PoCIDIF 2.1 – grilă, praguri și documente",
+      "ogDescription": "Vezi cum se acorda punctajul PoCIDIF 2.1 și ce documente susțin echipa, bugetul și indicatorii. Consultă pragurile din grila oficială.",
+      "sourceOfTruth": [
+        "config/seo-programs.json#programs",
+        "https://mfe.gov.ro/ghiduri_pocidif/pocidif-ghidul-solicitantului-dezvoltarea-de-noi-servicii-aplicatii-produse-prin-inovare-si-adoptarea-de-tehnologii-avansate-2/"
+      ],
+      "factualStatus": "approved",
+      "lastReviewed": "2026-11-29",
+      "notes": "Metadatele reflectă tema ghidului și ediția programului acolo unde aceasta este relevantă."
+    },
+    {
+      "route": "/dr12-vs-dr14",
+      "primaryIntent": "Condiții și documente pentru DR12 AFIR",
+      "primaryQuery": "DR-12 sau DR-14 AFIR",
+      "secondaryQueries": [
+        "DR-12 sau DR-14 AFIR – compară fermele și investițiile",
+        "DR12 AFIR"
+      ],
+      "title": "DR-12 sau DR-14 AFIR – compară fermele și investițiile",
+      "description": "Compară tipul solicitantului, dimensiunea economică, grantul și investițiile din ghidurile DR-12 și DR-14. Vezi termenul fiecărei componente.",
+      "ogTitle": "DR-12 sau DR-14 AFIR – compară fermele și investițiile",
+      "ogDescription": "Compară tipul solicitantului, dimensiunea economică, grantul și investițiile din ghidurile DR-12 și DR-14. Vezi termenul fiecărei componente.",
+      "sourceOfTruth": [
+        "config/seo-programs.json#programs",
+        "https://www.afir.ro/domenii-de-interventie/detalii-si-anexe-dr-12/"
+      ],
+      "factualStatus": "approved",
+      "lastReviewed": "2026-11-29",
+      "notes": "Metadatele reflectă tema ghidului și ediția programului acolo unde aceasta este relevantă."
+    },
+    {
+      "route": "/femeia-antreprenor-2026-conditii-idei-afaceri",
+      "primaryIntent": "Condiții și documente pentru Femeia Antreprenor",
+      "primaryQuery": "Femeia Antreprenor",
+      "secondaryQueries": [
+        "Femeia Antreprenor – condițiile din 2024 și idei de firme",
+        "Femeia Antreprenor"
+      ],
+      "title": "Femeia Antreprenor – condițiile din 2024 și idei de firme",
+      "description": "Verifică regulile ediției 2024 pentru capitalul social, activitate și buget. Consultă ordinea finală la evaluare și exemplele de investiții.",
+      "ogTitle": "Femeia Antreprenor – condițiile din 2024 și idei de firme",
+      "ogDescription": "Verifică regulile ediției 2024 pentru capitalul social, activitate și buget. Consultă ordinea finală la evaluare și exemplele de investiții.",
+      "sourceOfTruth": [
+        "config/seo-programs.json#programs",
+        "https://minimis.imm.gov.ro/fa2024/ordine_evaluare"
+      ],
+      "factualStatus": "approved",
+      "lastReviewed": "2026-11-29",
+      "notes": "Metadatele reflectă tema ghidului și ediția programului acolo unde aceasta este relevantă."
+    },
+    {
+      "route": "/intrebari/ce-cheltuieli-sunt-eligibile-la-digitalizare-imm",
+      "primaryIntent": "Condiții și documente pentru Digitalizare IMM",
+      "primaryQuery": "Ce cheltuieli se pot finanța la Digitalizare IMM",
+      "secondaryQueries": [
+        "Ce cheltuieli se pot finanța la Digitalizare IMM?",
+        "Digitalizare IMM"
+      ],
+      "title": "Ce cheltuieli se pot finanța la Digitalizare IMM?",
+      "description": "Vezi unde verifici în ghid eligibilitatea software-ului, echipamentelor, cloudului, securității și instruirii pentru un proiect de digitalizare.",
+      "ogTitle": "Ce cheltuieli se pot finanța la Digitalizare IMM?",
+      "ogDescription": "Vezi unde verifici în ghid eligibilitatea software-ului, echipamentelor, cloudului, securității și instruirii pentru un proiect de digitalizare.",
+      "sourceOfTruth": [
+        "config/seo-programs.json#programs",
+        "https://mfe.gov.ro/pnrr-ordinul-nr-607-28-04-2026-pentru-modificarea-ghidului-solicitantului-digitalizarea-imm-urilor-grant-de-pana-la-100-000-euro-pe-intreprindere-care-sa-sprijine-imm-urile-in-adoptarea-tehnologii/"
+      ],
+      "factualStatus": "approved",
+      "lastReviewed": "2026-11-29",
+      "notes": "Metadatele reflectă tema ghidului și ediția programului acolo unde aceasta este relevantă."
+    },
+    {
+      "route": "/intrebari/ce-documente-sunt-necesare-pentru-dr12",
+      "primaryIntent": "Condiții și documente pentru DR12 AFIR",
+      "primaryQuery": "Documente DR-12 AFIR",
+      "secondaryQueries": [
+        "Documente DR-12 AFIR – acte pentru fermă și investiție",
+        "DR12 AFIR"
+      ],
+      "title": "Documente DR-12 AFIR – acte pentru fermă și investiție",
+      "description": "Consultă lista documentelor AFIR pentru DR-12. Verifică actele solicitantului, exploatația, calculul SO, ofertele și anexele componentei.",
+      "ogTitle": "Documente DR-12 AFIR – acte pentru fermă și investiție",
+      "ogDescription": "Consultă lista documentelor AFIR pentru DR-12. Verifică actele solicitantului, exploatația, calculul SO, ofertele și anexele componentei.",
+      "sourceOfTruth": [
+        "config/seo-programs.json#programs",
+        "https://www.afir.ro/domenii-de-interventie/detalii-si-anexe-dr-12/"
+      ],
+      "factualStatus": "approved",
+      "lastReviewed": "2026-11-29",
+      "notes": "Metadatele reflectă tema ghidului și ediția programului acolo unde aceasta este relevantă."
+    },
+    {
+      "route": "/pnrr-digitalizare-imm-cheltuieli-eligibile",
+      "primaryIntent": "Condiții și documente pentru Digitalizare IMM",
+      "primaryQuery": "PNRR Digitalizarea IMM-urilor",
+      "secondaryQueries": [
+        "PNRR Digitalizarea IMM-urilor – cheltuieli și justificare",
+        "Digitalizare IMM"
+      ],
+      "title": "PNRR Digitalizarea IMM-urilor – cheltuieli și justificare",
+      "description": "Pentru proiectele contractate, verifică regulile MIPE pentru echipamente IT, software și servicii. Vezi ce dovezi susțin achiziția și recepția.",
+      "ogTitle": "PNRR Digitalizarea IMM-urilor – cheltuieli și justificare",
+      "ogDescription": "Pentru proiectele contractate, verifică regulile MIPE pentru echipamente IT, software și servicii. Vezi ce dovezi susțin achiziția și recepția.",
+      "sourceOfTruth": [
+        "config/seo-programs.json#programs",
+        "https://mfe.gov.ro/pnrr-ordinul-nr-607-28-04-2026-pentru-modificarea-ghidului-solicitantului-digitalizarea-imm-urilor-grant-de-pana-la-100-000-euro-pe-intreprindere-care-sa-sprijine-imm-urile-in-adoptarea-tehnologii/"
+      ],
+      "factualStatus": "approved",
+      "lastReviewed": "2026-11-29",
+      "notes": "Metadatele reflectă tema ghidului și ediția programului acolo unde aceasta este relevantă."
+    },
+    {
+      "route": "/programul-tranzitie-justa-intrebari-documente",
+      "primaryIntent": "Condiții și documente pentru Programul Tranziție Justă",
+      "primaryQuery": "Documente PTJ",
+      "secondaryQueries": [
+        "Documente PTJ – teren, finanțare și acte pentru depunere",
+        "Programul Tranziție Justă"
+      ],
+      "title": "Documente PTJ – teren, finanțare și acte pentru depunere",
+      "description": "Vezi ce acte sunt necesare la Programul Tranziție Justă și unde găsești ghidul și anexele pentru apelul din județul investiției.",
+      "ogTitle": "Documente PTJ – teren, finanțare și acte pentru depunere",
+      "ogDescription": "Vezi ce acte sunt necesare la Programul Tranziție Justă și unde găsești ghidul și anexele pentru apelul din județul investiției.",
+      "sourceOfTruth": [
+        "config/seo-programs.json#programs",
+        "https://resurse.mysmis2021.gov.ro/ords/repo_bo/r/mysmis-2021/finantari-programe-2021-2027"
+      ],
+      "factualStatus": "approved",
+      "lastReviewed": "2026-11-29",
+      "notes": "Metadatele reflectă tema ghidului și ediția programului acolo unde aceasta este relevantă."
+    },
+    {
+      "route": "/start-up-nation-2026-cheltuieli-eligibile",
+      "primaryIntent": "Condiții și documente pentru Start-Up Nation",
+      "primaryQuery": "Cheltuieli Start-Up Nation",
+      "secondaryQueries": [
+        "Cheltuieli Start-Up Nation – echipamente, servicii și buget",
+        "Start-Up Nation"
+      ],
+      "title": "Cheltuieli Start-Up Nation – echipamente, servicii și buget",
+      "description": "Verifică în procedura ediției 2024 ce costuri sunt eligibile, care sunt plafoanele și ce documente dovedesc achizițiile firmei.",
+      "ogTitle": "Cheltuieli Start-Up Nation – echipamente, servicii și buget",
+      "ogDescription": "Verifică în procedura ediției 2024 ce costuri sunt eligibile, care sunt plafoanele și ce documente dovedesc achizițiile firmei.",
+      "sourceOfTruth": [
+        "config/seo-programs.json#programs",
+        "https://economie.gov.ro/sesiunea-sun-editia-a-4-a-se-apropie-de-final-peste-16-000-persoane-au-finalizat-cursurile-de-formare-antreprenoriala/"
+      ],
+      "factualStatus": "approved",
+      "lastReviewed": "2026-11-29",
+      "notes": "Metadatele reflectă tema ghidului și ediția programului acolo unde aceasta este relevantă."
+    },
+    {
+      "route": "/start-up-nation-2026-conditii",
+      "primaryIntent": "Condiții și documente pentru Start-Up Nation",
+      "primaryQuery": "Condiții Start-Up Nation 2026",
+      "secondaryQueries": [
+        "Condiții Start-Up Nation 2026 – cursuri, firmă și grant",
+        "Start-Up Nation"
+      ],
+      "title": "Condiții Start-Up Nation 2026 – cursuri, firmă și grant",
+      "description": "Verifică cine se poate înscrie la cursuri, ce condiții trebuie să îndeplinească firma nouă și cum se calculează contribuția proprie.",
+      "ogTitle": "Condiții Start-Up Nation 2026 – cursuri, firmă și grant",
+      "ogDescription": "Verifică cine se poate înscrie la cursuri, ce condiții trebuie să îndeplinească firma nouă și cum se calculează contribuția proprie.",
+      "sourceOfTruth": [
+        "config/seo-programs.json#programs",
+        "https://economie.gov.ro/sesiunea-sun-editia-a-4-a-se-apropie-de-final-peste-16-000-persoane-au-finalizat-cursurile-de-formare-antreprenoriala/"
+      ],
+      "factualStatus": "approved",
+      "lastReviewed": "2026-11-29",
+      "notes": "Metadatele reflectă tema ghidului și ediția programului acolo unde aceasta este relevantă."
+    },
+    {
+      "route": "/start-up-nation-2026-idei-afaceri",
+      "primaryIntent": "Condiții și documente pentru Start-Up Nation",
+      "primaryQuery": "Idei de afaceri Start-Up Nation",
+      "secondaryQueries": [
+        "Idei de afaceri Start-Up Nation – activități și investiții",
+        "Start-Up Nation"
+      ],
+      "title": "Idei de afaceri Start-Up Nation – activități și investiții",
+      "description": "Compară idei de afaceri după codul CAEN, clienți, costuri și locurile de muncă. Verifică activitatea în procedura ediției 2024.",
+      "ogTitle": "Idei de afaceri Start-Up Nation – activități și investiții",
+      "ogDescription": "Compară idei de afaceri după codul CAEN, clienți, costuri și locurile de muncă. Verifică activitatea în procedura ediției 2024.",
+      "sourceOfTruth": [
+        "config/seo-programs.json#programs",
+        "https://economie.gov.ro/sesiunea-sun-editia-a-4-a-se-apropie-de-final-peste-16-000-persoane-au-finalizat-cursurile-de-formare-antreprenoriala/"
+      ],
+      "factualStatus": "approved",
+      "lastReviewed": "2026-11-29",
+      "notes": "Metadatele reflectă tema ghidului și ediția programului acolo unde aceasta este relevantă."
+    },
+    {
+      "route": "/consultanta-start-up-nation-2026",
+      "primaryIntent": "Condiții și documente pentru Start-Up Nation",
+      "primaryQuery": "Consultanță Start-Up Nation",
+      "secondaryQueries": [
+        "Consultanță Start-Up Nation – eligibilitate și dosar",
+        "Start-Up Nation"
+      ],
+      "title": "Consultanță Start-Up Nation – eligibilitate și dosar",
+      "description": "Verificăm eligibilitatea firmei, codul CAEN, bugetul și punctajul pentru Start-Up Nation. Vezi ce date sunt necesare pentru analiza proiectului.",
+      "ogTitle": "Consultanță Start-Up Nation – eligibilitate și dosar",
+      "ogDescription": "Verificăm eligibilitatea firmei, codul CAEN, bugetul și punctajul pentru Start-Up Nation. Vezi ce date sunt necesare pentru analiza proiectului.",
+      "sourceOfTruth": [
+        "config/seo-programs.json#programs",
+        "https://economie.gov.ro/sesiunea-sun-editia-a-4-a-se-apropie-de-final-peste-16-000-persoane-au-finalizat-cursurile-de-formare-antreprenoriala/"
+      ],
+      "factualStatus": "approved",
+      "lastReviewed": "2026-11-29",
+      "notes": "Metadatele reflectă tema ghidului și ediția programului acolo unde aceasta este relevantă."
+    },
+    {
+      "route": "/digitalizare-imm-erp-crm-cloud",
+      "primaryIntent": "Condiții și documente pentru Digitalizare IMM",
+      "primaryQuery": "ERP, CRM și cloud",
+      "secondaryQueries": [
+        "ERP, CRM și cloud – bugetul unui proiect de digitalizare",
+        "Digitalizare IMM"
+      ],
+      "title": "ERP, CRM și cloud – bugetul unui proiect de digitalizare",
+      "description": "Vezi când se justifică achiziția ERP, CRM sau cloud prin procesele firmei. Verifică în ghidul aplicabil costurile și documentele de recepție.",
+      "ogTitle": "ERP, CRM și cloud – bugetul unui proiect de digitalizare",
+      "ogDescription": "Vezi când se justifică achiziția ERP, CRM sau cloud prin procesele firmei. Verifică în ghidul aplicabil costurile și documentele de recepție.",
+      "sourceOfTruth": [
+        "config/seo-programs.json#programs",
+        "https://mfe.gov.ro/pnrr-ordinul-nr-607-28-04-2026-pentru-modificarea-ghidului-solicitantului-digitalizarea-imm-urilor-grant-de-pana-la-100-000-euro-pe-intreprindere-care-sa-sprijine-imm-urile-in-adoptarea-tehnologii/"
+      ],
+      "factualStatus": "approved",
+      "lastReviewed": "2026-11-29",
+      "notes": "Metadatele reflectă tema ghidului și ediția programului acolo unde aceasta este relevantă."
+    },
+    {
+      "route": "/digitalizare-imm-pnrr",
+      "primaryIntent": "Condiții și documente pentru Digitalizare IMM",
+      "primaryQuery": "PNRR Digitalizarea IMM-urilor",
+      "secondaryQueries": [
+        "PNRR Digitalizarea IMM-urilor – recepție și indicatori",
+        "Digitalizare IMM"
+      ],
+      "title": "PNRR Digitalizarea IMM-urilor – recepție și indicatori",
+      "description": "Apelul PNRR s-a încheiat. Pentru proiectele contractate, verifică achizițiile, recepția, plățile și indicatorii conform ghidului MIPE.",
+      "ogTitle": "PNRR Digitalizarea IMM-urilor – recepție și indicatori",
+      "ogDescription": "Apelul PNRR s-a încheiat. Pentru proiectele contractate, verifică achizițiile, recepția, plățile și indicatorii conform ghidului MIPE.",
+      "sourceOfTruth": [
+        "config/seo-programs.json#programs",
+        "https://mfe.gov.ro/pnrr-ordinul-nr-607-28-04-2026-pentru-modificarea-ghidului-solicitantului-digitalizarea-imm-urilor-grant-de-pana-la-100-000-euro-pe-intreprindere-care-sa-sprijine-imm-urile-in-adoptarea-tehnologii/"
+      ],
+      "factualStatus": "approved",
+      "lastReviewed": "2026-11-29",
+      "notes": "Metadatele reflectă tema ghidului și ediția programului acolo unde aceasta este relevantă."
+    },
+    {
+      "route": "/eligibilitate-pocidif-21",
+      "primaryIntent": "Condiții și documente pentru PoCIDIF 2.1",
+      "primaryQuery": "Eligibilitate PoCIDIF 2.1",
+      "secondaryQueries": [
+        "Eligibilitate PoCIDIF 2.1 – IMM TIC, CAEN și parteneri",
+        "PoCIDIF 2.1"
+      ],
+      "title": "Eligibilitate PoCIDIF 2.1 – IMM TIC, CAEN și parteneri",
+      "description": "Consultă regulile PoCIDIF 2.1 pentru întreprinderile TIC, codurile CAEN, parteneriate și capacitatea financiară a solicitantului.",
+      "ogTitle": "Eligibilitate PoCIDIF 2.1 – IMM TIC, CAEN și parteneri",
+      "ogDescription": "Consultă regulile PoCIDIF 2.1 pentru întreprinderile TIC, codurile CAEN, parteneriate și capacitatea financiară a solicitantului.",
+      "sourceOfTruth": [
+        "config/seo-programs.json#programs",
+        "https://mfe.gov.ro/ghiduri_pocidif/pocidif-ghidul-solicitantului-dezvoltarea-de-noi-servicii-aplicatii-produse-prin-inovare-si-adoptarea-de-tehnologii-avansate-2/"
+      ],
+      "factualStatus": "approved",
+      "lastReviewed": "2026-11-29",
+      "notes": "Metadatele reflectă tema ghidului și ediția programului acolo unde aceasta este relevantă."
+    },
+    {
+      "route": "/fonduri-europene-nord-est",
+      "primaryIntent": "apeluri regionale și agricole pentru investiții în Nord-Est",
+      "primaryQuery": "fonduri europene Nord-Est",
+      "secondaryQueries": [
+        "apeluri ADR Nord-Est",
+        "finanțări pentru ferme Nord-Est"
+      ],
+      "title": "Fonduri europene Nord-Est – apeluri pentru firme și ferme",
+      "description": "Consultă apelurile ADR Nord-Est pentru cele șase județe și sesiunile AFIR pentru ferme. Vezi ce condiții se verifică la locul investiției.",
+      "ogTitle": "Fonduri europene Nord-Est – apeluri pentru firme și ferme",
+      "ogDescription": "Consultă apelurile ADR Nord-Est pentru cele șase județe și sesiunile AFIR pentru ferme. Vezi ce condiții se verifică la locul investiției.",
+      "sourceOfTruth": [
+        "fonduri-europene-nord-est/index.html",
+        "official-guides.json:adr-ne-program"
+      ],
+      "factualStatus": "verified_official_sources",
+      "lastReviewed": "2026-11-29",
+      "notes": "Calendarul ADR Nord-Est, documentele Afir și starea Apelului 2 verificate."
     }
   ]
 }

@@ -187,7 +187,7 @@ function renderDecisionAction(program) {
   const target = `/contact#program=${encodeURIComponent(program.slug)}`;
   return `${ACTION_START}
       <aside class="long-form-decision-action" aria-label="Următorul pas după rezumat">
-        <p><strong>Ai parcurs datele esențiale?</strong> Continuă cu o verificare orientativă a solicitantului, investiției, bugetului și documentelor.</p>
+        <p>Verifică dacă firma, investiția și documentele îndeplinesc cerințele apelului.</p>
         <a href="${escapeHtml(target)}" data-analytics-event="cta_click" data-analytics-component="long_form_decision" data-analytics-cta-id="${escapeHtml(program.slug)}_long_form_decision" data-analytics-target="${escapeHtml(target)}" data-analytics-program-slug="${escapeHtml(program.slug)}" data-analytics-program-family="${escapeHtml(program.family)}">Verifică proiectul</a>
       </aside>
 ${ACTION_END}`;

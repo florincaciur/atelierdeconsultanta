@@ -26,7 +26,7 @@ const REQUIRED_FIELDS = [
   "notes"
 ];
 const STOP_WORDS = new Set(["de", "din", "la", "pentru", "si", "sau", "cu", "un", "o", "ale", "al"]);
-const ALLOWED_UPPERCASE = new Set(["AFIR", "CAEN", "DR12", "DR14", "FABER", "IMM", "PNRR", "RO", "SO", "SOC", "SF", "DALI", "DTAC", "PT", "DE"]);
+const ALLOWED_UPPERCASE = new Set(["AFIR", "CAEN", "CRM", "ERP", "FABER", "GAL", "IMM", "LEADER", "PNRR", "RO", "SO", "SOC", "SF", "DALI", "DTAC", "PT", "DE"]);
 const FORBIDDEN_CLAIMS = /\b(?:garantat(?:ă|e|i)?|sigur(?:ă|e|i)?|obține finanțarea|aprobarea este garantată)\b/iu;
 
 function cleanText(value) {
@@ -120,8 +120,8 @@ function validateConfig(config) {
       if (FORBIDDEN_CLAIMS.test(value)) errors.push(`${label}: ${field} conține o promisiune nepermisă`);
       if (/\p{Extended_Pictographic}/u.test(value)) errors.push(`${label}: ${field} conține emoji`);
     }
-    const uppercase = cleanText(page.title).match(/\b[A-ZĂÂÎȘȚ0-9-]{3,}\b/gu) || [];
-    const excessiveUppercase = uppercase.filter((word) => /\p{Lu}/u.test(word) && !ALLOWED_UPPERCASE.has(word));
+    const uppercase = cleanText(page.title).replace(/\bPRO INFRA\b/gu, "").match(/\b[A-ZĂÂÎȘȚ0-9-]{3,}\b/gu) || [];
+    const excessiveUppercase = uppercase.filter((word) => /\p{Lu}/u.test(word) && !ALLOWED_UPPERCASE.has(word) && !/^DR-?\d+$/u.test(word));
     if (excessiveUppercase.length > 1) errors.push(`${label}: majuscule excesive în titlu (${excessiveUppercase.join(", ")})`);
   }
   errors.push(...duplicateIssues(config.pages, "title", "Titlu"));

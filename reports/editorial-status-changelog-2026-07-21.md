@@ -27,11 +27,11 @@ Data: **2026-08-18**. Acest changelog documentează corecțiile și blocajul edi
 ## pro-infra
 
 - **Înainte (observat live):** Homepage: card «Activ» cu 15.000.000 EUR și 100%, în timp ce meniul spunea schemă aprobată și pagina nu confirma un apel deschis.
-- **Corecție candidat:** `ghid_aprobat_nedeschis` — Apel în curs de lansare – calendarul depunerii nu este anunțat
+- **Corecție candidat:** `ghid_aprobat_nedeschis` — Schemă aprobată · calendar de depunere neanunțat
 - **Acțiune aplicată:** exclus din meniu, homepage, carusele, carduri factuale și JSON-LD; URL-urile prioritare au `noindex, follow` și mesaj neutru de suspendare.
 - **Valori:** eliminate cât timp `numericClaimsApproved=false`.
 - **Publicare finală:** blocată; validator Codex — verificare documentară la solicitarea utilizatorului, aprobare `approved`.
-- **Copy pregătit pentru aprobare:** Apel în curs de lansare – calendarul depunerii nu este anunțat — verificat la 2026-11-10. Sursa: Ministerul Transporturilor și Infrastructurii, Schema PRO INFRA consolidată, art. 5, 13 și 16, cu modificările Ordinului nr. 101/12.02.2026. Depunerea nu este deschisă.
+- **Copy pregătit pentru aprobare:** PRO INFRA, verificat la 2026-11-29. Depunerea nu este deschisă. Calendarul se publică prin procedura de ofertare a MTI. Sursa: Ordinul nr. 101/2026.
 - **Sursă primară:** https://legislatie.just.ro/Public/DetaliiDocument/306916
 - **URL-uri afectate:** `/`, `/fonduri-europene`, `/fonduri-europene-nerambursabile-2026`, `/pro-infra`.
 

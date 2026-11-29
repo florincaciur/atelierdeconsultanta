@@ -21,7 +21,8 @@ const LEGACY_ROUTES = Object.freeze([
   "/dr14-afir-ferme-mici"
 ]);
 const DR12_SUPPORT_ROUTE = "/dr-12-afir-instalarea-tinerilor-fermieri";
-const DR12_SUPPORT_INTENT = "DR12 AFIR și instalarea tinerilor fermieri: diferențe";
+const DR12_SUPPORT_H1 = "DR12 AFIR și instalarea tinerilor fermieri: diferențe";
+const DR12_SUPPORT_SNIPPET = require("../config/seo-snippets.json").pages.find((page) => page.route === DR12_SUPPORT_ROUTE);
 
 function toPosix(value) {
   return value.split(path.sep).join("/");
@@ -218,8 +219,8 @@ function verifyDr12Support(sitemapSet, problems) {
   const mainTitle = normalizeText(main("title").first().text());
   const mainH1 = normalizeText(main("h1").first().text());
   const mainIntro = normalizeText(main("main p").first().text());
-  if (supportTitle !== DR12_SUPPORT_INTENT || supportH1 !== DR12_SUPPORT_INTENT) {
-    problems.push(`DR12 support title and H1 must equal: ${DR12_SUPPORT_INTENT}`);
+  if (supportTitle !== DR12_SUPPORT_SNIPPET?.title || supportH1 !== DR12_SUPPORT_H1) {
+    problems.push("DR12 support search title or article heading does not match its editorial configuration");
   }
   if (supportTitle === mainTitle || supportH1 === mainH1 || supportIntro === mainIntro) {
     problems.push("DR12 support article duplicates the main page title, H1 or introduction");

@@ -23,7 +23,12 @@
       "title": "Cum se împarte finanțarea",
       "intro": "Exemplul pornește de la bugetul eligibil minim de 668.100 lei fără TVA. Sumele presupun că firma primește grantul maxim și banca aprobă creditul.",
       "example": true,
-      "references": [["Procedura de implementare, pct. 1, pct. 5 și anexa 6", "https://legislatie.just.ro/Public/DetaliiDocument/299281"]],
+      "references": [
+        [
+          "Procedura de implementare, pct. 1, pct. 5 și anexa 6",
+          "https://legislatie.just.ro/Public/DetaliiDocument/299281"
+        ]
+      ],
       "rows": [
         ["Grant", "668.100 lei × 40% = 267.240 lei, plafonul grantului. La un buget eligibil mai mare, grantul rămâne plafonat la 267.240 lei."],
         ["Credit", "668.100 lei × 60% = 400.860 lei. Împreună, grantul și creditul acoperă cei 668.100 lei eligibili din exemplu. Creditul se rambursează conform contractului cu banca."],
@@ -34,7 +39,16 @@
       "id": "calendar-depunere",
       "title": "Termenul și ordinea înscrierilor",
       "intro": "Formularele se depun online pe platforma SME Eco-Tech până la 30 decembrie 2026, ora 20:00, potrivit termenului anunțat. Verifică pe platformă dacă înscrierile mai sunt active înainte de depunere.",
-      "references": [["Anunțul Ministerului Economiei privind termenul de înscriere", "https://economie.gov.ro/termenul-de-inscriere-in-cadrul-programului-sme-eco-tech-se-prelungeste-pana-la-30-decembrie-2026/"], ["Platforma de înscriere", "https://sme-ecotech.gov.ro/"]],
+      "references": [
+        [
+          "Anunțul Ministerului Economiei privind termenul de înscriere",
+          "https://economie.gov.ro/termenul-de-inscriere-in-cadrul-programului-sme-eco-tech-se-prelungeste-pana-la-30-decembrie-2026/"
+        ],
+        [
+          "Platforma de înscriere",
+          "https://sme-ecotech.gov.ro/"
+        ]
+      ],
       "rows": [
         ["Ordinea înscrierii", "Se aplică principiul primul venit, primul servit, în limita bugetului. Înregistrarea cererii nu înlocuiește verificarea eligibilității și analiza băncii."],
         ["O nouă cerere după respingere", "Ordinul nr. 1.773/2026 permite firmelor respinse la prima înscriere să depună o nouă cerere în aceeași sesiune. A doua cerere primește o poziție nouă și se evaluează în limita bugetului. Cererile ulterioare sunt respinse."],
@@ -80,7 +94,11 @@
     ["Ordinul nr. 535/2026 – monitorizare și documente justificative", "https://legislatie.just.ro/Public/DetaliiDocument/309591"],
     ["Ordinul nr. 1.065/2026 – extinderea sectoarelor eligibile", "https://legislatie.just.ro/Public/DetaliiDocumentAfis/312103"],
     ["Ordinul nr. 1.241/2026 – eliminarea pragului pentru microîntreprinderi", "https://legislatie.just.ro/Public/DetaliiDocumentAfis/313400"],
-    ["Ordinul nr. 1.773/2026 – cod CAEN și a doua înscriere", "https://legislatie.just.ro/Public/DetaliiDocumentAfis/315832"]
+    ["Ordinul nr. 1.773/2026 – cod CAEN și a doua înscriere", "https://legislatie.just.ro/Public/DetaliiDocumentAfis/315832"],
+    [
+      "MEDAT: activități secundare și redepunerea cererii",
+      "https://economie.gov.ro/sme-eco-tech-firmele-respinse-pot-depune-o-noua-cerere-iar-finantarea-poate-fi-solicitata-si-pentru-coduri-caen-secundare/"
+    ]
   ],
   "faqs": [
     ["Când se închid înscrierile la SME Eco-Tech?","Termenul anunțat este 30 decembrie 2026, ora 20:00. Înscrierea se face online, prin sme-ecotech.gov.ro, în limita bugetului disponibil.","Anunțul de prelungire MEDAT","https://economie.gov.ro/termenul-de-inscriere-in-cadrul-programului-sme-eco-tech-se-prelungeste-pana-la-30-decembrie-2026/"],

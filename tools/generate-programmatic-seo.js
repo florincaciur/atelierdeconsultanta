@@ -472,15 +472,14 @@ function regionalPage(item) {
     [`Ce judete acopera pagina ${item.region}?`, `Pagina acopera orientativ judetele ${counties.join(", ")}.`],
     ["Care este diferenta dintre programe regionale, AFIR si nationale?", "Programele regionale tin de regiunea investitiei si de autoritatea regionala. AFIR acopera proiecte agricole si rurale. Programele nationale sau PNRR au reguli stabilite la nivel national si pot avea criterii diferite de localizare."],
     ["Cand conteaza ADR Nord-Est?", "ADR Nord-Est conteaza pentru apelurile Programului Regional Nord-Est: ghiduri, clarificari, criterii regionale si documentele specifice apelului activ."],
-    ["Pot folosi pagina pentru o decizie finala de depunere?", "Nu. Pagina este un filtru initial; decizia finala se ia dupa ghidul activ, anexele oficiale si documentele solicitantului."],
-    ["De ce nu sunt indexate paginile locale separate?", "Paginile locale separate raman consolidate pana exista date locale reale, surse regionale sau exemple aprobate care sa justifice continut distinct."]
+    ["Pot folosi pagina pentru o decizie finala de depunere?", "Nu. Pagina este un filtru initial; decizia finala se ia dupa ghidul activ, anexele oficiale si documentele solicitantului."]
   ]);
   let body = `
-      <h2>Rolul hub-ului regional Nord-Est</h2>
-      <p>Această pagină grupează toate rutele de finanțare relevante pentru proiecte implementate în regiunea Nord-Est: Programul Regional administrat de ADR Nord-Est, intervențiile AFIR pentru agricultură și rural, programe naționale pentru IMM și antreprenoriat, digitalizare, energie și alte scheme sectoriale. Nu este pagina unui singur apel și nu presupune că orice proiect din regiune trebuie depus prin Programul Regional.</p>
+      <h2>Apeluri ADR Nord-Est și AFIR</h2>
+      <p>Pentru investiții în Bacău, Botoșani, Iași, Neamț, Suceava și Vaslui, consultă calendarul ADR Nord-Est. Pentru ferme, verifică sesiunile AFIR. Apelul 2 pentru modernizarea microîntreprinderilor s-a încheiat la 28 octombrie 2026.</p>
       <p>Pentru orientare națională folosește ${linkTo("/fonduri-regionale", "hub-ul programelor regionale și ADR-urilor")}. Pentru condițiile măsurii destinate microîntreprinderilor folosește ${linkTo("/investitii-modernizarea-microintreprinderilor-apel-2", "Investiții pentru modernizarea microîntreprinderilor – Apel 2")}.</p>
       <h2>Judete acoperite</h2>
-      <p>Pagina consolideaza intentiile locale pentru Regiunea ${esc(item.region)} si acopera orientativ judetele: ${esc(counties.join(", "))}. In locul unor pagini separate pentru fiecare oras, analiza porneste de la regiune, program, localizarea investitiei si documentele beneficiarului.</p>
+      <p>Regiunea cuprinde județele ${esc(counties.join(", "))}.</p>
       <h2>Programe relevante in Nord-Est</h2>
       <p>Pentru firme si microintreprinderi, pot fi relevante apeluri din Programul Regional Nord-Est, inclusiv investitii productive, modernizare, digitalizare sau eficienta energetica atunci cand ghidul permite. Pentru ferme si activitati agricole, traseul este de obicei AFIR si Planul Strategic PAC. Pentru digitalizare, energie sau antreprenoriat, pot aparea apeluri nationale, PNRR sau scheme sectoriale.</p>
       <h2>Rolul ADR Nord-Est</h2>

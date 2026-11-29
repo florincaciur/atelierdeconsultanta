@@ -136,7 +136,7 @@ for (const route of ["/gal-afir", "/femeia-antreprenor-2026", "/calculator-soc",
 {
   const route = "/gal-afir";
   const $ = loadPage(route);
-  assert.match(clean($("head > title").first().text()), /GAL AFIR 2026/iu);
+  assert.match(clean($("head > title").first().text()), /GAL AFIR.*DR-36.*LEADER/iu);
   assert.match(clean($("h1").text()), /GAL AFIR \/ DR-36/iu);
   assert.equal($("a[href^='https://gal.afir.ro']").length > 0, true, `${route}: lipsește platforma oficială AFIR GAL`);
   assert.equal($("h2").filter((_, node) => /exemplu numeric de cofinanțare/iu.test(clean($(node).text()))).length, 0, `${route}: exemplul generic de cofinanțare nu este permis`);
@@ -147,9 +147,9 @@ for (const route of ["/gal-afir", "/femeia-antreprenor-2026", "/calculator-soc",
   const route = "/femeia-antreprenor-2026";
   const $ = loadPage(route);
   const text = clean($("main").text());
-  assert.match(clean($("head > title").first().text()), /Femeia Antreprenor.*2024.*evaluare/iu);
-  assert.match(meta($, "meta[name='description']"), /nouă sesiune pentru 2026 rămâne neconfirmată/iu);
-  assert.match(clean($("h1").text()), /Femeia Antreprenor.*2024.*2026/iu);
+  assert.match(clean($("head > title").first().text()), /Femeia Antreprenor.*2024.*(?:lista finală|evaluare)/iu);
+  assert.match(meta($, "meta[name='description']"), /pentru o ediție nouă.*anunțul ministerului/iu);
+  assert.match(clean($("h1").text()), /Femeia Antreprenor.*2024/iu);
   assert.equal($("main a[href='https://minimis.imm.gov.ro/fa2024/ordine_evaluare']").length > 0, true);
   assert.match(text, /ediție 2026 rămâne neconfirmată/iu, `${route}: trebuie delimitată ediția 2026 neconfirmată`);
   assert.equal($("h2").filter((_, node) => /exemplu numeric de cofinanțare/iu.test(clean($(node).text()))).length, 0, `${route}: exemplul generic de cofinanțare nu este permis`);

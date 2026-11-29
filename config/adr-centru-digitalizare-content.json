@@ -15,7 +15,8 @@
     "Firma trebuie să fi avut minimum un salariat în medie în anul fiscal anterior sau să aibă minimum un salariat cu normă întreagă, pe durată nedeterminată, la depunere și la contractare, conform ghidului.",
     "Codurile CAEN vizate trebuie să fie autorizate la locul investiției la depunere. Activitatea trebuie să aibă istoric de cel puțin un an fiscal la acel punct de lucru și să fi generat venituri în anul depunerii și în anul anterior. Dacă proiectul acoperă mai multe puncte de lucru, condițiile se dovedesc separat pentru fiecare.",
     "Firma trebuie să aibă drept de folosință asupra spațiului încă de la depunere, de exemplu prin proprietate, închiriere sau comodat. La semnarea contractului de finanțare, locul investiției trebuie să figureze ca sediu sau punct de lucru în certificatul ORC. Se depune o singură cerere per solicitant.",
-    "Verifică și situațiile de excludere din secțiunea 5.1.1, inclusiv întreprinderea în dificultate, insolvența și ordinele de recuperare a ajutoarelor. Folosește grila din Anexa 5 înainte de depunere și la pregătirea contractării."
+    "Verifică și situațiile de excludere din secțiunea 5.1.1, inclusiv întreprinderea în dificultate, insolvența și ordinele de recuperare a ajutoarelor. Folosește grila din Anexa 5 înainte de depunere și la pregătirea contractării.",
+    "Pentru o cerere depusă în 2026, firma trebuia înființată până la 3 ianuarie 2025 și să aibă profit net sau din exploatare la 31 decembrie 2025. Pentru o cerere depusă în 2027, datele de referință sunt 5 ianuarie 2026 pentru înființare și 31 decembrie 2026 pentru profit."
   ],
   "caution": [
     "Verifică Anexa 3 pentru întreaga firmă. Ghidul exclude solicitanții cu coduri CAEN excluse autorizate la depunere sau cu venituri din activitățile excluse în ultimul an fiscal ori în anul curent.",
@@ -44,9 +45,18 @@
         ["Grantul și aportul firmei", "La 90% din 50.000 EUR, grantul ar fi de 45.000 EUR, iar aportul eligibil de 5.000 EUR. Dacă întreprinderea unică a primit 240.000 EUR în perioada de trei ani, plafonul rămas ar fi de 60.000 EUR. Pentru cerere, calculele se trec în lei la cursul din ghid, de 5,2786 lei pentru 1 EUR. Vezi § 3.13, § 5.4 și § 5.5."]
       ],
       "references": [
-        ["Ghid, § 3.8.2 · RCR 12", "https://www.regiocentru.ro/wp-content/uploads/2026/04/Ghidul-solicitantului-%E2%80%93-Actiunea-2.2-%E2%80%93-Apel-2.pdf#page=17"],
-        ["Ghid, § 5.3.2 · cheltuieli și audit", "https://www.regiocentru.ro/wp-content/uploads/2026/04/Ghidul-solicitantului-%E2%80%93-Actiunea-2.2-%E2%80%93-Apel-2.pdf#page=39"],
-        ["Ghid, § 5.4–5.5 · valoare și contribuție", "https://www.regiocentru.ro/wp-content/uploads/2026/04/Ghidul-solicitantului-%E2%80%93-Actiunea-2.2-%E2%80%93-Apel-2.pdf#page=46"],
+        [
+          "Ghid, § 3.8.2 · RCR 12",
+          "https://www.regiocentru.ro/wp-content/uploads/2026/10/Ghidul-solicitantului-Corrigendum-%E2%80%93-Actiunea-2.2-%E2%80%93-Apel-2.pdf"
+        ],
+        [
+          "Ghid, § 5.3.2 · cheltuieli și audit",
+          "https://www.regiocentru.ro/wp-content/uploads/2026/10/Ghidul-solicitantului-Corrigendum-%E2%80%93-Actiunea-2.2-%E2%80%93-Apel-2.pdf"
+        ],
+        [
+          "Ghid, § 5.4–5.5 · valoare și contribuție",
+          "https://www.regiocentru.ro/wp-content/uploads/2026/10/Ghidul-solicitantului-Corrigendum-%E2%80%93-Actiunea-2.2-%E2%80%93-Apel-2.pdf"
+        ],
         ["ADR Centru · Anexele 6, 7 și 13", "https://www.regiocentru.ro/actiuni/2-2-intreprinderi-digitale-pentru-o-economie-avansata-apel-2/"],
         ["Model orientativ Excel pentru bugetul de digitalizare", "/resurse#buget-digitalizare-excel"]
       ]
@@ -88,12 +98,19 @@
     "Corelează auditul cu planul de digitalizare, macheta financiară și ofertele. Verifică eligibilitatea și punctajul în Anexele 4 și 5.",
     "Depune cererea și anexele semnate electronic în MySMIS, în fereastra indicată de ADR Centru."
   ],
-  "sourceIntro": "Consultă § 4.3–4.4 pentru calendar și depunere, § 5.1 și § 5.2.1 pentru solicitant și CAEN, § 5.3–5.5 pentru cheltuieli și finanțare, § 7.4 pentru dosar și § 8.4 pentru selecție. Anexele 3–7 și 13 conțin lista CAEN, grilele și modelele de completat.",
+  "sourceIntro": "Folosește versiunea 2 a ghidului, anexele actualizate și sinteza Corrigendumului 1. Secțiunea 5.1.1 stabilește anul de referință pentru profit, iar anexele 4 și 5 conțin grilele modificate.",
   "extraSources": [
-    ["Ghidul solicitantului – Acțiunea 2.2, Apelul 2 (PDF)", "https://www.regiocentru.ro/wp-content/uploads/2026/04/Ghidul-solicitantului-%E2%80%93-Actiunea-2.2-%E2%80%93-Apel-2.pdf"],
+    [
+      "Ghidul solicitantului, versiunea 2 (PDF)",
+      "https://www.regiocentru.ro/wp-content/uploads/2026/10/Ghidul-solicitantului-Corrigendum-%E2%80%93-Actiunea-2.2-%E2%80%93-Apel-2.pdf"
+    ],
     ["ADR Centru – comunicatul de lansare", "https://www.regiocentru.ro/lansarea-celui-de-al-doilea-apel-de-finantare-pentru-digitalizarea-imm-urilor/"],
     ["ADR Centru – schema de ajutor de minimis", "https://www.regiocentru.ro/schema-de-ajutor-de-minimis-aferenta-investitiilor-din-cadrul-actiunii-2-2-intreprinderi-digitale-pentru-o-economie-avansata-apel-2/"],
-    ["MySMIS2021 – platforma de depunere", "https://mysmis2021.gov.ro/"]
+    ["MySMIS2021 – platforma de depunere", "https://mysmis2021.gov.ro/"],
+    [
+      "Corrigendum 1 – sinteza modificărilor",
+      "https://www.regiocentru.ro/wp-content/uploads/2026/10/Sinteza-modificarilor-Corrigendum-%E2%80%93-Actiunea-2.2-%E2%80%93-Apel-2.pdf"
+    ]
   ],
   "faqs": [
     ["Pot aplica firmele cu proiecte în mediul rural?", "Da. Apelul acoperă mediul urban și rural din județele Alba, Brașov, Covasna, Harghita, Mureș și Sibiu."],

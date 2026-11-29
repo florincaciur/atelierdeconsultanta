@@ -193,7 +193,7 @@
       },
       "interpretation": "Localitatea, codul CAEN și dreptul asupra spațiului pot exclude un proiect înaintea analizei bugetului. Interpretarea de lucru FABER nu adaugă o regulă suplimentară documentului oficial.",
       "programId": "modernizare-microintreprinderi-ne-2",
-      "lastReviewed": "2026-11-10",
+      "lastReviewed": "2026-11-29",
       "sourceOfTruth": "config/seo-programs.json#programs",
       "publicationState": "public"
     },
@@ -201,7 +201,7 @@
       "route": "/afir-autoconsum-agroalimentar",
       "file": "afir-autoconsum-agroalimentar.html",
       "sectionTitle": "Datele esențiale ale programului",
-      "directAnswer": "Apelul AFIR Autoconsum Agro-Alim este în curs de contractare pentru proiectele selectate. Depunerea sesiunii 03/2026 s-a desfășurat între 15 iunie și 14 august 2026. La 3 noiembrie 2026, AFIR a publicat raportul final de selecție pentru componenta solar peste 1 MW. Calendarul fiecărui beneficiar depinde de notificarea AFIR și de documentele solicitate. Pentru componenta de maximum 1 MW se urmăresc separat rapoartele de evaluare și selecție. Ghidul V7 prevede minimum 70% autoconsum, ajutor de până la 20 milioane EUR/beneficiar și plafoane de 650.000 EUR/MW până la 1 MW inclusiv, respectiv 550.000 EUR/MW peste 1 MW. Nu se primesc cereri noi în sesiunea încheiată.",
+      "directAnswer": "Depunerea sesiunii 03/2026 s-a desfășurat între 15 iunie și 14 august 2026. AFIR a publicat pe 3 noiembrie raportul final pentru componenta solară de peste 1 MW. Pentru celelalte componente, urmărește raportul aplicabil proiectului.",
       "facts": [
         {
           "term": "Cine este eligibil?",
@@ -233,18 +233,18 @@
         },
         {
           "term": "Ce statut are ghidul?",
-          "description": "Apel în curs de contractare – depunerea proiectelor s-a încheiat."
+          "description": "Depunerea s-a încheiat · rapoarte AFIR pe componente."
         }
       ],
       "source": {
         "document": "Raport final de selecție Schema de Energie, sesiunea 03/2026, solar peste 1 MW, publicat la 03.11.2026; Ghidul V7 aprobat prin OMADR 180/09.06.2026",
         "institution": "Ministerul Agriculturii și Dezvoltării Rurale / AFIR",
-        "status": "Apel în curs de contractare – depunerea proiectelor s-a încheiat. Contractarea privește proiectele selectate și notificate de AFIR. Raportul final din 3 noiembrie 2026 se referă la componenta solar peste 1 MW; nu confirmă semnarea tuturor contractelor și nu redeschide depunerea.",
+        "status": "Depunerea s-a încheiat · rapoarte AFIR pe componente. AFIR publică rapoartele pe componente și categorii de putere.",
         "url": "https://www.afir.ro/rapoarte/rapoarte-feadr/selectie/"
       },
       "interpretation": "O putere instalată mai mare nu înseamnă automat un proiect mai bun: consumul istoric, extinderile justificate și punctele de consum trebuie să susțină dimensionarea. Aceasta este interpretarea tehnică FABER, nu o normă care modifică Ghidul V7.",
       "programId": "afir-energie-autoconsum",
-      "lastReviewed": "2026-11-10",
+      "lastReviewed": "2026-11-29",
       "sourceOfTruth": "config/seo-programs.json#programs",
       "publicationState": "public"
     },
@@ -294,7 +294,7 @@
       },
       "interpretation": "Un proiect centrat pe achiziții IT, fără activități CDI și fără un rezultat nou introdus pe piață, nu răspunde obiectivului apelului. Aceasta este interpretarea FABER a efectului practic al ghidului, nu o normă separată.",
       "programId": "pocidif-21",
-      "lastReviewed": "2026-11-25",
+      "lastReviewed": "2026-11-29",
       "sourceOfTruth": "config/seo-programs.json#programs",
       "publicationState": "public"
     },
@@ -344,7 +344,7 @@
         "url": "https://minimis.imm.gov.ro/fa2024/ordine_evaluare"
       },
       "programId": "femeia-antreprenor",
-      "lastReviewed": "2026-11-25",
+      "lastReviewed": "2026-11-29",
       "sourceOfTruth": "config/seo-programs.json#programs",
       "publicationState": "public"
     },

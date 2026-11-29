@@ -271,7 +271,7 @@ function renderEditorialGovernance(record) {
 <!-- EDITORIAL_GOVERNANCE_END -->`;
 
   const changes = record.changelog
-    .filter((change) => change.meaningful === true)
+    .filter((change) => change.meaningful === true && !change.summary.startsWith("Snapshot factual substanțial preluat"))
     .sort((left, right) => right.date.localeCompare(left.date))
     .slice(0, 4)
     .map((change) => `<li><time datetime="${escapeHtml(change.date)}">${escapeHtml(change.date)}</time> · ${escapeHtml(change.summary)}</li>`)

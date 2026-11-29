@@ -140,7 +140,7 @@ function renderProgramContextualLinks(program, config = loadConfig()) {
     <details class="program-contextual-links__disclosure" data-non-faq="">
       <summary>
         <span class="program-contextual-links__summary-copy">
-          <span class="program-contextual-links__summary-title" id="program-contextual-${escapeHtml(program.slug)}-title" role="heading" aria-level="2">Continuă cu traseul potrivit</span>
+          <span class="program-contextual-links__summary-title" id="program-contextual-${escapeHtml(program.slug)}-title" role="heading" aria-level="2">Ghiduri pentru acest program</span>
           <span class="program-contextual-links__summary-hint">${links.length} resurse relevante · extinde secțiunea</span>
         </span>
         <span class="program-contextual-links__summary-action" aria-hidden="true">Vezi opțiunile</span>
