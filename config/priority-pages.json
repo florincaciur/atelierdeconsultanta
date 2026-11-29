@@ -351,50 +351,50 @@
     "e-move": {
       "route": "/e-move",
       "sectionTitle": "Condițiile care trebuie verificate",
-      "directAnswer": "e-MOVE RO sprijină infrastructura de reîncărcare electrică pentru întreprinderi și comunități. OMTI 1.161/2026 modifică regulile de racordare, durabilitate și investițiile din fiecare submăsură. Pe 25 noiembrie, MTI a publicat răspunsurile la consultarea ghidului Submăsurii 3. Ghidul final al acestei submăsuri și calendarul de depunere rămân în așteptarea publicării.",
+      "directAnswer": "Submăsura 3 e-MOVE RO finanțează împreună stațiile de reîncărcare accesibile publicului, producția locală de energie regenerabilă și stocarea integrată. MTI a publicat ghidul final și a programat depunerea în MySMIS 2021 între 2 decembrie 2026, ora 08:00, și 15 ianuarie 2027, ora 23:59.",
       "facts": [
         {
           "term": "Cine este eligibil?",
-          "description": "Categoriile finale de întreprinderi sau comunități și condițiile lor trebuie confirmate în ghidul aprobat; forma consultativă nu justifică o concluzie definitivă."
+          "description": "Microîntreprinderi, firme mici, mijlocii și mari, inclusiv regii autonome, în condițiile ghidului. Întreprinderile nou-înființate sunt excluse."
         },
         {
           "term": "Care este finanțarea?",
-          "description": "Finanțare conform sursei oficiale: 25.000.000 EUR/beneficiar; intensitate 100% (maximum, în condițiile schemei actualizate și ale procedurii competitive); Diferența față de ajutorul aplicabil și cheltuielile neeligibile."
+          "description": "Finanțare conform sursei oficiale: 25.000.000 EUR/beneficiar; buget 77.000.000 EUR; intensitate 100% (maximum din cheltuielile eligibile, prin ofertare concurențială); Beneficiarul acoperă diferența dintre grant și costul total, inclusiv TVA și celelalte cheltuieli neeligibile."
         },
         {
           "term": "Care este contribuția proprie?",
-          "description": "intensitate 100% (maximum, în condițiile schemei actualizate și ale procedurii competitive); Diferența față de ajutorul aplicabil și cheltuielile neeligibile."
+          "description": "intensitate 100% (maximum din cheltuielile eligibile, prin ofertare concurențială); Beneficiarul acoperă diferența dintre grant și costul total, inclusiv TVA și celelalte cheltuieli neeligibile."
         },
         {
           "term": "Ce cheltuieli sunt eligibile?",
-          "description": "Forma consultativă vizează stații de încărcare, producție regenerabilă, stocare și lucrări sau servicii conexe, în limite care necesită confirmare."
+          "description": "Stații cu acces public, producție regenerabilă nouă, stocare integrată și lucrările admise în ghidul final."
         },
         {
           "term": "Ce documente sunt obligatorii?",
-          "description": "Pregătirea tehnică pornește de la actele solicitantului și terenului, urbanism, acces, soluția de racordare, consum, dimensionare, oferte și buget."
+          "description": "Cerere, declarații, analiză de oportunitate, buget, documentele de racordare și anexele de mediu și acces aplicabile. Lista integrală este în §3.1.7."
         },
         {
           "term": "Care sunt criteriile de selecție?",
-          "description": "Criteriile finale și punctajul nu se deduc din prezentarea programului; se verifică în grila aprobată și anexele apelului."
+          "description": "Punctajul final este media criteriului pentru stații, exprimat în EUR/kW disponibili simultan, și a criteriului pentru producție și stocare, exprimat în EUR/MW de producție instalată."
         },
         {
           "term": "Când se depune?",
-          "description": "Schemă actualizată – depunerea nu este deschisă"
+          "description": "Perioada confirmată este 2026-12-02–2027-01-15."
         },
         {
           "term": "Ce statut are ghidul?",
-          "description": "Schemă actualizată – depunerea nu este deschisă."
+          "description": "Submăsura 3 programată · 2 decembrie 2026 – 15 ianuarie 2027."
         }
       ],
       "source": {
-        "document": "Schema e-MOVE RO aprobată prin OMTI 1.318/2025, cu modificările ulterioare, inclusiv OMTI 1.161/17.11.2026 (Monitorul Oficial nr. 961 din 18.11.2026)",
-        "institution": "Ministerul Transporturilor și Infrastructurii / Portal Legislativ",
-        "status": "Schemă actualizată – depunerea nu este deschisă. Calendarul, alocarea și condițiile unei depuneri se confirmă prin documentele oficiale ale fiecărei submăsuri.",
-        "url": "https://fonduri.mt.ro/documente-si-publicatii/finantari-fm/scheme-de-ajutor-de-stat/schema-de-ajutor-de-stat-5"
+        "document": "OMTI nr. 1.218/27.11.2026 – lansarea și calendarul apelului e-MOVE RO, Submăsura 3",
+        "institution": "Ministerul Transporturilor și Infrastructurii",
+        "status": "Submăsura 3 programată · 2 decembrie 2026 – 15 ianuarie 2027. Cererile se transmit în MySMIS 2021, la codul PFM/1247/PFM_P9/NA/P9_OS3/FM_9.3.",
+        "url": "https://fonduri.mt.ro/documente-si-publicatii/finantari-fm/scheme-de-ajutor-de-stat/schema-de-ajutor-de-stat-5/apeluri-de-proiecte"
       },
-      "interpretation": "Un amplasament poate fi neimplementabil chiar dacă stațiile apar ca tip de investiție: dreptul asupra terenului, accesul și soluția de racordare trebuie să fie compatibile. Aceasta este interpretarea practică FABER, nu o regulă oficială suplimentară.",
+      "interpretation": "La verificarea preliminară, analizează dreptul asupra locației, accesul public și calea de racordare documentată.",
       "programId": "e-move-ro",
-      "lastReviewed": "2026-11-26",
+      "lastReviewed": "2026-11-29",
       "sourceOfTruth": "config/seo-programs.json#programs",
       "publicationState": "public"
     }

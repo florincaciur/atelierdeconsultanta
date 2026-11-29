@@ -163,27 +163,27 @@
     },
     {
       "route": "/e-move",
-      "primaryIntent": "înțelegerea schemei e-MOVE RO pentru infrastructură de mobilitate electrică",
-      "primaryQuery": "e-MOVE RO stații de încărcare",
+      "primaryIntent": "verificarea ghidului final, eligibilității și calendarului e-MOVE RO, Submăsura 3",
+      "primaryQuery": "e-MOVE RO Submăsura 3",
       "secondaryQueries": [
-        "e-MOVE stocare",
-        "infrastructură încărcare electrică",
-        "energie regenerabilă e-MOVE"
+        "finanțare stații publice de încărcare",
+        "e-MOVE RO 2026–2027",
+        "e-MOVE RO stocare"
       ],
-      "title": "e-MOVE RO 2026: stații de încărcare, schemă actualizată",
-      "description": "Vezi cum reglementează OMTI 1.161/2026 stațiile de încărcare, producția regenerabilă și stocarea. Verifică stadiul Submăsurii 3.",
-      "ogTitle": "e-MOVE RO 2026: stații de încărcare, schemă actualizată",
-      "ogDescription": "Vezi cum reglementează OMTI 1.161/2026 stațiile de încărcare, producția regenerabilă și stocarea. Verifică stadiul Submăsurii 3.",
+      "title": "e-MOVE RO 2026–2027 – Submăsura 3, stații de încărcare",
+      "description": "Apel e-MOVE RO de 77 mil. EUR pentru stații publice, energie regenerabilă și stocare. Depuneri 2 dec. 2026 – 15 ian. 2027. Vezi ghidul și eligibilitatea.",
+      "ogTitle": "e-MOVE RO 2026–2027 – Submăsura 3, stații de încărcare",
+      "ogDescription": "Apel e-MOVE RO de 77 mil. EUR pentru stații publice, energie regenerabilă și stocare. Depuneri 2 dec. 2026 – 15 ian. 2027. Vezi ghidul și eligibilitatea.",
       "sourceOfTruth": [
         "config/seo-programs.json#programs",
-        "https://fonduri.mt.ro/documente-si-publicatii/finantari-fm/scheme-de-ajutor-de-stat/schema-de-ajutor-de-stat-5"
+        "https://fonduri.mt.ro/documente-si-publicatii/finantari-fm/scheme-de-ajutor-de-stat/schema-de-ajutor-de-stat-5/apeluri-de-proiecte"
       ],
       "factualStatus": "approved",
-      "lastReviewed": "2026-11-26",
-      "notes": "Calendarul, alocarea și condițiile unei depuneri se confirmă prin documentele oficiale ale fiecărei submăsuri.",
+      "lastReviewed": "2026-11-29",
+      "notes": "Datele de depunere sunt cele din calendarul apelului aprobat prin OMTI nr. 1.218/2026.",
       "publicationState": "public",
       "programStatus": "ghid_aprobat_nedeschis",
-      "statusLabel": "Schemă actualizată – depunerea nu este deschisă"
+      "statusLabel": "Submăsura 3 programată · 2 decembrie 2026 – 15 ianuarie 2027"
     },
     {
       "route": "/despre-faber",
@@ -197,7 +197,7 @@
       "title": "Despre FABER: operator, metodă și limite",
       "description": "Află cine este operatorul FABER, cum este verificat un proiect, ce limite are consultanța și ce dovezi sunt necesare înainte de publicarea rezultatelor.",
       "ogTitle": "FABER: consultanță prudentă înainte de dosar",
-      "ogDescription": "Află cine este operatorul FABER, cum este verificat un proiect, ce limite are consultanța și ce dovezi sunt necesare înainte de publicarea rezultatelor.",
+      "ogDescription": "Entitatea juridică, metoda în cinci pași și limitele asumate public de FABER, prezentate din date aprobate și documente verificabile.",
       "sourceOfTruth": [
         "tools/rebuild-core-pages.js",
         "despre-faber/index.html"
@@ -216,7 +216,7 @@
         "pregătire dosar fonduri europene"
       ],
       "title": "Consultanță fonduri europene: eligibilitate și dosar | FABER",
-      "description": "Verificăm solicitantul, programul, bugetul și documentele. Pregătim cererea și răspunsurile la clarificări după verificarea inițială a eligibilității.",
+      "description": "Verificăm solicitantul, programul, bugetul și documentele; pregătim cererea și clarificările numai după verificarea inițială a eligibilității.",
       "ogTitle": "Consultanță pentru un proiect care poate fi susținut | FABER",
       "ogDescription": "De la verificarea eligibilității la dosar și clarificări, fiecare etapă pornește din documentele reale ale solicitantului.",
       "sourceOfTruth": [

@@ -589,7 +589,7 @@ const PAGE_CONTENT = {
     },
     "h1": "e-Mobility RO 2026 – Submăsura 1 pentru stații de reîncărcare",
     "eyebrow": "Infrastructură rutieră · reîncărcare electrică",
-    "lead": "Submăsura 1 este deschisă până la 27 noiembrie 2026. Verifică amplasamentul, racordarea, configurația stațiilor și documentele înainte de oferta concurențială.",
+    "lead": "MySMIS 2021 a marcat apelul Submăsurii 1 drept finalizat. Termenul de depunere a fost 27 noiembrie 2026, ora 23:59.",
     "metrics": [
       [
         "49,5 mil. €",
@@ -608,7 +608,7 @@ const PAGE_CONTENT = {
         "termen de depunere în MySMIS 2021"
       ]
     ],
-    "answer": "e-Mobility RO – Submăsura 1 este deschisă în MySMIS 2021 între 28 septembrie 2026, ora 12:00, și 27 noiembrie 2026, ora 23:59. Apelul PFM/1233/PFM_P9/NA/P9_OS3/FM_9.3 are 49,5 milioane EUR. Acest buget este distinct de bugetul total al schemei, de 299 milioane EUR, și de alocarea de 100 milioane EUR a Submăsurii 1 pentru toate procedurile. Se finanțează infrastructură publică de reîncărcare pe rețeaua rutieră eligibilă, cu maximum 30 milioane EUR pe întreprindere și selecție concurențială. Amplasamentul, racordarea, puterea, accesul public și documentele solicitantului trebuie verificate după ghidul aprobat prin OMTI nr. 886/2026.",
+    "answer": "Pentru e-Mobility RO – Submăsura 1, depunerea în MySMIS 2021 s-a desfășurat între 28 septembrie 2026, ora 12:00, și 27 noiembrie 2026, ora 23:59. Apelul PFM/1233/PFM_P9/NA/P9_OS3/FM_9.3 are 49,5 milioane EUR. Acest buget este distinct de bugetul total al schemei, de 299 milioane EUR, și de alocarea de 100 milioane EUR a Submăsurii 1 pentru toate procedurile. Se finanțează infrastructură publică de reîncărcare pe rețeaua rutieră eligibilă, cu maximum 30 milioane EUR pe întreprindere și selecție concurențială. Amplasamentul, racordarea, puterea, accesul public și documentele solicitantului trebuie verificate după ghidul aprobat prin OMTI nr. 886/2026.",
     "fit": [
       "Întreprinderea este eligibilă conform schemei și nu se află în situațiile de excludere.",
       "Ai un amplasament eligibil, cu drepturi clare și acces rutier demonstrabil.",
@@ -655,7 +655,7 @@ const PAGE_CONTENT = {
       "Elimină amplasamentele care nu satisfac coridorul și accesul eligibil.",
       "Cere date de racordare înainte de a fixa bugetul și calendarul.",
       "Dimensionează stațiile după trafic și obligațiile tehnice, nu doar după plafon.",
-      "Depune oferta concurențială în MySMIS 2021 până la 27 noiembrie 2026, după reverificarea documentelor MTI."
+      "Pentru proiectele depuse, urmărește etapele de evaluare și contractare în MySMIS 2021."
     ],
     "extraSources": [
       [
@@ -670,7 +670,7 @@ const PAGE_CONTENT = {
     "faqs": [
       [
         "e-Mobility RO este deschis pentru depuneri?",
-        "Da. Depunerea este deschisă pentru Submăsura 1: 28 septembrie 2026, ora 12:00–27 noiembrie 2026, ora 23:59, în MySMIS 2021. Bugetul apelului este de 49,5 milioane EUR, conform anunțului MTI din 26 septembrie."
+        "MySMIS 2021 a marcat apelul Submăsurii 1 drept finalizat. Termenul de depunere a fost 27 noiembrie 2026, ora 23:59."
       ],
       [
         "Pot aplica firmele nou-înființate?",

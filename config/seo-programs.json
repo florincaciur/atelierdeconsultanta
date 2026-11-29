@@ -2021,18 +2021,18 @@
       "fund": "Fondul pentru Modernizare",
       "family": "mobilitate-energie",
       "status": "ghid_aprobat_nedeschis",
-      "canonicalStatus": "APPROVED_SCHEME",
-      "statusScope": "scheme",
-      "statusRationale": "OMTI 1.161/2026 modifică schema. MTI a publicat centralizatorul Submăsurii 3 la 25.11.2026 și comunică publicarea ulterioară a ghidului final.",
-      "statusLabel": "Schemă actualizată – depunerea nu este deschisă",
+      "canonicalStatus": "SCHEDULED",
+      "statusScope": "call_submeasure_3",
+      "statusRationale": "OMTI nr. 1.218/2026 și MySMIS 2021 confirmă intervalul Submăsurii 3, inclusiv orele de deschidere și închidere.",
+      "statusLabel": "Submăsura 3 programată · 2 decembrie 2026 – 15 ianuarie 2027",
       "publicationState": "public",
-      "verifiedAt": "2026-11-26",
-      "sourceName": "Ministerul Transporturilor și Infrastructurii / Portal Legislativ",
-      "sourceUrl": "https://fonduri.mt.ro/documente-si-publicatii/finantari-fm/scheme-de-ajutor-de-stat/schema-de-ajutor-de-stat-5",
-      "sourceVersion": "Schema e-MOVE RO aprobată prin OMTI 1.318/2025, cu modificările ulterioare, inclusiv OMTI 1.161/17.11.2026 (Monitorul Oficial nr. 961 din 18.11.2026)",
+      "verifiedAt": "2026-11-29",
+      "sourceName": "Ministerul Transporturilor și Infrastructurii",
+      "sourceUrl": "https://fonduri.mt.ro/documente-si-publicatii/finantari-fm/scheme-de-ajutor-de-stat/schema-de-ajutor-de-stat-5/apeluri-de-proiecte",
+      "sourceVersion": "OMTI nr. 1.218/27.11.2026 – lansarea și calendarul apelului e-MOVE RO, Submăsura 3",
       "sourceType": "official",
-      "applicationStart": null,
-      "applicationEnd": null,
+      "applicationStart": "2026-12-02",
+      "applicationEnd": "2027-01-15",
       "grantSummary": {
         "minimum": null,
         "maximum": {
@@ -2040,37 +2040,43 @@
           "currency": "EUR",
           "unit": "beneficiar"
         },
-        "budget": null
+        "budget": {
+          "amount": 77000000,
+          "currency": "EUR"
+        }
       },
       "cofinancingSummary": {
         "intensity": [
           {
             "rate": 100,
-            "scope": "maximum, în condițiile schemei actualizate și ale procedurii competitive"
+            "scope": "maximum din cheltuielile eligibile, prin ofertare concurențială"
           }
         ],
-        "ownContribution": "Diferența față de ajutorul aplicabil și cheltuielile neeligibile."
+        "ownContribution": "Beneficiarul acoperă diferența dintre grant și costul total, inclusiv TVA și celelalte cheltuieli neeligibile."
       },
       "pageUrl": "/e-move",
-      "lastMeaningfulUpdate": "2026-11-26",
+      "lastMeaningfulUpdate": "2026-11-29",
       "evergreenValue": true,
       "archivedNoindexDecision": null,
       "indexable": true,
-      "cardSummary": "Schema e-MOVE RO a fost modificată în noiembrie. MTI a publicat răspunsurile la consultarea Submăsurii 3. Calendarul de depunere nu este anunțat.",
-      "metaTitle": "e-MOVE RO 2026: stații de încărcare, schemă actualizată",
-      "metaDescription": "Vezi cum reglementează OMTI 1.161/2026 stațiile de încărcare, producția regenerabilă și stocarea. Verifică stadiul Submăsurii 3.",
-      "editorialDisclaimer": "Calendarul, alocarea și condițiile unei depuneri se confirmă prin documentele oficiale ale fiecărei submăsuri.",
+      "cardSummary": "Apel de 77 mil. EUR pentru stații publice de încărcare cu producție regenerabilă locală și stocare integrată.",
+      "metaTitle": "e-MOVE RO 2026–2027 – Submăsura 3, stații de încărcare",
+      "metaDescription": "Apel e-MOVE RO de 77 mil. EUR pentru stații publice, energie regenerabilă și stocare. Depuneri 2 dec. 2026 – 15 ian. 2027. Vezi ghidul și eligibilitatea.",
+      "editorialDisclaimer": "Cererile se transmit în MySMIS 2021, la codul PFM/1247/PFM_P9/NA/P9_OS3/FM_9.3.",
       "eligibleApplicants": [
-        "Microîntreprinderi, întreprinderi mici, mijlocii și mari eligibile; întreprinderile nou-înființate sunt excluse."
+        "Microîntreprinderi, firme mici, mijlocii și mari, inclusiv regii autonome, în condițiile ghidului. Întreprinderile nou-înființate sunt excluse."
       ],
       "keyConditions": [
-        "Solicitantul și amplasamentul trebuie să îndeplinească regulile submăsurii; întreprinderile nou-înființate sunt excluse.",
-        "Submăsura 1: infrastructură de reîncărcare pentru flota proprie, acces public sau utilizare mixtă.",
-        "Submăsura 2: infrastructură pentru flota proprie, integrată cu producție regenerabilă și stocare.",
-        "Submăsura 3: infrastructură accesibilă publicului sau mixtă, cu producție regenerabilă și stocare integrate.",
-        "Maximum 25 milioane EUR pe întreprindere, cumulat pentru toate procedurile, și cel mult 40% din bugetul schemei.",
-        "Infrastructura nu se amplasează pe autostrăzile, drumurile expres și drumurile naționale TEN-T administrate de CNAIR; aeroporturile au excepția prevăzută de schemă.",
-        "Investiția trebuie finalizată cel târziu la 30 iunie 2030; momentul începerii lucrărilor respectă efectul stimulativ."
+        "Apelul Submăsurii 3 finanțează împreună reîncărcarea cu acces public, producția regenerabilă locală și stocarea.",
+        "Pe locație sunt obligatorii minimum două puncte DC de minimum 150 kW fiecare. Punctul de minimum 350 kW este opțional.",
+        "Regenerabilele pot depăși cu cel mult 40% puterea maximă utilă nominală a infrastructurii. Bateria asigură 2–4 ore de stocare, cu cel puțin 75% din energia absorbită anual din instalația conectată direct.",
+        "La depunere se prezintă studiul sau fișa de soluție, ATR-ul ori ATR-ul actualizat, după caz. Dacă documentul tehnic lipsește, ghidul acceptă dovada transmiterii documentației către operatorul de rețea înainte de data lansării apelului. Documentul tehnic se prezintă la contractare.",
+        "Se admite un proiect pe locație. Valoarea ajutorului acordat unei întreprinderi este plafonată cumulat la 25 milioane EUR.",
+        "Lucrările încep după depunerea cererii. Proiectul se finalizează în cel mult 30 de luni de la depunere, până la 30 iunie 2030.",
+        "Raportul dintre datoriile totale și capitalurile proprii trebuie să fie pozitiv și sub 7,5 în ultimul an financiar.",
+        "Bugetul apelului Submăsurii 3 este de 77 milioane EUR (404.103.700 lei).",
+        "Bugetul schemei este de 262 milioane EUR, alocat astfel: 66 milioane EUR pentru Submăsura 1, 92 milioane EUR pentru Submăsura 2 și 104 milioane EUR pentru Submăsura 3.",
+        "MTI poate acorda o prefinanțare de până la 40% din grant. Cererea unică de prefinanțare se justifică prin angajamente de plată și un instrument de garantare pentru suma solicitată, conform ghidului."
       ],
       "officialGuideKeys": [
         "emove"
@@ -2079,21 +2085,26 @@
         "roles": {
           "programPage": [
             {
-              "ref": "program",
-              "label": "Pagina MTI a schemei e-MOVE RO și ordinele de modificare"
+              "ref": "registry:emove-schema-1318-2025",
+              "label": "Schema e-MOVE RO și ordinele de modificare"
             }
           ],
           "guide": [
             {
-              "ref": "registry:emove-ghid-submasura3",
-              "label": "MTI: proiectul de ghid și centralizatorul Submăsurii 3"
+              "ref": "registry:emove-omti-1207-2026",
+              "label": "Ghidul final, OMTI nr. 1.207/2026, Monitorul Oficial nr. 990 bis"
             }
           ],
-          "annexes": [],
+          "annexes": [
+            {
+              "ref": "registry:emove-ghid-submasura3",
+              "label": "MTI: ghid și anexe pentru Submăsura 3"
+            }
+          ],
           "schemeOrder": [
             {
-              "ref": "guide:emove",
-              "label": "Ordinul MTI nr. 755/06.08.2026 pentru actualizarea schemei e-MOVE RO"
+              "ref": "registry:emove-schema-1318-2025",
+              "label": "OMTI nr. 1.318/2025, schema de ajutor de stat"
             },
             {
               "ref": "registry:emove-amendment-821-2026",
@@ -2104,7 +2115,20 @@
               "label": "OMTI 1.161/2026 – racordare, durabilitate și condiții tehnice"
             }
           ],
-          "sessionAnnouncement": [],
+          "sessionAnnouncement": [
+            {
+              "ref": "registry:emove-apel-submasura3",
+              "label": "OMTI nr. 1.218/2026 și calendarul apelului"
+            },
+            {
+              "ref": "registry:emove-comunicat-apel-submasura3",
+              "label": "Comunicatul MTI din 27 noiembrie 2026"
+            },
+            {
+              "ref": "registry:emove-mysmis-submasura3",
+              "label": "MySMIS 2021: apelul și orele de depunere"
+            }
+          ],
           "corrigenda": [],
           "clarifications": [
             {
@@ -2113,7 +2137,7 @@
             }
           ]
         },
-        "notes": "OMTI 1.161/2026 modifică schema. Centralizatorul din 25 noiembrie privește proiectul de ghid pentru Submăsura 3."
+        "notes": "Ghidul final și calendarul publicate la 27 noiembrie 2026 se aplică Submăsurii 3. Centralizatorul din 25 noiembrie documentează consultarea."
       },
       "presentation": {
         "carousel": true,
@@ -2121,21 +2145,22 @@
         "order": 13,
         "icon": "ph-battery-charging",
         "image": "/assets/hero/hero-solar.webp",
-        "beneficiary": null,
+        "beneficiary": "Microîntreprinderi, IMM-uri și întreprinderi mari eligibile",
         "carouselOrder": 6,
         "heroOrder": 6,
         "navigationOrder": 13,
         "calendar": {
           "phase": "preparation",
-          "beneficiary": "Întreprinderi și alte categorii prevăzute de schemă",
-          "counties": "Amplasamentele eligibile din schema e-MOVE RO",
-          "note": "Submăsura 3 are centralizatorul răspunsurilor la consultare din 25 noiembrie 2026. MTI va publica separat ghidul final și calendarul depunerii."
-        }
+          "beneficiary": "Microîntreprinderi, IMM-uri și întreprinderi mari eligibile",
+          "counties": "Național · amplasamente eligibile conform ghidului",
+          "note": "Apelul cu codul PFM/1247/PFM_P9/NA/P9_OS3/FM_9.3 se depune în MySMIS 2021. Calendarul publicat se aplică Submăsurii 3."
+        },
+        "pageTitle": "e-MOVE RO – Submăsura 3 pentru stații publice de încărcare"
       },
       "discovery": {
         "parentHub": "/finantari-panouri-fotovoltaice",
         "applicantTypes": [
-          "nespecificat"
+          "imm_micro"
         ],
         "regions": [
           "national"
@@ -2145,8 +2170,12 @@
         ],
         "listed": true
       },
-      "officialSourceUpdatedAt": "2026-11-18",
-      "quickAnswer": "e-MOVE RO sprijină infrastructura de reîncărcare electrică pentru întreprinderi și comunități. OMTI 1.161/2026 modifică regulile de racordare, durabilitate și investițiile din fiecare submăsură. Pe 25 noiembrie, MTI a publicat răspunsurile la consultarea ghidului Submăsurii 3. Ghidul final al acestei submăsuri și calendarul de depunere rămân în așteptarea publicării."
+      "officialSourceUpdatedAt": "2026-11-27",
+      "quickAnswer": "Submăsura 3 e-MOVE RO finanțează împreună stațiile de reîncărcare accesibile publicului, producția locală de energie regenerabilă și stocarea integrată. MTI a publicat ghidul final și a programat depunerea în MySMIS 2021 între 2 decembrie 2026, ora 08:00, și 15 ianuarie 2027, ora 23:59.",
+      "applicationCode": "PFM/1247/PFM_P9/NA/P9_OS3/FM_9.3",
+      "eligibleApplicantSummary": "Microîntreprinderi, firme mici, mijlocii și mari, inclusiv regii autonome, în condițiile ghidului. Întreprinderile nou-înființate sunt excluse.",
+      "applicationStartAt": "2026-12-02T08:00:00+02:00",
+      "applicationEndAt": "2027-01-15T23:59:00+02:00"
     },
     {
       "id": "pocidif-21",
@@ -2661,16 +2690,16 @@
       "acronym": "e-Mobility RO",
       "fund": "Fondul pentru Modernizare",
       "family": "mobilitate-energie",
-      "status": "apel_deschis",
-      "canonicalStatus": "OPEN",
+      "status": "apel_inchis",
+      "canonicalStatus": "CLOSED",
       "statusScope": "call_submeasure_1",
-      "statusRationale": "Anunțul MTI din 26.09.2026 confirmă ghidul aprobat și calendarul Submăsurii 1: 28.09–27.11.2026.",
-      "statusLabel": "Submăsura 1 deschisă – depuneri până la 27 noiembrie 2026",
+      "statusRationale": "MySMIS 2021 a marcat apelul Submăsurii 1 drept finalizat. Termenul de depunere a fost 27 noiembrie 2026, ora 23:59.",
+      "statusLabel": "Submăsura 1 închisă · termen 27 noiembrie 2026",
       "publicationState": "public",
-      "verifiedAt": "2026-11-26",
-      "sourceName": "Ministerul Transporturilor și Infrastructurii – DGPET",
-      "sourceUrl": "https://fonduri.mt.ro/transparenta/comunicate-de-presa/fondul-pentru-modernizare/publicarea-ghidului-solicitantului-si-calendarului-apelului-de-proiecte-pentru-dezvoltarea-infrastructurii-de-reincarcare-a-vehiculelor-electrice-pe-reteaua-nationala-de-autostrazi-drumuri-expres-si-drumuri-nationale-e-mobility-ro-submasura-1",
-      "sourceVersion": "Anunț MTI 26.09.2026: Ghidul Submăsurii 1 aprobat prin OMTI nr. 886/2026 și calendarul apelului prin OMTI nr. 904/2026",
+      "verifiedAt": "2026-11-29",
+      "sourceName": "MySMIS 2021 – Ministerul Investițiilor și Proiectelor Europene",
+      "sourceUrl": "https://resurse.mysmis2021.gov.ro/ords/repo_bo/r/mysmis-2021/finantari-programe-2021-2027",
+      "sourceVersion": "Registrul MySMIS 2021, apelul PFM/1233/PFM_P9/NA/P9_OS3/FM_9.3, statut FINALIZAT",
       "sourceType": "official",
       "applicationStart": "2026-09-28",
       "applicationEnd": "2026-11-27",
@@ -2696,14 +2725,14 @@
         "ownContribution": "Diferența rezultată din oferta competitivă, costurile neeligibile și eventualele depășiri ale limitelor aplicabile."
       },
       "pageUrl": "/e-mobility",
-      "lastMeaningfulUpdate": "2026-11-25",
+      "lastMeaningfulUpdate": "2026-11-29",
       "evergreenValue": true,
       "archivedNoindexDecision": null,
       "indexable": true,
-      "cardSummary": "Submăsura 1 este deschisă până la 27 noiembrie: stații EV pe rețeaua rutieră eligibilă, buget al apelului de 49,5 milioane EUR.",
+      "cardSummary": "Apelul Submăsurii 1 pentru stații pe rețeaua rutieră eligibilă s-a închis pe 27 noiembrie 2026.",
       "metaTitle": "e-Mobility RO 2026: Submăsura 1 și amplasamente CNAIR",
-      "metaDescription": "Submăsura 1 e-Mobility RO primește proiecte în MySMIS până la 27 noiembrie 2026. Bugetul este de 49,5 mil. €, cu cel mult 30 mil. € pe beneficiar.",
-      "editorialDisclaimer": "Calendarul 28.09.2026, ora 12:00–27.11.2026, ora 23:59 privește Submăsura 1. Nu se extinde automat asupra altor submăsuri. Se verifică modificările MTI înainte de depunere.",
+      "metaDescription": "Apelul Submăsurii 1 e-Mobility RO s-a închis pe 27 noiembrie 2026. Consultă ghidul și harta amplasamentelor eligibile pe rețeaua CNAIR.",
+      "editorialDisclaimer": "Calendarul privește Submăsura 1 a schemei e-Mobility RO.",
       "eligibleApplicants": [
         "Microîntreprinderi, întreprinderi mici, mijlocii și mari care îndeplinesc condițiile schemei"
       ],
@@ -2723,7 +2752,7 @@
         "roles": {
           "programPage": [
             {
-              "ref": "program",
+              "ref": "registry:emobility-mti-announcement-2026",
               "label": "MTI: ghidul și calendarul Submăsurii 1"
             }
           ],
@@ -2751,18 +2780,22 @@
           ],
           "sessionAnnouncement": [
             {
-              "ref": "program",
-              "label": "MTI: depuneri 28 septembrie–27 noiembrie 2026"
+              "ref": "registry:emobility-mti-announcement-2026",
+              "label": "MTI: intervalul aprobat de depunere"
             },
             {
               "ref": "registry:emobility-904-calendar",
               "label": "OMTI 904/2026 – calendarul Submăsurii 1"
+            },
+            {
+              "ref": "program",
+              "label": "MySMIS 2021: apelul Submăsurii 1 figurează finalizat"
             }
           ],
           "corrigenda": [],
           "clarifications": []
         },
-        "notes": "Calendarul 28.09.2026, ora 12:00–27.11.2026, ora 23:59 privește Submăsura 1. Nu se extinde automat asupra altor submăsuri. Se verifică modificările MTI înainte de depunere."
+        "notes": "MySMIS 2021 a marcat apelul Submăsurii 1 drept finalizat. Termenul de depunere a fost 27 noiembrie 2026, ora 23:59."
       },
       "presentation": {
         "carousel": true,
@@ -2775,7 +2808,7 @@
         "heroOrder": 7,
         "navigationOrder": 14,
         "calendar": {
-          "phase": "submission",
+          "phase": "implementation",
           "beneficiary": "Întreprinderi eligibile potrivit Submăsurii 1",
           "counties": "Județele cu amplasamente pe rețeaua rutieră eligibilă CNAIR",
           "note": "Calendarul privește exclusiv Submăsura 1, apelul PFM/1233/PFM_P9/NA/P9_OS3/FM_9.3."
@@ -2796,7 +2829,7 @@
         "listed": true
       },
       "eligibleApplicantSummary": "Microîntreprinderi, întreprinderi mici, mijlocii și mari eligibile; schema exclude întreprinderile nou-înființate.",
-      "quickAnswer": "e-Mobility RO – Submăsura 1 este deschisă în MySMIS 2021 între 28 septembrie 2026, ora 12:00, și 27 noiembrie 2026, ora 23:59. Apelul PFM/1233/PFM_P9/NA/P9_OS3/FM_9.3 are 49,5 milioane EUR. Acest buget este distinct de bugetul total al schemei, de 299 milioane EUR, și de alocarea de 100 milioane EUR a Submăsurii 1 pentru toate procedurile. Se finanțează infrastructură publică de reîncărcare pe rețeaua rutieră eligibilă, cu maximum 30 milioane EUR pe întreprindere și selecție concurențială. Amplasamentul, racordarea, puterea, accesul public și documentele solicitantului trebuie verificate după ghidul aprobat prin OMTI nr. 886/2026.",
+      "quickAnswer": "Pentru e-Mobility RO – Submăsura 1, depunerea în MySMIS 2021 s-a desfășurat între 28 septembrie 2026, ora 12:00, și 27 noiembrie 2026, ora 23:59. Apelul PFM/1233/PFM_P9/NA/P9_OS3/FM_9.3 are 49,5 milioane EUR. Acest buget este distinct de bugetul total al schemei, de 299 milioane EUR, și de alocarea de 100 milioane EUR a Submăsurii 1 pentru toate procedurile. Se finanțează infrastructură publică de reîncărcare pe rețeaua rutieră eligibilă, cu maximum 30 milioane EUR pe întreprindere și selecție concurențială. Amplasamentul, racordarea, puterea, accesul public și documentele solicitantului trebuie verificate după ghidul aprobat prin OMTI nr. 886/2026.",
       "applicationStartAt": "2026-09-28T12:00:00+03:00",
       "applicationEndAt": "2026-11-27T23:59:00+02:00"
     },
@@ -8327,7 +8360,7 @@
       "minWords": 550,
       "minFaq": 6,
       "title": "Consultanță fonduri europene: eligibilitate și dosar | FABER",
-      "description": "Verificăm solicitantul, programul, bugetul și documentele. Pregătim cererea și răspunsurile la clarificări după verificarea inițială a eligibilității.",
+      "description": "Verificăm solicitantul, programul, bugetul și documentele; pregătim cererea și clarificările numai după verificarea inițială a eligibilității.",
       "h1": "Consultanță pentru fonduri europene, de la eligibilitate la dosar",
       "quickAnswer": "FABER verifică solicitantul, investiția, bugetul și documentele înainte de redactarea cererii. Colaborarea poate continua cu dosarul, clarificările, proiectarea sau implementarea numai pentru etapele delimitate în ofertă.",
       "programName": "Consultanță pentru fonduri europene",
@@ -11520,86 +11553,100 @@
       "type": "program",
       "schemaType": "GovernmentService",
       "category": "Mobilitate electrică",
-      "h1": "e-MOVE RO: stații de încărcare, energie regenerabilă și stocare",
+      "h1": "e-MOVE RO – Submăsura 3 pentru stații publice de încărcare",
       "heroIcon": "ph-duotone ph-charging-station",
-      "policyContribution": "programul susține infrastructura de mobilitate cu emisii zero și investiții care pot reduce presiunea energetică a transportului, dacă proiectul respecta ghidul activ, schema de ajutor de stat și condițiile tehnice aplicabile.",
+      "policyContribution": "Apel de 77 mil. EUR pentru stații publice de încărcare cu producție regenerabilă locală și stocare integrată.",
       "audience": [
-        "Întreprinderi eligibile potrivit schemei; întreprinderile nou-înființate sunt excluse.",
-        "Operatori care pot demonstra amplasamentul, racordarea și utilizarea infrastructurii.",
-        "Investiții pentru flota proprie, acces public sau utilizare mixtă, în submăsura corespunzătoare."
+        "Pot aplica microîntreprinderi, firme mici, mijlocii și mari, inclusiv regii autonome, constituite legal în România sau în alt stat membru UE. Înregistrarea la ONRC în România este necesară până la prima plată a ajutorului. Se poate aplica individual sau în parteneriat, cu respectarea criteriilor de către fiecare membru.",
+        "Ghidul exclude întreprinderile nou-înființate. Pentru încadrare, verifică anul înființării, situațiile financiare aprobate pentru ultimul exercițiu încheiat și istoricul activității. Ghidul stabilește și condiții privind întreprinderile în dificultate, capacitatea financiară și ajutoarele de stat.",
+        "Se depune un singur proiect pe locație în fiecare procedură. Solicitantul trebuie să dovedească un drept de folosință admis de ghid. Amplasamentul declarat se păstrează pe durata proiectului. Segmentele din harta e-Mobility RO sunt excluse, cu excepțiile prevăzute de ghid."
       ],
       "eligibility": [
-        "Verifică tipul solicitantului și încadrarea în submasura potrivită.",
-        "Dovedeste dreptul asupra amplasamentului și compatibilitatea urbanistica sau tehnică.",
-        "Analizeaza racordarea la retea, puterea disponibilă și calendarul avizelor.",
-        "Coreleaza statia de încărcare, energia regenerabilă și stocarea într-un flux tehnic coerent.",
-        "Confirma dacă proiectul este destinat uzului public, intern sau mixt, potrivit ghidului activ."
+        "Pot aplica microîntreprinderi, firme mici, mijlocii și mari, inclusiv regii autonome, constituite legal în România sau în alt stat membru UE. Înregistrarea la ONRC în România este necesară până la prima plată a ajutorului. Se poate aplica individual sau în parteneriat, cu respectarea criteriilor de către fiecare membru.",
+        "Ghidul exclude întreprinderile nou-înființate. Pentru încadrare, verifică anul înființării, situațiile financiare aprobate pentru ultimul exercițiu încheiat și istoricul activității. Ghidul stabilește și condiții privind întreprinderile în dificultate, capacitatea financiară și ajutoarele de stat.",
+        "Se depune un singur proiect pe locație în fiecare procedură. Solicitantul trebuie să dovedească un drept de folosință admis de ghid. Amplasamentul declarat se păstrează pe durata proiectului. Segmentele din harta e-Mobility RO sunt excluse, cu excepțiile prevăzute de ghid.",
+        "Raportul dintre datoriile totale și capitalurile proprii trebuie să fie pozitiv și sub 7,5 în ultimul an financiar. Dacă indicatorul nu este îndeplinit, ghidul cere o scrisoare de confort la contractare. Beneficiarul care prezintă scrisoarea trebuie să depună contractul de credit în cel mult 45 de zile calendaristice după semnarea contractului de finanțare.",
+        "La contractare se verifică, în condițiile ghidului, dreptul de folosință valabil cel puțin cinci ani de la data estimată a ultimei plăți, extrasul de carte funciară emis cu cel mult 30 de zile înainte, planul de amplasament și actul de urbanism aplicabil.",
+        "Ghidul cere ca lucrările să înceapă după depunerea cererii. Proiectul se finalizează în cel mult 30 de luni de la depunere și cel târziu la 30 iunie 2030."
       ],
       "mandatory": [
-        "Analiza juridică a solicitantului și a amplasamentului.",
-        "Verificarea racordarii, avizelor și cerintelor tehnice pentru statii.",
-        "Buget separat pentru lucrări, echipamente, proiectare, TVA și costuri neeligibile.",
-        "Documente pentru mediu, urbanism și acces la infrastructura, dacă sunt cerute.",
-        "Confirmarea conditiilor finale în ghidul activ și anexele schemei."
+        "Cererea, Declarația unică (Anexa 3), conformitatea cu Regulamentul (UE) nr. 651/2014 (Anexa 3a), consimțământul pentru date (Anexa 11) și acordul de parteneriat, dacă se aplică (Anexa 14).",
+        "Analiza de oportunitate aprobată, cu analiza cost-eficacitate și costul reducerii emisiilor de CO₂ (Anexa 4), plus bugetul defalcat (Anexa 7).",
+        "Actul inițial privind mediul sau dovada admisă, declarația și autoevaluarea DNSH (Anexele 13 și 13.1) și avizul, acordul sau contractul pentru accesul rutier, după caz.",
+        "La depunere se prezintă studiul sau fișa de soluție, ATR-ul ori ATR-ul actualizat, după caz. Dacă documentul tehnic lipsește, ghidul acceptă dovada transmiterii documentației către operatorul de rețea înainte de data lansării apelului. Documentul tehnic se prezintă la contractare."
       ],
       "eligibleExpenses": [
-        "Statii de încărcare pentru vehicule electrice, în condițiile schemei active.",
-        "Echipamente pentru producerea energiei din surse regenerabile asociate investiției.",
-        "Sisteme de stocare, management energetic și componente tehnice necesare functionarii.",
-        "Lucrări, proiectare, avize și servicii eligibile în limitele apelului."
+        "Construire, instalare, modernizare sau extindere cu minimum două puncte DC de 150 kW pe locație.",
+        "Capacitate nouă, instalată la amplasament și conectată la infrastructura de reîncărcare.",
+        "Sistem integrat cu producția regenerabilă, dimensionat pentru 2–4 ore.",
+        "Racordarea și instalația de utilizare în condițiile ghidului, conectarea la instalațiile regenerabile, adaptarea terenului și instalarea echipamentelor."
       ],
       "ineligibleExpenses": [
-        "Investiții fără drept clar asupra terenului sau fără posibilitate realistă de racordare.",
-        "Echipamente care nu susțin infrastructura de încărcare finanțată.",
-        "Costuri începute înainte de momentul permis de schema.",
-        "Proiecte care nu pot demonstra utilizarea, functionarea sau obligațiile de monitorizare."
+        "Bugetul neeligibil include TVA, terenul, echipamentele second-hand, proiectarea și avizele, managementul, informarea și publicitatea, operarea și întreținerea. Lucrările de racordare și instalațiile de utilizare sunt eligibile în condițiile ghidului dacă rămân în proprietatea beneficiarului pe durata perioadei de durabilitate.",
+        "Modernizarea capacităților regenerabile ori a stocării existente și extinderile dependente fără contorizare și monitorizare separate."
       ],
       "scoring": [
-        "Proiectele sunt mai solide când amplasamentul, racordarea și utilizarea sunt demonstrate din timp.",
-        "Bugetul trebuie să se lege de capacitatea tehnică și de scopul infrastructurii.",
-        "Riscul crește când proiectul depinde de avize sau racordari improbabile în calendarul apelului."
+        "Ajutorul solicitat pentru stații se raportează la kW de putere efectiv disponibilă simultan. Două puncte de 150 kW cu maximum 200 kW disponibili simultan se evaluează la 200 kW.",
+        "Ajutorul cumulat pentru producție regenerabilă și stocare se raportează la MW de producție instalată. La fotovoltaice, ghidul folosește puterea nominală de vârf a panourilor, în MWp. Punctajul final este media celor două punctaje. Valorile mai mici de ajutor pe unitate de capacitate obțin punctaje mai mari, iar finanțarea urmează clasamentul în limita bugetului.",
+        "Defalcă ajutorul între cele două componente. Racordarea la rețea și lucrările comune se bugetează la stații. Conectarea la producția locală și stocare, precum și lucrările exclusiv aferente acestor instalații, se bugetează la producție și stocare.",
+        "La punctaj egal, grila din Anexa 2.2 acordă prioritate proiectului cu suma totală solicitată mai mică."
       ],
       "steps": [
-        "Stabilim submasura și categoria solicitantului.",
-        "Verificam amplasamentul, drepturile reale și accesul la retea.",
-        "Definim configuratia tehnică pentru statii, energie regenerabilă și stocare.",
-        "Structuram bugetul și documentele de avizare.",
-        "Confirmam ghidul activ și calendarul înainte de depunere."
+        "Verifică firma, dreptul asupra locației, accesul rutier și harta rețelei e-Mobility RO.",
+        "Verifică documentul de racordare sau dovada datată a transmiterii documentației către operator.",
+        "Corelează puterea simultană de încărcare, producția regenerabilă și bateria în analiza de oportunitate.",
+        "Calculează separat ajutorul cerut pentru stații și pentru producția cu stocare. Pregătește contribuția proprie și TVA.",
+        "Transmite dosarul complet în MySMIS 2021, la codul apelului."
       ],
       "evaluation": [
-        "Evaluatorul va urmari eligibilitatea solicitantului și fezabilitatea amplasamentului.",
-        "Capacitatea de racordare și documentele tehnice pot decide viabilitatea proiectului.",
-        "Valoarea mare a grantului cere justificari solide pentru fiecare componentă."
+        "Ajutorul solicitat pentru stații se raportează la kW de putere efectiv disponibilă simultan. Două puncte de 150 kW cu maximum 200 kW disponibili simultan se evaluează la 200 kW.",
+        "Ajutorul cumulat pentru producție regenerabilă și stocare se raportează la MW de producție instalată. La fotovoltaice, ghidul folosește puterea nominală de vârf a panourilor, în MWp. Punctajul final este media celor două punctaje. Valorile mai mici de ajutor pe unitate de capacitate obțin punctaje mai mari, iar finanțarea urmează clasamentul în limita bugetului.",
+        "Defalcă ajutorul între cele două componente. Racordarea la rețea și lucrările comune se bugetează la stații. Conectarea la producția locală și stocare, precum și lucrările exclusiv aferente acestor instalații, se bugetează la producție și stocare.",
+        "La punctaj egal, grila din Anexa 2.2 acordă prioritate proiectului cu suma totală solicitată mai mică."
       ],
       "examples": [
-        "Proiect pentru statii de încărcare cu amplasament identificat, acces la retea și flux de utilizare clar.",
-        "Investiție care include panouri fotovoltaice și stocare pentru alimentarea infrastructurii de încărcare.",
-        "Beneficiar public sau privat care poate demonstra dreptul asupra terenului și calendarul avizelor."
+        "Ajutorul solicitat pentru stații se raportează la kW de putere efectiv disponibilă simultan. Două puncte de 150 kW cu maximum 200 kW disponibili simultan se evaluează la 200 kW."
       ],
       "faq": [
         [
           "Ce finanțează e-MOVE RO?",
-          "Schema e-MOVE RO aprobată prin OMTI 1318/2025, cu modificările ulterioare, inclusiv OMTI 1.161/2026, vizează infrastructura de încărcare electrică și, potrivit submăsurii, producția regenerabilă și stocarea asociată."
+          "Submăsura 3 finanțează un proiect integrat cu stații de reîncărcare accesibile publicului, producție regenerabilă la amplasament și stocare. Sunt eligibile și lucrările conexe admise în ghid."
         ],
         [
-          "Ce trebuie verificat mai întâi?",
-          "Amplasamentul, dreptul de folosință, accesul la rețea, puterea disponibilă și categoria solicitantului."
+          "Când se depun proiectele pentru Submăsura 3?",
+          "MTI a programat depunerile între 2 decembrie 2026, ora 08:00, și 15 ianuarie 2027, ora 23:59 în MySMIS 2021, la codul PFM/1247/PFM_P9/NA/P9_OS3/FM_9.3."
+        ],
+        [
+          "Care este grantul maxim e-MOVE RO?",
+          "Grantul poate ajunge la 25 milioane EUR pe întreprindere, cumulat în schemă, și la maximum 100% din cheltuielile eligibile, prin ofertare concurențială."
+        ],
+        [
+          "Cine poate aplica?",
+          "Microîntreprinderi, firme mici, mijlocii și mari, inclusiv regii autonome, în condițiile ghidului. Întreprinderile nou-înființate sunt excluse."
+        ],
+        [
+          "Este obligatoriu un punct de încărcare de 350 kW?",
+          "Un punct DC HPC de minimum 350 kW este opțional și se justifică în analiza de oportunitate. Pe locație sunt obligatorii minimum două puncte DC de minimum 150 kW fiecare."
         ],
         [
           "Sunt eligibile panourile fotovoltaice?",
-          "Pot fi eligibile dacă susțin infrastructura de încărcare și dacă sunt permise de ghidul activ."
+          "Da, ca parte a capacității regenerabile noi, integrate cu stațiile publice și cu stocarea, în limitele de putere din ghid."
         ],
         [
           "Este obligatorie stocarea?",
-          "Stocarea face parte din proiectul integrat pentru Submăsurile 2 și 3. La Submăsura 3, minimum 75% din energia pe care bateria o absoarbe anual trebuie să provină din instalația regenerabilă conectată direct."
+          "Da. În Submăsura 3, stocarea se integrează cu producția regenerabilă și stațiile. Bateria se dimensionează pentru 2–4 ore în raport cu puterea producției regenerabile."
         ],
         [
-          "Ce riscuri apar la e-MOVE?",
-          "Riscurile principale sunt racordarea, avizele, dreptul asupra terenului, supradimensionarea tehnică și costurile neeligibile."
+          "Se poate depune fără ATR?",
+          "La depunere se prezintă studiul sau fișa de soluție, ATR-ul ori ATR-ul actualizat, după caz. Dacă documentul tehnic lipsește, ghidul acceptă dovada transmiterii documentației către operatorul de rețea înainte de data lansării apelului. Documentul tehnic se prezintă la contractare."
         ],
         [
-          "Când pot lua decizia de aplicare?",
-          "După publicarea ghidului final și verificarea anexelor și a fezabilității tehnice pentru amplasamentul propus."
+          "Cum se stabilește punctajul?",
+          "Punctajul final este media criteriului pentru stații, exprimat în EUR/kW disponibili simultan, și a criteriului pentru producție și stocare, exprimat în EUR/MW de producție instalată."
+        ],
+        [
+          "Pot cere finanțare pentru o stație rezervată flotei proprii?",
+          "Proiectele exclusiv pentru flota proprie se analizează în Submăsurile 1 sau 2, după configurație. Submăsura 3 cere acces public și permite și puncte dedicate flotei."
         ]
       ],
       "related": [
@@ -11628,7 +11675,7 @@
         "emove"
       ],
       "officialGuideKey": "emove",
-      "guideCtaLabel": "Sursa oficială e-MOVE",
+      "guideCtaLabel": "Ghidul final și anexele e-MOVE RO",
       "template": "editorial-program",
       "minWords": 1200,
       "minFaq": 8,
@@ -11643,160 +11690,208 @@
       ],
       "contentSections": [
         {
-          "title": "Cum se construiește un proiect e-MOVE",
-          "body": "Un proiect e-MOVE trebuie să lege statia de încărcare de amplasament, racordare, energie regenerabilă și utilizarea estimată. Fără această legătură, bugetul poate părea artificial sau imposibil de implementat în calendarul apelului."
+          "title": "Calendarul apelului Submăsurii 3",
+          "body": "Apelul cu codul PFM/1247/PFM_P9/NA/P9_OS3/FM_9.3 se depune în MySMIS 2021. Calendarul publicat se aplică Submăsurii 3.",
+          "tableRows": [
+            [
+              "Depunere în MySMIS 2021",
+              "2 decembrie 2026, ora 08:00 – 15 ianuarie 2027, ora 23:59"
+            ],
+            [
+              "Evaluare tehnico-economică",
+              "18 ianuarie – 12 februarie 2027. Punctaje la 12 februarie."
+            ],
+            [
+              "Contestații după evaluare",
+              "15–24 februarie 2027. Soluționare și listă finală între 25 februarie și 26 martie."
+            ],
+            [
+              "Conformitate administrativă și eligibilitate",
+              "29 martie – 7 mai 2027. Rezultate la 7 mai."
+            ],
+            [
+              "Contestații după verificarea eligibilității",
+              "10–19 mai 2027. Soluționare și listă finală între 20 mai și 18 iunie."
+            ],
+            [
+              "Semnarea contractelor",
+              "21–28 iunie 2027."
+            ]
+          ]
         },
         {
-          "title": "De ce racordarea este un filtru critic",
-          "body": "Puterea disponibilă, avizele și calendarul operatorului de retea pot decide dacă proiectul este realist. Analiza tehnică trebuie facuta înainte de a fixa configuratia statiilor sau dimensiunea producției regenerabile."
+          "title": "Cerințe pentru stațiile de reîncărcare",
+          "paragraphs": [
+            "Fiecare locație trebuie să aibă minimum două puncte DC cu cel puțin 150 kW fiecare. Un punct DC HPC de cel puțin 350 kW este opțional și se justifică prin analiza de oportunitate. Partajarea dinamică a puterii este permisă dacă fiecare punct poate furniza individual 150 kW. Când puterea nominală totală depășește puterea simultan aprobată, proiectul trebuie să prevadă limitarea automată a consumului.",
+            "Punctele publice asigură acces permanent și nediscriminatoriu, tarife de piață și metode de plată electronică utilizate pe scară largă. Infrastructura trebuie să permită reîncărcarea inteligentă. La utilizare mixtă, analiza de oportunitate identifică punctele publice și pe cele dedicate flotei. Raportul dintre ele se păstrează în perioada de durabilitate."
+          ]
+        },
+        {
+          "title": "Racordarea la depunere și la contractare",
+          "paragraphs": [
+            "La depunere se prezintă studiul sau fișa de soluție, ATR-ul ori ATR-ul actualizat, după caz. Dacă documentul tehnic lipsește, ghidul acceptă dovada transmiterii documentației către operatorul de rețea înainte de data lansării apelului. Documentul tehnic se prezintă la contractare.",
+            "Ghidul permite un ATR existent valabil pentru întregul proiect sau, în condiții specifice, un ATR pe numele altei societăți. Pentru acesta din urmă sunt necesare dreptul contractual de utilizare a puterii, acordul expres al titularului și compatibilitatea soluției cu toate componentele investiției."
+          ]
         },
         {
           "title": "Energie regenerabilă și stocare",
-          "body": "Panourile fotovoltaice și stocarea trebuie corelate cu infrastructura finanțată. Dimensionează echipamentele după consumul stațiilor și verifică eligibilitatea lor în ghidul submăsurii."
+          "paragraphs": [
+            "Puterea producției regenerabile noi poate depăși cu maximum 40% puterea maximă utilă nominală a stațiilor conectate. Bateria se dimensionează pentru 2–4 ore în raport cu puterea instalată a producției regenerabile. Cel puțin 75% din energia absorbită anual de baterie trebuie să provină din instalația regenerabilă conectată direct.",
+            "Energia produsă și cea descărcată din stocare se utilizează la amplasament, cu prioritate pentru reîncărcare. Proiectul trebuie să prevadă măsuri care împiedică injectarea în rețeaua publică. Modernizarea capacităților regenerabile ori de stocare existente și extinderile dependente fără contorizare și monitorizare separate sunt neeligibile."
+          ]
         },
         {
-          "title": "Calendarul fiecărei submăsuri",
-          "body": "Submăsura 3 are centralizatorul răspunsurilor la consultare din 25 noiembrie 2026. MTI va publica separat ghidul final și calendarul depunerii."
-        },
-        {
-          "title": "Întrebări tehnice înainte de alegerea locatiei",
-          "body": "La e-MOVE RO amplasamentul trebuie testat prin întrebări foarte concrete: cine folosește statia, ce putere este disponibilă, ce distanță există până la punctul de racordare, cine detine terenul și ce restricții urbanistice sau de mediu pot apărea. Pentru proiectele care includ producție regenerabilă verificăm dacă energia poate fi consumata sau gestionata în mod coerent. Aceste răspunsuri influenteaza bugetul, calendarul, autorizatiile și riscul de implementare."
-        },
-        {
-          "title": "Bugetul trebuie legat de folosirea infrastructurii",
-          "body": "Pentru e-MOVE, bugetul nu se validează doar prin preturi. Trebuie aratat cine folosește infrastructura, ce capacitate este necesară, cum se intretin statiile și ce costuri rămân la beneficiar după finalizare."
+          "title": "Cum se calculează punctajul",
+          "paragraphs": [
+            "Ajutorul solicitat pentru stații se raportează la kW de putere efectiv disponibilă simultan. Două puncte de 150 kW cu maximum 200 kW disponibili simultan se evaluează la 200 kW.",
+            "Ajutorul cumulat pentru producție regenerabilă și stocare se raportează la MW de producție instalată. La fotovoltaice, ghidul folosește puterea nominală de vârf a panourilor, în MWp. Punctajul final este media celor două punctaje. Valorile mai mici de ajutor pe unitate de capacitate obțin punctaje mai mari, iar finanțarea urmează clasamentul în limita bugetului.",
+            "Defalcă ajutorul între cele două componente. Racordarea la rețea și lucrările comune se bugetează la stații. Conectarea la producția locală și stocare, precum și lucrările exclusiv aferente acestor instalații, se bugetează la producție și stocare.",
+            "La punctaj egal, grila din Anexa 2.2 acordă prioritate proiectului cu suma totală solicitată mai mică."
+          ]
         },
         {
           "title": "Cele trei submăsuri e-MOVE RO",
           "paragraphs": [
-            "Submăsura 1: infrastructură de reîncărcare pentru flota proprie, acces public sau utilizare mixtă.",
-            "Submăsura 2: infrastructură pentru flota proprie, integrată cu producție regenerabilă și stocare.",
-            "Submăsura 3: infrastructură accesibilă publicului sau mixtă, cu producție regenerabilă și stocare integrate."
+            "Submăsura 1 finanțează stații pentru flota proprie, pentru public sau în regim mixt. Alocarea în schemă este de 66 milioane EUR. MTI a publicat un proiect de ghid în consultare.",
+            "Submăsura 2 vizează reîncărcarea flotei proprii, cu producție regenerabilă și stocare integrate. Alocarea în schemă este de 92 milioane EUR. MTI a publicat un proiect de ghid în consultare.",
+            "Submăsura 3 vizează stațiile cu acces public sau în regim mixt, cu producție regenerabilă și stocare integrate. Alocarea în schemă este de 104 milioane EUR. Apelul anunțat are o alocare de 77 milioane EUR."
           ]
+        },
+        {
+          "title": "Prefinanțare",
+          "body": "MTI poate acorda o prefinanțare de până la 40% din grant. Cererea unică de prefinanțare se justifică prin angajamente de plată și un instrument de garantare pentru suma solicitată, conform ghidului."
+        },
+        {
+          "title": "Audit energetic în perioada de durabilitate",
+          "body": "Ghidul cere un audit energetic anual în perioada de durabilitate. Secțiunea 1.3 menționează Ministerul Energiei, iar secțiunea 2.2 pct. 5 menționează ANRE ca autoritate de autorizare a auditorului."
         }
       ],
       "applicantRows": [
         [
           "Solicitant",
-          "Categorie eligibilă potrivit submasurii și ghidului activ.",
-          "Tip beneficiar, capacitate de implementare și restricții.",
-          "Ghidul activ"
+          "Microîntreprinderi, firme mici, mijlocii și mari, inclusiv regii autonome, în condițiile ghidului. Întreprinderile nou-înființate sunt excluse.",
+          "Înregistrare la ONRC până la prima plată. Fiecare partener îndeplinește criteriile.",
+          "Ghid, §1.4 și §2.1"
         ],
         [
           "Amplasament",
-          "Teren sau spațiu pentru statii și echipamente conexe.",
-          "Drepturi, urbanism, acces, siguranță și utilizare.",
-          "Documente tehnice"
+          "Un proiect pe locație.",
+          "Drept de folosință, acces rutier și harta e-Mobility RO.",
+          "Ghid, §1.3 și §2.2"
         ],
         [
           "Racordare",
-          "Putere disponibilă și soluție tehnică realistă.",
-          "Avize, calendar și capacitate retea.",
-          "Operator retea"
+          "Soluție pentru toate componentele.",
+          "La depunere se prezintă studiul sau fișa de soluție, ATR-ul ori ATR-ul actualizat, după caz. Dacă documentul tehnic lipsește, ghidul acceptă dovada transmiterii documentației către operatorul de rețea înainte de data lansării apelului. Documentul tehnic se prezintă la contractare.",
+          "Ghid, §3.1.7 și §5.1"
         ],
         [
           "Utilizare",
-          "Infrastructura dimensionata pentru scopul declarat.",
-          "Acces public, intern sau mixt, după submasura.",
-          "Ghidul activ"
+          "Acces public permanent și nediscriminatoriu.",
+          "Cerințe de plată, acces și reîncărcare inteligentă.",
+          "Ghid, §1.3"
         ]
       ],
       "eligibleInvestmentRows": [
         [
-          "Statii de încărcare",
-          "Echipamente și componente pentru încărcare electrică.",
-          "Configuratie tehnică și cerinte de acces.",
-          "Ghidul activ"
+          "Reîncărcare publică",
+          "Construire, instalare, modernizare sau extindere cu minimum două puncte DC de 150 kW pe locație.",
+          "Componentă integrată",
+          "Ghid, §1.3 și §2.3"
         ],
         [
-          "Energie regenerabilă",
-          "Panouri sau echipamente asociate producției de energie.",
-          "Legatura cu infrastructura finanțată.",
-          "Ghidul activ"
+          "Producție regenerabilă",
+          "Capacitate nouă, instalată la amplasament și conectată la infrastructura de reîncărcare.",
+          "Componentă integrată",
+          "Ghid, §1.3 și §2.3"
         ],
         [
           "Stocare",
-          "Sisteme de stocare și management energetic.",
-          "Dimensionare și justificare tehnică.",
-          "Ghidul activ"
+          "Sistem integrat cu producția regenerabilă, dimensionat pentru 2–4 ore.",
+          "Componentă integrată",
+          "Ghid, §1.3 și §2.3"
         ],
         [
-          "Lucrări și avize",
-          "Proiectare, instalare, amenajări și documentatii.",
-          "Eligibilitate, plafoane și calendar.",
-          "Ghidul activ"
+          "Lucrări și instalații",
+          "Racordarea și instalația de utilizare în condițiile ghidului, conectarea la instalațiile regenerabile, adaptarea terenului și instalarea echipamentelor.",
+          "Componentă integrată",
+          "Ghid, §1.3 și §2.3"
         ]
       ],
       "documentRows": [
         [
-          "Solicitant",
-          "Beneficiar",
-          "La verificarea inițială.",
-          "Acte juridice, fiscale și încadrarea în categorie."
+          "Cerere și declarații",
+          "Solicitant și proiectant, după caz",
+          "Depunere",
+          "Cererea, Declarația unică (Anexa 3), conformitatea cu Regulamentul (UE) nr. 651/2014 (Anexa 3a), consimțământul pentru date (Anexa 11) și acordul de parteneriat, dacă se aplică (Anexa 14)."
         ],
         [
-          "Amplasament",
-          "Beneficiar și proiectant",
-          "Înainte de buget.",
-          "Drepturi, planuri, acorduri, urbanism."
+          "Analiză și buget",
+          "Solicitant și proiectant, după caz",
+          "Depunere",
+          "Analiza de oportunitate aprobată, cu analiza cost-eficacitate și costul reducerii emisiilor de CO₂ (Anexa 4), plus bugetul defalcat (Anexa 7)."
         ],
         [
-          "Tehnic",
-          "Proiectant și furnizori",
-          "Înainte de depunere.",
-          "Solutie de racordare, configuratie statii, energie și stocare."
+          "Mediu și acces rutier",
+          "Solicitant și proiectant, după caz",
+          "Depunere",
+          "Actul inițial privind mediul sau dovada admisă, declarația și autoevaluarea DNSH (Anexele 13 și 13.1) și avizul, acordul sau contractul pentru accesul rutier, după caz."
         ],
         [
-          "Financiar",
-          "Beneficiar",
-          "Înainte de contractare.",
-          "Buget, TVA, costuri neeligibile și capacitate de implementare."
+          "Racordare",
+          "Solicitant și proiectant, după caz",
+          "Depunere și, după caz, contractare",
+          "La depunere se prezintă studiul sau fișa de soluție, ATR-ul ori ATR-ul actualizat, după caz. Dacă documentul tehnic lipsește, ghidul acceptă dovada transmiterii documentației către operatorul de rețea înainte de data lansării apelului. Documentul tehnic se prezintă la contractare."
+        ],
+        [
+          "Amplasament și alte dovezi de eligibilitate",
+          "Solicitant și proiectant, după caz",
+          "Contractare, conform §5.1",
+          "Documentele pentru dreptul de folosință, capacitatea de cofinanțare și celelalte dovezi prevăzute în ghid."
         ]
       ],
       "preparationSteps": [
         [
           "1.",
-          "Verifică amplasamentul înainte de buget."
+          "Verifică firma, dreptul asupra locației, accesul rutier și harta rețelei e-Mobility RO."
         ],
         [
           "2.",
-          "Discuta racordarea și puterea disponibilă cât mai devreme."
+          "Verifică documentul de racordare sau dovada datată a transmiterii documentației către operator."
         ],
         [
           "3.",
-          "Dimensioneaza energia regenerabilă și stocarea după consumul real al infrastructurii."
+          "Corelează puterea simultană de încărcare, producția regenerabilă și bateria în analiza de oportunitate."
         ],
         [
           "4.",
-          "Nu include echipamente fără rol clar în functionarea statiei."
+          "Calculează separat ajutorul cerut pentru stații și pentru producția cu stocare. Pregătește contribuția proprie și TVA."
         ],
         [
           "5.",
-          "Actualizeaza dosarul după ghidul final."
+          "Transmite dosarul complet în MySMIS 2021, la codul apelului."
         ]
       ],
       "commonMistakes": [
-        "Alegerea unui amplasament fără drepturi sau avize suficiente.",
-        "Ignorarea timpului pentru racordare și autorizații.",
-        "Buget construit doar pentru plafon, fără justificare tehnică.",
-        "Confuzie între consum intern, acces public și obligațiile schemei.",
-        "Stocare sau regenerabile dimensionate fără legătura cu infrastructura de încărcare.",
-        "Aplicare pe forma consultativa fără verificarea conditiilor finale."
+        "Dovadă de racordare transmisă operatorului după data lansării, în lipsa documentului tehnic.",
+        "Folosirea sumei puterilor nominale la punctaj când puterea simultan disponibilă este mai mică.",
+        "Bugetarea aceleiași lucrări la ambele componente sau includerea TVA la eligibil.",
+        "Dosar incomplet. Evaluarea tehnico-economică se bazează pe documentele depuse, fără solicitarea de clarificări în această etapă."
       ],
       "caseExample": {
-        "title": "Exemplu metodologic e-MOVE",
-        "context": "Un solicitant are un amplasament vizibil și doreste statii de încărcare plus monitorizare.",
-        "approach": "FABER verifică dreptul asupra locatiei, racordarea, avizele, fluxul de utilizare, ofertele și cofinanțarea înainte de redactare.",
-        "result": "Dacă locația sau racordarea nu pot fi dovedite, proiectul se ajustează sau se amana până la clarificarea documentelor."
+        "title": "Exemplu de punctaj",
+        "context": "Două puncte DC de 150 kW cu 200 kW disponibili simultan.",
+        "approach": "Ajutorul pentru stații se raportează la 200 kW.",
+        "result": "Ajutorul pentru producție și stocare se raportează separat la MW de producție instalată."
       },
-      "decisionIntro": "e-MOVE RO sprijină infrastructura de reîncărcare electrică pentru întreprinderi și comunități. OMTI 1.161/2026 modifică regulile de racordare, durabilitate și investițiile din fiecare submăsură. Pe 25 noiembrie, MTI a publicat răspunsurile la consultarea ghidului Submăsurii 3. Ghidul final al acestei submăsuri și calendarul de depunere rămân în așteptarea publicării.",
-      "finalCtaText": "Verifică documentele de amplasament, racordare și operare înainte de dimensionarea bugetului e-MOVE.",
+      "decisionIntro": "Submăsura 3 e-MOVE RO finanțează împreună stațiile de reîncărcare accesibile publicului, producția locală de energie regenerabilă și stocarea integrată. MTI a publicat ghidul final și a programat depunerea în MySMIS 2021 între 2 decembrie 2026, ora 08:00, și 15 ianuarie 2027, ora 23:59.",
+      "finalCtaText": "Verifică firma, amplasamentul, dovada de racordare și bugetul celor două componente înainte de depunere.",
       "heroPrimaryCta": "Verifică eligibilitatea e-MOVE",
       "finalPrimaryCta": "Verifică eligibilitatea e-MOVE",
       "inlineCtaTitle": "Documente pentru analiza preliminară",
-      "inlineCtaText": "Trimite categoria solicitantului, amplasamentul, dreptul de folosință, datele de racordare, configurația tehnică și bugetul. Condițiile rămân consultative până la publicarea ghidului final.",
-      "decisionClose": "Dacă proiectul depinde de avize incerte sau de o configuratie supradimensionata, pregătirea trebuie amanata sau redimensionata.",
-      "updatedAt": "2026-07-13",
+      "inlineCtaText": "Trimite locația, dreptul de folosință, datele de racordare, configurația propusă și bugetul defalcat.",
+      "decisionClose": "Dosarul complet se depune în MySMIS 2021, la codul PFM/1247/PFM_P9/NA/P9_OS3/FM_9.3.",
+      "updatedAt": "2026-11-29",
       "cofinancingTitle": "Finanțare și cofinanțare e-MOVE RO",
       "ctaText": "Verifică eligibilitatea e-MOVE",
       "secondaryCtaText": "Analizeaza amplasamentul",

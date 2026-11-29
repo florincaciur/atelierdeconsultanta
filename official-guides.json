@@ -228,20 +228,20 @@
     "sourceOfTruth": "config/seo-programs.json#programs"
   },
   "emove": {
-    "name": "Schema e-MOVE RO aprobată prin OMTI 1.318/2025, cu modificările ulterioare, inclusiv OMTI 1.161/17.11.2026 (Monitorul Oficial nr. 961 din 18.11.2026)",
-    "title": "Schema e-MOVE RO aprobată prin OMTI 1.318/2025, cu modificările ulterioare, inclusiv OMTI 1.161/17.11.2026 (Monitorul Oficial nr. 961 din 18.11.2026)",
-    "institution": "Ministerul Transporturilor și Infrastructurii / Portal Legislativ",
-    "documentType": "schemă de ajutor de stat aprobată și modificată",
-    "url": "https://fonduri.mt.ro/documente-si-publicatii/finantari-fm/scheme-de-ajutor-de-stat/schema-de-ajutor-de-stat-5",
-    "accessedAt": "2026-11-26",
-    "note": "Pagina MTI include OMTI 1.161/2026. Pentru Submăsura 3 au fost publicate răspunsurile la consultarea proiectului de ghid.",
+    "name": "OMTI nr. 1.218/27.11.2026 – lansarea și calendarul apelului e-MOVE RO, Submăsura 3",
+    "title": "OMTI nr. 1.218/27.11.2026 – lansarea și calendarul apelului e-MOVE RO, Submăsura 3",
+    "institution": "Ministerul Transporturilor și Infrastructurii",
+    "documentType": "ordin de lansare și calendar de depunere",
+    "url": "https://fonduri.mt.ro/documente-si-publicatii/finantari-fm/scheme-de-ajutor-de-stat/schema-de-ajutor-de-stat-5/apeluri-de-proiecte",
+    "accessedAt": "2026-11-29",
+    "note": "Lansarea apelului Submăsurii 3 a fost aprobată prin OMTI nr. 1.218/2026. Ghidul final este aprobat prin OMTI nr. 1.207/2026.",
     "programIds": [
       "e-move-ro"
     ],
     "isPrimaryFor": "e-move-ro",
     "programStatus": "ghid_aprobat_nedeschis",
-    "statusLabel": "Schemă actualizată – depunerea nu este deschisă",
-    "verifiedAt": "2026-11-26",
+    "statusLabel": "Submăsura 3 programată · 2 decembrie 2026 – 15 ianuarie 2027",
+    "verifiedAt": "2026-11-29",
     "sourceOfTruth": "config/seo-programs.json#programs"
   },
   "pocidif-21": {
@@ -472,14 +472,14 @@
     "programIds": [
       "e-mobility-ro"
     ],
-    "name": "Anunț MTI 26.09.2026: Ghidul Submăsurii 1 aprobat prin OMTI nr. 886/2026 și calendarul apelului prin OMTI nr. 904/2026",
-    "title": "Anunț MTI 26.09.2026: Ghidul Submăsurii 1 aprobat prin OMTI nr. 886/2026 și calendarul apelului prin OMTI nr. 904/2026",
-    "institution": "Ministerul Transporturilor și Infrastructurii – DGPET",
-    "url": "https://fonduri.mt.ro/transparenta/comunicate-de-presa/fondul-pentru-modernizare/publicarea-ghidului-solicitantului-si-calendarului-apelului-de-proiecte-pentru-dezvoltarea-infrastructurii-de-reincarcare-a-vehiculelor-electrice-pe-reteaua-nationala-de-autostrazi-drumuri-expres-si-drumuri-nationale-e-mobility-ro-submasura-1",
-    "accessedAt": "2026-11-26",
-    "programStatus": "apel_deschis",
-    "statusLabel": "Submăsura 1 deschisă – depuneri până la 27 noiembrie 2026",
-    "verifiedAt": "2026-11-26",
+    "name": "Registrul MySMIS 2021, apelul PFM/1233/PFM_P9/NA/P9_OS3/FM_9.3, statut FINALIZAT",
+    "title": "Registrul MySMIS 2021, apelul PFM/1233/PFM_P9/NA/P9_OS3/FM_9.3, statut FINALIZAT",
+    "institution": "MySMIS 2021 – Ministerul Investițiilor și Proiectelor Europene",
+    "url": "https://resurse.mysmis2021.gov.ro/ords/repo_bo/r/mysmis-2021/finantari-programe-2021-2027",
+    "accessedAt": "2026-11-29",
+    "programStatus": "apel_inchis",
+    "statusLabel": "Submăsura 1 închisă · termen 27 noiembrie 2026",
+    "verifiedAt": "2026-11-29",
     "isPrimaryFor": "e-mobility-ro",
     "sourceOfTruth": "config/seo-programs.json#programs"
   },
