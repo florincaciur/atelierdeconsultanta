@@ -53,16 +53,16 @@ function syncHeadingHierarchy(html) {
 function syncHtml(html, route) {
   const entry = entries[route];
   const headMatch = html.match(/<head\b[^>]*>[\s\S]*?<\/head>/iu);
-  if (!headMatch) throw new Error("lipseÈ™te <head>");
+  if (!headMatch) throw new Error("lipsește <head>");
   const originalHead = headMatch[0];
   const $ = cheerio.load(html, { decodeEntities: false });
   const title = entry?.title || cleanText($("head > title").first().text());
   const description = entry?.description || firstMeta($, "description");
   const canonical = cleanText($("head link[rel='canonical' i]").first().attr("href"));
-  if (!title || !description || !canonical) throw new Error("title, meta description sau canonical lipsÄƒ");
+  if (!title || !description || !canonical) throw new Error("title, meta description sau canonical lipsă");
 
   const h1 = cleanText($("h1").first().text());
-  const shareAlt = `${h1 || title} â€” FABER`;
+  const shareAlt = `${h1 || title} — FABER`;
   const ogTitle = entry?.title || firstMeta($, "og:title") || title;
   const ogDescription = entry?.description || firstMeta($, "og:description") || description;
   const ogType = firstMeta($, "og:type") || ($("article").length ? "article" : "website");
@@ -115,11 +115,11 @@ function main() {
   const checkOnly = process.argv.includes("--check");
   const result = syncSite(ROOT, checkOnly);
   if (checkOnly && result.changed.length) {
-    console.error(`Metadata on-page nesincronizatÄƒ Ã®n ${result.changed.length} fiÈ™iere:\n${result.changed.map((file) => `- ${file}`).join("\n")}`);
+    console.error(`Metadata on-page nesincronizată în ${result.changed.length} fișiere:\n${result.changed.map((file) => `- ${file}`).join("\n")}`);
     process.exitCode = 1;
     return;
   }
-  console.log(`${checkOnly ? "Verificate" : "Sincronizate"} ${result.routes} rute; ${result.changed.length} ${checkOnly ? "abateri" : "fiÈ™iere actualizate"}.`);
+  console.log(`${checkOnly ? "Verificate" : "Sincronizate"} ${result.routes} rute; ${result.changed.length} ${checkOnly ? "abateri" : "fișiere actualizate"}.`);
 }
 
 if (require.main === module) {

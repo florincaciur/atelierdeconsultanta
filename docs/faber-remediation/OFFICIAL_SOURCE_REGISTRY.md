@@ -1302,7 +1302,7 @@ Snapshot factual de bază al programelor: **2026-08-23**. Fiecare înregistrare 
 | Autoritate | ADR Centru |
 | Fond / program | Programul Regiunea Centru 2021–2027 |
 | Temei / document | Ghidul solicitantului, versiunea 2, cu Corrigendum 1 publicat de ADR Centru la 25.11.2026 — [document oficial](https://www.regiocentru.ro/actiuni/2-2-intreprinderi-digitale-pentru-o-economie-avansata-apel-2/) |
-| Stadiu | SCHEDULED — Depuneri programate între 2 decembrie 2026 și 2 februarie 2027 |
+| Stadiu | SCHEDULED — Calendar ADR Centru: 2 decembrie 2026 – 2 februarie 2027, ora 12.00 |
 | Sesiune | [Comunicat ADR Centru și calendarul MySMIS](https://www.regiocentru.ro/lansarea-celui-de-al-doilea-apel-de-finantare-pentru-digitalizarea-imm-urilor/) (`registry:adr-centru-digitalizare-apel-2-sesiune`, verificat 2026-11-09) |
 | Data deschiderii | 02.12.2026 |
 | Deadline | 02.02.2027 |

@@ -174,3 +174,17 @@ body[data-site-immersive] .funding-jump:focus-visible { outline: 3px solid #e8ba
 
 .funding-guidance > section { margin-top: 1.5rem; border-top: 1px solid #c7d8d6; padding-top: 1rem; scroll-margin-top: 7rem; }
 .funding-guidance > section h3 { color: #172f40; font-size: 1.2rem; }
+.funding-choices { display: flex; flex-wrap: wrap; gap: .3rem .6rem; align-items: flex-start; margin-block: .5rem; }
+body[data-site-immersive] main:has(> .post-container):has(> .funding-guidance) { display: block; }
+.panel > .table-wrap { min-width: 0; max-width: 100%; overflow-x: auto; }
+.funding-table { max-width: 100%; overflow-x: auto; margin-block: 1rem; }
+.funding-table table { width: 100%; border-collapse: collapse; color: #193748; background: white; }
+.funding-table caption { text-align: left; font-weight: 700; padding-block: .6rem; }
+.funding-table th, .funding-table td { text-align: start; padding: .5rem; border: 1px solid #b1c6c8; }
+.funding-table thead th { background: #193748; color: white; }
+.funding-table:focus-visible { outline: 3px solid #134f72; }
+.micro-evidence { min-width: 0; margin: 1rem 0; padding: .7rem; }
+.micro-evidence label { display: flex; gap: .5rem; align-items: baseline; margin: .4rem 0; }
+.micro-evidence input { width: auto; flex: none; }
+.micro-evidence output { display: block; font-weight: 700; margin-top: .75rem; }
+@media print { .funding-table { overflow: visible; } .funding-guidance:has(table) { break-inside: auto; } }

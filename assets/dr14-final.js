@@ -52,7 +52,7 @@
       privateOutput.textContent = formatEur(own);
       rateOutput.textContent = new Intl.NumberFormat("ro-RO", { maximumFractionDigits: 1 }).format(rate) + "%";
       message.textContent = grant >= 50000
-        ? "Plafonul de 50.000 EUR este atins. DiferenÈ›a peste grant È™i cheltuielile neeligibile rÄƒmÃ¢n la beneficiar."
+        ? "Plafonul de 50.000 EUR este atins. Diferența peste grant și cheltuielile neeligibile rămân la beneficiar."
         : "La " + formatEur(cost).replace(" EUR", "") + " EUR eligibili, plafonul de 50.000 EUR nu este atins.";
     }
     number.addEventListener("input", function () { render(number.value, number); });
@@ -62,26 +62,26 @@
 
   var scoreModels = {
     simple: [
-      ["Localizarea exploataÈ›iei", [["FÄƒrÄƒ punctaj", 0], ["ZonÄƒ montanÄƒ / constrÃ¢ngeri specifice", 10]]],
-      ["VÃ¢rsta solicitantului", [["Peste 40 de ani", 0], ["ÃŽntre 35 È™i 40 de ani", 25], ["PÃ¢nÄƒ la 35 de ani inclusiv", 35]]],
-      ["Membru al unei forme asociative", [["Nu", 0], ["Membru", 5], ["CooperativÄƒ / grup de producÄƒtori eligibil", 15]]],
-      ["Teren agricol Ã®n proprietate", [["FÄƒrÄƒ punctaj", 0], ["Punctaj maxim, proporÈ›ia cerutÄƒ", 25]]],
-      ["PregÄƒtire agricolÄƒ", [["FÄƒrÄƒ punctaj", 0], ["Studii medii", 5], ["Calificare profesionalÄƒ", 10], ["Studii superioare", 15]]]
+      ["Localizarea exploatației", [["Fără punctaj", 0], ["Zonă montană / constrângeri specifice", 10]]],
+      ["Vârsta solicitantului", [["Peste 40 de ani", 0], ["Între 35 și 40 de ani", 25], ["Până la 35 de ani inclusiv", 35]]],
+      ["Membru al unei forme asociative", [["Nu", 0], ["Membru", 5], ["Cooperativă / grup de producători eligibil", 15]]],
+      ["Teren agricol în proprietate", [["Fără punctaj", 0], ["Punctaj maxim, proporția cerută", 25]]],
+      ["Pregătire agricolă", [["Fără punctaj", 0], ["Studii medii", 5], ["Calificare profesională", 10], ["Studii superioare", 15]]]
     ],
     vegetal: [
-      ["SpaÈ›ii protejate", [["Nu", 0], ["ÃŽnfiinÈ›are spaÈ›ii protejate noi", 20], ["Modernizare spaÈ›ii protejate existente", 30]]],
-      ["VÃ¢rsta solicitantului", [["Peste 40 de ani", 0], ["ÃŽntre 35 È™i 40 de ani", 20], ["PÃ¢nÄƒ la 35 de ani inclusiv", 30]]],
-      ["Membru al unei forme asociative", [["Nu", 0], ["Membru", 5], ["CooperativÄƒ / grup de producÄƒtori eligibil", 15]]],
-      ["Teren agricol Ã®n proprietate", [["FÄƒrÄƒ punctaj", 0], ["Punctaj maxim, proporÈ›ia cerutÄƒ", 15]]],
-      ["PregÄƒtire agricolÄƒ", [["FÄƒrÄƒ punctaj", 0], ["Studii medii", 5], ["Calificare profesionalÄƒ", 7], ["Studii superioare", 10]]]
+      ["Spații protejate", [["Nu", 0], ["Înființare spații protejate noi", 20], ["Modernizare spații protejate existente", 30]]],
+      ["Vârsta solicitantului", [["Peste 40 de ani", 0], ["Între 35 și 40 de ani", 20], ["Până la 35 de ani inclusiv", 30]]],
+      ["Membru al unei forme asociative", [["Nu", 0], ["Membru", 5], ["Cooperativă / grup de producători eligibil", 15]]],
+      ["Teren agricol în proprietate", [["Fără punctaj", 0], ["Punctaj maxim, proporția cerută", 15]]],
+      ["Pregătire agricolă", [["Fără punctaj", 0], ["Studii medii", 5], ["Calificare profesională", 7], ["Studii superioare", 10]]]
     ],
     zootehnic: [
-      ["Localizarea exploataÈ›iei", [["FÄƒrÄƒ punctaj", 0], ["ZonÄƒ montanÄƒ / constrÃ¢ngeri specifice", 15]]],
-      ["Rase autohtone", [["Nu", 0], ["ExploataÈ›ia include rase autohtone", 10], ["ExploataÈ›ie exclusiv cu rase autohtone", 20]]],
-      ["VÃ¢rsta solicitantului", [["Peste 40 de ani", 0], ["ÃŽntre 35 È™i 40 de ani", 15], ["PÃ¢nÄƒ la 35 de ani inclusiv", 20]]],
-      ["Membru al unei forme asociative", [["Nu", 0], ["Membru", 5], ["CooperativÄƒ / grup de producÄƒtori eligibil", 15]]],
-      ["Teren agricol Ã®n proprietate", [["FÄƒrÄƒ punctaj", 0], ["Punctaj maxim, proporÈ›ia cerutÄƒ", 15]]],
-      ["PregÄƒtire agricolÄƒ", [["FÄƒrÄƒ punctaj", 0], ["Studii medii", 5], ["Calificare profesionalÄƒ", 10], ["Studii superioare", 15]]]
+      ["Localizarea exploatației", [["Fără punctaj", 0], ["Zonă montană / constrângeri specifice", 15]]],
+      ["Rase autohtone", [["Nu", 0], ["Exploatația include rase autohtone", 10], ["Exploatație exclusiv cu rase autohtone", 20]]],
+      ["Vârsta solicitantului", [["Peste 40 de ani", 0], ["Între 35 și 40 de ani", 15], ["Până la 35 de ani inclusiv", 20]]],
+      ["Membru al unei forme asociative", [["Nu", 0], ["Membru", 5], ["Cooperativă / grup de producători eligibil", 15]]],
+      ["Teren agricol în proprietate", [["Fără punctaj", 0], ["Punctaj maxim, proporția cerută", 15]]],
+      ["Pregătire agricolă", [["Fără punctaj", 0], ["Studii medii", 5], ["Calificare profesională", 10], ["Studii superioare", 15]]]
     ]
   };
   scoreModels.alte = scoreModels.simple;

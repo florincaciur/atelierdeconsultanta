@@ -12,12 +12,18 @@ function formatLinks(items) {
 }
 
 function formatGuidance(entry) {
+  const table = entry.table;
+  const comparison = table ? '<div class="funding-table" role="region" tabindex="0" aria-label="' + escapeText(table.caption) + '"><table><caption>' +
+    escapeText(table.caption) + '</caption><thead><tr>' + table.columns.map(label => '<th scope="col">' + escapeText(label) + '</th>').join('') +
+    '</tr></thead><tbody>' + table.rows.map(row => '<tr><th scope="row">' + escapeText(row[0]) + '</th>' +
+      row.slice(1).map(text => '<td>' + escapeText(text) + '</td>').join('') + '</tr>').join('') + '</tbody></table></div>' : '';
+  const steps = entry.steps ? '<ol>' + entry.steps.map(text => '<li>' + escapeText(text) + '</li>').join('') + '</ol>' : '';
   const topic = entry.topic;
   const details = topic ? '<section id="' + escapeText(topic.id) + '"><h3>' + escapeText(topic.title) + '</h3>' +
     topic.paragraphs.map(text => "<p>" + escapeText(text) + "</p>").join("") + formatLinks(topic.links) + "</section>" : "";
   return '<section class="funding-guidance" id="repere-solicitant" aria-labelledby="repere-solicitant-titlu"><h2 id="repere-solicitant-titlu">' +
     escapeText(entry.question) + '</h2><p>' + escapeText(entry.answer) + '</p>' +
-    (entry.example ? '<p>' + escapeText(entry.example) + '</p>' : '') + formatLinks(entry.links) + details + '</section>';
+    (entry.example ? '<p>' + escapeText(entry.example) + '</p>' : '') + steps + comparison + formatLinks(entry.links) + details + '</section>';
 }
 
 function syncGuidance(html, route) {
@@ -32,7 +38,7 @@ function syncGuidance(html, route) {
   const hero = heading.closest(".hero, .post-hero, .article-hero, .program-hero").first();
   const existing = $("#repere-solicitant")[0];
   const position = existing || hero[0] || heading[0];
-  if (!position?.sourceCodeLocation?.endTag) throw new Error("Titlu sau secÃˆâ€ºiune absentÃ„Æ’ pe " + route);
+  if (!position?.sourceCodeLocation?.endTag) throw new Error("Titlu sau secțiune absentă pe " + route);
   const end = position.sourceCodeLocation.endOffset;
   replace(existing ? position.sourceCodeLocation.startOffset : end, end, formatGuidance(entry));
   if (entry.heading && heading.text().trim() !== entry.heading) {
@@ -43,13 +49,19 @@ function syncGuidance(html, route) {
   if (hero.length && !heading.closest("main").length && main.parent()[0] === hero.parent()[0]) {
     const start = hero[0].sourceCodeLocation.startOffset;
     const loc = main[0].sourceCodeLocation;
-    if (start >= loc.startOffset) throw new Error("Ordine neaÃˆâ„¢teptatÃ„Æ’ pentru conÃˆâ€ºinut pe " + route);
+    if (start >= loc.startOffset) throw new Error("Ordine neașteptată pentru conținut pe " + route);
     replace(start, start, '<main class="funding-main" id="main-content" tabindex="-1">');
     const original = html.slice(loc.startOffset, loc.startTag.endOffset);
     replace(loc.startOffset, loc.startTag.endOffset, original.replace(/^<main/u, "<div").replace(/\s(?:id="main-content"|tabindex="-1")/gu, ""));
     replace(loc.endTag.startOffset, loc.endTag.endOffset, "</div></main>");
   }
-  if (hero.length && !entry.action && !hero.find("[data-guidance-link]").length) {
+  if (entry.quick) {
+    const loc = heading[0].sourceCodeLocation;
+    const previous = $('[data-funding-choices]').first()[0] || hero.find('[data-guidance-link]').first()[0];
+    const htmlLinks = entry.quick.map(([label, href]) => '<a class="funding-jump" href="' + escapeText(href) + '">' + escapeText(label) + '</a>').join(' ');
+    replace(previous ? previous.sourceCodeLocation.startOffset : loc.endOffset, previous ? previous.sourceCodeLocation.endOffset : loc.endOffset,
+      '<div class="funding-choices" data-funding-choices>' + htmlLinks + '</div>');
+  } else if (hero.length && !entry.action && !hero.find("[data-guidance-link]").length) {
     const loc = heading[0].sourceCodeLocation;
     const label = entry.jump || entry.question;
     replace(loc.endOffset, loc.endOffset, '<a class="funding-jump" data-guidance-link href="#repere-solicitant">' + escapeText(label) + '</a>');
@@ -71,6 +83,13 @@ function syncGuidance(html, route) {
       if (loc && !$(n).attr("colspan")) replace(loc.startOffset, loc.endOffset, html.slice(loc.startOffset, loc.endOffset).replace(/>$/u,' scope="col">'));
     });
     const wrap = table.parent();
+    if (wrap.is("article.panel") && node.sourceCodeLocation?.endTag) {
+      const label = table.find("caption").first().text().trim() || wrap.find("h2,h3").first().text().trim() || "Tabel comparativ";
+      const loc = node.sourceCodeLocation;
+      replace(loc.startOffset, loc.startOffset, '<div class="table-wrap" role="region" tabindex="0" aria-label="' + escapeText(label) + '">');
+      replace(loc.endOffset, loc.endOffset, '</div>');
+      return;
+    }
     if (!wrap.is(".table-scroll, .table-wrap, .table-wrapper, .program-table-wrap, .comparison-table-wrap, .table-responsive") || wrap.children("table").length !== 1) return;
     const label = table.find("caption").first().text().trim() || table.closest("section").find("h2,h3").first().text().trim() || "Tabel comparativ";
     const loc = wrap[0].sourceCodeLocation?.startTag;
