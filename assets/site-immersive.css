@@ -149,3 +149,19 @@ body[data-site-immersive] :is(.article-hero, .post-hero) :is(.source-note a, .he
   outline: 3px solid #ffdc80;
   outline-offset: 3px;
 }
+
+.funding-guidance {
+  box-sizing: border-box;
+  width: min(100% - 2rem, 66rem);
+  margin: clamp(1.25rem, 3vw, 2.5rem) auto;
+  padding: clamp(1rem, 3vw, 2rem);
+  background: #f3f7f8;
+  color: #172f40;
+  border-inline-start: .25rem solid #317062;
+  overflow-wrap: anywhere;
+}
+.funding-guidance h2 { margin: 0 0 .65rem; color: #172f40; font-size: clamp(1.25rem, 2.4vw, 1.65rem); line-height: 1.25; }
+.funding-guidance p { max-width: 77ch; margin: .55rem 0; color: #233b48; line-height: 1.6; }
+.funding-guidance ul { display: flex; flex-wrap: wrap; column-gap: 1.25rem; row-gap: .4rem; margin: .85rem 0 0; padding: 0; list-style: none; }
+.funding-guidance a { display: inline-block; padding-block: .2rem; color: #164b51; text-decoration: underline; text-underline-offset: .15em; }
+.funding-guidance a:focus-visible { outline: 3px solid #134f72; outline-offset: 3px; }

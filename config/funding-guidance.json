@@ -1,0 +1,117 @@
+{
+  "/e-move": {
+    "question": "Când se depune cererea pentru Submăsura 3 e-MOVE RO?",
+    "answer": "Ordinul MTI nr. 1.218/2026 stabilește intervalul 2 decembrie 2026 – 15 ianuarie 2027. În MySMIS caută PFM/1247/PFM_P9/NA/P9_OS3/FM_9.3 și verifică orele în fișa apelului, în ora României.",
+    "example": "Pentru racordare, verifică studiul sau fișa de soluție ori avizul tehnic de racordare aplicabil. Dacă depui dovada transmiterii documentației către operator, verifică data transmiterii față de lansare și documentul cerut la contractare.",
+    "links": [
+      [
+        "Ordinul MTI de lansare a Submăsurii 3 (PDF)",
+        "https://fonduri.mt.ro/documente/omt_1218_apel_e_move_ro_3_1.pdf"
+      ],
+      [
+        "Fișele apelurilor în MySMIS",
+        "https://resurse.mysmis2021.gov.ro/ords/repo_bo/r/mysmis-2021/finantari-programe-2021-2027"
+      ],
+      [
+        "Documentele de racordare",
+        "#sectiune-de-ce-racordarea-este-un-filtru-critic"
+      ]
+    ]
+  },
+  "/digitalizare-imm-regiunea-centru-apel-2": {
+    "question": "Ce exercițiu financiar verific pentru un proiect ERP depus la ADR Centru?",
+    "answer": "Pentru o cerere depusă în decembrie 2026, verifică situațiile financiare pentru 2025. Dacă depui în ianuarie 2027, verifică situațiile pentru 2026 și aprobarea lor. Compară activitatea autorizată la punctul de lucru cu investiția din planul de digitalizare.",
+    "example": "Apelul PRC/1059/PRC_P2/OP1/RSO1.2/PRC_A32 are ca repere 2 decembrie 2026, ora 12.00, și 2 februarie 2027, ora 12.00. Ambele ore sunt cele ale României.",
+    "links": [
+      [
+        "Clarificările ADR Centru privind dosarul (PDF)",
+        "https://www.regiocentru.ro/wp-content/uploads/2026/09/Intrebari-frecvente-Ghid-2.2-Intreprinderi-digitale-pentru-o-economie-ava.pdf"
+      ],
+      [
+        "Corrigendumul publicat de ADR Centru",
+        "https://www.regiocentru.ro/corrigendum-la-ghidul-solicitantului-aferent-actiunii-2-2-intreprinderi-digitale-pentru-o-economie-avansata-apel-2/"
+      ],
+      [
+        "Documentația și clarificările apelului 2",
+        "https://www.regiocentru.ro/actiuni/2-2-intreprinderi-digitale-pentru-o-economie-avansata-apel-2/"
+      ],
+      [
+        "Exemplu de plan ERP",
+        "#exemplu-plan-erp"
+      ]
+    ]
+  },
+  "/sme-eco-tech": {
+    "question": "Mai trebuie o cifră de afaceri de 2 milioane lei pentru o microîntreprindere?",
+    "answer": "Pragul a fost eliminat. Articolul I din Ordinul nr. 1.241 din 7 august 2026 a modificat punctul 3.2 litera b) din procedura SME Eco-Tech. Firma trebuie să se încadreze în categoria IMM și să îndeplinească celelalte condiții ale programului.",
+    "example": "Verifică separat codul CAEN pentru investiție și regulile care se aplică unei activități secundare. În planul de finanțare, evidențiază suma nerambursabilă, creditul și contribuția proprie.",
+    "links": [
+      [
+        "Ordinul nr. 1.241/2026, art. I",
+        "https://legislatie.just.ro/Public/DetaliiDocumentAfis/313400"
+      ],
+      [
+        "Procedura consolidată SME Eco-Tech",
+        "https://legislatie.just.ro/Public/DetaliiDocument/299281"
+      ]
+    ]
+  },
+  "/start-up-nation-2026": {
+    "question": "Cui i se aplică termenul de 30 decembrie la Start-Up Nation?",
+    "answer": "Persoanele fizice se pot înscrie la cursurile din sesiunea a doua a ediției 2024 până la 30 decembrie 2026, ora 20.00, în condițiile și în limita locurilor disponibile. Prima sesiune de finanțare a firmelor s-a închis.",
+    "links": [
+      [
+        "Persoană fizică – locuri la cursuri în MINIMIS",
+        "https://minimis.imm.gov.ro/sn2024/transparenta_cursanti"
+      ],
+      [
+        "Firmă – condițiile etapei de finanțare",
+        "/start-up-nation-2026-conditii"
+      ],
+      [
+        "Anunțul ministerului despre termenul cursurilor",
+        "https://economie.gov.ro/start-up-nation-inscrierile-la-cursurile-gratuite-de-formare-antreprenoriala-continua-pana-la-finalul-anului-peste-8-600-de-aplicanti-inscrisi-cu-succes/"
+      ]
+    ]
+  },
+  "/e-drive": {
+    "question": "Ce măsură e-DRIVE privește investiția mea?",
+    "answer": "Pentru înlocuirea flotei unui IMM, consultă proiectul de ghid al Măsurii 1. Pentru transport rutier de pasageri, consultă Măsura 2. Plafoanele din exemplele de calcul provin din proiectele de ghid publicate de MTI la 3 noiembrie 2026.",
+    "links": [
+      [
+        "Măsura 1 – flotele IMM",
+        "#masura-1"
+      ],
+      [
+        "Măsura 2 – transport rutier de pasageri",
+        "#masura-2"
+      ],
+      [
+        "Documentele MTI pentru cele două măsuri",
+        "#sursele-cifrelor"
+      ]
+    ]
+  },
+  "/calendar-fonduri-europene": {
+    "question": "Ce se depune în decembrie 2026?",
+    "answer": "La e-MOVE RO Submăsura 3 și la Digitalizare IMM Centru 2.2, calendarul privește cererile de proiecte. La Start-Up Nation, termenul de 30 decembrie privește înscrierea persoanelor fizice la cursuri. La SME Eco-Tech, verifică înscrierea firmei și condițiile bancare ale programului.",
+    "links": [
+      [
+        "e-MOVE – codul MySMIS și perioada",
+        "/e-move#repere-solicitant"
+      ],
+      [
+        "Centru 2.2 – calendarul ADR",
+        "/digitalizare-imm-regiunea-centru-apel-2#repere-solicitant"
+      ],
+      [
+        "Start-Up Nation – înscriere la cursuri",
+        "/start-up-nation-2026#repere-solicitant"
+      ],
+      [
+        "SME Eco-Tech – înscrierea firmei",
+        "/sme-eco-tech#repere-solicitant"
+      ]
+    ]
+  }
+}
