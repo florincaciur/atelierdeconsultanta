@@ -18,15 +18,64 @@ function syncGuidance(html, route) {
   const entry = entries[route];
   if (!entry) return html;
   const $ = cheerio.load(html, { sourceCodeLocationInfo: true });
-  const existing = $("#repere-solicitant")[0];
+  const edits = [];
+  function replace(start, end, value) {
+    if (html.slice(start, end) !== value) edits.push({start, end, value});
+  }
   const heading = $("h1").first();
-  const hero = heading.closest(".hero, .post-hero, .article-hero, .program-hero")[0];
-  const position = existing || hero || heading[0];
-  if (!position?.sourceCodeLocation?.endTag) throw new Error("Titlu sau secțiune absentă pe " + route);
+  const hero = heading.closest(".hero, .post-hero, .article-hero, .program-hero").first();
+  const existing = $("#repere-solicitant")[0];
+  const position = existing || hero[0] || heading[0];
+  if (!position?.sourceCodeLocation?.endTag) throw new Error("Titlu sau secÈ›iune absentÄƒ pe " + route);
   const end = position.sourceCodeLocation.endOffset;
-  const start = existing ? position.sourceCodeLocation.startOffset : end;
-  const section = formatGuidance(entry);
-  return html.slice(0, start) + section + html.slice(end);
+  replace(existing ? position.sourceCodeLocation.startOffset : end, end, formatGuidance(entry));
+  if (entry.heading && heading.text().trim() !== entry.heading) {
+    const location = heading[0].sourceCodeLocation;
+    replace(location.startTag.endOffset, location.endTag.startOffset, escapeText(entry.heading));
+  }
+  const main = $("main").first();
+  if (hero.length && !heading.closest("main").length && main.parent()[0] === hero.parent()[0]) {
+    const start = hero[0].sourceCodeLocation.startOffset;
+    const loc = main[0].sourceCodeLocation;
+    if (start >= loc.startOffset) throw new Error("Ordine neaÈ™teptatÄƒ pentru conÈ›inut pe " + route);
+    replace(start, start, '<main class="funding-main" id="main-content" tabindex="-1">');
+    const original = html.slice(loc.startOffset, loc.startTag.endOffset);
+    replace(loc.startOffset, loc.startTag.endOffset, original.replace(/^<main/u, "<div").replace(/\s(?:id="main-content"|tabindex="-1")/gu, ""));
+    replace(loc.endTag.startOffset, loc.endTag.endOffset, "</div></main>");
+  }
+  if (hero.length && !entry.action && !hero.find("[data-guidance-link]").length) {
+    const loc = heading[0].sourceCodeLocation;
+    const label = entry.jump || entry.question;
+    replace(loc.endOffset, loc.endOffset, '<a class="funding-jump" data-guidance-link href="#repere-solicitant">' + escapeText(label) + '</a>');
+  }
+  if (entry.action && hero.length) {
+    const link = hero.find("a.btn, a.btn-primary, a.program-btn").first()[0];
+    if (link?.sourceCodeLocation?.endTag) {
+      const [label, href] = entry.action;
+      const loc = link.sourceCodeLocation;
+      const open = html.slice(loc.startOffset, loc.startTag.endOffset).replace(/\bhref="[^"]*"/u,'href="' + escapeText(href) + '"')
+        .replace(/data-analytics-target="[^"]*"/u,'data-analytics-target="' + escapeText(href) + '"');
+      replace(loc.startOffset, loc.endOffset, open + escapeText(label) + "</a>");
+    }
+  }
+  $("main table, .post-container table").each((_, node) => {
+    const table = $(node);
+    table.find("thead th:not([scope])").each((_, n) => {
+      const loc = n.sourceCodeLocation?.startTag;
+      if (loc && !$(n).attr("colspan")) replace(loc.startOffset, loc.endOffset, html.slice(loc.startOffset, loc.endOffset).replace(/>$/u,' scope="col">'));
+    });
+    const wrap = table.parent();
+    if (!wrap.is(".table-scroll, .table-wrap, .table-wrapper, .program-table-wrap, .comparison-table-wrap, .table-responsive") || wrap.children("table").length !== 1) return;
+    const label = table.find("caption").first().text().trim() || table.closest("section").find("h2,h3").first().text().trim() || "Tabel comparativ";
+    const loc = wrap[0].sourceCodeLocation?.startTag;
+    if (!loc) return;
+    let tag = html.slice(loc.startOffset, loc.endOffset);
+    for (const [key,value] of [["tabindex","0"],["role","region"],["aria-label",label]]) {
+      if (wrap.attr(key) == null && !(key === "aria-label" && wrap.attr("aria-labelledby"))) tag = tag.replace(/>$/u, ' ' + key + '="' + escapeText(value) + '">');
+    }
+    replace(loc.startOffset, loc.endOffset, tag);
+  });
+  for (const {start, end: stop, value} of edits.sort((a,b) => b.start-a.start || b.end-a.end)) html = html.slice(0,start) + value + html.slice(stop);
+  return html;
 }
-
-module.exports = { syncGuidance };
+module.exports = { entries, syncGuidance };

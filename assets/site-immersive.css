@@ -165,3 +165,9 @@ body[data-site-immersive] :is(.article-hero, .post-hero) :is(.source-note a, .he
 .funding-guidance ul { display: flex; flex-wrap: wrap; column-gap: 1.25rem; row-gap: .4rem; margin: .85rem 0 0; padding: 0; list-style: none; }
 .funding-guidance a { display: inline-block; padding-block: .2rem; color: #164b51; text-decoration: underline; text-underline-offset: .15em; }
 .funding-guidance a:focus-visible { outline: 3px solid #134f72; outline-offset: 3px; }
+
+main.funding-main { display: block; width: 100%; max-width: none; margin: 0; padding: 0; }
+@media print { .funding-guidance { break-inside: avoid; } }
+
+body[data-site-immersive] .funding-jump { display: inline-block; width: fit-content; max-width: 100%; margin: .35rem 0; padding: .35rem .7rem; border-radius: .25rem; background: #193748; color: white; text-decoration: underline; font-size: .94rem; line-height: 1.45; overflow-wrap: anywhere; }
+body[data-site-immersive] .funding-jump:focus-visible { outline: 3px solid #e8ba48; outline-offset: 3px; }

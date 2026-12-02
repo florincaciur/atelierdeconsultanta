@@ -6,7 +6,7 @@ const path = require("path");
 const cheerio = require("cheerio");
 const { SITE, cleanText, fileForRoute, sitemapRoutes } = require("./structured-data-utils");
 
-const { syncGuidance } = require("./funding-guidance");
+const { entries, syncGuidance } = require("./funding-guidance");
 const ROOT = path.resolve(__dirname, "..");
 const DEFAULT_SHARE_IMAGE = `${SITE}/og-image.jpg`;
 
@@ -50,25 +50,30 @@ function syncHeadingHierarchy(html) {
   );
 }
 
-function syncHtml(html) {
+function syncHtml(html, route) {
+  const entry = entries[route];
   const headMatch = html.match(/<head\b[^>]*>[\s\S]*?<\/head>/iu);
-  if (!headMatch) throw new Error("lipsește <head>");
+  if (!headMatch) throw new Error("lipseÈ™te <head>");
   const originalHead = headMatch[0];
   const $ = cheerio.load(html, { decodeEntities: false });
-  const title = cleanText($("head > title").first().text());
-  const description = firstMeta($, "description");
+  const title = entry?.title || cleanText($("head > title").first().text());
+  const description = entry?.description || firstMeta($, "description");
   const canonical = cleanText($("head link[rel='canonical' i]").first().attr("href"));
-  if (!title || !description || !canonical) throw new Error("title, meta description sau canonical lipsă");
+  if (!title || !description || !canonical) throw new Error("title, meta description sau canonical lipsÄƒ");
 
   const h1 = cleanText($("h1").first().text());
-  const shareAlt = `${h1 || title} — FABER`;
-  const ogTitle = firstMeta($, "og:title") || title;
-  const ogDescription = firstMeta($, "og:description") || description;
+  const shareAlt = `${h1 || title} â€” FABER`;
+  const ogTitle = entry?.title || firstMeta($, "og:title") || title;
+  const ogDescription = entry?.description || firstMeta($, "og:description") || description;
   const ogType = firstMeta($, "og:type") || ($("article").length ? "article" : "website");
-  const ogImage = firstMeta($, "og:image") || DEFAULT_SHARE_IMAGE;
-  const ogImageAlt = firstMeta($, "og:image:alt") || shareAlt;
+  const ogImage = entry?.shareImage || firstMeta($, "og:image") || DEFAULT_SHARE_IMAGE;
+  const ogImageAlt = entry?.shareAlt || firstMeta($, "og:image:alt") || shareAlt;
 
   let head = originalHead;
+  if (entry?.title) {
+    head = head.replace(/<title>[^<]*<\/title>/iu, "<title>" + escapeAttribute(title) + "</title>");
+    head = syncMeta(head, "description", "name", description);
+  }
   const robots = firstMeta($, "robots") || "index, follow";
   if (!/\b(?:noindex|nosnippet|noimageindex)\b/iu.test(robots)) {
     const previewDirectives = robots.split(',').map(value => value.trim()).filter(Boolean);
@@ -86,8 +91,8 @@ function syncHtml(html) {
     ["twitter:card", firstMeta($, "twitter:card") || "summary_large_image"],
     ["twitter:title", ogTitle],
     ["twitter:description", ogDescription],
-    ["twitter:image", firstMeta($, "twitter:image") || ogImage],
-    ["twitter:image:alt", firstMeta($, "twitter:image:alt") || ogImageAlt]
+    ["twitter:image", entry?.shareImage || firstMeta($, "twitter:image") || ogImage],
+    ["twitter:image:alt", entry?.shareAlt || firstMeta($, "twitter:image:alt") || ogImageAlt]
   ]) head = syncMeta(head, field, "name", value);
   return syncHeadingHierarchy(html.replace(originalHead, head));
 }
@@ -98,7 +103,7 @@ function syncSite(root = ROOT, checkOnly = false) {
   for (const route of routes) {
     const file = fileForRoute(root, route);
     const input = fs.readFileSync(file, "utf8");
-    const output = syncHtml(syncGuidance(input, route));
+    const output = syncHtml(syncGuidance(input, route), route);
     if (input === output) continue;
     changed.push(path.relative(root, file).split(path.sep).join("/"));
     if (!checkOnly) fs.writeFileSync(file, output, "utf8");
@@ -110,11 +115,11 @@ function main() {
   const checkOnly = process.argv.includes("--check");
   const result = syncSite(ROOT, checkOnly);
   if (checkOnly && result.changed.length) {
-    console.error(`Metadata on-page nesincronizată în ${result.changed.length} fișiere:\n${result.changed.map((file) => `- ${file}`).join("\n")}`);
+    console.error(`Metadata on-page nesincronizatÄƒ Ã®n ${result.changed.length} fiÈ™iere:\n${result.changed.map((file) => `- ${file}`).join("\n")}`);
     process.exitCode = 1;
     return;
   }
-  console.log(`${checkOnly ? "Verificate" : "Sincronizate"} ${result.routes} rute; ${result.changed.length} ${checkOnly ? "abateri" : "fișiere actualizate"}.`);
+  console.log(`${checkOnly ? "Verificate" : "Sincronizate"} ${result.routes} rute; ${result.changed.length} ${checkOnly ? "abateri" : "fiÈ™iere actualizate"}.`);
 }
 
 if (require.main === module) {
