@@ -1,11 +1,11 @@
 # Raport de prospețime și guvernanță editorială
 
-Data evaluării: **2026-11-29**. Registru: `config/editorial-governance.json`.
+Data evaluării: **2026-12-02**. Registru: `config/editorial-governance.json`.
 
 ## Rezumat
 
-- Pagini guvernate: **42**
-- Pagini publice cu metadate complete: **31**
+- Pagini guvernate: **45**
+- Pagini publice cu metadate complete: **34**
 - Verificări expirate: **6**
 - Surse lipsă/incomplete: **1**
 - Reviewer lipsă: **0**
@@ -59,6 +59,9 @@ O expirare produce warning intern și nu schimbă automat statusul, textul, `ver
 | `/digitalizare-imm-regiunea-centru-apel-2` | program | public | ghid_aprobat_nedeschis | DE_VALIDAT_UMAN | 2026-11-29 | 2026-11-29 | 2026-11-25 | 2026-12-02 | nu | nu | nu | nu |
 | `/sme-eco-tech` | program | public | apel_deschis | 2026-11-09 | 2026-11-29 | 2026-11-29 | 2026-10-30 | 2026-12-29 | nu | nu | nu | nu |
 | `/calendar-fonduri-europene` | guide | public | — | DE_VALIDAT_UMAN | 2026-11-26 | 2026-11-11 | DE_VALIDAT_UMAN | 2026-11-12 | nu | da | nu | nu |
+| `/competitivitate-imm-iti-centru` | program | public | — | 2026-12-02 | 2026-12-02 | 2026-12-02 | DE_VALIDAT_UMAN | 2026-12-16 | nu | nu | nu | nu |
+| `/fondul-de-participare-regional-bid` | program | public | — | 2026-12-02 | 2026-12-02 | 2026-12-02 | DE_VALIDAT_UMAN | 2026-12-16 | nu | nu | nu | nu |
+| `/dte2-nord-vest-documentatii-tehnico-economice` | program | public | — | 2026-12-02 | 2026-12-02 | 2026-12-02 | 2026-10-28 | 2026-12-30 | nu | nu | nu | nu |
 
 ## Reguli de prospețime
 

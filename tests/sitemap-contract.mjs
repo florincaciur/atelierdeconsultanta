@@ -24,8 +24,11 @@ for (const file of generatedFiles) {
 
 const parsed = readSitemapEntries(ROOT, policy.indexFile, policy.site);
 assert.equal(parsed.documents.length, policy.families.length + 1, "the index must reference every and only the configured family sitemaps");
-assert.equal(parsed.entries.length, 107, "canonical inventory must include the new SME Eco-Tech route");
+assert.equal(parsed.entries.length, 110, "canonical inventory includes the three new regional financing guides");
 for (const route of [
+  "/competitivitate-imm-iti-centru",
+  "/fondul-de-participare-regional-bid",
+  "/dte2-nord-vest-documentatii-tehnico-economice",
   "/digitalizare-imm-regiunea-centru-apel-2",
   "/diaspora-investeste-acasa",
   "/e-drive",

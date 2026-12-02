@@ -41,6 +41,10 @@
       [
         "Exemplu de plan ERP",
         "#exemplu-plan-erp"
+      ],
+      [
+        "Investiție productivă într-un teritoriu ITI",
+        "/competitivitate-imm-iti-centru"
       ]
     ],
     "title": "Digitalizare IMM Centru 2.2 – calendar, CAEN și grant",
@@ -135,6 +139,14 @@
       [
         "SME Eco-Tech – înscrierea firmei",
         "/sme-eco-tech#repere-solicitant"
+      ],
+      [
+        "16 decembrie, ora 12.00 – competitivitate IMM în ITI Centru",
+        "/competitivitate-imm-iti-centru"
+      ],
+      [
+        "29 ianuarie, ora 10.00 – DTE2 Nord-Vest",
+        "/dte2-nord-vest-documentatii-tehnico-economice"
       ]
     ],
     "title": "Calendar finanțări – termene pe apel, etapă și autoritate",
@@ -206,6 +218,10 @@
       [
         "DR14 AFIR: condiții, eligibilitate și greșeli frecvente",
         "/dr-14-afir-conditii-eligibilitate-greseli-frecvente"
+      ],
+      [
+        "DR-16 – legume și cartofi, fonduri epuizate",
+        "/fonduri-europene-agricultura#dr16-legume-cartofi"
       ]
     ],
     "example": "O semănătoare mobilă și o instalație fixată într-o hală pot avea costuri de instalare diferite. Cere în ofertă poziții distincte pentru echipament și montaj, apoi compară-le cu anexa sectorului ales.",
@@ -383,6 +399,10 @@
       [
         "Fonduri europene pentru agricultură",
         "/fonduri-europene-agricultura"
+      ],
+      [
+        "DR-16 – legume și cartofi, fonduri epuizate",
+        "/fonduri-europene-agricultura#dr16-legume-cartofi"
       ]
     ],
     "example": "Pentru o seră de flori, cotează suprafața în metri pătrați pe planul tehnic și compar-o cu devizul. Pentru plante aromatice în câmp, pornește de la cultura, parcelele și suprafața în hectare înscrise în documentele exploatației.",
@@ -572,11 +592,41 @@
       [
         "Digitalizare IMM în Regiunea Centru – Acțiunea 2.2, Apelul 2",
         "/digitalizare-imm-regiunea-centru-apel-2"
+      ],
+      [
+        "Centru 1.4.3 – granturi IMM în cele două teritorii ITI",
+        "/competitivitate-imm-iti-centru"
+      ],
+      [
+        "Fondul de Participare Regional BID – credit pentru IMM",
+        "/fondul-de-participare-regional-bid"
+      ],
+      [
+        "DTE2 Nord-Vest – documentații tehnico-economice și termen",
+        "/dte2-nord-vest-documentatii-tehnico-economice"
       ]
     ],
     "example": "În Regiunea Centru, PRC/1057 privește ITI Microregiunea Țara Făgărașului, iar PRC/1232 privește ITI Moții, Țara de Piatră. Consultă anexa de teritoriu și lista activităților CAEN pentru amplasamentul concret.",
     "title": "Finanțări regionale pentru IMM – apeluri ADR după județ",
-    "description": "Alege județul investiției și verifică apelul regional, localitatea eligibilă, calendarul și ghidul. Pentru intervențiile ITI verifică și teritoriul aprobat."
+    "description": "Alege județul investiției și verifică apelul regional, localitatea eligibilă, calendarul și ghidul. Pentru intervențiile ITI verifică și teritoriul aprobat.",
+    "topic": {
+      "id": "parcuri-nord-vest",
+      "title": "Nord-Vest 132.A.2 – investiții în parcuri de specializare inteligentă",
+      "paragraphs": [
+        "Pentru un IMM cu drept de concesiune în parc, compară identificatorul parcelei și durata dreptului din contract cu amplasamentul investiției și cu ghidul PRNV/2024/132.A.2/1. Consultă situația sumelor pre-rezervate pentru parcul concret.",
+        "ADR Nord-Vest publică ghidul actualizat prin instrucțiunea din 27 noiembrie 2026. Registrul indică 31 mai 2027, ora 10.00. Sumele disponibile se verifică pentru fiecare parc înainte de întocmirea bugetului."
+      ],
+      "links": [
+        [
+          "Documentația 132.A.2 și situația sumelor pre-rezervate",
+          "https://regionordvest.ro/apel-prnv-2024-132-a-2-1-sprijinirea-dezvoltarii-unor-investitii-initiale-ale-unor-imm-uri-in-cadrul-parcurilor-de-specializare-inteligenta/"
+        ],
+        [
+          "Registrul apelurilor ADR Nord-Vest",
+          "https://regionordvest.ro/apeluri-de-proiecte/"
+        ]
+      ]
+    }
   },
   "/gal-afir": {
     "question": "Cine stabilește punctajul și anexele unui proiect DR-36 LEADER?",
@@ -678,7 +728,25 @@
     "example": "Un exemplu de produs TIC este un modul de detectare a defectelor. În planul de cercetare descrie setul de test și metoda, iar la rezultat compară rata de detecție cu valoarea inițială folosind același set de date.",
     "heading": "PoCIDIF 2.1 – inovare pentru IMM-uri TIC",
     "title": "PoCIDIF 2.1 – inovare TIC, documente și punctaj după depunere",
-    "description": "Consultă condițiile și documentele sesiunii PoCIDIF 2.1 încheiate la 30 octombrie 2026. Verifică separat inovarea produsului, cheltuielile și grila."
+    "description": "Consultă condițiile și documentele sesiunii PoCIDIF 2.1 încheiate la 30 octombrie 2026. Verifică separat inovarea produsului, cheltuielile și grila.",
+    "topic": {
+      "id": "step-nord-vest",
+      "title": "STEP Nord-Vest 961 – documente pentru proiecte depuse",
+      "paragraphs": [
+        "Apelul regional pentru proiecte în domeniile STEP figurează închis la 2 noiembrie 2026. Consultă versiunea ghidului și corrigendumul aplicabil datei depunerii, apoi urmărește solicitările și notificările pentru propria cerere.",
+        "Pentru un proiect de tehnologie strategică în Nord-Vest verifică domeniul STEP. Pentru un produs TIC inovator analizează separat condițiile PoCIDIF 2.1."
+      ],
+      "links": [
+        [
+          "ADR Nord-Vest – ghidul 961 și modificările",
+          "https://regionordvest.ro/961-sprijinirea-proiectelor-cu-aplicabilitate-in-domeniile-step-din-regiunea-de-dezvoltare-nord-vest/"
+        ],
+        [
+          "ADR Nord-Vest – starea apelului",
+          "https://regionordvest.ro/apeluri-de-proiecte/"
+        ]
+      ]
+    }
   },
   "/programul-tranzitie-justa": {
     "question": "Unde verific dacă localitatea unei investiții din Hunedoara intră în apelul PTJ ales?",
@@ -1012,6 +1080,22 @@
       [
         "Calendar fonduri europene – termene și surse oficiale",
         "/calendar-fonduri-europene"
+      ],
+      [
+        "Granturi pentru IMM din cele două teritorii ITI",
+        "/competitivitate-imm-iti-centru"
+      ],
+      [
+        "Credit regional BID pentru investiții",
+        "/fondul-de-participare-regional-bid"
+      ],
+      [
+        "DTE2 – documentații tehnico-economice",
+        "/dte2-nord-vest-documentatii-tehnico-economice"
+      ],
+      [
+        "Finanțări pentru procesare prin DR-23",
+        "/afir#procesare-dr23"
       ]
     ],
     "title": "Programe de finanțare pentru firme, ferme și instituții",
@@ -1040,7 +1124,25 @@
       ]
     ],
     "title": "Programe AFIR – intervenții pentru ferme, procesare și GAL",
-    "description": "Pornește de la tipul investiției și stadiul fermei pentru a identifica intervenția AFIR, sursa oficială și calculatorul SO aplicabil."
+    "description": "Pornește de la tipul investiției și stadiul fermei pentru a identifica intervenția AFIR, sursa oficială și calculatorul SO aplicabil.",
+    "topic": {
+      "id": "procesare-dr23",
+      "title": "DR-23 – selecția proiectelor pentru procesare",
+      "paragraphs": [
+        "Pentru o investiție în procesare, identifică materia primă și verifică încadrarea produsului rezultat față de anexa I la TFUE. La citirea rezultatelor, alege componenta de înființare sau modernizare și caută numărul cererii în raportul acelei sesiuni.",
+        "Pentru pregătirea contractării, pornește de la notificarea individuală și termenul comunicat beneficiarului."
+      ],
+      "links": [
+        [
+          "AFIR – ghid și anexe DR-23",
+          "https://www.afir.ro/domenii-de-interventie/detalii-si-anexe-dr-23/"
+        ],
+        [
+          "AFIR – rapoarte de selecție pe sesiuni și componente",
+          "https://www.afir.ro/rapoarte/rapoarte-feadr/selectie/"
+        ]
+      ]
+    }
   },
   "/consultanta-pnrr-digitalizare": {
     "question": "Ce trimit consultantului când vreau să schimb un echipament din proiectul PNRR?",
@@ -1188,7 +1290,24 @@
     ],
     "example": "Pentru o fermă mixtă, confruntă suprafețele și efectivele din documentele exploatației cu calculul SO. Păstrează separat ghidul final, grila sectorială și anunțul care documentează închiderea sesiunii.",
     "title": "Fonduri pentru agricultură – fermă, utilaje sau procesare",
-    "description": "Verifică dimensiunea fermei, tipul investiției și intervenția AFIR potrivită. Consultă ghidurile finale DR-12 și DR-14 și documentele de procesare."
+    "description": "Verifică dimensiunea fermei, tipul investiției și intervenția AFIR potrivită. Consultă ghidurile finale DR-12 și DR-14 și documentele de procesare.",
+    "topic": {
+      "id": "dr16-legume-cartofi",
+      "title": "DR-16 – investiții în sectorul legume și cartofi",
+      "paragraphs": [
+        "AFIR a anunțat epuizarea fondurilor sesiunii 2026. Pentru un dosar depus verifică sectorul cartof sau legume, forma de organizare și grila componentei. Folosește anexele și formularele publicate de AFIR pentru acea sesiune."
+      ],
+      "links": [
+        [
+          "AFIR – ghidul DR-16, formulare și anexe",
+          "https://www.afir.ro/domenii-de-interventie/detalii-si-anexe-dr-16"
+        ],
+        [
+          "AFIR – comunicatul privind epuizarea fondurilor",
+          "https://www.afir.ro/comunicate/fondurile-alocate-interventiei-dr-16-au-fost-epuizate/"
+        ]
+      ]
+    }
   },
   "/fonduri-europene-digitalizare": {
     "question": "Care este diferența dintre digitalizarea internă a unui IMM și finanțarea unui produs TIC?",
@@ -1247,6 +1366,10 @@
       [
         "Programe regionale și apeluri ADR",
         "/fonduri-regionale"
+      ],
+      [
+        "Credit cu reducerea principalului prin FPR",
+        "/fondul-de-participare-regional-bid"
       ]
     ],
     "title": "Finanțări IMM Nord-Est – apeluri ADR și instrumente BID",
@@ -1267,11 +1390,37 @@
       [
         "Documentul publicat de economie.gov.ro",
         "https://economie.gov.ro/start-up-nation-inscrierile-la-cursurile-gratuite-de-formare-antreprenoriala-continua-pana-la-finalul-anului-peste-8-600-de-aplicanti-inscrisi-cu-succes/"
+      ],
+      [
+        "Credit cu reducerea principalului prin FPR",
+        "/fondul-de-participare-regional-bid"
       ]
     ],
     "example": "Pentru echipamente folosite într-o fabrică deja activă, stabilește întâi punctul de lucru și activitatea autorizată. Compară apoi ce parte ar fi credit, grant și contribuție proprie pentru fiecare program.",
     "title": "Programe pentru IMM și antreprenori – alege după etapa firmei",
-    "description": "Caută finanțarea potrivită pentru o firmă nouă, o microîntreprindere existentă sau o investiție în teritoriu GAL. Verifică statutul fiecărei etape."
+    "description": "Caută finanțarea potrivită pentru o firmă nouă, o microîntreprindere existentă sau o investiție în teritoriu GAL. Verifică statutul fiecărei etape.",
+    "topic": {
+      "id": "industria-prelucratoare",
+      "title": "HG 486/2026 – grant sau credit fiscal pentru producție",
+      "paragraphs": [
+        "Pentru o investiție într-o linie de fabricație, identifică produsul cu deficit comercial și confruntă activitatea CAEN cu anexa schemei. Compară investiția eligibilă și calendarul cheltuielilor cu resursele firmei. Grantul susține finanțarea investiției, iar creditul fiscal se valorifică potrivit condițiilor fiscale ale mecanismului.",
+        "Cererile se gestionează prin Big Project 486. Guvernul a comunicat modificarea regulii privind prelungirea sesiunii. Pentru o transmitere efectivă, verifică anunțul Ministerului Finanțelor și disponibilitatea aplicației."
+      ],
+      "links": [
+        [
+          "Ministerul Finanțelor – anunțul de lansare al sesiunii",
+          "https://agerpres.ro/comunicate/2026/09/03/comunicat-de-presa--ministerul-finantelor--1590476"
+        ],
+        [
+          "Guvernul României – hotărârile ședinței, punctul 20",
+          "https://agerpres.ro/comunicate/2026/11/20/x--1615372"
+        ],
+        [
+          "Instituția Prefectului – sinteza pentru societăți comerciale",
+          "https://vn.prefectura.mai.gov.ro/oportunitati-de-finantare-societati-comerciale-noiembrie-2026/"
+        ]
+      ]
+    }
   },
   "/calculator-soc": {
     "question": "Cum se formează totalul SO pentru o fermă cu teren și animale?",
@@ -1310,9 +1459,40 @@
       [
         "Programe regionale și apeluri ADR",
         "/fonduri-regionale"
+      ],
+      [
+        "Credit cu reducerea principalului prin FPR",
+        "/fondul-de-participare-regional-bid"
       ]
     ],
     "title": "Finanțări București-Ilfov – digitalizare IMM și investiții regionale",
-    "description": "Identifică sursele pentru acțiunea regională 1.7 și instrumentele financiare BID. Verifică dacă localitatea investiției și etapa apelului corespund proiectului."
+    "description": "Identifică sursele pentru acțiunea regională 1.7 și instrumentele financiare BID. Verifică dacă localitatea investiției și etapa apelului corespund proiectului.",
+    "topic": {
+      "id": "bi-actiunea-17",
+      "title": "Acțiunea 1.7 pentru transformarea digitală avansată",
+      "paragraphs": [
+        "Calendarul ADR București-Ilfov include acțiunea 1.7 pentru IMM. Pentru o investiție în regiune, consultă distinct luna estimată, ghidul final și anunțul de lansare. Regula privind amplasamentul și grila Centru 2.2 se aplică apelului din Regiunea Centru."
+      ],
+      "links": [
+        [
+          "Calendarul estimativ al ADR București-Ilfov",
+          "https://regiobucuresti-ilfov.ro/calendar-apeluri"
+        ]
+      ]
+    }
+  },
+  "/studiu-fezabilitate-fonduri-europene": {
+    "question": "Pregătești documentația pentru un proiect DTE2 în Nord-Vest?",
+    "answer": "Verifică întâi dacă fișa proiectului face parte din selecția parteneriatului ADR Nord-Vest. Compară apoi obiectul studiului cu livrabilele și anexele aferente fișei selectate.",
+    "links": [
+      [
+        "DTE2 – parteneriat, documente și termen",
+        "/dte2-nord-vest-documentatii-tehnico-economice"
+      ],
+      [
+        "Selecția fișelor și a partenerilor ADR Nord-Vest",
+        "https://www.nord-vest.ro/dezvoltare-regionala/planificare-strategica/dte-v-2-0/"
+      ]
+    ]
   }
 }

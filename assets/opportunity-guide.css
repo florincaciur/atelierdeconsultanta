@@ -1,0 +1,18 @@
+body.opportunity-page { margin: 0; background: #f7f8f6; color: #172f40; }
+.opportunity-page main { width: min(100% - 2rem, 61rem); margin: clamp(1.25rem, 3vw, 3rem) auto; padding: 0; }
+.opportunity-page main article { background: white; border: 1px solid #d5dfe0; border-radius: .65rem; overflow-wrap: anywhere; }
+.opportunity-intro { padding: clamp(1.35rem, 5vw, 3rem); background: #173847; color: white; border-radius: .6rem .6rem 0 0; }
+.opportunity-intro h1 { margin: .4rem 0 1rem; color: white; font: 600 clamp(2rem, 5vw, 3.35rem)/1.08 Georgia, serif; max-width: 24ch; }
+.opportunity-intro p { margin: .65rem 0; max-width: 71ch; line-height: 1.65; color: white; }
+.opportunity-intro .reviewed { font-size: .94rem; color: #d3e6e5; }
+.opportunity-page main section, .opportunity-sections, .opportunity-back { margin: 0; padding: 1.3rem clamp(1.25rem, 5vw, 3rem); }
+.opportunity-page main section { border-top: 1px solid #dfe7e5; scroll-margin-top: 6rem; }
+.opportunity-page main section h2 { margin: .25rem 0 .7rem; font-size: clamp(1.35rem, 3vw, 1.85rem); line-height: 1.2; color: #172f40; }
+.opportunity-page main section p { max-width: 74ch; margin: .65rem 0; line-height: 1.7; }
+.opportunity-page main ul { padding-inline-start: 1.3rem; margin: .5rem 0; }
+.opportunity-page main li { margin: .35rem 0; }
+.opportunity-page main a { color: #17515b; text-decoration: underline; text-underline-offset: .15em; line-height: 1.5; }
+.opportunity-page a:focus-visible { outline: 3px solid #997020; outline-offset: 3px; }
+.opportunity-page .footer { padding: 1.5rem; text-align: center; }
+@media print { .opportunity-page main { width: 100%; } .opportunity-sections, .global-header-spacer { display: none; } }
+

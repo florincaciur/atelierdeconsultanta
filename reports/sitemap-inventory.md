@@ -6,10 +6,10 @@ Generatorul include numai rute locale 200, indexabile si self-canonical. `lastmo
 
 - URL-uri raportate in auditul initial: 102
 - URL-uri in baseline-ul repository la inceputul P0.11: 92
-- URL-uri incluse acum: 107
-- URL-uri cu lastmod editorial verificabil: 31
+- URL-uri incluse acum: 110
+- URL-uri cu lastmod editorial verificabil: 34
 - URL-uri fara lastmod (omis intentionat): 76
-- sitemap-programs.xml: 29 (Pagini de programe)
+- sitemap-programs.xml: 32 (Pagini de programe)
 - sitemap-guides.xml: 31 (Ghiduri si continut editorial)
 - sitemap-core.xml: 47 (Pagini core, servicii, instrumente si juridice)
 

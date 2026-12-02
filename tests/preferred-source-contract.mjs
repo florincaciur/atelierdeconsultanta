@@ -22,7 +22,7 @@ for (const relativePath of eligible) {
   assert.doesNotMatch(html, /google-add-preferred-source-btn|news\.google\.com\/swg\/js\/v1\/publisher\.js|\/assets\/preferred-source\.js/, `${relativePath}: widgetul pornește la încărcare`);
   assert.match(html, /href="https:\/\/www\.google\.com\/preferences\/source\?q=atelierdeconsultanta\.ro"/, `${relativePath}: link direct lipsă`);
 }
-assert.equal(canonicalRoutes.size, 107, "Preferred Sources trebuie publicat pe exact cele 107 rute canonice indexabile");
+assert.equal(canonicalRoutes.size, 110, "Preferred Sources trebuie publicat pe exact cele 110 rute canonice indexabile");
 
 const css = fs.readFileSync(path.join(root, "assets", "preferred-source.css"), "utf8");
 assert.match(css, /color:\s*#0b2442/i, "Componenta trebuie să declare explicit contrastul textului");

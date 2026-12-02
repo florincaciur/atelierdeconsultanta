@@ -7,11 +7,17 @@ function escapeText(value) {
   return String(value).replace(/&/gu, "&amp;").replace(/</gu, "&lt;").replace(/>/gu, "&gt;").replace(/"/gu, "&quot;");
 }
 
+function formatLinks(items) {
+  return "<ul>" + items.map(([label, href]) => '<li><a href="' + escapeText(href) + '">' + escapeText(label) + '</a></li>').join("") + "</ul>";
+}
+
 function formatGuidance(entry) {
-  const links = entry.links.map(([label, href]) => '<li><a href="' + escapeText(href) + '">' + escapeText(label) + '</a></li>').join("");
+  const topic = entry.topic;
+  const details = topic ? '<section id="' + escapeText(topic.id) + '"><h3>' + escapeText(topic.title) + '</h3>' +
+    topic.paragraphs.map(text => "<p>" + escapeText(text) + "</p>").join("") + formatLinks(topic.links) + "</section>" : "";
   return '<section class="funding-guidance" id="repere-solicitant" aria-labelledby="repere-solicitant-titlu"><h2 id="repere-solicitant-titlu">' +
     escapeText(entry.question) + '</h2><p>' + escapeText(entry.answer) + '</p>' +
-    (entry.example ? '<p>' + escapeText(entry.example) + '</p>' : '') + '<ul>' + links + '</ul></section>';
+    (entry.example ? '<p>' + escapeText(entry.example) + '</p>' : '') + formatLinks(entry.links) + details + '</section>';
 }
 
 function syncGuidance(html, route) {
@@ -26,7 +32,7 @@ function syncGuidance(html, route) {
   const hero = heading.closest(".hero, .post-hero, .article-hero, .program-hero").first();
   const existing = $("#repere-solicitant")[0];
   const position = existing || hero[0] || heading[0];
-  if (!position?.sourceCodeLocation?.endTag) throw new Error("Titlu sau secÈ›iune absentÄƒ pe " + route);
+  if (!position?.sourceCodeLocation?.endTag) throw new Error("Titlu sau secÃˆâ€ºiune absentÃ„Æ’ pe " + route);
   const end = position.sourceCodeLocation.endOffset;
   replace(existing ? position.sourceCodeLocation.startOffset : end, end, formatGuidance(entry));
   if (entry.heading && heading.text().trim() !== entry.heading) {
@@ -37,7 +43,7 @@ function syncGuidance(html, route) {
   if (hero.length && !heading.closest("main").length && main.parent()[0] === hero.parent()[0]) {
     const start = hero[0].sourceCodeLocation.startOffset;
     const loc = main[0].sourceCodeLocation;
-    if (start >= loc.startOffset) throw new Error("Ordine neaÈ™teptatÄƒ pentru conÈ›inut pe " + route);
+    if (start >= loc.startOffset) throw new Error("Ordine neaÃˆâ„¢teptatÃ„Æ’ pentru conÃˆâ€ºinut pe " + route);
     replace(start, start, '<main class="funding-main" id="main-content" tabindex="-1">');
     const original = html.slice(loc.startOffset, loc.startTag.endOffset);
     replace(loc.startOffset, loc.startTag.endOffset, original.replace(/^<main/u, "<div").replace(/\s(?:id="main-content"|tabindex="-1")/gu, ""));

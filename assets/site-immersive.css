@@ -171,3 +171,6 @@ main.funding-main { display: block; width: 100%; max-width: none; margin: 0; pad
 
 body[data-site-immersive] .funding-jump { display: inline-block; width: fit-content; max-width: 100%; margin: .35rem 0; padding: .35rem .7rem; border-radius: .25rem; background: #193748; color: white; text-decoration: underline; font-size: .94rem; line-height: 1.45; overflow-wrap: anywhere; }
 body[data-site-immersive] .funding-jump:focus-visible { outline: 3px solid #e8ba48; outline-offset: 3px; }
+
+.funding-guidance > section { margin-top: 1.5rem; border-top: 1px solid #c7d8d6; padding-top: 1rem; scroll-margin-top: 7rem; }
+.funding-guidance > section h3 { color: #172f40; font-size: 1.2rem; }
