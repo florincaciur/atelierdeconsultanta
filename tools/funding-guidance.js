@@ -18,12 +18,14 @@ function formatGuidance(entry) {
     '</tr></thead><tbody>' + table.rows.map(row => '<tr><th scope="row">' + escapeText(row[0]) + '</th>' +
       row.slice(1).map(text => '<td>' + escapeText(text) + '</td>').join('') + '</tr>').join('') + '</tbody></table></div>' : '';
   const steps = entry.steps ? '<ol>' + entry.steps.map(text => '<li>' + escapeText(text) + '</li>').join('') + '</ol>' : '';
+  const choices = (entry.choices || []).map(([label, explanation]) =>
+    '<details><summary>' + escapeText(label) + '</summary><p>' + escapeText(explanation) + '</p></details>').join('');
   const topic = entry.topic;
   const details = topic ? '<section id="' + escapeText(topic.id) + '"><h3>' + escapeText(topic.title) + '</h3>' +
     topic.paragraphs.map(text => "<p>" + escapeText(text) + "</p>").join("") + formatLinks(topic.links) + "</section>" : "";
   return '<section class="funding-guidance" id="repere-solicitant" aria-labelledby="repere-solicitant-titlu"><h2 id="repere-solicitant-titlu">' +
     escapeText(entry.question) + '</h2><p>' + escapeText(entry.answer) + '</p>' +
-    (entry.example ? '<p>' + escapeText(entry.example) + '</p>' : '') + steps + comparison + formatLinks(entry.links) + details + '</section>';
+    (entry.example ? '<p>' + escapeText(entry.example) + '</p>' : '') + steps + comparison + choices + formatLinks(entry.links) + details + '</section>';
 }
 
 function syncGuidance(html, route) {
@@ -35,6 +37,13 @@ function syncGuidance(html, route) {
     if (html.slice(start, end) !== value) edits.push({start, end, value});
   }
   const heading = $("h1").first();
+  $("main p").each((_, node) => {
+    const text = $(node).text().trim();
+    if (/se verifică prin elemente concrete: cine aplică, ce documente exist/iu.test(text) && !$(node).find("a,img").length) {
+      const location = node.sourceCodeLocation;
+      replace(location.startOffset, location.endOffset, "");
+    }
+  });
   const hero = heading.closest(".hero, .post-hero, .article-hero, .program-hero").first();
   const existing = $("#repere-solicitant")[0];
   const position = existing || hero[0] || heading[0];

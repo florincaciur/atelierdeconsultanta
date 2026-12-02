@@ -189,7 +189,32 @@
     "description": "Verifică următoarea deschidere sau închidere după data și ora din România. Distinge înscrierea la cursuri, depunerea proiectului și termenele de implementare.",
     "jump": "Vezi depunerile din decembrie",
     "shareImage": "https://atelierdeconsultanta.ro/assets/share/calendar-fonduri-europene.jpg",
-    "shareAlt": "Calendar finanțări – termene pe apel, etapă și autoritate"
+    "shareAlt": "Calendar finanțări – termene pe apel, etapă și autoritate",
+    "table": {
+      "caption": "Trei termene din decembrie 2026, în ora României",
+      "columns": [
+        "Data și ora",
+        "Program",
+        "Ce se încheie"
+      ],
+      "rows": [
+        [
+          "16 decembrie, 12.00",
+          "Centru 1.4.3 – cele două teritorii ITI",
+          "Depunerea proiectelor IMM"
+        ],
+        [
+          "30 decembrie, 20.00",
+          "Start-Up Nation – sesiunea a doua de cursuri",
+          "Înscrierea persoanelor fizice, în limita locurilor"
+        ],
+        [
+          "30 decembrie, 20.00",
+          "SME Eco-Tech",
+          "Înscrierea firmelor în program"
+        ]
+      ]
+    }
   },
   "/digitalizare-imm": {
     "question": "Ce păstrez în dosar după recepția unui ERP finanțat prin PNRR?",
@@ -480,7 +505,21 @@
     "title": "DR-14 – greșeli de încadrare SO și montajul utilajelor",
     "description": "Verifică dacă documentele fermei, coeficienții SO și ofertele de echipamente corespund componentei DR-14 analizate în sesiunea 2026.",
     "shareImage": "https://atelierdeconsultanta.ro/assets/share/dr-14-afir-conditii-eligibilitate-greseli-frecvente.jpg",
-    "shareAlt": "DR-14 – greșeli de încadrare SO și montajul utilajelor"
+    "shareAlt": "DR-14 – greșeli de încadrare SO și montajul utilajelor",
+    "choices": [
+      [
+        "Oferta omite montajul",
+        "Devizul include instalarea unei linii fixe. Cere furnizorului prețul echipamentului și costul montajului pe poziții distincte. Compară fiecare poziție cu anexa sectorială AFIR."
+      ],
+      [
+        "Suprafața din calculul SO diferă de acte",
+        "Dacă folosești 12 ha în calcul și evidența exploatației arată 10 ha, identifică parcela și data de referință înainte de recalculare."
+      ],
+      [
+        "Dreptul de folosință privește alt amplasament",
+        "Compară parcela și adresa din contract cu planul investiției. Verifică și durata dreptului cerut de ghid."
+      ]
+    ]
   },
   "/dr18": {
     "question": "Ce documente justifică o investiție în spații protejate prin DR-18?",
@@ -503,11 +542,21 @@
         "/fonduri-europene-agricultura#dr16-legume-cartofi"
       ]
     ],
-    "example": "Pentru o seră de flori, cotează suprafața în metri pătrați pe planul tehnic și compar-o cu devizul. Pentru plante aromatice în câmp, pornește de la cultura, parcelele și suprafața în hectare înscrise în documentele exploatației.",
+    "example": "Pentru o seră de flori, cotează suprafața în metri pătrați pe planul tehnic și compar-o cu devizul. Pentru plante aromatice în câmp, pornește de la cultura, parcelele și suprafața în hectare înscrise în documentele exploatației. Pentru un solar, compară durata de viață a foliei tratate UV din fișa producătorului cu minimul de patru ani cerut în ghid.",
     "title": "DR-18 AFIR – floricultură, plante aromatice și grila 2026",
     "description": "Verifică investițiile și punctajul din sesiunea DR-18 pentru flori, plante medicinale și aromatice. Consultă condițiile tehnice pentru spațiile protejate.",
     "shareImage": "https://atelierdeconsultanta.ro/assets/share/dr18.jpg",
-    "shareAlt": "DR-18 AFIR – floricultură, plante aromatice și grila 2026"
+    "shareAlt": "DR-18 AFIR – floricultură, plante aromatice și grila 2026",
+    "quick": [
+      [
+        "Seră sau solar – cerințe tehnice",
+        "#dr18-spatii-protejate"
+      ],
+      [
+        "Culturi în câmp – investiții",
+        "#dr18-investitii"
+      ]
+    ]
   },
   "/e-mobility": {
     "question": "Cum demonstrez că punctul meu de încărcare se află pe un sector eligibil CNAIR?",
@@ -941,7 +990,47 @@
     "title": "Programul Tranziție Justă – apeluri și documente pe județ",
     "description": "Găsește apelul PTJ după județ, teritoriu și tipul întreprinderii. Confirmă codul și termenul în MySMIS sau la organismul intermediar.",
     "shareImage": "https://atelierdeconsultanta.ro/assets/share/programul-tranzitie-justa.jpg",
-    "shareAlt": "Programul Tranziție Justă – apeluri și documente pe județ"
+    "shareAlt": "Programul Tranziție Justă – apeluri și documente pe județ",
+    "quick": [
+      [
+        "Alege județul investiției",
+        "#repere-solicitant"
+      ],
+      [
+        "Vezi codurile complete în MySMIS",
+        "#ptj-mysmis-judete-solicitanti"
+      ]
+    ],
+    "choices": [
+      [
+        "Gorj",
+        "Apelul pentru microîntreprinderi PTJ/663 este finalizat. Consultă tabelul de mai jos pentru codul complet și autoritatea regională."
+      ],
+      [
+        "Hunedoara, în afara ITI Valea Jiului",
+        "Apelul pentru microîntreprinderi PTJ/669 este finalizat. Consultă tabelul de mai jos pentru codul complet și autoritatea regională."
+      ],
+      [
+        "Hunedoara, ITI Valea Jiului",
+        "Apelul pentru microîntreprinderi PTJ/670 este finalizat. Consultă tabelul de mai jos pentru codul complet și autoritatea regională."
+      ],
+      [
+        "Dolj",
+        "Apelul pentru microîntreprinderi PTJ/671 este finalizat. Consultă tabelul de mai jos pentru codul complet și autoritatea regională."
+      ],
+      [
+        "Galați",
+        "Apelul pentru microîntreprinderi PTJ/673 este finalizat. Consultă tabelul de mai jos pentru codul complet și autoritatea regională."
+      ],
+      [
+        "Prahova",
+        "Apelul pentru microîntreprinderi PTJ/677 este finalizat. Consultă tabelul de mai jos pentru codul complet și autoritatea regională."
+      ],
+      [
+        "Mureș",
+        "Apelul pentru microîntreprinderi PTJ/678 este finalizat. Consultă tabelul de mai jos pentru codul complet și autoritatea regională."
+      ]
+    ]
   },
   "/blog-afir-fotovoltaice-ferme-2026": {
     "question": "Cum justific puterea fotovoltaică atunci când consumul fermei este sezonier?",
@@ -1161,11 +1250,11 @@
     "answer": "Aceeași dimensiune SO poate apărea la ferme cu istoric și investiții diferite. Compară și momentul instalării, sectorul, componenta și condițiile specifice din cele două ghiduri înainte de a decide ce intervenție merită analizată.",
     "links": [
       [
-        "Agenția pentru Finanțarea Investițiilor Rurale (AFIR), Ghid final DR-12, capitolele 2.1–2.6 (Ghid final DR-12, Ediția I, Revizia 0, aprobat prin OMADR 268/17.09",
+        "AFIR – ghidul final DR-12, capitolele 2.1–2.6",
         "https://www.afir.ro/domenii-de-interventie/detalii-si-anexe-dr-12/"
       ],
       [
-        "Agenția pentru Finanțarea Investițiilor Rurale (AFIR), Ghidul solicitantului DR 14 (Ghid oficial final DR 14, referință verificată în registrul programului la 0",
+        "AFIR – ghidul final DR-14 pentru ferme mici",
         "https://www.afir.ro/api/file?url=%2Fmedia%2Fgk1nhmzi%2Fghidul-solicitantului-dr-14.pdf&filename=Ghidul%20Solicitantului%20DR%2014&filetype=pdf"
       ],
       [
