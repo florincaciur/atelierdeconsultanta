@@ -7,7 +7,7 @@ import { chromium } from 'playwright';
 import AxeBuilder from '@axe-core/playwright';
 const require=createRequire(import.meta.url), ROOT=path.resolve(import.meta.dirname,'..');
 const {fileForRoute}=require('../tools/structured-data-utils');
-const expected=['digitalizare-imm-regiunea-centru-apel-2','dr12-afir','diaspora-investeste-acasa','e-drive','pro-infra','e-move-ro','e-mobility-ro','sme-eco-tech','modernizare-microintreprinderi-ne-2','autoconsum-institutii-publice','dr14-afir','fondul-modernizare-pc1-stocare','fondul-modernizare-pc1-stocare-entitati-publice','pocidif-21','dr18-afir','afir-energie-autoconsum'];
+const expected=['digitalizare-imm-regiunea-centru-apel-2','diaspora-investeste-acasa','e-drive','pro-infra','e-move-ro','e-mobility-ro','sme-eco-tech','modernizare-microintreprinderi-ne-2','autoconsum-institutii-publice','fondul-modernizare-pc1-stocare','fondul-modernizare-pc1-stocare-entitati-publice','pocidif-21','dr18-afir','afir-energie-autoconsum','dr12-afir','dr14-afir'];
 const programs=require('../config/seo-programs.json').programs;
 const mime={'.html':'text/html','.js':'application/javascript','.css':'text/css','.svg':'image/svg+xml','.json':'application/json','.webp':'image/webp','.woff2':'font/woff2'};
 const server=http.createServer((req,res)=>{const u=new URL(req.url,'http://localhost').pathname;const f=path.extname(u)?path.join(ROOT,u):fileForRoute(ROOT,u);if(!f.startsWith(ROOT)||!fs.existsSync(f)){res.writeHead(404).end();return;}res.setHeader('Content-Type',mime[path.extname(f)]||'application/octet-stream');fs.createReadStream(f).pipe(res);});
@@ -35,6 +35,9 @@ try {
   for(const [i,id]of expected.entries()){
    const slide=page.locator('[data-priority-slide][aria-hidden="false"]');
    assert.equal(await slide.getAttribute('data-program-id'),id);
+   if(id==='dr12-afir' || id==='dr14-afir') {
+    assert.match(await slide.locator('.priority-program-status').innerText(),/apel închis/i);
+   }
    assert.equal(await slide.locator('.priority-program-link').getAttribute('href'),programs.find(p=>p.id===id).pageUrl);
    await slide.scrollIntoViewIfNeeded();
    const boxes=await slide.evaluate(el=>{const art=el.querySelector('.priority-program-art').getBoundingClientRect();return {overflow:document.documentElement.scrollWidth>innerWidth+1,overlaps:[...el.children].filter(x=>!x.classList.contains('priority-program-art')).some(x=>{const b=x.getBoundingClientRect();return b.right>art.left+2&&b.left<art.right-2&&b.bottom>art.top+2&&b.top<art.bottom-2})}});
@@ -52,6 +55,9 @@ try {
    if(index===8) await next.press('Enter');
    const link=page.locator(`#hero [data-hero-program-item][data-program-id="${id}"]`);
    await link.focus();
+   if(id==='dr12-afir' || id==='dr14-afir') {
+    assert.match(await page.locator('[data-hero-program-status]').innerText(),/apel închis/i);
+   }
    assert.equal(await page.locator('[data-hero-program-link]').getAttribute('href'),programs.find(p=>p.id===id).pageUrl);
   }
   const axe=await new AxeBuilder({page}).include('#hero').include('#priority-programs').withTags(['wcag2a','wcag2aa','wcag21aa','wcag22aa']).analyze();

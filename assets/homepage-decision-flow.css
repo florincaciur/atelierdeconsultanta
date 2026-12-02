@@ -42,8 +42,7 @@ body.page-family-home main > section {
   text-transform: uppercase;
 }
 
-#homepage-method,
-#homepage-analysis {
+#homepage-method {
   background: #f3f6fa;
 }
 
@@ -331,7 +330,7 @@ body.page-family-home main > section {
 }
 
 .homepage-explorer-tabs {
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   margin-bottom: .6rem;
 }
 
@@ -441,22 +440,6 @@ body.page-family-home main > section {
   color: #963a13;
   font-weight: 800;
   text-underline-offset: .22em;
-}
-
-#homepage-analysis {
-  background: linear-gradient(135deg, #0c2242, #153a63);
-  color: #fff;
-}
-
-#homepage-analysis.is-active {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-}
-
-#homepage-analysis h3,
-#homepage-analysis p {
-  color: #fff;
 }
 
 .homepage-flow-action {

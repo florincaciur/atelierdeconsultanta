@@ -298,8 +298,8 @@
         "image": "/assets/hero/hero-agriculture.webp",
         "beneficiary": null,
         "pageTitle": "DR 12 AFIR 2026: ghid final, eligibilitate și punctaj",
-        "carouselOrder": 2,
-        "heroOrder": 2,
+        "carouselOrder": 15,
+        "heroOrder": 15,
         "navigationOrder": 5,
         "calendar": {
           "phase": "implementation",
@@ -482,8 +482,8 @@
           "beneficiary": "Fermieri organizați juridic, cu ferme mici eligibile",
           "counties": "Național"
         },
-        "carouselOrder": 11,
-        "heroOrder": 11,
+        "carouselOrder": 16,
+        "heroOrder": 16,
         "navigationOrder": 6
       },
       "discovery": {
@@ -642,8 +642,8 @@
           "beneficiary": "Fermieri, cooperative și organizații de producători eligibile",
           "counties": "Național"
         },
-        "carouselOrder": 15,
-        "heroOrder": 15,
+        "carouselOrder": 13,
+        "heroOrder": 13,
         "navigationOrder": 12
       },
       "discovery": {
@@ -1085,8 +1085,8 @@
           "beneficiary": "Microîntreprinderi eligibile potrivit ghidului Apelului 2",
           "counties": "Bacău, Botoșani, Iași, Neamț, Suceava, Vaslui"
         },
-        "carouselOrder": 9,
-        "heroOrder": 9,
+        "carouselOrder": 8,
+        "heroOrder": 8,
         "navigationOrder": 2
       },
       "discovery": {
@@ -1393,8 +1393,8 @@
         "icon": "ph-sun",
         "image": "/assets/hero/hero-solar.webp",
         "beneficiary": "întreprinderi agricole, procesatori și OUAI/FOUAI",
-        "carouselOrder": 16,
-        "heroOrder": 16,
+        "carouselOrder": 14,
+        "heroOrder": 14,
         "navigationOrder": 16,
         "calendar": {
           "phase": "implementation",
@@ -1539,8 +1539,8 @@
         "image": "/assets/hero/hero-solar.webp",
         "beneficiary": "entități și instituții publice eligibile",
         "pageTitle": "PC1 Autoconsum 2026 – panouri fotovoltaice cu stocare pentru entități publice",
-        "carouselOrder": 10,
-        "heroOrder": 10,
+        "carouselOrder": 9,
+        "heroOrder": 9,
         "navigationOrder": 3,
         "calendar": {
           "phase": "implementation",
@@ -1682,8 +1682,8 @@
         "icon": "ph-battery-charging",
         "image": "/assets/hero/hero-solar.webp",
         "beneficiary": "entități publice cu instalații regenerabile existente",
-        "carouselOrder": 13,
-        "heroOrder": 13,
+        "carouselOrder": 11,
+        "heroOrder": 11,
         "navigationOrder": 9,
         "calendar": {
           "phase": "implementation",
@@ -1803,9 +1803,9 @@
         "icon": "ph-factory",
         "image": "/assets/hero/hero-solar.webp",
         "beneficiary": null,
-        "carouselOrder": 5,
+        "carouselOrder": 4,
         "navigationOrder": 10,
-        "heroOrder": 5,
+        "heroOrder": 4,
         "calendar": {
           "phase": "preparation",
           "beneficiary": "Întreprinderi eligibile pentru producția destinată infrastructurii de transport",
@@ -2174,8 +2174,8 @@
         "icon": "ph-battery-charging",
         "image": "/assets/hero/hero-solar.webp",
         "beneficiary": "Microîntreprinderi, IMM-uri și întreprinderi mari eligibile",
-        "carouselOrder": 6,
-        "heroOrder": 6,
+        "carouselOrder": 5,
+        "heroOrder": 5,
         "navigationOrder": 13,
         "calendar": {
           "phase": "preparation",
@@ -2336,8 +2336,8 @@
         "icon": "ph-duotone ph-circuitry",
         "image": "/assets/hero/hero-digital.webp",
         "beneficiary": null,
-        "carouselOrder": 14,
-        "heroOrder": 14,
+        "carouselOrder": 12,
+        "heroOrder": 12,
         "navigationOrder": 11,
         "calendar": {
           "phase": "implementation",
@@ -2536,8 +2536,8 @@
         "icon": "ph-house-line",
         "image": "/assets/hero/hero-local.webp",
         "beneficiary": "români din diaspora care înființează o întreprindere în România",
-        "carouselOrder": 3,
-        "heroOrder": 3,
+        "carouselOrder": 2,
+        "heroOrder": 2,
         "navigationOrder": 7,
         "calendar": {
           "phase": "preparation",
@@ -2683,8 +2683,8 @@
         "icon": "ph-bus",
         "image": "/assets/hero/hero-solar.webp",
         "beneficiary": "IMM-uri și operatori de transport rutier de persoane",
-        "carouselOrder": 4,
-        "heroOrder": 4,
+        "carouselOrder": 3,
+        "heroOrder": 3,
         "navigationOrder": 4,
         "calendar": {
           "phase": "preparation",
@@ -2832,8 +2832,8 @@
         "icon": "ph-charging-station",
         "image": "/assets/hero/hero-solar.webp",
         "beneficiary": "întreprinderi care dezvoltă infrastructură publică de reîncărcare",
-        "carouselOrder": 7,
-        "heroOrder": 7,
+        "carouselOrder": 6,
+        "heroOrder": 6,
         "navigationOrder": 14,
         "calendar": {
           "phase": "implementation",
@@ -2970,8 +2970,8 @@
         "icon": "ph-battery-high",
         "image": "/assets/hero/hero-solar.webp",
         "beneficiary": "întreprinderi care dezvoltă capacități de stocare stand-alone",
-        "carouselOrder": 12,
-        "heroOrder": 12,
+        "carouselOrder": 10,
+        "heroOrder": 10,
         "navigationOrder": 8,
         "calendar": {
           "phase": "implementation",
@@ -3441,8 +3441,8 @@
         "carousel": true,
         "hero": true,
         "order": 20,
-        "carouselOrder": 8,
-        "heroOrder": 8,
+        "carouselOrder": 7,
+        "heroOrder": 7,
         "navigationOrder": 1,
         "icon": "ph-leaf",
         "image": "/assets/hero/hero-business.webp",

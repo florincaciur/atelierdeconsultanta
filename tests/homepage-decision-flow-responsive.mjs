@@ -125,7 +125,7 @@ try {
     });
     assert(focusedTabIsVisible, "etapa selectată cu tastatura trebuie să fie vizibilă în lista de etape");
     await page.locator("[data-homepage-explorer-next]").click();
-    assert.match((await page.locator("[data-homepage-explorer-status]").textContent()).trim(), /^Secțiunea 2 din 4:/);
+    assert.match((await page.locator("[data-homepage-explorer-status]").textContent()).trim(), /^Secțiunea 2 din 3:/);
     assert.equal(await page.locator("[data-homepage-explorer-frame]").evaluateAll((frames) => frames.filter((node) => getComputedStyle(node).display !== "none").length), 1);
     if (viewport.width === 1366) {
       assert.equal(await page.locator("#homepage-method").evaluate(node => node.classList.contains("im-scroll-enabled")), false, "metoda nu trebuie să creeze scroll artificial");
@@ -210,7 +210,7 @@ try {
   assert.equal(await noScriptPage.locator("[data-hero-program-item]").first().getAttribute("role"), null, "fără JavaScript măsurile rămân linkuri obișnuite");
   assert.equal(await noScriptPage.locator("#contact-triage-form").count(), 1, "formularul trebuie să rămână în HTML fără JavaScript");
   assert.equal(await noScriptPage.locator("[data-homepage-method-frame]").evaluateAll(nodes => nodes.filter(node => getComputedStyle(node).display !== "none").length), 5);
-  assert.equal(await noScriptPage.locator("[data-homepage-explorer-frame]").evaluateAll(nodes => nodes.filter(node => getComputedStyle(node).display !== "none").length), 4);
+  assert.equal(await noScriptPage.locator("[data-homepage-explorer-frame]").evaluateAll(nodes => nodes.filter(node => getComputedStyle(node).display !== "none").length), 3);
   await noScriptPage.close();
 } finally {
   await browser.close();

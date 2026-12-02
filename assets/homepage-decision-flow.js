@@ -223,8 +223,8 @@
       nextSelector: "[data-homepage-explorer-next]",
       statusLabel: "Secțiunea",
       analyticsId: "homepage_explorer",
-      labels: ["Servicii", "Instrumente", "De ce FABER", "Comparație"],
-      markerPoints: [70, 230, 390, 550].map((x) => ({ x, y: 58 }))
+      labels: ["Servicii", "Instrumente", "De ce FABER"],
+      markerPoints: [70, 230, 390].map((x) => ({ x, y: 58 }))
     }));
   }
 

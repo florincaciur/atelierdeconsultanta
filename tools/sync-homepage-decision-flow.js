@@ -14,8 +14,8 @@ const CHECK_ONLY = process.argv.includes("--check");
 const HERO_END = "<!-- HOMEPAGE_DECISION_HERO_END -->";
 const START = "<!-- P1_21_HOMEPAGE_FLOW_START -->";
 const END = "<!-- P1_21_HOMEPAGE_FLOW_END -->";
-const STYLE = '<link rel="stylesheet" href="/assets/homepage-decision-flow.css?v=20260919-1" data-homepage-decision-flow-style="p1_22">';
-const SCRIPT = '<script src="/assets/homepage-decision-flow.js?v=20261129-1" defer="" data-homepage-decision-flow-script="p1_22"></script>';
+const STYLE = '<link rel="stylesheet" href="/assets/homepage-decision-flow.css?v=20261203-1" data-homepage-decision-flow-style="p1_22">';
+const SCRIPT = '<script src="/assets/homepage-decision-flow.js?v=20261203-1" defer="" data-homepage-decision-flow-script="p1_22"></script>';
 const FORM_ASSETS = '<link rel="stylesheet" href="/assets/contact-triage.css?v=20260831-3" data-home-contact-style="">\n  <script src="/assets/contact-triage.js?v=20261110-2" defer="" data-home-contact-script=""></script>';
 
 function esc(value) {
@@ -90,14 +90,6 @@ function renderExplorer() {
       title: "Metodologie și surse, nu promisiuni",
       text: "Află cine este FABER, cum verificăm statutul programelor și care sunt limitele analizei.",
       content: `<div class="homepage-proof-grid">${CONFIG.proofs.map((item, index) => renderExplorerCard(item, "Principiu", index)).join("\n")}</div>`
-    },
-    {
-      id: "homepage-analysis",
-      label: "Comparație",
-      eyebrow: CONFIG.recentAnalysis.eyebrow,
-      title: CONFIG.recentAnalysis.title,
-      text: CONFIG.recentAnalysis.text,
-      content: `<a class="homepage-flow-action" href="${esc(CONFIG.recentAnalysis.href)}">${esc(CONFIG.recentAnalysis.label)}</a>`
     }
   ];
   const tabs = frames.map((frame, index) => `<button type="button" role="tab" id="homepage-explorer-tab-${index + 1}" aria-controls="${frame.id}" aria-selected="${index === 0 ? "true" : "false"}"${index === 0 ? "" : ' tabindex="-1"'} data-homepage-explorer-tab data-explorer-index="${index}"><span>0${index + 1}</span>${esc(frame.label)}</button>`).join("\n");
@@ -108,11 +100,11 @@ function renderExplorer() {
   const nodes = frames.map((frame, index) => `<g class="homepage-explorer-node${index === 0 ? " is-active" : ""}" data-homepage-explorer-node data-explorer-index="${index}" transform="translate(${70 + index * 160} 58)"><circle r="17"></circle><text text-anchor="middle" dy="5">${index + 1}</text><title>${esc(frame.label)}</title></g>`).join("\n");
   return `<section id="homepage-explorer" class="homepage-flow-section homepage-explorer" aria-labelledby="homepage-explorer-title" data-homepage-explorer>
   <div class="homepage-flow-inner">
-    ${heading("Servicii, instrumente și verificare", "homepage-explorer-title", "Alege informația de care ai nevoie", "Servicii pentru proiectul tău, instrumente de pregătire, surse oficiale și comparații între programe.")}
+    ${heading("Servicii, instrumente și verificare", "homepage-explorer-title", "Alege informația de care ai nevoie", "Servicii pentru proiectul tău, instrumente de pregătire și surse oficiale.")}
     <div class="homepage-explorer-shell">
       <div class="homepage-explorer-tabs" role="tablist" aria-label="Alege secțiunea">${tabs}</div>
-      <svg class="homepage-explorer-svg" viewBox="0 0 620 110" aria-hidden="true" focusable="false">
-        <path d="M70 58 C130 10 170 106 230 58 S330 10 390 58 S490 106 550 58"></path>
+      <svg class="homepage-explorer-svg" viewBox="0 0 460 110" aria-hidden="true" focusable="false">
+        <path d="M70 58 C130 10 170 106 230 58 S330 10 390 58"></path>
         ${nodes}
         <g class="homepage-explorer-marker" data-homepage-explorer-marker><circle r="9"></circle><circle class="homepage-explorer-marker__pulse" r="17"></circle></g>
       </svg>
@@ -144,11 +136,6 @@ function renderCardSection(id, eyebrow, title, text, items, gridClass) {
 function renderProofs() {
   const cards = CONFIG.proofs.map((item) => `<article class="homepage-proof-card"><h3>${esc(item.title)}</h3><p>${esc(item.text)}</p></article>`).join("\n");
   return `<section id="homepage-proof" class="homepage-flow-section" aria-labelledby="homepage-proof-title"><div class="homepage-flow-inner">${heading("De ce FABER", "homepage-proof-title", "Decizii documentate, cu limite explicite", "Trei principii verificabile în modul în care publicăm și analizăm informația.")}<div class="homepage-proof-grid">${cards}</div></div></section>`;
-}
-
-function renderAnalysis() {
-  const item = CONFIG.recentAnalysis;
-  return `<section id="homepage-analysis" class="homepage-flow-section" aria-labelledby="homepage-analysis-title"><div class="homepage-flow-inner"><article class="homepage-analysis-card"><div><span class="homepage-eyebrow">${esc(item.eyebrow)}</span><h2 id="homepage-analysis-title">${esc(item.title)}</h2><p>${esc(item.text)}</p></div><a class="homepage-flow-action" href="${esc(item.href)}">${esc(item.label)}</a></article></div></section>`;
 }
 
 function renderContact() {
