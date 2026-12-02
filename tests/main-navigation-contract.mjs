@@ -144,8 +144,8 @@ try {
         await page.locator("#dropdownBtn").focus();
       } else {
         const compactBox = await page.locator(".nav-compact-cta").boundingBox();
-        if (width <= 600) assert.equal(compactBox, null, "Narrow navbar reserves space for readable logo");
-        else assert.ok(compactBox && compactBox.height >= 44 && compactBox.width >= 44, `${width}: compact CTA target is at least 44px`);
+        assert.ok(compactBox && compactBox.height >= 44 && compactBox.width >= 44, `${width}: compact CTA target is at least 44px`);
+        assert.ok(logoBox.x + logoBox.width <= compactBox.x && compactBox.x + compactBox.width <= nextControl.x, `${width}: logo, contact and menu do not overlap`);
         await page.locator("#hamburgerBtn").click();
         assert.equal(await page.locator("#hamburgerBtn").getAttribute("aria-expanded"), "true", "mobile menu announces open state");
         assert.equal(await page.locator("#mobileMenu").getAttribute("hidden"), null, "mobile menu becomes visible");

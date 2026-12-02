@@ -341,11 +341,18 @@
 }
 
 @media (max-width: 600px) {
-  #navbar .nav-compact-cta { display: none; }
+  #navbar .nav-logo { flex: 0 1 224px; }
+  #navbar .nav-mobile-actions { flex: 0 0 auto; }
+  #navbar .nav-compact-cta { max-width: 76px; padding: 4px 7px; line-height: 1.15; }
 }
 @media (max-width: 480px) {
   #navbar .nav-container { gap: 8px; padding: 0 12px; }
   #mobileMenu { padding-right: 12px; padding-left: 12px; }
+}
+
+@media (max-width: 359px) {
+  #navbar .nav-container { gap: 4px; padding: 0 8px; }
+  #navbar .nav-mobile-actions { gap: 4px; }
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -26,7 +26,7 @@
   "/digitalizare-imm-regiunea-centru-apel-2": {
     "question": "Ce exercițiu financiar verific pentru un proiect ERP depus la ADR Centru?",
     "answer": "Pentru o cerere depusă în decembrie 2026, verifică situațiile financiare pentru 2025. Dacă depui în ianuarie 2027, verifică situațiile pentru 2026 și aprobarea lor. Compară activitatea autorizată la punctul de lucru cu investiția din planul de digitalizare.",
-    "example": "Apelul PRC/1059/PRC_P2/OP1/RSO1.2/PRC_A32 are ca repere 2 decembrie 2026, ora 12.00, și 2 februarie 2027, ora 12.00. Ambele ore sunt cele ale României. La 2 decembrie, ora 15.44, exportul public MySMIS nu identifica distinct acest al doilea apel. Verifică disponibilitatea în cont după codul complet.",
+    "example": "Apelul PRC/1059/PRC_P2/OP1/RSO1.2/PRC_A32 are ca repere 2 decembrie 2026, ora 12.00, și 2 februarie 2027, ora 12.00. Ambele ore sunt cele ale României. În exportul public MySMIS din 2 decembrie, ora 15.44, al doilea apel nu apărea separat. Verifică disponibilitatea în cont după codul complet.",
     "links": [
       [
         "Clarificările ADR Centru privind dosarul (PDF)",
@@ -994,41 +994,11 @@
     "quick": [
       [
         "Alege județul investiției",
-        "#repere-solicitant"
+        "#ptj-mysmis-judete-solicitanti"
       ],
       [
         "Vezi codurile complete în MySMIS",
         "#ptj-mysmis-judete-solicitanti"
-      ]
-    ],
-    "choices": [
-      [
-        "Gorj",
-        "Apelul pentru microîntreprinderi PTJ/663 este finalizat. Consultă tabelul de mai jos pentru codul complet și autoritatea regională."
-      ],
-      [
-        "Hunedoara, în afara ITI Valea Jiului",
-        "Apelul pentru microîntreprinderi PTJ/669 este finalizat. Consultă tabelul de mai jos pentru codul complet și autoritatea regională."
-      ],
-      [
-        "Hunedoara, ITI Valea Jiului",
-        "Apelul pentru microîntreprinderi PTJ/670 este finalizat. Consultă tabelul de mai jos pentru codul complet și autoritatea regională."
-      ],
-      [
-        "Dolj",
-        "Apelul pentru microîntreprinderi PTJ/671 este finalizat. Consultă tabelul de mai jos pentru codul complet și autoritatea regională."
-      ],
-      [
-        "Galați",
-        "Apelul pentru microîntreprinderi PTJ/673 este finalizat. Consultă tabelul de mai jos pentru codul complet și autoritatea regională."
-      ],
-      [
-        "Prahova",
-        "Apelul pentru microîntreprinderi PTJ/677 este finalizat. Consultă tabelul de mai jos pentru codul complet și autoritatea regională."
-      ],
-      [
-        "Mureș",
-        "Apelul pentru microîntreprinderi PTJ/678 este finalizat. Consultă tabelul de mai jos pentru codul complet și autoritatea regională."
       ]
     ]
   },
