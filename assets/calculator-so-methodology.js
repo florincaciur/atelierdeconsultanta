@@ -134,7 +134,7 @@
         var active = cardIndex === current;
         card.hidden = !active;
         card.setAttribute("aria-hidden", String(!active));
-        card.setAttribute("role", "group");
+        if (card.tagName !== "ARTICLE") card.setAttribute("role", "group");
         card.setAttribute("aria-roledescription", "slide");
         card.setAttribute("aria-label", (cardIndex + 1) + " din " + cards.length);
         card.tabIndex = active ? 0 : -1;

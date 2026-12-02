@@ -129,3 +129,23 @@ body[data-site-immersive] .breadcrumb[data-breadcrumb] a {
   align-items: center;
   min-height: 24px;
 }
+
+/* Sources in dark editorial covers must remain readable over the artwork. */
+body[data-site-immersive] :is(.article-hero.hero--afir, .post-hero.hero--digital) .source-note a {
+  color: #fff;
+  background: #193748;
+  text-decoration: underline;
+  text-underline-offset: .15em;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
+body[data-site-immersive] .post-hero a[data-analytics-cta-id="dr12_vs_dr14_compare_project"] {
+  color: #fff;
+  background: #244b34 !important;
+}
+
+body[data-site-immersive] :is(.article-hero, .post-hero) :is(.source-note a, .hero-actions a):focus-visible {
+  outline: 3px solid #ffdc80;
+  outline-offset: 3px;
+}
