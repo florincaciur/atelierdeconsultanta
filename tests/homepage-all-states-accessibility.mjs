@@ -93,8 +93,10 @@ try {
       await page.locator('[data-homepage-method-tab]').nth(i).click();
       await audit(`method-${i + 1}`, '#homepage-method');
     }
-    for (let i = 1; i < 4; i++) {
-      await page.locator('[data-homepage-explorer-tab]').nth(i).click();
+    const explorerTabs = page.locator('[data-homepage-explorer-tab]');
+    const explorerCount = await explorerTabs.count();
+    for (let i = 1; i < explorerCount; i++) {
+      await explorerTabs.nth(i).click();
       await audit(`explorer-${i + 1}`, '#homepage-explorer');
     }
     await page.locator('.im-contact-disclosure > summary').click();
