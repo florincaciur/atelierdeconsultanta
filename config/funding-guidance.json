@@ -361,11 +361,11 @@
     "shareAlt": "PRO INFRA – producători eligibili, audit și stadiul schemei"
   },
   "/afir-autoconsum-agroalimentar": {
-    "question": "Ce raport AFIR se aplică unui proiect solar de peste 1 MW?",
-    "answer": "Pentru un proiect solar cu putere de peste 1 MW caută raportul AFIR etichetat „solar peste 1 MW” al sesiunii în care ai depus. Verifică identificatorul proiectului și notificarea individuală înainte de pregătirea actelor de contractare.",
+    "question": "Ce măsurători folosește proiectantul pentru a compara autoconsumul cu varianta cu stocare?",
+    "answer": "Proiectantul compară curba de sarcină a fermei sau a fabricii cu producția solară estimată la amplasament, pe aceleași intervale. Folosește facturile, datele contorului, puterea aprobată și programul sezonier al utilajelor. În studiul de fezabilitate, FABER poate estima consumul direct, surplusul și energia recuperabilă din baterie pentru fiecare putere analizată.",
     "links": [
       [
-        "Raportul de selecție AFIR pentru solar peste 1 MW",
+        "AFIR · raport final de selecție, componenta solar peste 1 MW",
         "https://www.afir.ro/info-la-zi/raport-final-de-selectie-schema-de-energie-solar-peste-1-mw/"
       ],
       [
@@ -375,9 +375,17 @@
       [
         "AFIR fotovoltaice pentru ferme: autoconsum și verificări",
         "/blog-afir-fotovoltaice-ferme-2026"
+      ],
+      [
+        "Studiu de fezabilitate pentru autoconsum agroalimentar",
+        "/studiu-fezabilitate-fonduri-europene"
+      ],
+      [
+        "Solicită analiza consumului pentru studiul de fezabilitate",
+        "/contact"
       ]
     ],
-    "example": "Solar peste 1 MW – raport final de selecție publicat de AFIR la 3 noiembrie 2026. Caută identificatorul proiectului, apoi folosește notificarea individuală pentru lista documentelor de contractare.",
+    "example": "La o fermă cu irigații, verifică și lunile în care pompele stau oprite. Pentru dosarele depuse, raportul final AFIR din 3 noiembrie 2026 privește componenta solar peste 1 MW. Compară identificatorul proiectului cu notificarea individuală înainte de a pregăti actele de contractare sau o clarificare a indicatorilor din studiu.",
     "title": "Autoconsum agroalimentar AFIR – selecție și contractare",
     "description": "Ai depus pentru energie solară în agricultură sau procesare? Identifică raportul AFIR după putere și verifică documentele din notificarea de contractare.",
     "quick": [
