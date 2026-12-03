@@ -602,8 +602,8 @@
     "shareAlt": "Diaspora Investește Acasă – condiții, credit și bănci BID"
   },
   "/dr-12-afir-instalarea-tinerilor-fermieri": {
-    "question": "Care este diferența dintre instalare prin DR-30 și consolidare prin DR-12?",
-    "answer": "DR-30 privește prima instalare a tânărului fermier. DR-12 privește consolidarea unei exploatații după instalare, în condițiile ghidului. Data preluării conducerii și documentele care o dovedesc sunt punctul de pornire al comparației.",
+    "question": "Cum aleg între prima instalare și consolidarea exploatației?",
+    "answer": "Dacă preiei pentru prima dată conducerea exploatației, verifică ghidul DR-30 și data de la care curge perioada de instalare. Dacă ești deja instalat și vrei să dezvolți exploatația, verifică profilul solicitantului și istoricul cerut de DR-12. În ambele cazuri documentează când ai devenit efectiv șeful exploatației.",
     "links": [
       [
         "Ghidul DR-30",
@@ -614,11 +614,23 @@
         "https://www.afir.ro/media/aqtlitop/ghidul-solicitantului-dr-12.pdf#page=8"
       ],
       [
-        "DR 12 AFIR 2026: ghid final, eligibilitate și punctaj",
+        "DR-12 · eligibilitate și componente după instalare",
         "/dr12-afir"
+      ],
+      [
+        "Consultanță AFIR pentru încadrarea exploatației",
+        "/consultanta-afir"
+      ],
+      [
+        "AFIR · ghidul final și anexele DR-12",
+        "https://www.afir.ro/domenii-de-interventie/detalii-si-anexe-dr-12/"
+      ],
+      [
+        "Solicită încadrarea pe baza datei instalării și a istoricului fermei",
+        "/contact"
       ]
     ],
-    "example": "Preiei acum conducerea fermei? Verifică data și actul prin care devii șef al exploatației în ghidul DR-30. Conduci deja exploatația? Compară data instalării și istoricul exploatației cu cerințele DR-12.",
+    "example": "Pregătește actul de preluare sau numire, documentele firmei și istoricul APIA ori al înregistrărilor zootehnice. FABER poate compara aceste date și investiția propusă cu ghidul intervenției. Pentru DR-12, fișa principală prezintă componentele sesiunii încheiate și documentele pentru cererile deja depuse.",
     "title": "DR-12 sau DR-30 – consolidarea fermei și prima instalare",
     "description": "Ești deja instalat ca șef al exploatației? Compară scopul DR-12 cu prima instalare prin DR-30 și identifică documentul care dovedește momentul instalării.",
     "quick": [
