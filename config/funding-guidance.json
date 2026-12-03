@@ -1059,15 +1059,15 @@
     "shareAlt": "PNRR România – componente, contracte și termene de implementare"
   },
   "/pocidif-21": {
-    "question": "Ce dovadă separă un proiect de inovare TIC de achiziția obișnuită de software?",
-    "answer": "Descrie funcția nouă a produsului TIC, problema tehnică rezolvată prin activitățile de inovare și indicatorul care dovedește rezultatul. Leagă aceste elemente de planul tehnic și de costurile aferente din dosar.",
+    "question": "Cum demonstrez noutatea și legătura dintre activități, echipă și buget?",
+    "answer": "Apelul PoCIDIF 2.1 pentru produse, aplicații și servicii TIC inovatoare este finalizat în MySMIS. Pentru a justifica noutatea unui produs, compară funcția dezvoltată cu soluțiile existente și explică dificultatea tehnică rezolvată. O licență cumpărată pentru uzul intern al firmei dovedește o achiziție, nu noutatea produsului.",
     "links": [
       [
         "Buget",
         "/cheltuieli-eligibile-pocidif-21"
       ],
       [
-        "Punctaj și documente",
+        "Documente și punctaj pentru proiectul TIC",
         "/documente-punctaj-pocidif-21"
       ],
       [
@@ -1075,15 +1075,23 @@
         "/eligibilitate-pocidif-21"
       ],
       [
-        "MIPE – ghidul PoCIDIF pentru produse și servicii TIC inovatoare",
+        "MIPE · Acțiunea 2.1, ghidul și Ordinul nr. 1.500/2026",
         "https://mfe.gov.ro/ghiduri_pocidif/pocidif-ghidul-solicitantului-dezvoltarea-de-noi-servicii-aplicatii-produse-prin-inovare-si-adoptarea-de-tehnologii-avansate-2/"
       ],
       [
         "Ordinul MIPE 1500/29.09.2026 · modificări și termen",
         "https://mfe.gov.ro/wp-content/uploads/2026/07/da09bb1133d05f75c137a6f1fa2cea4b.pdf"
+      ],
+      [
+        "Consultanță pentru clarificări tehnice și financiare",
+        "/consultanta-fonduri-europene"
+      ],
+      [
+        "Solicită analiza justificărilor tehnice și a bugetului",
+        "/contact"
       ]
     ],
-    "example": "Un exemplu de produs TIC este un modul de detectare a defectelor. În planul de cercetare descrie setul de test și metoda, iar la rezultat compară rata de detecție cu valoarea inițială folosind același set de date.",
+    "example": "De exemplu, la un modul pentru detectarea defectelor, compară performanța inițială și rezultatul pe același set de test. Pentru clarificări, FABER poate lega fiecare activitate de specialistul responsabil, orele bugetate, dovada testării și indicatorul din cerere.",
     "heading": "PoCIDIF 2.1 – inovare pentru IMM-uri TIC",
     "title": "PoCIDIF 2.1 – inovare TIC, documente și punctaj după depunere",
     "description": "Consultă condițiile și documentele sesiunii PoCIDIF 2.1 încheiate la 30 octombrie 2026. Verifică separat inovarea produsului, cheltuielile și grila.",
