@@ -393,19 +393,27 @@
     "shareAlt": "DR-14 AFIR – praguri SO și punctaj pe componente"
   },
   "/pro-infra": {
-    "question": "Poate pregăti o stație de asfalt investiția înainte de lansarea PRO INFRA?",
-    "answer": "O stație de asfalt poate pregăti datele de consum ale utilajului și legătura producției cu infrastructura de transport. Înainte de comenzi sau lucrări, verifică în schemă condiția privind începerea investiției și în anunțul MTI calendarul procedurii.",
+    "question": "Ce date despre utilaj și consum sunt necesare înainte de pregătirea dosarului?",
+    "answer": "Identifică utilajul prin serie, putere, combustibil și activitatea pentru care este folosit la infrastructura de transport. Măsoară consumul și producția pe aceeași perioadă. La o stație de asfalt, consumul pe tona produsă permite o comparație cu utilajul propus, la un volum și un regim de lucru comparabile.",
     "links": [
       [
-        "Schema PRO INFRA, art. 5, 13 și 16",
+        "Schema consolidată PRO INFRA · art. 5, 13 și 16",
         "https://legislatie.just.ro/Public/DetaliiDocument/306916"
       ],
       [
         "Fondul pentru Modernizare: apeluri de energie și statut",
         "/fondul-de-modernizare"
+      ],
+      [
+        "Consultanță pentru investiții PRO INFRA",
+        "/consultanta-fonduri-europene"
+      ],
+      [
+        "Trimite fișa utilajului și activitatea pentru care îl folosești",
+        "/contact"
       ]
     ],
-    "example": "Exemplu de stație de asfalt. Auditorul poate porni de la consumul de combustibil și tonele produse în aceeași perioadă. La înlocuirea unui utilaj, păstrează măsurătorile inițiale, seria utilajului și dovada scoaterii din uz cerută de schemă.",
+    "example": "Pune la dispoziție facturile de energie, orele de funcționare, producția înregistrată și fișele tehnice. FABER poate pregăti baza de comparație pentru auditor și verifica momentul începerii investiției. Schema aprobată prin Ordinul MTI nr. 2.292/2025, modificată prin Ordinul nr. 101/2026, stabilește cadrul. Calendarul și documentele de depunere se verifică în ghidul procedurii lansate.",
     "heading": "PRO INFRA – utilaje pentru producția de materiale",
     "title": "PRO INFRA – producători eligibili, audit și stadiul schemei",
     "description": "Verifică legătura producției cu infrastructura de transport, consumul utilajului înlocuit și documentele cerute. Urmărește anunțul de lansare al MTI.",
