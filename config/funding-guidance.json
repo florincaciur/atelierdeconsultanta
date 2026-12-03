@@ -983,15 +983,15 @@
     "shareAlt": "PC1 stocare publică – baterii la centrale regenerabile existente"
   },
   "/fonduri-regionale": {
-    "question": "Ce apeluri găsesc pentru un IMM din teritoriul ITI Țara Făgărașului?",
-    "answer": "Pentru o investiție IMM în Țara Făgărașului verifică intervenția Centru 1.4.3, apelul teritorial PRC/1057. Verifică localitatea în anexa teritorială și activitatea în lista CAEN actualizată înainte de a analiza bugetul.",
+    "question": "Ce autoritate și ce apel verific pentru județul și activitatea firmei?",
+    "answer": "Pornește de la județul investiției și selectează agenția pentru dezvoltare regională care îl acoperă. În calendarul ADR caută apelul după tipul firmei și obiectul proiectului. Deschide ghidul și verifică adresa punctului de lucru, codul CAEN și data la care se cere autorizarea. Confirmă stadiul apelului în MySMIS.",
     "links": [
       [
         "ADR Centru – competitivitatea IMM din teritoriile ITI",
         "https://www.regiocentru.ro/actiuni/1-4-3-cresterea-competitivitatii-imm-din-cadrul-iti/"
       ],
       [
-        "Registrul oficial MySMIS2021 al apelurilor validate 2021–2027",
+        "MySMIS · registrul apelurilor validate 2021–2027",
         "https://resurse.mysmis2021.gov.ro/ords/repo_bo/r/mysmis-2021/finantari-programe-2021-2027"
       ],
       [
@@ -1009,9 +1009,17 @@
       [
         "DTE2 Nord-Vest – documentații tehnico-economice și termen",
         "/dte2-nord-vest-documentatii-tehnico-economice"
+      ],
+      [
+        "Verificarea eligibilității investiției regionale",
+        "/verificare-eligibilitate-fonduri-europene"
+      ],
+      [
+        "Trimite județul și investiția pentru încadrare",
+        "/contact"
       ]
     ],
-    "example": "În Regiunea Centru, PRC/1057 privește ITI Microregiunea Țara Făgărașului, iar PRC/1232 privește ITI Moții, Țara de Piatră. Consultă anexa de teritoriu și lista activităților CAEN pentru amplasamentul concret.",
+    "example": "De exemplu, pentru un echipament de producție în Țara Făgărașului verifică intervenția Centru 1.4.3, PRC/1057, iar pentru o investiție digitală din Regiunea Centru verifică Acțiunea 2.2. Pentru ambele, FABER poate confrunta certificatul constatator și oferta cu regulile apelului ales.",
     "title": "Finanțări regionale pentru IMM – apeluri ADR după județ",
     "description": "Alege județul investiției și verifică apelul regional, localitatea eligibilă, calendarul și ghidul. Pentru intervențiile ITI verifică și teritoriul aprobat.",
     "topic": {
