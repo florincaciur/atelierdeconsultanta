@@ -124,8 +124,8 @@
     "shareAlt": "Start-Up Nation, ediția 2024 – cursuri și finanțarea firmelor"
   },
   "/e-drive": {
-    "question": "Ce măsură e-DRIVE privește investiția mea?",
-    "answer": "Pentru înlocuirea flotei unui IMM, consultă proiectul de ghid al Măsurii 1. Pentru transport rutier de pasageri, consultă Măsura 2. Plafoanele din exemplele de calcul provin din proiectele de ghid publicate de MTI la 3 noiembrie 2026.",
+    "question": "Ce măsură verific pentru flota mea și ce documente pregătesc?",
+    "answer": "Pentru înlocuirea vehiculelor din flota unui IMM, verifică Măsura 1 (proiect de ghid, ajutor de minimis). Pentru transport rutier de pasageri, verifică Măsura 2 (proiect de ghid, ajutor de stat), inclusiv când operatorul este IMM. Activitatea și categoria vehiculului determină ce condiții compari.",
     "links": [
       [
         "Măsura 1 – flotele IMM",
@@ -138,6 +138,18 @@
       [
         "Documentele MTI pentru cele două măsuri",
         "#sursele-cifrelor"
+      ],
+      [
+        "MTI · proiectele Măsurilor 1 și 2 din 3 noiembrie 2026",
+        "https://fonduri.mt.ro/transparenta/consultare-publica/fondul-pentru-modernizare/fm-mti-demareaza-procesul-de-consultare-publica-pentru-ghidurile-solicitantului-aferente-masurilor-1-si-2-ale-schemei-e-drive"
+      ],
+      [
+        "Consultanță pentru pregătirea dosarului e-DRIVE",
+        "/consultanta-fonduri-europene"
+      ],
+      [
+        "Solicită analiza flotei pentru măsura corespunzătoare",
+        "/contact"
       ]
     ],
     "title": "e-DRIVE – vehicule eligibile și proiectele de ghid",
@@ -154,7 +166,8 @@
         "Măsura 2 – transport rutier de pasageri",
         "#masura-2"
       ]
-    ]
+    ],
+    "example": "De exemplu, categoria din rubrica J a certificatului de înmatriculare se compară cu cea din cartea de identitate a vehiculului și cu oferta de înlocuire. Pentru consultanță e-DRIVE pregătește și istoricul utilizării, RCA, ITP și, pentru transportatori, actele de licențiere. FABER poate întocmi o fișă pe vehicul cu documentele lipsă și condițiile de reverificat la aprobarea ghidului."
   },
   "/calendar-fonduri-europene": {
     "question": "Ce se depune în decembrie 2026?",
