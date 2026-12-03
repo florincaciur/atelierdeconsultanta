@@ -253,8 +253,8 @@
     "shareAlt": "Digitalizarea IMM prin PNRR – recepție și dosarul proiectului"
   },
   "/dr12-afir": {
-    "question": "Când s-a închis fiecare componentă DR-12 și unde verific criteriul 6.2?",
-    "answer": "În sesiunea DR-12 din 2026, componenta Alte sectoare s-a închis la 11 noiembrie, iar cea zootehnică la 24 noiembrie, după epuizarea fondurilor. Pentru criteriul 6.2 verifică nota AFIR despre istoricul exploatației, alături de grila aplicabilă dosarului.",
+    "question": "Cum verific încadrarea pe componentă și ce documente justifică investiția după închiderea sesiunii?",
+    "answer": "AFIR indică fonduri epuizate la ambele componente DR-12 din 2026. Alte sectoare s-a închis la 11 noiembrie, iar Sector zootehnic la 24 noiembrie. Pentru o cerere depusă compară sectorul investiției și componenta din recipisă cu suprafețele APIA, efectivele din registrul exploatației și calculul producției standard (SO).",
     "links": [
       [
         "Nota AFIR pentru istoricul de la criteriul 6.2",
@@ -267,9 +267,25 @@
       [
         "Ce documente sunt necesare pentru DR-12?",
         "/intrebari/ce-documente-sunt-necesare-pentru-dr12"
+      ],
+      [
+        "Calculează SO pentru culturile și animalele fermei",
+        "/calculator-soc"
+      ],
+      [
+        "AFIR · componentele DR-12 și datele efective de închidere",
+        "https://depunerepspac.afir.ro/Sesiune/Lista"
+      ],
+      [
+        "Consultanță AFIR pentru dosarul DR-12",
+        "/consultanta-afir"
+      ],
+      [
+        "Trimite componenta, structura fermei și investiția",
+        "/contact"
       ]
     ],
-    "example": "La criteriul 6.2, dacă interogarea IACS–APIA după CNP nu arată vechimea cerută, nota AFIR din 6 noiembrie descrie verificarea inclusiv după CUI-ul entității în care a activat anterior reprezentantul legal. Compară perioadele și calitatea de șef al exploatației cu actele din dosar.",
+    "example": "Pentru criteriul 6.2, nota AFIR explică verificarea istoricului și după CUI dacă interogarea după CNP este insuficientă. FABER poate reconcilia calculul SO cu actele fermei și pregăti răspunsul la clarificări. Dacă proiectul include construcții, verificăm cu proiectantul capacitatea din temă, fluxul tehnologic, planurile și cantitățile din deviz.",
     "action": [
       "Verifică punctajul depus",
       "#dr12-punctaj"
