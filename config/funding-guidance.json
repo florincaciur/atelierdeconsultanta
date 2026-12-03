@@ -707,11 +707,11 @@
     "shareAlt": "Fondul pentru Modernizare – alege apelul după investiție"
   },
   "/fondul-de-modernizare-finantari-energie-fotovoltaice-autoconsum": {
-    "question": "Cum verific pragul de autoconsum pentru ediția PFM/527?",
-    "answer": "Folosește perioada și definițiile din ghidul ediției PFM/527. La o producție ipotetică de 1.000 MWh pe an, o pondere de 70% corespunde la 700 MWh utilizați pentru autoconsum. Arată ce măsurători susțin această valoare la locul proiectului.",
+    "question": "Ce conține analiza de autoconsum înainte de alegerea puterii instalate?",
+    "answer": "Suprapune curba de sarcină și producția estimată pentru fiecare interval la același punct de consum. În studiul de fezabilitate, FABER poate compara mai multe puteri fotovoltaice, cu și fără stocare. Pentru baterie calculează energia utilizabilă după pierderi și surplusul rămas în orele de vârf.",
     "links": [
       [
-        "MySMIS2021: apelurile pentru capacități regenerabile destinate autoconsumului sunt marcate FINALIZAT",
+        "MySMIS · situația apelurilor pentru autoconsum",
         "https://resurse.mysmis2021.gov.ro/ords/repo_bo/r/mysmis-2021/finantari-programe-2021-2027"
       ],
       [
@@ -721,9 +721,25 @@
       [
         "Fondul pentru Modernizare Energie regenerabilă",
         "/fondul-modernizare-energie-regenerabila-2026"
+      ],
+      [
+        "Autoconsum în instituții publice",
+        "/autoconsum-public-fotovoltaice-institutii-publice"
+      ],
+      [
+        "Autoconsum în ferme și industria alimentară",
+        "/afir-autoconsum-agroalimentar"
+      ],
+      [
+        "Studiu de fezabilitate pentru o centrală cu sau fără baterie",
+        "/studiu-fezabilitate-fonduri-europene"
+      ],
+      [
+        "Trimite consumul și amplasamentul pentru oferta de SF",
+        "/contact"
       ]
     ],
-    "example": "Formula anuală este energia autoconsumată din producția noii capacități împărțită la energia anuală produsă de aceasta. De exemplu, 700.000 kWh / 1.000.000 kWh = 70%. Pentru consum folosește măsurătorile din aceeași perioadă și din același perimetru.",
+    "example": "Exemplu ipotetic pentru ediția PFM/527, finalizată în MySMIS. Din 1.000 MWh produși într-un an, 700 MWh utilizați pentru consumul propriu înseamnă 70%. Pentru această ediție folosește definiția din Ordinul nr. 356/2024, § 1.3 și § 2.2. Pentru o instituție sau o fermă, verifică separat ghidul apelului aplicabil.",
     "title": "Autoconsum pentru firme – comparație PFM/320 și PFM/527",
     "description": "Compară edițiile pentru autoconsumul firmelor și metoda de verificare a pragului de 70%. Vezi ce indică facturile, consumul anual și producția estimată.",
     "shareImage": "https://atelierdeconsultanta.ro/assets/share/fondul-de-modernizare-finantari-energie-fotovoltaice-autoconsum.jpg",
