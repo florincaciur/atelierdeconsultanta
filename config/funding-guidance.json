@@ -746,11 +746,11 @@
     "shareAlt": "PFM/322 – capacități noi de energie regenerabilă"
   },
   "/fondul-modernizare-pc1-stocare": {
-    "question": "Ce plafon limitează grantul pentru o baterie stand-alone de o capacitate dată?",
-    "answer": "În sesiunea analizată, două repere sunt plafonul de 69.000 EUR/MWh și cel de 15 milioane EUR pe întreprindere. Pentru 100 MWh, primul calcul dă 6,9 milioane EUR. Pentru 250 MWh, calculul dă 17,25 milioane EUR, astfel că plafonul pe întreprindere limitează suma la 15 milioane EUR înainte de celelalte condiții.",
+    "question": "Cum se documentează separat puterea în MW, capacitatea în MWh și costurile eligibile?",
+    "answer": "În SF pentru o baterie autonomă, indică puterea de încărcare și descărcare în MW și energia stocată în MWh. La amplasamentul ales verifică limitele racordului. Pentru un ciclu precizează durata, energia utilă și pierderile. FABER poate corela fișele tehnice cu devizul, distingând costurile eligibile, costurile suportate de beneficiar și ajutorul solicitat.",
     "links": [
       [
-        "Ministerul Energiei – apelul pentru baterii independente",
+        "Ministerul Energiei · Ordinul nr. 915/2026 și anexa privind bateriile autonome",
         "https://energie.gov.ro/lansare-apel-sprijinirea-investitiilor-in-dezvoltarea-instalatiilor-autonome-stand-alone-de-stocare-in-baterii-a-energiei-electrice-cu-finantare-din-fondul-pentru-modernizare-p/"
       ],
       [
@@ -760,9 +760,17 @@
       [
         "PC1 Stocare 2026 pentru entități publice – baterii în spatele contorului",
         "/fondul-modernizare-pc1-stocare-entitati-publice"
+      ],
+      [
+        "Studiu de fezabilitate pentru stocarea energiei",
+        "/studiu-fezabilitate-fonduri-europene"
+      ],
+      [
+        "Solicită analiza tehnico-economică a sistemului de stocare",
+        "/contact"
       ]
     ],
-    "example": "Dacă la 100 MWh proiectul are numai 5 milioane EUR costuri eligibile, plafonul de 6,9 milioane EUR nu majorează costurile recunoscute. La 250 MWh și 20 milioane EUR costuri eligibile intervine mai întâi limita de 15 milioane EUR, sub rezerva celorlalte reguli.",
+    "example": "Exemple ipotetice pentru apelul încheiat, conform ghidului aprobat prin Ordinul nr. 915/2026. La 100 MWh × 69.000 EUR/MWh rezultă 6,9 milioane EUR. Dacă numai 5 milioane EUR sunt eligibile, acea valoare limitează sprijinul. La 250 MWh rezultă 17,25 milioane EUR înainte de plafonul de 15 milioane EUR pe întreprindere. Verifică și ajutoarele cumulate în cadrul schemei.",
     "title": "PC1 stocare stand-alone – plafon pe MWh și pe beneficiar",
     "description": "Vezi cum se aplică plafoanele pe MWh și pe beneficiar în apelul încheiat la 15 noiembrie 2026, cu exemple pentru capacități de stocare independente.",
     "shareImage": "https://atelierdeconsultanta.ro/assets/share/fondul-modernizare-pc1-stocare.jpg",
