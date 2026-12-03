@@ -310,7 +310,7 @@ Maparea de mai jos folosește snapshot-ul factual de bază verificat în registr
 | `fondul-modernizare-pc1-stocare` | `apel_inchis` | `CLOSED` | Apel închis — depunerea nu este deschisă | program_call | Termenul prelungit pentru depunere în MySMIS 2021 a fost 15 noiembrie 2026, ora 23:59, potrivit anunțului Ministerului Energiei din 22 octombrie. |
 | `programul-tranzitie-justa` | `calendar_estimativ` | `UNCONFIRMED` | Status neconfirmat — verifică sursa oficială | umbrella_program | Apelurile din program au stări distincte în MySMIS. |
 | `fondul-de-modernizare` | `calendar_estimativ` | `UNCONFIRMED` | Status neconfirmat — verifică sursa oficială | umbrella_program | Apelurile Fondului pentru Modernizare au stări distincte în MySMIS. |
-| `digitalizare-imm-regiunea-centru-apel-2` | `ghid_aprobat_nedeschis` | `SCHEDULED` | Apel programat — depuneri între 02.12.2026 și 02.02.2027 | program_call | Intervalul anunțat de ADR Centru a început la 2 decembrie, ora 12.00. La ora 15.44, exportul public MySMIS nu identifica separat al doilea apel. Verificarea transmiterii se face în cont după codul PRC/1059. |
+| `digitalizare-imm-regiunea-centru-apel-2` | `apel_deschis` | `OPEN` | Apel deschis — depuneri până la 02.02.2027 | program_call | Exportul MySMIS din 3 decembrie 2026 afișează DESCHIS pentru Acțiunea 2.2, apelul 2. Calendarul autorității stabilește termenul de depunere. |
 | `sme-eco-tech` | `apel_deschis` | `OPEN` | Apel deschis — depuneri până la 30.12.2026 | program_call | Ministerul Economiei a prelungit înscrierile până la 30 decembrie 2026, ora 20:00, în limita bugetului. |
 
 ## Păstrarea paginilor închise/finalizate

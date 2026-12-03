@@ -2881,14 +2881,20 @@
       "reviewerRole": "Revizuire editorială și conformitate",
       "attributionType": "organization",
       "personalNameConsent": false,
-      "verifiedAt": "2026-11-29",
+      "verifiedAt": "2026-12-03",
       "officialSourceName": "ADR Centru",
       "officialSourceUrl": "https://www.regiocentru.ro/actiuni/2-2-intreprinderi-digitale-pentru-o-economie-avansata-apel-2/",
       "sourceVersion": "Ghidul solicitantului, versiunea 2, cu Corrigendum 1 publicat de ADR Centru la 25.11.2026",
-      "nextReviewAt": "2026-12-02",
-      "lastMeaningfulUpdate": "2026-11-29",
-      "statusSnapshot": "ghid_aprobat_nedeschis",
+      "nextReviewAt": "2026-12-10",
+      "lastMeaningfulUpdate": "2026-12-03",
+      "statusSnapshot": "apel_deschis",
       "changelog": [
+        {
+          "date": "2026-12-03",
+          "summary": "Exportul public MySMIS confirmă deschiderea apelului 2 din Acțiunea 2.2.",
+          "reviewer": "Echipa editorială FABER",
+          "meaningful": true
+        },
         {
           "date": "2026-11-29",
           "summary": "Corrigendum 1 stabilește anul financiar de referință pentru firmele care depun în 2027 și modifică punctajul pentru numărul de utilizatori.",

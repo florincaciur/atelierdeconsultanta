@@ -41,7 +41,7 @@ Snapshot factual de bază al programelor: **2026-08-23**. Fiecare înregistrare 
 | `fondul-modernizare-pc1-stocare` | Ministerul Energiei | `CLOSED` | 2026-11-29 | 2026-11-29 |
 | `programul-tranzitie-justa` | Ministerul Investițiilor și Proiectelor Europene – MySMIS2021 | `UNCONFIRMED` | 2026-11-29 | 2026-11-29 |
 | `fondul-de-modernizare` | Ministerul Investițiilor și Proiectelor Europene – MySMIS2021 | `UNCONFIRMED` | 2026-11-29 | 2026-11-29 |
-| `digitalizare-imm-regiunea-centru-apel-2` | ADR Centru | `SCHEDULED` | 2026-11-29 | 2026-11-29 |
+| `digitalizare-imm-regiunea-centru-apel-2` | ADR Centru | `OPEN` | 2026-12-03 | 2026-12-03 |
 | `sme-eco-tech` | Ministerul Economiei, Digitalizării, Antreprenoriatului și Turismului | `OPEN` | 2026-11-29 | 2026-11-29 |
 
 ## `program-regional-nord-est` — Programul Regional Nord-Est 2021–2027
@@ -1302,11 +1302,11 @@ Snapshot factual de bază al programelor: **2026-08-23**. Fiecare înregistrare 
 | Autoritate | ADR Centru |
 | Fond / program | Programul Regiunea Centru 2021–2027 |
 | Temei / document | Ghidul solicitantului, versiunea 2, cu Corrigendum 1 publicat de ADR Centru la 25.11.2026 — [document oficial](https://www.regiocentru.ro/actiuni/2-2-intreprinderi-digitale-pentru-o-economie-avansata-apel-2/) |
-| Stadiu | SCHEDULED — Calendar ADR Centru: 2 decembrie 2026 – 2 februarie 2027, ora 12.00 |
+| Stadiu | OPEN — Apelul 2 deschis · termen 2 februarie 2027, ora 12.00 |
 | Sesiune | [Comunicat ADR Centru și calendarul MySMIS](https://www.regiocentru.ro/lansarea-celui-de-al-doilea-apel-de-finantare-pentru-digitalizarea-imm-urilor/) (`registry:adr-centru-digitalizare-apel-2-sesiune`, verificat 2026-11-09) |
 | Data deschiderii | 02.12.2026 |
 | Deadline | 02.02.2027 |
-| Prelungiri | Documentația oficială publicată și verificată la 29.11.2026 nu stabilește încă această informație. |
+| Prelungiri | Documentația oficială publicată și verificată la 03.12.2026 nu stabilește încă această informație. |
 | Buget | 14.113.032 EUR |
 | Grant minim | 15.000 EUR / proiect |
 | Grant maxim | 200.000 EUR / proiect |
@@ -1314,29 +1314,29 @@ Snapshot factual de bază al programelor: **2026-08-23**. Fiecare înregistrare 
 | Cofinanțare | Minimum 10% din cheltuielile eligibile, plus cheltuielile neeligibile. |
 | Beneficiari | Microîntreprinderi, întreprinderi mici și mijlocii cu proiecte de digitalizare a activităților existente în Regiunea Centru. |
 | Regiune | regional |
-| CAEN | Documentația oficială publicată și verificată la 29.11.2026 nu stabilește încă această informație. |
-| Prag SO | Documentația oficială publicată și verificată la 29.11.2026 nu stabilește încă această informație. |
-| Investiții | Documentația oficială publicată și verificată la 29.11.2026 nu stabilește încă această informație. |
-| Cheltuieli eligibile | Documentația oficială publicată și verificată la 29.11.2026 nu stabilește încă această informație. |
-| Cheltuieli neeligibile | Documentația oficială publicată și verificată la 29.11.2026 nu stabilește încă această informație. |
+| CAEN | Documentația oficială publicată și verificată la 03.12.2026 nu stabilește încă această informație. |
+| Prag SO | Documentația oficială publicată și verificată la 03.12.2026 nu stabilește încă această informație. |
+| Investiții | Documentația oficială publicată și verificată la 03.12.2026 nu stabilește încă această informație. |
+| Cheltuieli eligibile | Documentația oficială publicată și verificată la 03.12.2026 nu stabilește încă această informație. |
+| Cheltuieli neeligibile | Documentația oficială publicată și verificată la 03.12.2026 nu stabilește încă această informație. |
 | Condiții critice | Investiția se realizează în Alba, Brașov, Covasna, Harghita, Mureș sau Sibiu, în mediul urban ori rural.; Firma are cel puțin un an fiscal integral de activitate și profit net sau din exploatare pozitiv în anul fiscal anterior depunerii.; Se verifică salariații, codurile CAEN autorizate, veniturile din activitățile vizate și domeniile excluse din Anexa 3.; Sunt obligatorii activele necorporale eligibile, auditul inițial de maturitate digitală, planul de digitalizare și macheta financiară.; Plafonul de minimis este de 300.000 EUR pe întreprindere unică în orice perioadă de trei ani. Consultanța este plafonată la 5% din cheltuielile activității de bază.; Pragul de calitate este de 50 de puncte. Contractarea în prima tranșă aplică pragul de 85 de puncte și limita bugetului.; Pentru o cerere depusă în 2026, firma trebuia înființată până la 3 ianuarie 2025 și să aibă profit net sau din exploatare la 31 decembrie 2025. Pentru o cerere depusă în 2027, datele de referință sunt 5 ianuarie 2026 pentru înființare și 31 decembrie 2026 pentru profit.; Pentru a dovedi sursa veniturilor, grila actualizată acceptă raportul de expertiză contabilă sau balanța analitică. La criteriul 1.4, doi utilizatori primesc un punct, iar între trei și zece utilizatori se acordă cinci puncte. |
 | Documente | [Pagina apelului și documentele publicate de ADR Centru](https://www.regiocentru.ro/actiuni/2-2-intreprinderi-digitale-pentru-o-economie-avansata-apel-2/)<br>[Ghidul solicitantului, versiunea 2 – Acțiunea 2.2, Apelul 2](https://www.regiocentru.ro/wp-content/uploads/2026/10/Ghidul-solicitantului-Corrigendum-%E2%80%93-Actiunea-2.2-%E2%80%93-Apel-2.pdf)<br>[Schema de ajutor de minimis, Dispoziția nr. 488/27.10.2026](https://www.regiocentru.ro/schema-de-ajutor-de-minimis-aferenta-investitiilor-din-cadrul-actiunii-2-2-intreprinderi-digitale-pentru-o-economie-avansata-apel-2/)<br>[Comunicat ADR Centru și calendarul MySMIS](https://www.regiocentru.ro/lansarea-celui-de-al-doilea-apel-de-finantare-pentru-digitalizarea-imm-urilor/)<br>[ADR Centru: Corrigendum 1 și sinteza modificărilor](https://www.regiocentru.ro/wp-content/uploads/2026/10/Sinteza-modificarilor-Corrigendum-%E2%80%93-Actiunea-2.2-%E2%80%93-Apel-2.pdf) |
-| Indicatori | Documentația oficială publicată și verificată la 29.11.2026 nu stabilește încă această informație. |
-| Selecție / punctaj | Documentația oficială publicată și verificată la 29.11.2026 nu stabilește încă această informație. |
-| Ajutor de stat / de minimis | Documentația oficială publicată și verificată la 29.11.2026 nu stabilește încă această informație. |
-| Implementare | Documentația oficială publicată și verificată la 29.11.2026 nu stabilește încă această informație. |
-| Monitorizare | Documentația oficială publicată și verificată la 29.11.2026 nu stabilește încă această informație. |
+| Indicatori | Documentația oficială publicată și verificată la 03.12.2026 nu stabilește încă această informație. |
+| Selecție / punctaj | Documentația oficială publicată și verificată la 03.12.2026 nu stabilește încă această informație. |
+| Ajutor de stat / de minimis | Documentația oficială publicată și verificată la 03.12.2026 nu stabilește încă această informație. |
+| Implementare | Documentația oficială publicată și verificată la 03.12.2026 nu stabilește încă această informație. |
+| Monitorizare | Documentația oficială publicată și verificată la 03.12.2026 nu stabilește încă această informație. |
 | Surse oficiale | [Pagina apelului și documentele publicate de ADR Centru](https://www.regiocentru.ro/actiuni/2-2-intreprinderi-digitale-pentru-o-economie-avansata-apel-2/)<br>[Ghidul solicitantului, versiunea 2 – Acțiunea 2.2, Apelul 2](https://www.regiocentru.ro/wp-content/uploads/2026/10/Ghidul-solicitantului-Corrigendum-%E2%80%93-Actiunea-2.2-%E2%80%93-Apel-2.pdf)<br>[Schema de ajutor de minimis, Dispoziția nr. 488/27.10.2026](https://www.regiocentru.ro/schema-de-ajutor-de-minimis-aferenta-investitiilor-din-cadrul-actiunii-2-2-intreprinderi-digitale-pentru-o-economie-avansata-apel-2/)<br>[Comunicat ADR Centru și calendarul MySMIS](https://www.regiocentru.ro/lansarea-celui-de-al-doilea-apel-de-finantare-pentru-digitalizarea-imm-urilor/)<br>[ADR Centru: Corrigendum 1 și sinteza modificărilor](https://www.regiocentru.ro/wp-content/uploads/2026/10/Sinteza-modificarilor-Corrigendum-%E2%80%93-Actiunea-2.2-%E2%80%93-Apel-2.pdf) |
 | Latest official update | 2026-11-25 — [Ghidul solicitantului, versiunea 2, cu Corrigendum 1 publicat de ADR Centru la 25.11.2026](https://www.regiocentru.ro/actiuni/2-2-intreprinderi-digitale-pentru-o-economie-avansata-apel-2/) |
-| verifiedAt | 2026-11-29 |
-| Pagină oficială program/apel | [Pagina apelului și documentele publicate de ADR Centru](https://www.regiocentru.ro/actiuni/2-2-intreprinderi-digitale-pentru-o-economie-avansata-apel-2/) (`program`, verificat 2026-11-29) |
+| verifiedAt | 2026-12-03 |
+| Pagină oficială program/apel | [Pagina apelului și documentele publicate de ADR Centru](https://www.regiocentru.ro/actiuni/2-2-intreprinderi-digitale-pentru-o-economie-avansata-apel-2/) (`program`, verificat 2026-12-03) |
 | Ghid | [Ghidul solicitantului, versiunea 2 – Acțiunea 2.2, Apelul 2](https://www.regiocentru.ro/wp-content/uploads/2026/10/Ghidul-solicitantului-Corrigendum-%E2%80%93-Actiunea-2.2-%E2%80%93-Apel-2.pdf) (`registry:adr-centru-digi2-guide-v2`, verificat 2026-11-29) |
-| Anexe | [Anexele apelului, inclusiv lista CAEN și grila ETF](https://www.regiocentru.ro/actiuni/2-2-intreprinderi-digitale-pentru-o-economie-avansata-apel-2/) (`program`, verificat 2026-11-29) |
+| Anexe | [Anexele apelului, inclusiv lista CAEN și grila ETF](https://www.regiocentru.ro/actiuni/2-2-intreprinderi-digitale-pentru-o-economie-avansata-apel-2/) (`program`, verificat 2026-12-03) |
 | Schemă / ordin | [Schema de ajutor de minimis, Dispoziția nr. 488/27.10.2026](https://www.regiocentru.ro/schema-de-ajutor-de-minimis-aferenta-investitiilor-din-cadrul-actiunii-2-2-intreprinderi-digitale-pentru-o-economie-avansata-apel-2/) (`registry:adr-centru-digitalizare-apel-2-minimis`, verificat 2026-11-09) |
 | Anunț sesiune | [Comunicat ADR Centru și calendarul MySMIS](https://www.regiocentru.ro/lansarea-celui-de-al-doilea-apel-de-finantare-pentru-digitalizarea-imm-urilor/) (`registry:adr-centru-digitalizare-apel-2-sesiune`, verificat 2026-11-09) |
 | Corrigenda / erate | [ADR Centru: Corrigendum 1 și sinteza modificărilor](https://www.regiocentru.ro/wp-content/uploads/2026/10/Sinteza-modificarilor-Corrigendum-%E2%80%93-Actiunea-2.2-%E2%80%93-Apel-2.pdf) (`registry:adr-centru-digi2-corrigendum1`, verificat 2026-11-29) |
-| Clarificări | — Neidentificat separat în sursele oficiale înregistrate la 2026-11-29; nu se presupune inexistența documentului. |
-| Sursă primară în registry-ul operațional | [Ghidul solicitantului, versiunea 2, cu Corrigendum 1 publicat de ADR Centru la 25.11.2026](https://www.regiocentru.ro/actiuni/2-2-intreprinderi-digitale-pentru-o-economie-avansata-apel-2/) (verificat 2026-11-29) |
+| Clarificări | — Neidentificat separat în sursele oficiale înregistrate la 2026-12-03; nu se presupune inexistența documentului. |
+| Sursă primară în registry-ul operațional | [Ghidul solicitantului, versiunea 2, cu Corrigendum 1 publicat de ADR Centru la 25.11.2026](https://www.regiocentru.ro/actiuni/2-2-intreprinderi-digitale-pentru-o-economie-avansata-apel-2/) (verificat 2026-12-03) |
 | Chei surse repo | `digitalizare-imm-regiunea-centru-apel-2` |
 | Notes | Ghidul cu Corrigendum 1 păstrează perioada de depunere. Anul depunerii stabilește exercițiul pentru care se verifică profitul. În pagina apelului, ADR publică identificatorul complet PRC/1059/PRC_P2/OP1/RSO1.2/PRC_A32. Sinteza corrigendumului folosește forma PRC/1059/PRC_P2/OP1. |
 

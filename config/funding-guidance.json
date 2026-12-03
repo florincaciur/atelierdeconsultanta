@@ -40,9 +40,9 @@
     "shareAlt": "e-MOVE RO Submăsura 3 – calendar MySMIS și stații publice"
   },
   "/digitalizare-imm-regiunea-centru-apel-2": {
-    "question": "Ce exercițiu financiar verific pentru un proiect ERP depus la ADR Centru?",
-    "answer": "Pentru o cerere depusă în decembrie 2026, verifică situațiile financiare pentru 2025. Dacă depui în ianuarie 2027, verifică situațiile pentru 2026 și aprobarea lor. Compară activitatea autorizată la punctul de lucru cu investiția din planul de digitalizare.",
-    "example": "Apelul PRC/1059/PRC_P2/OP1/RSO1.2/PRC_A32 are ca repere 2 decembrie 2026, ora 12.00, și 2 februarie 2027, ora 12.00. Ambele ore sunt cele ale României. În exportul public MySMIS din 2 decembrie, ora 15.44, al doilea apel nu apărea separat. Verifică disponibilitatea în cont după codul complet.",
+    "question": "Cum verific versiunea ghidului, eligibilitatea firmei și bugetul digital?",
+    "answer": "Pentru PRC/1059, folosește versiunea 2 a ghidului 2.2, Corrigendum 1 și răspunsurile ADR Centru. Verifică anul fiscal integral de activitate și profitul pe baza exercițiului anterior depunerii. ADR stabilește intervalul 2 decembrie 2026 – 2 februarie 2027, ora 12.00 la ambele capete. La 3 decembrie, MySMIS afișează apelul 2 ca DESCHIS.",
+    "example": "Pentru un ERP, descrie procesul actual, utilizatorii și rezultatul măsurabil după instalare. FABER poate verifica datele firmei și poate asocia fiecărui indicator licențele, serviciile, ofertele și dovezile prevăzute în planul de digitalizare. Dacă depui în 2027, verifică aprobarea situațiilor financiare pentru 2026.",
     "links": [
       [
         "Clarificările ADR Centru privind dosarul (PDF)",
@@ -53,7 +53,7 @@
         "https://www.regiocentru.ro/corrigendum-la-ghidul-solicitantului-aferent-actiunii-2-2-intreprinderi-digitale-pentru-o-economie-avansata-apel-2/"
       ],
       [
-        "Documentația și clarificările apelului 2",
+        "ADR Centru · ghidul 2.2, versiunea 2, corrigendum și întrebări frecvente",
         "https://www.regiocentru.ro/actiuni/2-2-intreprinderi-digitale-pentru-o-economie-avansata-apel-2/"
       ],
       [
@@ -63,6 +63,18 @@
       [
         "Investiție productivă într-un teritoriu ITI",
         "/competitivitate-imm-iti-centru"
+      ],
+      [
+        "MySMIS · Acțiunea 2.2, apelul 2",
+        "https://resurse.mysmis2021.gov.ro/ords/repo_bo/r/mysmis-2021/finantari-programe-2021-2027"
+      ],
+      [
+        "Consultanță pentru digitalizarea IMM în Regiunea Centru",
+        "/consultanta-fonduri-europene"
+      ],
+      [
+        "Trimite județul, aplicațiile vizate și situația firmei",
+        "/contact"
       ]
     ],
     "title": "Digitalizare IMM Centru 2.2 – calendar, CAEN și grant",
