@@ -483,8 +483,8 @@
     "shareAlt": "Autoconsum agroalimentar AFIR – selecție și contractare"
   },
   "/apeluri-gal": {
-    "question": "Cum aflu dacă localitatea mea este în teritoriul unui apel GAL?",
-    "answer": "Identifică UAT-ul investiției în strategia de dezvoltare locală a GAL-ului. Deschide apoi fișa intervenției și apelul din portalul AFIR și compară teritoriul, categoria de beneficiar și termenul cu ghidul local.",
+    "question": "Cum aflu GAL-ul și intervenția aplicabilă localității proiectului?",
+    "answer": "Caută comuna investiției în teritoriul GAL, apoi deschide strategia de dezvoltare locală. Alege fișa care corespunde solicitantului și investiției. Verifică în calendarul GAL și pe portalul AFIR numărul apelului, ghidul, termenul și eventualele prelungiri.",
     "links": [
       [
         "GAL Ținutul Bârsei · teritoriul din SDL",
@@ -499,11 +499,19 @@
         "https://gal.afir.ro/GalApel/Lista?g=191f5d6b-dcb7-41db-b1cc-c62496611dad"
       ],
       [
-        "GAL AFIR / DR-36 prin Grupuri de Acțiune Locală",
+        "Cadrul DR-36 pentru proiecte locale",
         "/gal-afir"
+      ],
+      [
+        "AFIR · platforma GAL, lista apelurilor și termenele locale",
+        "https://gal.afir.ro/"
+      ],
+      [
+        "Trimite comuna și activitatea pentru verificarea apelului local",
+        "/contact"
       ]
     ],
-    "example": "Exemplu din arhivă. Comuna Hărman, județul Brașov, figurează în strategia GAL Ținutul Bârsei. Apelul local nr. 2 pentru investiții publice a avut termenul 26 noiembrie 2026, ora 23.59.",
+    "example": "De exemplu, Hărman apare în strategia GAL Ținutul Bârsei. Apelul local nr. 2 pentru investiții publice a avut termenul 26 noiembrie 2026. Pentru o solicitare nouă, FABER poate verifica intervenția disponibilă la data cererii și grila aplicabilă localității. Pregătește comuna, categoria solicitantului și descrierea investiției.",
     "action": [
       "Caută apelul în teritoriul meu",
       "#repere-solicitant"
