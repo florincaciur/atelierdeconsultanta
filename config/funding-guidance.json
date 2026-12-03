@@ -306,8 +306,8 @@
     "shareAlt": "DR-12 AFIR 2026 – sesiune închisă, componente și punctaj"
   },
   "/dr14": {
-    "question": "Ce se schimbă în dosarul DR-14 când echipamentul necesită montaj?",
-    "answer": "Un echipament care necesită montaj sau instalare se verifică pe componenta sectorială potrivită, inclusiv atunci când lucrarea nu cere autorizație de construire. Compară descrierea tehnică din ofertă cu anexa componentei DR-14.",
+    "question": "Cum verific dimensiunea economică și documentele pentru o fermă mică?",
+    "answer": "Pentru DR-14, însumează producția standard a culturilor și a animalelor înregistrate pe exploatație. Folosește codul, unitatea și coeficientul AFIR pentru fiecare poziție. Compară totalul și sectorul majoritar cu intervalul SO și categoria de fermă din ghidul sesiunii.",
     "links": [
       [
         "Simulează dimensiunea fermei",
@@ -328,9 +328,25 @@
       [
         "DR-16 – legume și cartofi, fonduri epuizate",
         "/fonduri-europene-agricultura#dr16-legume-cartofi"
+      ],
+      [
+        "Consultanță AFIR pentru investiții în ferme mici",
+        "/consultanta-afir"
+      ],
+      [
+        "AFIR · SOC 2020, anexa 1, rândul C1110T",
+        "https://www.afir.ro/api/file?filename=Lista+detaliata+a+Coeficientilor+standard+output+SOC+2020+nov+2024&filetype=pdf&url=%2Fmedia%2Fye3ppryg%2Flista-detaliata-a-coeficientilor-standard-output-soc-2020-nov-2024.pdf#page=1"
+      ],
+      [
+        "Calculator SO pentru verificarea dimensiunii fermei",
+        "/calculator-soc"
+      ],
+      [
+        "Solicită verificarea calculului SO și a investiției",
+        "/contact"
       ]
     ],
-    "example": "O semănătoare mobilă și o instalație fixată într-o hală pot avea costuri de instalare diferite. Cere în ofertă poziții distincte pentru echipament și montaj, apoi compară-le cu anexa sectorului ales.",
+    "example": "Exemplu ipotetic pentru o fermă vegetală cultivată exclusiv cu grâu comun. În anexa SOC 2020, C1110T are 777,94 euro/ha. Pentru 10 ha, calculul este 10 × 777,94 = 7.779,40 euro SO. FABER poate confrunta suprafața cu declarația APIA, efectivele cu registrul exploatației și componenta cu oferta, inclusiv montajul.",
     "action": [
       "Verifică dimensiunea fermei",
       "#dr14-calculator"
