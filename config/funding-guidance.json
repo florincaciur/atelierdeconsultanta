@@ -761,8 +761,8 @@
     "shareAlt": "PC1 stocare stand-alone – plafon pe MWh și pe beneficiar"
   },
   "/fondul-modernizare-pc1-stocare-entitati-publice": {
-    "question": "Unde se încadrează bateria unei primării care are deja panouri fotovoltaice?",
-    "answer": "O primărie care adaugă o baterie unei centrale regenerabile existente verifică fișa PC1 Stocare pentru entități publice. Pregătește datele centralei, ale punctului de măsurare și ale consumului pentru analiza amplasării bateriei în spatele contorului.",
+    "question": "Ce trebuie să demonstreze instituția despre producția existentă și stocarea din spatele contorului?",
+    "answer": "Instituția trebuie să poată identifica centrala regenerabilă existentă, punctul de măsurare și bateria conectată în spatele contorului. Compară producția și consumul pe aceleași intervale. Diferența pozitivă indică surplusul care ar putea fi stocat pentru orele cu deficit.",
     "links": [
       [
         "AFIR – stocare la capacitățile beneficiarilor publici",
@@ -775,9 +775,21 @@
       [
         "PC1 Autoconsum 2026 pentru entități publice – producție solară și stocare integrată",
         "/autoconsum-public-fotovoltaice-institutii-publice"
+      ],
+      [
+        "AFIR · scopul apelului de stocare și anexele pentru entități publice",
+        "https://www.afir.ro/domenii-de-interventie/detalii-si-anexe-stocare-energie-beneficiari-publici/"
+      ],
+      [
+        "Proiectare pentru integrarea bateriei la centrala existentă",
+        "/proiectare-fonduri-europene"
+      ],
+      [
+        "Solicită o analiză a instalației și a consumului",
+        "/contact"
       ]
     ],
-    "example": "Exemplu de primărie. Leagă procesul-verbal de punere în funcțiune a centralei de schema monofilară, de punctul de măsurare și de curbele de consum. Aceste documente ajută la justificarea capacității propuse a bateriei.",
+    "example": "Pentru proiectarea stocării, pune la dispoziție procesul-verbal de punere în funcțiune, schema monofilară, datele invertoarelor și curbele de sarcină. FABER poate verifica împreună cu proiectantul limitele racordului și compatibilitatea echipamentelor și poate compara puterea de încărcare cu energia utilă după pierderi. Pentru o centrală nouă cu baterie integrată, consultă apelul de autoconsum public.",
     "title": "PC1 stocare publică – baterii la centrale regenerabile existente",
     "description": "Vezi documentele pentru o baterie în spatele contorului la o entitate publică și diferența față de proiectele cu panouri noi și stocare integrată.",
     "quick": [
