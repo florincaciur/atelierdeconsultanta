@@ -811,8 +811,8 @@
     "shareAlt": "Femeia Antreprenor 2024 – cum verifici rezultatul după RUE"
   },
   "/fondul-de-modernizare": {
-    "question": "Care apel al Fondului pentru Modernizare se potrivește unei centrale existente?",
-    "answer": "Pornește de la ce există deja și ce se adaugă. În cazul unei centrale a unei entități publice la care se adaugă o baterie, consultă PC1 Stocare pentru entități publice. Pentru alt beneficiar sau altă utilizare deschide fișa acelei investiții.",
+    "question": "Ce fișă aleg pentru producție, autoconsum sau baterii?",
+    "answer": "Alege fișa după beneficiarul investiției, destinația energiei și instalația existentă. Pentru o centrală nouă de producție verifică ghidul producătorilor. Pentru reducerea consumului din rețea, alege fișa de autoconsum a firmei, fermei sau instituției. Pentru baterii, verifică dacă echipamentul se adaugă unei centrale existente sau funcționează autonom.",
     "links": [
       [
         "Panouri noi pentru instituții publice",
@@ -827,7 +827,7 @@
         "/fondul-modernizare-pc1-stocare"
       ],
       [
-        "Catalogul oficial al finanțărilor 2021–2027 – Fondul pentru Modernizare are statut distinct pentru fiecare apel",
+        "MySMIS · apeluri de energie cu stare individuală",
         "https://resurse.mysmis2021.gov.ro/ords/repo_bo/r/mysmis-2021/finantari-programe-2021-2027"
       ],
       [
@@ -835,11 +835,27 @@
         "https://www.afir.ro/info-la-zi/comunicat-derulare-sesiune-autoconsum-si-stocare-energie-electrica-beneficiari-publici/"
       ],
       [
-        "Finanțări pentru energie și eficiență energetică",
+        "Finanțări pentru centrale fotovoltaice și eficiență energetică",
         "/finantari-panouri-fotovoltaice"
+      ],
+      [
+        "Capacități noi de producere a energiei regenerabile",
+        "/fondul-modernizare-energie-regenerabila-2026"
+      ],
+      [
+        "Autoconsum pentru întreprinderi",
+        "/fondul-de-modernizare-finantari-energie-fotovoltaice-autoconsum"
+      ],
+      [
+        "Autoconsum pentru ferme și procesatori",
+        "/afir-autoconsum-agroalimentar"
+      ],
+      [
+        "Descrie beneficiarul și obiectul investiției",
+        "/contact"
       ]
     ],
-    "example": "Panouri noi pentru o instituție publică, baterie la o centrală publică existentă și stocare independentă au documentații distincte. Alege proiectul după beneficiar, tehnologie și punctul de racordare.",
+    "example": "Trimite tipul beneficiarului, locul de consum, puterea existentă și obiectul investiției. FABER poate identifica programul relevant și documentația tehnică necesară. Fiecare fișă de mai jos are propriul ghid și calendar, inclusiv pentru instituțiile care instalează simultan panouri și baterii.",
     "title": "Fondul pentru Modernizare – alege apelul după investiție",
     "description": "Identifică apelul pentru producție, autoconsum, stocare sau transport după beneficiar, echipamentul existent și autoritatea care publică documentele.",
     "quick": [
