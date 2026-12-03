@@ -99,7 +99,8 @@ for (const program of data.programs) {
 }
 
 for (const program of data.programs.filter((entry) => entry.canonicalStatus === "OPEN")) {
-  assert.ok(program.applicationStart <= data.taxonomy.reviewedAt && data.taxonomy.reviewedAt <= program.applicationEnd,
+  const inspectedAt = [program.verifiedAt, data.taxonomy.reviewedAt].sort().at(-1);
+  assert.ok(program.applicationStart <= inspectedAt && inspectedAt <= program.applicationEnd,
     `${program.slug}: data de referință trebuie să cadă în intervalul apelului deschis.`);
 }
 const sourceWithoutUpdate = { ...programsById.get("dr12-afir"), officialSourceUpdatedAt: null };

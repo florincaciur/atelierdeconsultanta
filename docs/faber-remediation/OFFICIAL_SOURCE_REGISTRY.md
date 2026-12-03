@@ -32,7 +32,7 @@ Snapshot factual de bază al programelor: **2026-08-23**. Fiecare înregistrare 
 | `pro-infra` | Ministerul Transporturilor și Infrastructurii | `APPROVED_SCHEME` | 2026-11-29 | 2026-11-29 |
 | `apeluri-gal` | Platforma oficială AFIR pentru Grupurile de Acțiune Locală | `UNCONFIRMED` | 2026-11-29 | 2026-11-29 |
 | `gal-afir-leader` | Platforma oficială AFIR pentru Grupurile de Acțiune Locală | `UNCONFIRMED` | 2026-11-29 | 2026-11-29 |
-| `e-move-ro` | Ministerul Transporturilor și Infrastructurii | `SCHEDULED` | 2026-11-29 | 2026-11-29 |
+| `e-move-ro` | Ministerul Transporturilor și Infrastructurii | `OPEN` | 2026-12-03 | 2026-12-03 |
 | `pocidif-21` | Ministerul Investițiilor și Proiectelor Europene | `CLOSED` | 2026-11-29 | 2026-11-29 |
 | `pnrr` | Ministerul Investițiilor și Proiectelor Europene – tabloul de bord PNRR | `UNCONFIRMED` | 2026-11-29 | 2026-11-29 |
 | `diaspora-investeste-acasa` | Banca de Investiții și Dezvoltare (BID) | `APPROVED_SCHEME` | 2026-11-29 | 2026-11-29 |
@@ -284,12 +284,12 @@ Snapshot factual de bază al programelor: **2026-08-23**. Fiecare înregistrare 
 | Chei surse repo | `dr18` |
 | Notes | Sesiunea DR-18 a avut termenul prelungit până la 16 noiembrie 2026, ora 16:00. |
 
-## `start-up-nation` — Programul Start-Up Nation
+## `start-up-nation` — Start-Up Nation, ediția 2024 – prima sesiune de finanțare a firmelor
 
 | Câmp | Valoare auditabilă |
 |---|---|
 | Stable program ID | `start-up-nation` |
-| Denumire oficială | Programul Start-Up Nation |
+| Denumire oficială | Start-Up Nation, ediția 2024 – prima sesiune de finanțare a firmelor |
 | Acronim | Documentația oficială publicată și verificată la 29.11.2026 nu stabilește încă această informație. |
 | Autoritate | Ministerul Economiei, Digitalizării, Antreprenoriatului și Turismului |
 | Fond / program | Documentația oficială publicată și verificată la 29.11.2026 nu stabilește încă această informație. |
@@ -870,41 +870,41 @@ Snapshot factual de bază al programelor: **2026-08-23**. Fiecare înregistrare 
 | Autoritate | Ministerul Transporturilor și Infrastructurii |
 | Fond / program | Fondul pentru Modernizare |
 | Temei / document | OMTI nr. 1.218/27.11.2026 – lansarea și calendarul apelului e-MOVE RO, Submăsura 3 — [document oficial](https://fonduri.mt.ro/documente-si-publicatii/finantari-fm/scheme-de-ajutor-de-stat/schema-de-ajutor-de-stat-5/apeluri-de-proiecte) |
-| Stadiu | SCHEDULED — Submăsura 3 programată · 2 decembrie 2026 – 15 ianuarie 2027 |
+| Stadiu | OPEN — Submăsura 3 deschisă · termen 15 ianuarie 2027, ora 23.59 |
 | Sesiune | [OMTI nr. 1.218/2026 și calendarul apelului](https://fonduri.mt.ro/documente-si-publicatii/finantari-fm/scheme-de-ajutor-de-stat/schema-de-ajutor-de-stat-5/apeluri-de-proiecte) (`registry:emove-apel-submasura3`, verificat 2026-11-29)<br>[Comunicatul MTI din 27 noiembrie 2026](https://www.mt.ro/spatiul-media/comunicate-de-presa/fm-comunicate/fm26112026) (`registry:emove-comunicat-apel-submasura3`, verificat 2026-11-29)<br>[MySMIS 2021: apelul și orele de depunere](https://resurse.mysmis2021.gov.ro/ords/repo_bo/r/mysmis-2021/finantari-programe-2021-2027) (`registry:emove-mysmis-submasura3`, verificat 2026-11-29) |
 | Data deschiderii | 02.12.2026 |
 | Deadline | 15.01.2027 |
-| Prelungiri | Documentația oficială publicată și verificată la 29.11.2026 nu stabilește încă această informație. |
+| Prelungiri | Documentația oficială publicată și verificată la 03.12.2026 nu stabilește încă această informație. |
 | Buget | 77.000.000 EUR |
-| Grant minim | Documentația oficială publicată și verificată la 29.11.2026 nu stabilește încă această informație. |
+| Grant minim | Documentația oficială publicată și verificată la 03.12.2026 nu stabilește încă această informație. |
 | Grant maxim | 25.000.000 EUR / beneficiar |
 | Intensitate | rate: 100; scope: maximum din cheltuielile eligibile, prin ofertare concurențială |
 | Cofinanțare | Beneficiarul acoperă diferența dintre grant și costul total, inclusiv TVA și celelalte cheltuieli neeligibile. |
 | Beneficiari | Microîntreprinderi, firme mici, mijlocii și mari, inclusiv regii autonome, în condițiile ghidului. Întreprinderile nou-înființate sunt excluse. |
 | Regiune | Național |
-| CAEN | Documentația oficială publicată și verificată la 29.11.2026 nu stabilește încă această informație. |
-| Prag SO | Documentația oficială publicată și verificată la 29.11.2026 nu stabilește încă această informație. |
-| Investiții | Documentația oficială publicată și verificată la 29.11.2026 nu stabilește încă această informație. |
-| Cheltuieli eligibile | Documentația oficială publicată și verificată la 29.11.2026 nu stabilește încă această informație. |
-| Cheltuieli neeligibile | Documentația oficială publicată și verificată la 29.11.2026 nu stabilește încă această informație. |
+| CAEN | Documentația oficială publicată și verificată la 03.12.2026 nu stabilește încă această informație. |
+| Prag SO | Documentația oficială publicată și verificată la 03.12.2026 nu stabilește încă această informație. |
+| Investiții | Documentația oficială publicată și verificată la 03.12.2026 nu stabilește încă această informație. |
+| Cheltuieli eligibile | Documentația oficială publicată și verificată la 03.12.2026 nu stabilește încă această informație. |
+| Cheltuieli neeligibile | Documentația oficială publicată și verificată la 03.12.2026 nu stabilește încă această informație. |
 | Condiții critice | Apelul Submăsurii 3 finanțează împreună reîncărcarea cu acces public, producția regenerabilă locală și stocarea.; Pe locație sunt obligatorii minimum două puncte DC de minimum 150 kW fiecare. Punctul de minimum 350 kW este opțional.; Regenerabilele pot depăși cu cel mult 40% puterea maximă utilă nominală a infrastructurii. Bateria asigură 2–4 ore de stocare, cu cel puțin 75% din energia absorbită anual din instalația conectată direct.; La depunere se prezintă studiul sau fișa de soluție, ATR-ul ori ATR-ul actualizat, după caz. Dacă documentul tehnic lipsește, ghidul acceptă dovada transmiterii documentației către operatorul de rețea înainte de data lansării apelului. Documentul tehnic se prezintă la contractare.; Se admite un proiect pe locație. Valoarea ajutorului acordat unei întreprinderi este plafonată cumulat la 25 milioane EUR.; Lucrările încep după depunerea cererii. Proiectul se finalizează în cel mult 30 de luni de la depunere, până la 30 iunie 2030.; Raportul dintre datoriile totale și capitalurile proprii trebuie să fie pozitiv și sub 7,5 în ultimul an financiar.; Bugetul apelului Submăsurii 3 este de 77 milioane EUR (404.103.700 lei).; Bugetul schemei este de 262 milioane EUR, alocat astfel: 66 milioane EUR pentru Submăsura 1, 92 milioane EUR pentru Submăsura 2 și 104 milioane EUR pentru Submăsura 3.; MTI poate acorda o prefinanțare de până la 40% din grant. Cererea unică de prefinanțare se justifică prin angajamente de plată și un instrument de garantare pentru suma solicitată, conform ghidului. |
 | Documente | [Schema e-MOVE RO și ordinele de modificare](https://fonduri.mt.ro/documente-si-publicatii/finantari-fm/scheme-de-ajutor-de-stat/schema-de-ajutor-de-stat-5)<br>[Ghidul final, OMTI nr. 1.207/2026, Monitorul Oficial nr. 990 bis](https://fonduri.mt.ro/documente/Monitorul_oficial_nr._990_si_bis.pdf)<br>[MTI: ghid și anexe pentru Submăsura 3](https://fonduri.mt.ro/documente-si-publicatii/finantari-fm/scheme-de-ajutor-de-stat/schema-de-ajutor-de-stat-5/ghidul-solicitantului)<br>[OMTI 821/2026 – modificarea schemei e-MOVE RO](https://fonduri.mt.ro/documente/FM/Monitorul_Oficial_Partea_I_nr._739.pdf)<br>[OMTI 1.161/2026 – racordare, durabilitate și condiții tehnice](https://fonduri.mt.ro/documente/FM/Monitorul_Oficial_Partea_I_nr._961_4.pdf)<br>[OMTI nr. 1.218/2026 și calendarul apelului](https://fonduri.mt.ro/documente-si-publicatii/finantari-fm/scheme-de-ajutor-de-stat/schema-de-ajutor-de-stat-5/apeluri-de-proiecte)<br>[Comunicatul MTI din 27 noiembrie 2026](https://www.mt.ro/spatiul-media/comunicate-de-presa/fm-comunicate/fm26112026)<br>[MySMIS 2021: apelul și orele de depunere](https://resurse.mysmis2021.gov.ro/ords/repo_bo/r/mysmis-2021/finantari-programe-2021-2027)<br>[MTI: răspunsurile la consultarea Submăsurii 3, 25 noiembrie 2026](https://fonduri.mt.ro/transparenta/comunicate-de-presa/fondul-pentru-modernizare/publicarea-centralizatorului-de-propuneri-si-clarificari-aferent-ghidului-solicitantului-pentru-schema-de-ajutor-de-stat-e-move-ro-submasura-3) |
-| Indicatori | Documentația oficială publicată și verificată la 29.11.2026 nu stabilește încă această informație. |
-| Selecție / punctaj | Documentația oficială publicată și verificată la 29.11.2026 nu stabilește încă această informație. |
-| Ajutor de stat / de minimis | Documentația oficială publicată și verificată la 29.11.2026 nu stabilește încă această informație. |
-| Implementare | Documentația oficială publicată și verificată la 29.11.2026 nu stabilește încă această informație. |
-| Monitorizare | Documentația oficială publicată și verificată la 29.11.2026 nu stabilește încă această informație. |
+| Indicatori | Documentația oficială publicată și verificată la 03.12.2026 nu stabilește încă această informație. |
+| Selecție / punctaj | Documentația oficială publicată și verificată la 03.12.2026 nu stabilește încă această informație. |
+| Ajutor de stat / de minimis | Documentația oficială publicată și verificată la 03.12.2026 nu stabilește încă această informație. |
+| Implementare | Documentația oficială publicată și verificată la 03.12.2026 nu stabilește încă această informație. |
+| Monitorizare | Documentația oficială publicată și verificată la 03.12.2026 nu stabilește încă această informație. |
 | Surse oficiale | [Schema e-MOVE RO și ordinele de modificare](https://fonduri.mt.ro/documente-si-publicatii/finantari-fm/scheme-de-ajutor-de-stat/schema-de-ajutor-de-stat-5)<br>[Ghidul final, OMTI nr. 1.207/2026, Monitorul Oficial nr. 990 bis](https://fonduri.mt.ro/documente/Monitorul_oficial_nr._990_si_bis.pdf)<br>[MTI: ghid și anexe pentru Submăsura 3](https://fonduri.mt.ro/documente-si-publicatii/finantari-fm/scheme-de-ajutor-de-stat/schema-de-ajutor-de-stat-5/ghidul-solicitantului)<br>[OMTI 821/2026 – modificarea schemei e-MOVE RO](https://fonduri.mt.ro/documente/FM/Monitorul_Oficial_Partea_I_nr._739.pdf)<br>[OMTI 1.161/2026 – racordare, durabilitate și condiții tehnice](https://fonduri.mt.ro/documente/FM/Monitorul_Oficial_Partea_I_nr._961_4.pdf)<br>[OMTI nr. 1.218/2026 și calendarul apelului](https://fonduri.mt.ro/documente-si-publicatii/finantari-fm/scheme-de-ajutor-de-stat/schema-de-ajutor-de-stat-5/apeluri-de-proiecte)<br>[Comunicatul MTI din 27 noiembrie 2026](https://www.mt.ro/spatiul-media/comunicate-de-presa/fm-comunicate/fm26112026)<br>[MySMIS 2021: apelul și orele de depunere](https://resurse.mysmis2021.gov.ro/ords/repo_bo/r/mysmis-2021/finantari-programe-2021-2027)<br>[MTI: răspunsurile la consultarea Submăsurii 3, 25 noiembrie 2026](https://fonduri.mt.ro/transparenta/comunicate-de-presa/fondul-pentru-modernizare/publicarea-centralizatorului-de-propuneri-si-clarificari-aferent-ghidului-solicitantului-pentru-schema-de-ajutor-de-stat-e-move-ro-submasura-3) |
 | Latest official update | 2026-11-27 — [OMTI nr. 1.218/27.11.2026 – lansarea și calendarul apelului e-MOVE RO, Submăsura 3](https://fonduri.mt.ro/documente-si-publicatii/finantari-fm/scheme-de-ajutor-de-stat/schema-de-ajutor-de-stat-5/apeluri-de-proiecte) |
-| verifiedAt | 2026-11-29 |
+| verifiedAt | 2026-12-03 |
 | Pagină oficială program/apel | [Schema e-MOVE RO și ordinele de modificare](https://fonduri.mt.ro/documente-si-publicatii/finantari-fm/scheme-de-ajutor-de-stat/schema-de-ajutor-de-stat-5) (`registry:emove-schema-1318-2025`, verificat 2026-11-29) |
 | Ghid | [Ghidul final, OMTI nr. 1.207/2026, Monitorul Oficial nr. 990 bis](https://fonduri.mt.ro/documente/Monitorul_oficial_nr._990_si_bis.pdf) (`registry:emove-omti-1207-2026`, verificat 2026-11-29) |
 | Anexe | [MTI: ghid și anexe pentru Submăsura 3](https://fonduri.mt.ro/documente-si-publicatii/finantari-fm/scheme-de-ajutor-de-stat/schema-de-ajutor-de-stat-5/ghidul-solicitantului) (`registry:emove-ghid-submasura3`, verificat 2026-11-29) |
 | Schemă / ordin | [OMTI nr. 1.318/2025, schema de ajutor de stat](https://fonduri.mt.ro/documente-si-publicatii/finantari-fm/scheme-de-ajutor-de-stat/schema-de-ajutor-de-stat-5) (`registry:emove-schema-1318-2025`, verificat 2026-11-29)<br>[OMTI 821/2026 – modificarea schemei e-MOVE RO](https://fonduri.mt.ro/documente/FM/Monitorul_Oficial_Partea_I_nr._739.pdf) (`registry:emove-amendment-821-2026`, verificat 2026-11-04)<br>[OMTI 1.161/2026 – racordare, durabilitate și condiții tehnice](https://fonduri.mt.ro/documente/FM/Monitorul_Oficial_Partea_I_nr._961_4.pdf) (`registry:emove-amendment-1161-2026`, verificat 2026-11-26) |
 | Anunț sesiune | [OMTI nr. 1.218/2026 și calendarul apelului](https://fonduri.mt.ro/documente-si-publicatii/finantari-fm/scheme-de-ajutor-de-stat/schema-de-ajutor-de-stat-5/apeluri-de-proiecte) (`registry:emove-apel-submasura3`, verificat 2026-11-29)<br>[Comunicatul MTI din 27 noiembrie 2026](https://www.mt.ro/spatiul-media/comunicate-de-presa/fm-comunicate/fm26112026) (`registry:emove-comunicat-apel-submasura3`, verificat 2026-11-29)<br>[MySMIS 2021: apelul și orele de depunere](https://resurse.mysmis2021.gov.ro/ords/repo_bo/r/mysmis-2021/finantari-programe-2021-2027) (`registry:emove-mysmis-submasura3`, verificat 2026-11-29) |
-| Corrigenda / erate | — Neidentificat separat în sursele oficiale înregistrate la 2026-11-29; nu se presupune inexistența documentului. |
+| Corrigenda / erate | — Neidentificat separat în sursele oficiale înregistrate la 2026-12-03; nu se presupune inexistența documentului. |
 | Clarificări | [MTI: răspunsurile la consultarea Submăsurii 3, 25 noiembrie 2026](https://fonduri.mt.ro/transparenta/comunicate-de-presa/fondul-pentru-modernizare/publicarea-centralizatorului-de-propuneri-si-clarificari-aferent-ghidului-solicitantului-pentru-schema-de-ajutor-de-stat-e-move-ro-submasura-3) (`registry:emove-clarificari-submasura3`, verificat 2026-11-26) |
-| Sursă primară în registry-ul operațional | [OMTI nr. 1.218/27.11.2026 – lansarea și calendarul apelului e-MOVE RO, Submăsura 3](https://fonduri.mt.ro/documente-si-publicatii/finantari-fm/scheme-de-ajutor-de-stat/schema-de-ajutor-de-stat-5/apeluri-de-proiecte) (verificat 2026-11-29) |
+| Sursă primară în registry-ul operațional | [OMTI nr. 1.218/27.11.2026 – lansarea și calendarul apelului e-MOVE RO, Submăsura 3](https://fonduri.mt.ro/documente-si-publicatii/finantari-fm/scheme-de-ajutor-de-stat/schema-de-ajutor-de-stat-5/apeluri-de-proiecte) (verificat 2026-12-03) |
 | Chei surse repo | `emove` |
 | Notes | Ghidul final și calendarul publicate la 27 noiembrie 2026 se aplică Submăsurii 3. Centralizatorul din 25 noiembrie documentează consultarea. |
 

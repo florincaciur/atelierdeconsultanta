@@ -325,12 +325,15 @@ function validateData(data) {
         errors.push(`${program.slug}: ${assignment.canonicalStatus} cere dovadă de sesiune.`);
       }
     }
-    if (assignment?.canonicalStatus === "SCHEDULED" && program.applicationStart <= data.taxonomy.reviewedAt) {
-      errors.push(`${program.slug}: SCHEDULED cere o dată de început viitoare față de reviewedAt.`);
+    const statusReviewDate = program.verifiedAt > data.taxonomy.reviewedAt
+      ? program.verifiedAt
+      : data.taxonomy.reviewedAt;
+    if (assignment?.canonicalStatus === "SCHEDULED" && program.applicationStart <= statusReviewDate) {
+      errors.push(`${program.slug}: SCHEDULED cere o dată de început ulterioară ultimei verificări.`);
     }
     if (assignment?.canonicalStatus === "OPEN"
-      && !(program.applicationStart <= data.taxonomy.reviewedAt && data.taxonomy.reviewedAt <= program.applicationEnd)) {
-      errors.push(`${program.slug}: OPEN cere ca reviewedAt să fie în fereastra oficială.`);
+      && !(program.applicationStart <= statusReviewDate && statusReviewDate <= program.applicationEnd)) {
+      errors.push(`${program.slug}: OPEN cere ca data ultimei verificări să fie în fereastra oficială.`);
     }
   }
 

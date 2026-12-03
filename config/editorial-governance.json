@@ -991,14 +991,20 @@
       "reviewerRole": "Revizuire editorială și conformitate",
       "attributionType": "organization",
       "personalNameConsent": false,
-      "verifiedAt": "2026-11-29",
+      "verifiedAt": "2026-12-03",
       "officialSourceName": "Ministerul Transporturilor și Infrastructurii",
       "officialSourceUrl": "https://fonduri.mt.ro/documente-si-publicatii/finantari-fm/scheme-de-ajutor-de-stat/schema-de-ajutor-de-stat-5/apeluri-de-proiecte",
       "sourceVersion": "OMTI nr. 1.218/27.11.2026 – lansarea și calendarul apelului e-MOVE RO, Submăsura 3",
-      "nextReviewAt": "2026-12-02",
-      "lastMeaningfulUpdate": "2026-11-29",
-      "statusSnapshot": "ghid_aprobat_nedeschis",
+      "nextReviewAt": "2026-12-10",
+      "lastMeaningfulUpdate": "2026-12-03",
+      "statusSnapshot": "apel_deschis",
       "changelog": [
+        {
+          "date": "2026-12-03",
+          "summary": "Exportul public MySMIS confirmă deschiderea Submăsurii 3 e-MOVE RO.",
+          "reviewer": "Echipa editorială FABER",
+          "meaningful": true
+        },
         {
           "date": "2026-11-29",
           "summary": "Ghidul final și ordinul de lansare stabilesc eligibilitatea, punctajul și calendarul de depunere pentru Submăsura 3.",

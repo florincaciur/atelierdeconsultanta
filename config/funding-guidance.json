@@ -1,8 +1,8 @@
 {
   "/e-move": {
-    "question": "Când se depune cererea pentru Submăsura 3 e-MOVE RO?",
-    "answer": "Ordinul MTI nr. 1.218/2026 stabilește perioada 2 decembrie 2026 – 15 ianuarie 2027 pentru Submăsura 3. La verificarea din 2 decembrie, ora 15.44 a României, exportul public MySMIS afișa „ÎNCHIS”. Verifică disponibilitatea transmiterii în cont la apelul PFM/1247/PFM_P9/NA/P9_OS3/FM_9.3.",
-    "example": "Pentru racordare, verifică studiul sau fișa de soluție ori avizul tehnic de racordare aplicabil. Dacă depui dovada transmiterii documentației către operator, verifică data transmiterii față de lansare și documentul cerut la contractare.",
+    "question": "Ce trebuie verificat pentru amplasament, punctaj și documentația stației?",
+    "answer": "Pentru e-MOVE RO, Submăsura 3, Ordinul MTI nr. 1.218/2026 fixează depunerea între 2 decembrie 2026 și 15 ianuarie 2027. La 3 decembrie MySMIS afișează DESCHIS. Caută PFM/1247/PFM_P9/NA/P9_OS3/FM_9.3. Verifică dreptul asupra terenului, accesul public și documentul de racordare pentru fiecare locație.",
+    "example": "FABER poate corela planul stației, producția locală și bateria cu devizul și cu cererea. Pentru grila din anexa 2.2, verifică ajutorul cerut pe kW disponibil simultan la încărcare și pe MW de producție pentru regenerabile și stocare. La e-Mobility, amplasamentul se verifică față de sectoarele de drum din harta MTI.",
     "links": [
       [
         "Ordinul MTI de lansare a Submăsurii 3 (PDF)",
@@ -15,6 +15,22 @@
       [
         "Documentele de racordare",
         "#sectiune-de-ce-racordarea-este-un-filtru-critic"
+      ],
+      [
+        "Amplasamente pe rețeaua rutieră e-Mobility",
+        "/e-mobility"
+      ],
+      [
+        "MTI · lansarea Submăsurii 3 și calendarul aprobat",
+        "https://fonduri.mt.ro/documente-si-publicatii/finantari-fm/scheme-de-ajutor-de-stat/schema-de-ajutor-de-stat-5/apeluri-de-proiecte"
+      ],
+      [
+        "Proiectarea stației, a producției locale și a stocării",
+        "/proiectare-fonduri-europene"
+      ],
+      [
+        "Solicită verificarea amplasamentului și a bugetului stației",
+        "/contact"
       ]
     ],
     "title": "e-MOVE RO Submăsura 3 – calendar MySMIS și stații publice",
