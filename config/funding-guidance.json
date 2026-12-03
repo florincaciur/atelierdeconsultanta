@@ -1280,8 +1280,8 @@
     "shareAlt": "PoCIDIF 2.1 – inovare TIC, documente și punctaj după depunere"
   },
   "/programul-tranzitie-justa": {
-    "question": "Unde verific dacă localitatea unei investiții din Hunedoara intră în apelul PTJ ales?",
-    "answer": "Identifică apelul PTJ pentru categoria firmei și pentru județul Hunedoara. Caută localitatea în anexa teritorială a apelului și verifică eventualele condiții ITI. Folosește codul apelului la căutarea în MySMIS.",
+    "question": "Cum identific apelul corect pentru Hunedoara sau ITI Valea Jiului?",
+    "answer": "Pentru apelurile PTJ de microîntreprinderi, verifică localitatea punctului de lucru în anexa teritorială înainte de a selecta codul. ADR Vest publică informațiile regionale pentru județul Hunedoara și ITI Valea Jiului. În registrul MySMIS din 3 decembrie 2026, ambele apeluri de microîntreprinderi din tabel figurează finalizate.",
     "links": [
       [
         "ADR Vest · termenul pentru Hunedoara și ITI",
@@ -1292,11 +1292,19 @@
         "https://commission.europa.eu/funding-and-tenders/find-funding/eu-funding-programmes/just-transition-fund_en"
       ],
       [
-        "Tranziție Justă: documente și întrebări despre apeluri",
+        "Documente pentru investițiile din Programul Tranziție Justă",
         "/programul-tranzitie-justa-intrebari-documente"
+      ],
+      [
+        "MySMIS · starea apelurilor HD și HD-ITI Valea Jiului pentru microîntreprinderi",
+        "https://resurse.mysmis2021.gov.ro/ords/repo_bo/r/mysmis-2021/finantari-programe-2021-2027"
+      ],
+      [
+        "Trimite localitatea și investiția pentru verificarea apelului",
+        "/contact"
       ]
     ],
-    "example": "Pentru microîntreprinderi, Hunedoara are codul PTJ/669, iar ITI Valea Jiului are codul PTJ/670. Pentru o investiție la Petroșani, confruntă adresa cu anexa teritorială aferentă PTJ/670, apoi consultă calendarul ADR Vest.",
+    "example": "Pentru un dosar depus la Petroșani, compară adresa, codul de pe recipisă și teritoriul ITI. FABER poate verifica dreptul asupra imobilului, ofertele și bugetul în raport cu anexele folosite la depunere. Alte apeluri PTJ au propriul obiect și calendar.",
     "title": "Programul Tranziție Justă – apeluri și documente pe județ",
     "description": "Găsește apelul PTJ după județ, teritoriu și tipul întreprinderii. Confirmă codul și termenul în MySMIS sau la organismul intermediar.",
     "shareImage": "https://atelierdeconsultanta.ro/assets/share/programul-tranzitie-justa.jpg",
@@ -1310,7 +1318,30 @@
         "Vezi codurile complete în MySMIS",
         "#ptj-mysmis-judete-solicitanti"
       ]
-    ]
+    ],
+    "table": {
+      "caption": "Apelurile pentru microîntreprinderi din Hunedoara",
+      "columns": [
+        "Teritoriu",
+        "Codul apelului",
+        "Organism intermediar",
+        "Stadiu MySMIS la 3 decembrie 2026"
+      ],
+      "rows": [
+        [
+          "Hunedoara, conform anexei teritoriale",
+          "PTJ/669",
+          "ADR Vest",
+          "Finalizat"
+        ],
+        [
+          "ITI Valea Jiului",
+          "PTJ/670",
+          "ADR Vest",
+          "Finalizat"
+        ]
+      ]
+    }
   },
   "/blog-afir-fotovoltaice-ferme-2026": {
     "question": "Cum justific puterea fotovoltaică atunci când consumul fermei este sezonier?",
