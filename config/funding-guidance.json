@@ -608,8 +608,8 @@
     ]
   },
   "/e-mobility": {
-    "question": "Cum demonstrez că punctul meu de încărcare se află pe un sector eligibil CNAIR?",
-    "answer": "Localizează sectorul în harta oficială, identifică ieșirea eligibilă și documentează traseul rutier până la amplasament. La o distanță de 2,4 km contează punctul de plecare și distanța pe șosea. Păstrează planul și coordonatele lângă măsurătoare.",
+    "question": "Cum verific amplasamentul și racordarea unei stații pe rețeaua vizată?",
+    "answer": "Pentru Submăsura 1 e-Mobility, finalizată în MySMIS, identifică pe harta MTI sectorul de drum și ieșirea eligibilă. Măsoară pe șosea până la accesul auto al parcelei. Verifică numărul cadastral și dreptul asupra terenului, apoi compară puterea simultană a stației cu cea aprobată la racord.",
     "links": [
       [
         "MTI: harta sectoarelor de drum administrate de CNAIR",
@@ -622,9 +622,21 @@
       [
         "e-MOVE RO – Submăsura 3 pentru stații publice de încărcare",
         "/e-move"
+      ],
+      [
+        "MySMIS · infrastructura de reîncărcare pe rețeaua națională de drumuri",
+        "https://resurse.mysmis2021.gov.ro/ords/repo_bo/r/mysmis-2021/finantari-programe-2021-2027"
+      ],
+      [
+        "Proiectare pentru stații de reîncărcare e-Mobility",
+        "/proiectare-fonduri-europene"
+      ],
+      [
+        "Trimite amplasamentul și puterea disponibilă",
+        "/contact"
       ]
     ],
-    "example": "Exemplu fictiv de măsurare pe drum. De la ieșirea de pe drumul administrat de CNAIR până la prima intersecție sunt 0,7 km. Virezi la dreapta și continui 1,2 km pe drumul de legătură, apoi 0,5 km până la intrarea auto a parcelei. Totalul este 2,4 km. Pentru proiectul real, notează indicativul, coordonatele ieșirii și ale accesului și atașează traseul măsurat pe hartă.",
+    "example": "Exemplu ipotetic de traseu rutier. Trei segmente de 0,7 km, 1,2 km și 0,5 km însumează 2,4 km. FABER poate verifica planul cu coordonatele, traseul măsurat și bilanțul de putere. Operatorul de rețea stabilește condițiile de racordare. Folosește avizul tehnic și costul lucrărilor de racordare la revizuirea devizului.",
     "title": "e-Mobility RO – harta CNAIR și verificarea amplasamentului",
     "description": "Consultă harta CNAIR și condițiile amplasamentului pentru Submăsura 1. Sesiunea s-a încheiat la 27 noiembrie 2026. Vezi și alternativa e-MOVE pentru stații.",
     "shareImage": "https://atelierdeconsultanta.ro/assets/share/e-mobility.jpg",
