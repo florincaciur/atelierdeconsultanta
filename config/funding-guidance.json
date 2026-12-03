@@ -1173,8 +1173,8 @@
     "shareAlt": "Modernizarea microîntreprinderilor Nord-Est – punctaj Apel 2"
   },
   "/pnrr": {
-    "question": "Cum găsesc componenta și regulile aplicabile unui contract PNRR?",
-    "answer": "Citește din contract denumirea componentei, investiția și codul apelului. Cu acești identificatori verifică tabloul oficial, ghidul specific și actele ulterioare aplicabile contractului tău.",
+    "question": "Unde verific componenta PNRR și ce obligații îmi revin după contractare?",
+    "answer": "Identifică în contract componenta PNRR, investiția și codul apelului. Pornește de la acestea în tabloul MIPE, apoi consultă ghidul, instrucțiunile coordonatorului și actele adiționale. Pentru fiecare obligație de implementare sau monitorizare consemnează indicatorul, data de raportare și documentul care îl dovedește.",
     "links": [
       [
         "Ghidul MIPE și Ordinul nr. 607/2026",
@@ -1187,9 +1187,21 @@
       [
         "Digitalizarea IMM-urilor prin PNRR",
         "/digitalizare-imm"
+      ],
+      [
+        "MIPE · tabloul componentelor și investițiilor PNRR",
+        "https://mfe.gov.ro/pnrr-dashboard/"
+      ],
+      [
+        "Management și monitorizare pentru proiecte contractate",
+        "/management-proiecte-fonduri-europene"
+      ],
+      [
+        "Trimite componenta și etapa proiectului contractat",
+        "/contact"
       ]
     ],
-    "example": "Pentru digitalizarea IMM, caută în contract componenta C9 și investiția aferentă. Pentru renovarea unei clădiri, verifică dacă apar C5 și I1-a. Folosește apoi ghidul și instrucțiunile aferente codului din contract.",
+    "example": "La un proiect digital, contractele de furnizare, facturile, plățile și recepțiile trebuie să poată fi urmărite până la indicatorii asumați. FABER poate pregăti registrul dovezilor și verifica raportul înaintea transmiterii. Pentru condițiile specifice digitalizării IMM, deschide fișa distinctă a programului.",
     "action": [
       "Am un contract PNRR",
       "#repere-solicitant"
