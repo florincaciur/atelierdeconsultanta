@@ -258,19 +258,27 @@
     }
   },
   "/digitalizare-imm": {
-    "question": "Ce păstrez în dosar după recepția unui ERP finanțat prin PNRR?",
-    "answer": "Pentru un ERP recepționat, urmărește aceeași funcție în specificația aprobată, documentul de recepție și dovada utilizării. Dacă indicatorul din contract privește utilizatorii sau procesele digitalizate, păstrează o dovadă datată care poate fi confruntată cu indicatorul.",
+    "question": "Ce documente leagă achiziția IT de indicatorii proiectului contractat?",
+    "answer": "La un proiect PNRR de digitalizare contractat, pornește de la indicatorul și bugetul din contractul de finanțare și actele adiționale. Leagă fiecare achiziție de contractul cu furnizorul, poziția din factură, dovada plății, recepție și o probă datată a utilizării. Termenele de raportare se verifică în documentele proiectului.",
     "links": [
       [
-        "MIPE – Ordinul nr. 607/2026 privind ghidul Digitalizarea IMM",
+        "MIPE · Ordinul nr. 607/2026, modificarea cap. 5.1 privind implementarea",
         "https://mfe.gov.ro/pnrr-ordinul-nr-607-28-04-2026-pentru-modificarea-ghidului-solicitantului-digitalizarea-imm-urilor-grant-de-pana-la-100-000-euro-pe-intreprindere-care-sa-sprijine-imm-urile-in-adoptarea-tehnologii/"
       ],
       [
         "Digitalizare IMM PNRR: de la bugetul aprobat la dovezile implementării",
         "/digitalizare-imm-pnrr"
+      ],
+      [
+        "Consultanță PNRR pentru implementarea digitalizării",
+        "/consultanta-pnrr-digitalizare"
+      ],
+      [
+        "Solicită verificarea documentelor de implementare",
+        "/contact"
       ]
     ],
-    "example": "Exemplu de recepție ERP. În specificație apare descărcarea automată de gestiune. La recepție, procesează o comandă de test, compară stocul înainte și după livrare și atașează raportul datat la procesul-verbal.",
+    "example": "Exemplu pentru un ERP de gestiune. La recepție, compară stocul înainte și după înregistrarea unei livrări. Păstrează raportul testului împreună cu procesul-verbal. FABER poate întocmi un centralizator al dovezilor pentru fiecare indicator și poate identifica lipsurile înaintea raportării.",
     "action": [
       "Vezi dosarul de recepție",
       "#repere-solicitant"
