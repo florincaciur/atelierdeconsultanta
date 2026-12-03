@@ -879,11 +879,11 @@
     "shareAlt": "Autoconsum pentru firme – comparație PFM/320 și PFM/527"
   },
   "/fondul-modernizare-energie-regenerabila-2026": {
-    "question": "Care fișă descrie PFM/322 pentru producția de energie?",
-    "answer": "PFM/322 este apelul pentru capacități noi de producere a energiei din surse regenerabile. Caută exact codul în registrul MySMIS și verifică ghidul de producție pentru tehnologie și racordare.",
+    "question": "Ce diferențiază o capacitate de producere de un proiect de autoconsum?",
+    "answer": "La PFM/322, investiția urmărește capacitatea nouă de producere a energiei regenerabile. În tema de proiectare precizează destinația energiei, tehnologia, puterea instalată, energia anuală estimată și punctul de racordare. Pentru autoconsum trebuie analizată și suprapunerea producției cu sarcina beneficiarului la locul de consum.",
     "links": [
       [
-        "MySMIS2021: apelurile pentru noi capacități din surse regenerabile sunt marcate FINALIZAT",
+        "MySMIS · stadiul apelului pentru capacități noi de producere",
         "https://resurse.mysmis2021.gov.ro/ords/repo_bo/r/mysmis-2021/finantari-programe-2021-2027"
       ],
       [
@@ -893,9 +893,17 @@
       [
         "Fondul de Modernizare: proiecte de fotovoltaice și autoconsum",
         "/fondul-de-modernizare-finantari-energie-fotovoltaice-autoconsum"
+      ],
+      [
+        "Proiectare și documentații pentru centrale regenerabile",
+        "/proiectare-fonduri-europene"
+      ],
+      [
+        "Solicită verificarea temei și a racordării centralei",
+        "/contact"
       ]
     ],
-    "example": "În documentația producătorului urmărește soluția de racordare, avizul și condițiile impuse la etapa din ghid. Pentru un proiect al cărui obiectiv este reducerea facturii proprii, consultă separat apelurile de autoconsum.",
+    "example": "Verifică dacă planul de amplasament, schema monofilară, soluția de racordare și devizul se referă la aceeași configurație. FABER poate pregăti studiul de fezabilitate și tema pentru proiectul tehnic pe baza actelor imobilului și a documentelor operatorului de rețea. Apelul de producție figurează finalizat în MySMIS.",
     "heading": "PFM/322 – capacități noi de producere a energiei regenerabile",
     "action": [
       "Consultă fișa PFM/322 în MySMIS",
