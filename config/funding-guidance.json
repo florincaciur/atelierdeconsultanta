@@ -429,8 +429,8 @@
     "shareAlt": "Apeluri GAL după comună – calendar local și ghid AFIR"
   },
   "/autoconsum-public-fotovoltaice-institutii-publice": {
-    "question": "O instituție cu centrală deja instalată consultă același apel PC1?",
-    "answer": "Pentru panouri noi și stocare integrată consultă fișa PC1 Autoconsum pentru entități publice. Dacă instituția are deja centrala și proiectul vizează adăugarea bateriei, verifică fișa separată de stocare publică și condițiile sesiunii respective.",
+    "question": "Ce pregătește instituția pentru un SF de producție fotovoltaică și stocare integrată?",
+    "answer": "Pentru o centrală solară nouă cu stocare integrată, instituția identifică amplasamentul și fiecare loc de consum. Pune la dispoziție facturile, curbele de sarcină, actele imobilului și datele racordului. Pentru o baterie adăugată unei centrale existente, verifică apelul separat de stocare.",
     "links": [
       [
         "PC1 Stocare 2026 pentru entități publice – baterii în spatele contorului",
@@ -443,9 +443,21 @@
       [
         "Ghidul AFIR pentru producție și autoconsum la entități publice (DOCX)",
         "https://www.afir.ro/media/uwymsxzy/ghidul-solicitantului_autoconsum-res_fm_entitati-publice.docx"
+      ],
+      [
+        "AFIR · obiectivul, ghidul și grila de verificare pentru producere și stocare",
+        "https://www.afir.ro/domenii-de-interventie/detalii-si-anexe-producere-si-stocare-energie-regenerabila-beneficiari-publici/"
+      ],
+      [
+        "Proiectare fotovoltaică pentru instituții publice",
+        "/proiectare-fonduri-europene"
+      ],
+      [
+        "Solicită o ofertă pe baza amplasamentului și a consumului instituției",
+        "/contact"
       ]
     ],
-    "example": "Exemplu ipotetic. O școală cu săli ocupate ziua poate compara consumul orar din timpul cursurilor cu producția estimată. Pentru baterie, măsoară separat consumul de după program și efectul vacanțelor asupra utilizării.",
+    "example": "În studiul de fezabilitate, FABER poate compara pe intervale producția cu sarcina măsurată, apoi consumul direct cu energia livrată ulterior din baterie, după pierderi. Verifică dacă puterea centralei, capacitatea utilă și valoarea investiției din scenariul ales coincid cu indicatorii supuși aprobării instituției și cu bugetul cererii.",
     "title": "PC1 autoconsum public – panouri noi și stocare integrată",
     "description": "Fișa sesiunii pentru entități publice explică relația dintre panouri, baterie și consum. Compară cu stocarea pentru o centrală regenerabilă existentă.",
     "quick": [
