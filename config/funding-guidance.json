@@ -132,8 +132,8 @@
     ]
   },
   "/start-up-nation-2026": {
-    "question": "Cui i se aplică termenul de 30 decembrie la Start-Up Nation?",
-    "answer": "Persoanele fizice se pot înscrie la cursurile din sesiunea a doua a ediției 2024 până la 30 decembrie 2026, ora 20.00, în condițiile și în limita locurilor disponibile. Prima sesiune de finanțare a firmelor s-a închis.",
+    "question": "Ce etapă se aplică persoanei înscrise la curs și ce etapă firmei?",
+    "answer": "Persoana fizică se înscrie la cursurile antreprenoriale ale ediției 2024. Pentru sesiunea a doua, ministerul a prelungit înscrierile la cursuri până la 30 decembrie 2026, ora 20.00, în limita locurilor disponibile. După absolvire și înființarea firmei, cererea de finanțare se pregătește pentru sesiunea aplicabilă societății.",
     "links": [
       [
         "Persoană fizică – locuri la cursuri în MINIMIS",
@@ -144,8 +144,20 @@
         "/start-up-nation-2026-conditii"
       ],
       [
-        "Anunțul ministerului despre termenul cursurilor",
+        "MEDAT · Start-Up Nation, ediția a IV-a, calendarul cursurilor",
         "https://economie.gov.ro/start-up-nation-inscrierile-la-cursurile-gratuite-de-formare-antreprenoriala-continua-pana-la-finalul-anului-peste-8-600-de-aplicanti-inscrisi-cu-succes/"
+      ],
+      [
+        "Idei de afaceri și pregătirea planului Start-Up Nation",
+        "/start-up-nation-2026-idei-afaceri"
+      ],
+      [
+        "Consultanță Start-Up Nation pentru cursanți și firme",
+        "/consultanta-start-up-nation-2026"
+      ],
+      [
+        "Solicită analiza etapei și a planului de afaceri",
+        "/contact"
       ]
     ],
     "title": "Start-Up Nation, ediția 2024 – cursuri și finanțarea firmelor",
@@ -161,7 +173,8 @@
       ]
     ],
     "shareImage": "https://atelierdeconsultanta.ro/assets/share/start-up-nation-2026.jpg",
-    "shareAlt": "Start-Up Nation, ediția 2024 – cursuri și finanțarea firmelor"
+    "shareAlt": "Start-Up Nation, ediția 2024 – cursuri și finanțarea firmelor",
+    "example": "Pentru etapa de curs verifică în MINIMIS grupul-țintă și locurile disponibile. Pentru firmă, FABER poate verifica certificatul de absolvire, codul CAEN, planul de afaceri și bugetul înainte de depunere. Prima sesiune de finanțare a firmelor s-a închis. Data-limită pentru cursuri privește înscrierea persoanelor fizice."
   },
   "/e-drive": {
     "question": "Ce măsură verific pentru flota mea și ce documente pregătesc?",
