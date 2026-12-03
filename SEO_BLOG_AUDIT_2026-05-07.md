@@ -26,7 +26,7 @@ Fix aplicat in acest audit:
 
 Prioritate mare:
 
-- Redirecturile trebuie mentinute pe Netlify/CDN. Daca site-ul se muta strict pe GitHub Pages, `_redirects` nu va fi aplicat si URL-urile extensionless dependente de Netlify trebuie reanalizate.
+- Procedura actuală de publicare și verificare a redirecționărilor este descrisă în [README](README.md).
 - In Search Console, `http://atelierdeconsultanta.ro/` la "Page with redirect" este normal: varianta HTTP trebuie sa ramana redirect catre HTTPS.
 - URL-urile din GSC `consultanta-fonduri-europene`, `contact`, `fonduri-europene`, `fonduri-europene-imm`, `firma-consultanta-fonduri-europene` trebuie retrimise la validare dupa deploy.
 

@@ -6,7 +6,7 @@ const fs = require("fs");
 const path = require("path");
 const { groupFor, parseRobots } = require("./crawler-policy");
 const { assetDigest, verifyHomepageContent } = require("./homepage-release-contract");
-const { fileForRoute } = require("./structured-data-utils");
+const { fileForRoute, sitemapRoutes } = require("./structured-data-utils");
 const { privacyRoute, renderChromeExtensionPrivacy } = require("./chrome-extension-privacy");
 
 const ROOT = path.resolve(__dirname, "..");
@@ -52,6 +52,7 @@ async function waitForCommit(expectedCommit, waitSeconds) {
       const response = await request(`/release.json?expected=${expectedCommit}&t=${Date.now()}`);
       const release = await response.json();
       last = `HTTP ${response.status}, commit=${release.commit || "missing"}`;
+      if (!response.headers.has("cf-ray")) throw new Error("Manifestul nu este servit prin Cloudflare.");
       if (response.status === 200 && release.commit === expectedCommit) return release;
     } catch (error) {
       last = error.message;
@@ -72,12 +73,6 @@ function assertCrawlerPolicy(text, agent) {
   for (const pathname of CRAWLER_POLICY.crawlableNoindexPaths || []) {
     if (group.rules.some((rule) => rule.directive === "disallow" && rule.value === pathname)) throw new Error(`${agent} blocks crawlable noindex path ${pathname}`);
   }
-}
-
-function sitemapProgramRoutes() {
-  const sitemap = fs.readFileSync(path.join(ROOT, "sitemap-programs.xml"), "utf8");
-  return [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/giu)]
-    .map((match) => new URL(match[1]).pathname.replace(/\/$/u, "") || "/");
 }
 
 function localAssets(html) {
@@ -118,10 +113,11 @@ async function safeFormProbe(contactType) {
 }
 
 async function verifyHtml(route) {
-  const verificationRoute = route === "/contact" ? route : `${route}?live_release=${Date.now()}`;
-  const response = await request(verificationRoute);
+  const response = await request(route);
   const html = await response.text();
   if (response.status !== 200) throw new Error(`${route}: HTTP ${response.status}`);
+  if (!response.headers.has("cf-ray")) throw new Error(`${route}: Cloudflare header missing`);
+  if (/\bnoindex\b/iu.test(response.headers.get("x-robots-tag") || "")) throw new Error(`${route}: X-Robots-Tag noindex`);
   const canonical = html.match(/<link\b[^>]*rel=["'][^"']*canonical[^"']*["'][^>]*href=["']([^"']+)["']/iu)?.[1]
     || html.match(/<link\b[^>]*href=["']([^"']+)["'][^>]*rel=["'][^"']*canonical[^"']*["']/iu)?.[1];
   const expected = new URL(route, ORIGIN).href;
@@ -145,12 +141,8 @@ async function main() {
   if (extensionPrivacy.status !== 200 || assetDigest(await extensionPrivacy.text()) !== assetDigest(renderChromeExtensionPrivacy())) {
     throw new Error(`${privacyRoute}: politica de confidențialitate publicată diferă de sursa din commit`);
   }
-  const programRoutes = sitemapProgramRoutes();
-  const criticalRoutes = [...new Set([
-    "/",
-    "/contact",
-    ...programRoutes,
-  ])];
+  const programRoutes = sitemapRoutes(ROOT, "sitemap-programs.xml");
+  const criticalRoutes = [...new Set(["/", "/contact", ...programRoutes, ...sitemapRoutes(ROOT)])];
   const pages = new Map();
   for (const route of criticalRoutes) pages.set(route, await verifyHtml(route));
 
@@ -165,10 +157,9 @@ async function main() {
 
   const homepageSource = fs.readFileSync(path.join(ROOT, "index.html"), "utf8");
   const homepage = verifyHomepageContent(pages.get("/"), homepageSource);
-  // Also check the ordinary URL visitors use, not only a cache-busted response.
-  const ordinaryHomepage = await request("/");
-  if (ordinaryHomepage.status !== 200) throw new Error(`Homepage: HTTP ${ordinaryHomepage.status}`);
-  if (assetDigest(await ordinaryHomepage.text()) !== assetDigest(homepageSource)) {
+  const freshHomepage = await request(`/?live_release=${Date.now()}`);
+  if (freshHomepage.status !== 200) throw new Error(`Homepage: HTTP ${freshHomepage.status}`);
+  if (assetDigest(await freshHomepage.text()) !== assetDigest(homepageSource)) {
     throw new Error("Homepage: conținutul URL-ului public diferă de sursa canonical din commit");
   }
   const releaseAssets = new Set([...homepage.assets, ...[...pages.values()].flatMap(localAssets)]);
@@ -198,6 +189,9 @@ async function main() {
   const sitemapResponse = await request(`/sitemap.xml?t=${Date.now()}`);
   const sitemap = await sitemapResponse.text();
   if (sitemapResponse.status !== 200) throw new Error(`sitemap.xml: HTTP ${sitemapResponse.status}`);
+  if (assetDigest(sitemap) !== assetDigest(fs.readFileSync(path.join(ROOT, "sitemap.xml"), "utf8"))) {
+    throw new Error("Public sitemap index differs from the commit.");
+  }
   const sitemapDocuments = [sitemap];
   if (/<sitemapindex\b/iu.test(sitemap)) {
     const childUrls = [...sitemap.matchAll(/<loc>(https:\/\/atelierdeconsultanta\.ro\/[^<]+\.xml)<\/loc>/giu)].map((match) => match[1]);
@@ -206,6 +200,8 @@ async function main() {
       const childResponse = await request(`${new URL(childUrl).pathname}?t=${Date.now()}`);
       const childXml = await childResponse.text();
       if (childResponse.status !== 200) throw new Error(`${childUrl}: HTTP ${childResponse.status}`);
+      const localXml = fs.readFileSync(path.join(ROOT, new URL(childUrl).pathname.slice(1)), "utf8");
+      if (assetDigest(childXml) !== assetDigest(localXml)) throw new Error(`${childUrl}: sitemap differs from the commit`);
       sitemapDocuments.push(childXml);
     }
   }
@@ -225,6 +221,10 @@ async function main() {
   const sitemapLines = robots.match(/^Sitemap:\s*https:\/\/atelierdeconsultanta\.ro\/sitemap\.xml\s*$/gimu) || [];
   if (sitemapLines.length !== 1) throw new Error(`robots.txt must contain exactly one canonical Sitemap declaration; found ${sitemapLines.length}`);
 
+  const finalManifest = await request("/release.json");
+  if (finalManifest.status !== 200 || (await finalManifest.json()).commit !== expectedCommit) {
+    throw new Error("Public release changed during verification.");
+  }
   const skipFormProbes = process.argv.includes("--skip-form-probes");
   if (!skipFormProbes) {
     await safeFormProbe("email");

@@ -2,9 +2,19 @@
 
 Site static pentru [atelierdeconsultanta.ro](https://atelierdeconsultanta.ro), generat și verificat cu Node.js/npm și publicat prin Cloudflare din branch-ul de producție.
 
+## Publicare și verificare
+
+Cloudflare Workers Builds publică ramura `main` pe Worker-ul `atelierdeconsultanta`. Ramura `master` este oglinda Git. Domeniul principal și `www` sunt conectate direct la Worker. Configurația `wrangler.redirects.jsonc` gestionează separat redirecționările și API-urile.
+
+1. Rulează `npm ci` și `npm run build`. Wrangler folosește aceeași comandă de build și distribuie directorul `dist`.
+2. Publică versiunea verificată pe `main`, sincronizează `master` și rulează `git fetch origin`. Așteaptă rezultatul Workers Builds.
+3. Fluxul GitHub Actions `Production live verification` așteaptă commitul public, verifică toate paginile din sitemap și testează contactul pe mobil. Pentru verificare locală din același commit rulează `npm run verify:live-release -- --wait-seconds=600 --skip-form-probes`.
+
+Pentru o publicare manuală folosește `npm run deploy` dintr-o copie curată a versiunii de producție. `deploy:pages` apelează aceeași comandă Workers. Regenerarea editorială este o operațiune distinctă, disponibilă prin `npm run generate:editorial`. Verifică modificările de conținut înainte de commit.
+
 ## Audit vizual al programelor
 
-`npm run audit:program-experience -- --label=local` verifică toate cele 27 de rute din sitemapul programelor la 390 și 1440 px, cu axe-core, secțiuni deschise, navigare cu tastatura, meniuri mobile, animații și bara de contact. Salvează JSON și capturi complete în `reports/program-experience-local/`. Folosește `--no-screenshots` pentru o verificare fără capturi; `--base=https://atelierdeconsultanta.ro` verifică versiunea publicată. Auditul local exclude cererile terților pentru rezultate reproductibile.
+`npm run audit:program-experience -- --label=local` verifică toate rutele din sitemapul programelor la 390 și 1440 px, cu axe-core, secțiuni deschise, navigare cu tastatura, meniuri mobile, animații și bara de contact. Salvează JSON și capturi complete în `reports/program-experience-local/`. Folosește `--no-screenshots` pentru o verificare fără capturi; `--base=https://atelierdeconsultanta.ro` verifică versiunea publicată. Auditul local exclude cererile terților pentru rezultate reproductibile.
 
 `npm run test:program-visual-integrity` verifică suplimentar nouă lățimi între 320 și 1920 px, încadrarea textelor/SVG, contrastul pe fundaluri solide, lățimea rezumatelor factuale, pauza animațiilor și mișcarea redusă. [Raportul și remediile din 13 septembrie 2026](reports/audit-vizual-programe-2026-09-13.md) separă verificările locale de cele efectuate pe site-ul public.
 

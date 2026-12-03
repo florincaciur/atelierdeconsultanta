@@ -167,7 +167,8 @@ const outputs = [
   [METHODOLOGY_FILE, syncMethodology()],
   [CASES_FILE, syncCases()]
 ].map(([file, html]) => [file, synchronizePublicHtml(html, file)]);
-const changed = outputs.filter(([relativePath, content]) => read(relativePath) !== content);
+const normalized = (text) => text.replace(/\r\n/g, "\n");
+const changed = outputs.filter(([relativePath, content]) => normalized(read(relativePath)) !== normalized(content));
 
 if (CHECK && changed.length) {
   console.error(`Trust evidence nesincronizat: ${changed.map(([relativePath]) => relativePath).join(", ")}`);

@@ -138,7 +138,7 @@
 
 ### 1. HTTP 301 real — GitHub Pages
 GitHub Pages nu procesează `_redirects`. Redirect-urile funcționează ca HTML fallback (200 + JS redirect), nu ca HTTP 301.
-**Soluție recomandată:** Cloudflare Redirect Rules (gratuit, la nivel DNS), Cloudflare Pages, Netlify sau Vercel pentru 301 real la nivel de hosting/CDN.
+Procedura actuală de publicare și verificare prin Cloudflare Workers este descrisă în [README](README.md).
 
 ### 2. Afirmații blog card images
 Raportul susține `loading="lazy"` și `decoding="async"` pe imaginile de blog — imposibil de aplicat deoarece acestea sunt `background-image` CSS, nu `<img>`. Impact practic minim (imaginile sunt încărcate dinamic de JS, sub fold).

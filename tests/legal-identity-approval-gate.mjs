@@ -132,7 +132,8 @@ Object.assign(gmailWithoutOwner.approvals.operationalEmailOwnerConfirmation, {
 assert.equal(isPublicationApproved(gmailWithoutOwner), true, "Confirmarea proprietarului trebuie să deblocheze Gmail numai în fixture completă");
 
 const packageJson = JSON.parse(fs.readFileSync(path.join(ROOT, "package.json"), "utf8"));
-for (const deployScript of ["deploy", "deploy:pages"]) {
+assert.equal(packageJson.scripts["deploy:pages"], "npm run deploy");
+for (const deployScript of ["deploy", "deploy:contact-triage", "deploy:cloudflare-domain-worker"]) {
   assert(packageJson.scripts[deployScript].startsWith("npm run validate:legal-identity:publish &&"), `${deployScript} trebuie să înceapă cu poarta juridică`);
 }
 

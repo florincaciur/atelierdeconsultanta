@@ -95,7 +95,7 @@ function parseRedirects(file) {
     if (!trimmed || trimmed.startsWith("#")) continue;
 
     if (trimmed.includes("!")) {
-      errors.push(`${file}:${lineNumber} uses Netlify-style forced syntax: ${trimmed}`);
+      errors.push(`${file}:${lineNumber} uses unsupported forced redirect syntax: ${trimmed}`);
     }
 
     const parts = trimmed.split(/\s+/);

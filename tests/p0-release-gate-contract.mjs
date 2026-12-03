@@ -41,12 +41,14 @@ assert.deepEqual(
 );
 
 const packageJson = JSON.parse(fs.readFileSync(path.join(ROOT, "package.json"), "utf8"));
-for (const script of ["deploy", "deploy:pages", "deploy:contact-triage", "deploy:cloudflare-domain-worker"]) {
+assert.equal(packageJson.scripts["deploy:pages"], "npm run deploy");
+for (const script of ["deploy", "deploy:contact-triage", "deploy:cloudflare-domain-worker"]) {
   assert(packageJson.scripts[script].includes("npm run gate:p0:local &&"), `${script} must contain the P0 gate before deployment`);
   assert(packageJson.scripts[script].indexOf("npm run gate:p0:local") < packageJson.scripts[script].indexOf("npx wrangler"), `${script} must run the P0 gate before Wrangler`);
 }
 const wrangler = JSON.parse(fs.readFileSync(path.join(ROOT, "wrangler.jsonc"), "utf8"));
-assert(wrangler.build.command.startsWith("npm run gate:p0:deploy-guard &&"), "Cloudflare build must start with the P0 deployment guard");
+assert.equal(wrangler.build.command, "npm run build");
+assert(packageJson.scripts.build.startsWith("npm run gate:p0:deploy-guard &&"), "Cloudflare build must start with the P0 deployment guard");
 assert.match(gateSource, /website:\s*["']qa-release-gate["']/, "production form E2E must use the honeypot QA sink");
 assert.match(gateSource, /environment = ["']production-probed["']/, "production gate must record that the safe E2E probe ran");
 

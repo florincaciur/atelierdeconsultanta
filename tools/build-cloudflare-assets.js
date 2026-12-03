@@ -1,3 +1,4 @@
+require("./check-publishing-provider");
 const cp = require("child_process");
 const fs = require("fs");
 const path = require("path");
@@ -33,7 +34,6 @@ const EXCLUDED_FILES = new Set([
   ".gitignore",
   "ADMIN_WORKFLOW.md",
   "CHANGELOG.md",
-  "CNAME",
   "POST_DEPLOY_VERIFICATION.md",
   "PROMPT_TEMPLATE_BLOG_SEO.md",
   "README.md",
@@ -41,7 +41,6 @@ const EXCLUDED_FILES = new Set([
   "SEO_BLOG_AUDIT_2026-05-07.md",
   "SEO_BLOG_AUTOMATION.md",
   "SEO_NOTES.md",
-  "netlify.toml",
   "package.json",
   "package-lock.json",
   "wrangler.jsonc",
@@ -202,7 +201,7 @@ function copyFile(relativePath) {
 }
 
 function gitCommit() {
-  const fromEnvironment = process.env.CF_PAGES_COMMIT_SHA || process.env.GITHUB_SHA || process.env.COMMIT_SHA;
+  const fromEnvironment = process.env.WORKERS_CI_COMMIT_SHA || process.env.GITHUB_SHA || process.env.COMMIT_SHA;
   if (/^[a-f0-9]{40}$/i.test(fromEnvironment || "")) return fromEnvironment.toLowerCase();
   return cp.execFileSync("git", ["rev-parse", "HEAD"], { cwd: ROOT, encoding: "utf8" }).trim().toLowerCase();
 }
