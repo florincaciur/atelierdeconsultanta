@@ -586,8 +586,8 @@
     "shareAlt": "DR-12 sau DR-30 – consolidarea fermei și prima instalare"
   },
   "/dr-14-afir-conditii-eligibilitate-greseli-frecvente": {
-    "question": "Cum documentez montajul ca să pot verifica încadrarea unei achiziții DR-14?",
-    "answer": "Cere ca oferta să distingă utilajul de lucrările și serviciile de montaj. Confruntă această descriere cu nota AFIR privind montajul și cu anexa cererii corespunzătoare componentei DR-14.",
+    "question": "Ce eroare de încadrare poate apărea când oferta include montaj?",
+    "answer": "Dacă oferta include instalarea unui utilaj fix, riști să declari drept achiziție simplă o investiție cu montaj. Verifică nota AFIR pentru DR-14 și anexa componentei sectoriale inclusiv atunci când instalarea se face fără autorizație de construire.",
     "links": [
       [
         "Termenul AFIR pe componente",
@@ -598,11 +598,23 @@
         "https://www.afir.ro/domenii-de-interventie/detalii-si-anexe-dr-14/"
       ],
       [
-        "DR-14 AFIR – investiții în ferme mici",
+        "DR-14 · ghid, componente și punctaj",
         "/dr14"
+      ],
+      [
+        "Consultanță AFIR pentru verificarea devizului",
+        "/consultanta-afir"
+      ],
+      [
+        "AFIR · nota privind achiziția simplă și încadrarea pe componente",
+        "https://www.afir.ro/info-la-zi/nota-clarificare-privind-incadrarea-pe-componente-dr-14/"
+      ],
+      [
+        "Trimite descrierea investiției pentru verificarea încadrării",
+        "/contact"
       ]
     ],
-    "example": "Exemplu de neconcordanță. Devizul include montaj, dar oferta prezintă doar prețul utilajului. Solicită defalcarea operațiunilor și verifică în anexa sectorială cum se declară investiția.",
+    "example": "De exemplu, la o linie fixă de sortare, separă prețul echipamentelor, manopera de instalare și lucrările la fundație sau la rețele, dacă există. FABER poate confrunta încadrarea din cerere cu devizul. Pregătește oferta defalcată, fișa tehnică, planul de amplasare și anexa completată.",
     "title": "DR-14 – greșeli de încadrare SO și montajul utilajelor",
     "description": "Verifică dacă documentele fermei, coeficienții SO și ofertele de echipamente corespund componentei DR-14 analizate în sesiunea 2026.",
     "shareImage": "https://atelierdeconsultanta.ro/assets/share/dr-14-afir-conditii-eligibilitate-greseli-frecvente.jpg",
