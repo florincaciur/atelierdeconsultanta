@@ -997,8 +997,8 @@
     "shareAlt": "Finanțări regionale pentru IMM – apeluri ADR după județ"
   },
   "/gal-afir": {
-    "question": "Cine stabilește punctajul și anexele unui proiect DR-36 LEADER?",
-    "answer": "AFIR stabilește cadrul DR-36. GAL-ul publică strategia, ghidul intervenției, criteriile locale și anexele fiecărui apel. Pentru punctaj folosește documentația apelului care acoperă comuna și tipul de proiect.",
+    "question": "Cum se corelează proiectul cu intervenția din strategia GAL?",
+    "answer": "DR-36 stabilește cadrul național LEADER. Strategia de dezvoltare locală a GAL-ului identifică nevoile teritoriului și intervențiile. Pentru un proiect dintr-o comună inclusă în strategie, verifică solicitantul, obiectul investiției și cheltuielile în fișa intervenției, apoi aplică grila din ghidul apelului local.",
     "links": [
       [
         "GAL Ținutul Bârsei · teritoriul din SDL",
@@ -1009,11 +1009,23 @@
         "https://tinutulbarsei.ro/dr-36-apel-de-selectie-nr-2-masura-investitii-publice-in-tinutul-barsei/"
       ],
       [
-        "Apeluri GAL Finanțări locale",
+        "Verifică apelul GAL după localitatea investiției",
         "/apeluri-gal"
+      ],
+      [
+        "Consultanță AFIR pentru proiecte LEADER",
+        "/consultanta-afir"
+      ],
+      [
+        "AFIR · platforma GAL, strategii și apeluri în derulare",
+        "https://gal.afir.ro/"
+      ],
+      [
+        "Solicită analiza fișei de intervenție și a proiectului",
+        "/contact"
       ]
     ],
-    "example": "Pentru Hărman, pornește de la cadrul național DR-36, apoi deschide strategia GAL Ținutul Bârsei și ghidul apelului local nr. 2. Citește punctajul și termenul din documentația acelui apel.",
+    "example": "De exemplu, pentru Hărman consultă strategia GAL Ținutul Bârsei. FABER poate întocmi o fișă în care fiecare criteriu local este legat de o activitate, un cost și un document justificativ. Verifică în lista AFIR de apeluri în derulare dacă intervenția primește cereri.",
     "action": [
       "Compară ghidul AFIR și ghidul local",
       "#repere-solicitant"
