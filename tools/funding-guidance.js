@@ -23,9 +23,14 @@ function formatGuidance(entry) {
   const topic = entry.topic;
   const details = topic ? '<section id="' + escapeText(topic.id) + '"><h3>' + escapeText(topic.title) + '</h3>' +
     topic.paragraphs.map(text => "<p>" + escapeText(text) + "</p>").join("") + formatLinks(topic.links) + "</section>" : "";
+  const services = entry.services ? '<section id="servicii-faber" aria-labelledby="titlu-servicii-faber"><h3 id="titlu-servicii-faber">Servicii FABER pentru acest program</h3>' +
+    Object.entries(entry.services).map(([name, description]) =>
+      '<details><summary>' + escapeText(name) + '</summary><p>' + escapeText(description) + '</p></details>').join('') +
+    '<ul><li><a href="/contact">Solicită o ofertă prin formular</a></li>' +
+    '<li><a href="/contact" data-whatsapp-dialog-open aria-haspopup="dialog" aria-controls="eligibility-whatsapp-dialog">Discută pe WhatsApp</a></li></ul></section>' : '';
   return '<section class="funding-guidance" id="repere-solicitant" aria-labelledby="repere-solicitant-titlu"><h2 id="repere-solicitant-titlu">' +
     escapeText(entry.question) + '</h2><p>' + escapeText(entry.answer) + '</p>' +
-    (entry.example ? '<p>' + escapeText(entry.example) + '</p>' : '') + steps + comparison + choices + formatLinks(entry.links) + details + '</section>';
+    (entry.example ? '<p>' + escapeText(entry.example) + '</p>' : '') + steps + comparison + choices + formatLinks(entry.links) + details + services + '</section>';
 }
 
 function syncGuidance(html, route) {
