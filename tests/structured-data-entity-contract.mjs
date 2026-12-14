@@ -189,7 +189,13 @@ for (const route of routes) {
 
   const expectedModified = hints.get(route)?.updatedAt;
   const expectedPublished = hints.get(route)?.publishedAt;
-  const dated = nodes.filter((node) => node.dateModified);
+  // Sursa citată poate avea o dată anterioară publicării paginii.
+  const dated = nodes.filter((node) => {
+    const source = hasType(node, "CreativeWork") && hints.get(route)?.citation?.find((item) => item.url === node.url);
+    if (!source) return Boolean(node.dateModified);
+    assert.equal(node.dateModified, source.dateModified, route + " – data sursei citate diferă de registrul editorial");
+    return false;
+  });
   modifiedCount += dated.length ? 1 : 0;
   if (expectedModified) {
     assert(dated.length, `${route}: lipsește dateModified din lastMeaningfulUpdate`);

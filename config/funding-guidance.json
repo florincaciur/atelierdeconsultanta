@@ -279,6 +279,18 @@
       [
         "29 ianuarie, ora 10.00 – DTE2 Nord-Vest",
         "/dte2-nord-vest-documentatii-tehnico-economice"
+      ],
+      [
+        "HG 486/2026 · pragul pentru investiții industriale",
+        "/hg-486-2026-industria-prelucratoare"
+      ],
+      [
+        "DR-26 · irigații în fermă și calculul contribuției",
+        "/dr26-afir-irigatii"
+      ],
+      [
+        "PAP 2.2.1 · procesarea peștelui și capacitatea liniei",
+        "/pap-2-2-1-procesare-peste"
       ]
     ],
     "title": "Calendar finanțări – termene pe apel, etapă și autoritate",
@@ -1199,6 +1211,10 @@
       [
         "Trimite județul și investiția pentru încadrare",
         "/contact"
+      ],
+      [
+        "Instrumente financiare IMM · verifică localitatea și codul CAEN",
+        "/instrumente-financiare-imm"
       ]
     ],
     "example": "De exemplu, pentru un echipament de producție în Țara Făgărașului verifică intervenția Centru 1.4.3, PRC/1057, iar pentru o investiție digitală din Regiunea Centru verifică Acțiunea 2.2. Pentru ambele, FABER poate confrunta certificatul constatator și oferta cu regulile apelului ales.",
@@ -2099,6 +2115,22 @@
       [
         "Finanțări pentru procesare prin DR-23",
         "/afir#procesare-dr23"
+      ],
+      [
+        "DR-26 · irigații în fermă și calculul contribuției",
+        "/dr26-afir-irigatii"
+      ],
+      [
+        "Instrumente financiare IMM · verifică localitatea și codul CAEN",
+        "/instrumente-financiare-imm"
+      ],
+      [
+        "PAP 2.2.1 · procesarea peștelui și capacitatea liniei",
+        "/pap-2-2-1-procesare-peste"
+      ],
+      [
+        "HG 486/2026 · pragul pentru investiții industriale",
+        "/hg-486-2026-industria-prelucratoare"
       ]
     ],
     "title": "Programe de finanțare pentru firme, ferme și instituții",
@@ -2136,6 +2168,10 @@
       [
         "Fonduri europene pentru agricultură",
         "/fonduri-europene-agricultura"
+      ],
+      [
+        "DR-26 · irigații în fermă și calculul contribuției",
+        "/dr26-afir-irigatii"
       ]
     ],
     "title": "Programe AFIR – intervenții pentru ferme, procesare și GAL",
@@ -2516,6 +2552,18 @@
       [
         "Credit cu reducerea principalului prin FPR",
         "/fondul-de-participare-regional-bid"
+      ],
+      [
+        "PAP 2.2.1 · procesarea peștelui și capacitatea liniei",
+        "/pap-2-2-1-procesare-peste"
+      ],
+      [
+        "Instrumente financiare IMM · verifică localitatea și codul CAEN",
+        "/instrumente-financiare-imm"
+      ],
+      [
+        "HG 486/2026 · pragul pentru investiții industriale",
+        "/hg-486-2026-industria-prelucratoare"
       ]
     ],
     "example": "Pentru echipamente folosite într-o fabrică deja activă, stabilește întâi punctul de lucru și activitatea autorizată. Compară apoi ce parte ar fi credit, grant și contribuție proprie pentru fiecare program.",
@@ -2676,6 +2724,10 @@
       [
         "Solicită analiza planului de afaceri pentru credit",
         "/contact"
+      ],
+      [
+        "Instrumente financiare IMM · verifică localitatea și codul CAEN",
+        "/instrumente-financiare-imm"
       ]
     ],
     "services": {
@@ -2708,6 +2760,118 @@
       "Consultanță și management în implementarea proiectului": "Urmărim realizarea investiției la punctul de lucru eligibil și pregătim dosarele de raportare pentru rezultatele contractate.",
       "Consultanță în achiziții publice și proceduri pentru beneficiari privați": "Pentru echipamentele și lucrările de la punctul de lucru din teritoriul ITI, stabilim procedura de achiziție aplicabilă beneficiarului. Pentru beneficiarii privați pregătim cerințele, documentele de selecție și dosarul achiziției după regulile finanțatorului. Asistența în achiziții publice se aplică atunci când beneficiarul are această obligație.",
       "Proiectare pentru sisteme de stocare a energiei": "Pentru amplasamentul IMM-ului analizăm curba de sarcină înainte de proiectarea unei baterii. Încadrarea cheltuielii se verifică în ghidul apelului ITI aplicabil. FABER PUBLISHING întocmește ca proiectant general documentația din faza contractată, SF, PTh sau DDE."
+    }
+  },
+  "/dr26-afir-irigatii": {
+    "question": "Pot cere finanțare pentru o parcelă aflată lângă un canal de irigații?",
+    "answer": "Cere ANIF să precizeze dacă infrastructura existentă deservește parcela. Ghidul vizează terenuri agricole pe care nu le deservesc sistemele ANIF, ale organizațiilor utilizatorilor de apă pentru irigații sau ale federațiilor lor. Verifică aceeași suprafață în adeverință și în studiul de fezabilitate.",
+    "example": "Dacă o fermă exploatează două parcele, iar infrastructura deservește doar una, cere delimitarea lor înainte să dimensionezi pompa și rețeaua pentru proiect.",
+    "links": [
+      [
+        "AFIR · Dezbatere publică, ghidul DR-26 și anexele",
+        "https://www.afir.ro/comunicare/utile/dezbatere-publica/"
+      ],
+      [
+        "Alte finanțări AFIR",
+        "/afir"
+      ],
+      [
+        "Consultanță pentru proiecte agricole",
+        "/consultanta-afir"
+      ]
+    ],
+    "services": {
+      "Consultanță pentru pregătirea dosarului de finanțare": "Verificăm forma de organizare, parcelele și sursa de apă pe baza adeverinței ANIF și a documentelor de gospodărire a apelor.",
+      "Consultanță și management în implementarea proiectului": "Urmărim etapele de execuție, probele, autorizațiile și documentele pentru tranșele de plată.",
+      "Consultanță în achiziții publice și proceduri pentru beneficiari privați": "Grupăm lucrările și echipamentele pe loturi și verificăm dacă ofertele acoperă aceleași debite, presiuni și suprafețe.",
+      "Proiectare pentru sisteme de irigații": "Stabilim tema de proiectare pentru captare, pompare și distribuție pe baza necesarului de apă. Identificăm studiile și documentațiile tehnice necesare."
+    }
+  },
+  "/instrumente-financiare-imm": {
+    "question": "În ce situație pierde firma reducerea din împrumut?",
+    "answer": "Dacă punerea în funcțiune depășește termenul contractual, deși are loc până la 30 septembrie 2029, articolul 12 prevede doar împrumutul cu dobândă subvenționată. Reducerea de 40% depinde de respectarea termenului contractual și a celorlalte condiții ale schemei.",
+    "example": "Cere furnizorului un calendar care include livrarea, instalarea, probele și punerea în funcțiune. Folosește data ultimei etape atunci când estimezi dacă poți respecta contractul.",
+    "links": [
+      [
+        "BID · Fondul de Participare Regional și documentația schemei",
+        "https://www.bidromania.eu/produse/credite/fondul-de-participare-regional"
+      ],
+      [
+        "Cum funcționează împrumutul prin Fondul de Participare Regional",
+        "/fondul-de-participare-regional-bid"
+      ],
+      [
+        "Finanțări pentru IMM",
+        "/fonduri-europene-imm"
+      ]
+    ],
+    "services": {
+      "Consultanță pentru pregătirea dosarului de finanțare": "Comparăm activitatea efectivă cu anexa CAEN, verificăm localitatea și calculăm necesarul de surse proprii pentru analiza intermediarului.",
+      "Consultanță și management în implementarea proiectului": "Urmărim calendarul de punere în funcțiune și pregătim documentele care susțin reducerea de principal.",
+      "Consultanță în achiziții publice și proceduri pentru beneficiari privați": "Comparăm termenele, costurile și condițiile de recepție ale ofertelor pentru echipamente.",
+      "Proiectare pentru investiții productive": "Pentru extinderi sau construcții, corelăm soluția tehnică și utilitățile cu fluxul de producție și calendarul de creditare."
+    }
+  },
+  "/pap-2-2-1-procesare-peste": {
+    "question": "Poate o fermă piscicolă să pregătească un proiect de procesare?",
+    "answer": "Separă creșterea peștelui de activitatea din unitatea de procesare. Descrie materia primă care intră în secție, operațiile tehnologice și produsul care ajunge la cumpărător. Verifică apoi forma juridică, încadrarea ca IMM și activitatea autorizată în raport cu ghidul apelului.",
+    "example": "Dacă aceeași firmă crește păstrăv și produce file afumat, întocmește devize separate pentru bazinele fermei și linia de procesare. Explică modul de repartizare a costurilor comune.",
+    "links": [
+      [
+        "Autoritatea de management · anunțul privind versiunea 3",
+        "https://ampeste.ro/informari/1835-dgp-am-popam-anunta-publicarea-varianta-consultativa-versiunea-3-a-ghidului-pentru-actiunea-2-2-1-prelucrarea-procesarea-produselor-pescaresti-si-de-acvacultura.html"
+      ],
+      [
+        "Ghiduri în consultare · Programul pentru Acvacultură și Pescuit",
+        "https://ampeste.ro/pap-2021-2027/ghidul-solicitantului-popam/ghidul-solicitantului-masuri-noi-consultare-publica.html"
+      ],
+      [
+        "EUR-Lex · Regulamentul (UE) 2021/1139, articolul 28",
+        "https://eur-lex.europa.eu/legal-content/RO/TXT/?uri=CELEX:32021R1139"
+      ],
+      [
+        "Calendarul finanțărilor",
+        "/calendar-fonduri-europene"
+      ]
+    ],
+    "services": {
+      "Consultanță pentru pregătirea dosarului de finanțare": "Verificăm activitatea de procesare, dimensiunea firmei și legătura dintre capacitatea liniei, aprovizionare și vânzări.",
+      "Consultanță și management în implementarea proiectului": "Corelăm lucrările, livrările, probele și recepțiile cu indicatorii și cererile de rambursare.",
+      "Consultanță în achiziții publice și proceduri pentru beneficiari privați": "Pregătim specificații comparabile pentru echipamente pe baza capacității orare, consumurilor și condițiilor de instalare.",
+      "Proiectare pentru unități de procesare": "Pregătim tema de proiectare pentru fluxurile unității, spațiile frigorifice și utilități în funcție de produsul finit și capacitatea de procesare."
+    }
+  },
+  "/hg-486-2026-industria-prelucratoare": {
+    "question": "Cum justifici investiția într-un produs cu deficit comercial?",
+    "answer": "Identifică produsul finit, tehnologia, codul CAEN și sectorul din anexa 1. Corelează capacitatea anuală cu estimarea vânzărilor. Pentru fiecare poziție din deviz arată ce operație de producție deservește și la care amplasament.",
+    "example": "Dacă extinzi o fabrică, descrie separat capacitatea existentă, capacitatea suplimentară și activele reutilizate. Prezintă date privind cererea, furnizorii locali și consumul pe unitate de produs înainte și după investiție.",
+    "links": [
+      [
+        "Ministerul Finanțelor · anunțuri și perioada de înregistrare",
+        "https://mfinante.gov.ro/domenii/ajutor-de-stat/anunturi-ajutor-de-stat"
+      ],
+      [
+        "Portalul Legislativ · HG nr. 486/2026 și anexele",
+        "https://legislatie.just.ro/Public/DetaliiDocument/311486"
+      ],
+      [
+        "HG nr. 992/2026 · modificarea articolului 17 alineatul (2)",
+        "https://lexjusta.ro/act/1465828"
+      ],
+      [
+        "Ministerul Finanțelor · comunicat de deschidere publicat de AGERPRES",
+        "https://agerpres.ro/comunicate/2026/09/03/comunicat-de-presa---ministerul-finantelor--1590476"
+      ],
+      [
+        "Aplicația Big Project 486",
+        "https://mfinante.gov.ro/aplicatia-big-project-486"
+      ]
+    ],
+    "services": {
+      "Consultanță pentru pregătirea dosarului de finanțare": "Verificăm sectorul, tipul investiției inițiale, structura costurilor și indicatorii economici din planul de afaceri.",
+      "Consultanță și management în implementarea proiectului": "Urmărim calendarul investiției, activele recepționate și indicatorii asumați în acordul de finanțare.",
+      "Consultanță în achiziții publice și proceduri pentru beneficiari privați": "Corelăm specificațiile tehnice, ofertele și comenzile cu bugetul și regulile privind demararea lucrărilor.",
+      "Proiectare pentru capacități industriale": "Verificăm tema de proiectare și concordanța dintre deviz, lucrările pentru hală, utilități și integrarea liniei tehnologice."
     }
   }
 }

@@ -24,8 +24,12 @@ for (const file of generatedFiles) {
 
 const parsed = readSitemapEntries(ROOT, policy.indexFile, policy.site);
 assert.equal(parsed.documents.length, policy.families.length + 1, "the index must reference every and only the configured family sitemaps");
-assert.equal(parsed.entries.length, 110, "canonical inventory includes the three new regional financing guides");
+assert.equal(parsed.entries.length, 114, "canonical inventory includes the regional guides and the four December programme pages");
 for (const route of [
+  "/dr26-afir-irigatii",
+  "/instrumente-financiare-imm",
+  "/pap-2-2-1-procesare-peste",
+  "/hg-486-2026-industria-prelucratoare",
   "/competitivitate-imm-iti-centru",
   "/fondul-de-participare-regional-bid",
   "/dte2-nord-vest-documentatii-tehnico-economice",

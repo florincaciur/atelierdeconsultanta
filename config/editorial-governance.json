@@ -991,11 +991,11 @@
       "reviewerRole": "Revizuire editorială și conformitate",
       "attributionType": "organization",
       "personalNameConsent": false,
-      "verifiedAt": "2026-12-03",
+      "verifiedAt": "2026-12-14",
       "officialSourceName": "Ministerul Transporturilor și Infrastructurii",
       "officialSourceUrl": "https://fonduri.mt.ro/documente-si-publicatii/finantari-fm/scheme-de-ajutor-de-stat/schema-de-ajutor-de-stat-5/apeluri-de-proiecte",
       "sourceVersion": "OMTI nr. 1.218/27.11.2026 – lansarea și calendarul apelului e-MOVE RO, Submăsura 3",
-      "nextReviewAt": "2026-12-10",
+      "nextReviewAt": "2026-12-21",
       "lastMeaningfulUpdate": "2026-12-03",
       "statusSnapshot": "apel_deschis",
       "changelog": [
@@ -1074,6 +1074,12 @@
         {
           "date": "2026-07-21",
           "summary": "Migrare tehnică în registrul de guvernanță; data modificării editoriale substanțiale a rămas neschimbată.",
+          "reviewer": "Echipa editorială FABER",
+          "meaningful": false
+        },
+        {
+          "date": "2026-12-14",
+          "summary": "MySMIS2021 listează e-MOVE RO, Submăsura 3, cu statut deschis. Calendarul publicat indică 15 ianuarie 2027 ca termen de depunere.",
           "reviewer": "Echipa editorială FABER",
           "meaningful": false
         }
@@ -2881,11 +2887,11 @@
       "reviewerRole": "Revizuire editorială și conformitate",
       "attributionType": "organization",
       "personalNameConsent": false,
-      "verifiedAt": "2026-12-03",
+      "verifiedAt": "2026-12-14",
       "officialSourceName": "ADR Centru",
       "officialSourceUrl": "https://www.regiocentru.ro/actiuni/2-2-intreprinderi-digitale-pentru-o-economie-avansata-apel-2/",
       "sourceVersion": "Ghidul solicitantului, versiunea 2, cu Corrigendum 1 publicat de ADR Centru la 25.11.2026",
-      "nextReviewAt": "2026-12-10",
+      "nextReviewAt": "2026-12-21",
       "lastMeaningfulUpdate": "2026-12-03",
       "statusSnapshot": "apel_deschis",
       "changelog": [
@@ -2918,6 +2924,12 @@
           "summary": "Prezentarea ghidului, calendarului, condițiilor de eligibilitate, cheltuielilor și criteriilor de selecție pentru Apelul 2.",
           "reviewer": "Echipa editorială FABER",
           "meaningful": true
+        },
+        {
+          "date": "2026-12-14",
+          "summary": "ADR Centru confirmă perioada de depunere pentru apelul 2 din 2 decembrie 2026 până la 2 februarie 2027, ora 12.00.",
+          "reviewer": "Echipa editorială FABER",
+          "meaningful": false
         }
       ],
       "datePublished": "DE_VALIDAT_UMAN",
@@ -3104,6 +3116,126 @@
         {
           "date": "2026-12-02",
           "summary": "Ghidul DTE2 actualizat prin Instrucțiunea 81 din 28 octombrie 2026.",
+          "reviewer": "Revizie documentară FABER",
+          "meaningful": true
+        }
+      ]
+    },
+    {
+      "id": "dr26-afir-irigatii",
+      "route": "/dr26-afir-irigatii",
+      "contentType": "program",
+      "programId": null,
+      "governanceState": "public",
+      "author": "FABER – Atelier de Consultanță",
+      "authorRole": "Autor organizațional",
+      "reviewer": "Revizie documentară FABER",
+      "reviewerRole": "Verificarea surselor oficiale și a calendarului",
+      "attributionType": "organization",
+      "personalNameConsent": false,
+      "datePublished": "2026-12-14",
+      "verifiedAt": "2026-12-14",
+      "officialSourceUpdatedAt": "DE_VALIDAT_UMAN",
+      "officialSourceName": "AFIR",
+      "officialSourceUrl": "https://www.afir.ro/comunicare/utile/dezbatere-publica/",
+      "sourceVersion": "Ghidul solicitantului DR-26, varianta consultativă V01 din 10.12.2026, secțiunile 2.1–2.6 și lista documentelor",
+      "nextReviewAt": "2026-12-18",
+      "lastMeaningfulUpdate": "2026-12-14",
+      "statusSnapshot": "Ghid în consultare",
+      "changelog": [
+        {
+          "date": "2026-12-14",
+          "summary": "Ghidul solicitantului DR-26, varianta consultativă V01 din 10.12.2026, secțiunile 2.1–2.6 și lista documentelor.",
+          "reviewer": "Revizie documentară FABER",
+          "meaningful": true
+        }
+      ]
+    },
+    {
+      "id": "instrumente-financiare-imm",
+      "route": "/instrumente-financiare-imm",
+      "contentType": "program",
+      "programId": null,
+      "governanceState": "public",
+      "author": "FABER – Atelier de Consultanță",
+      "authorRole": "Autor organizațional",
+      "reviewer": "Revizie documentară FABER",
+      "reviewerRole": "Verificarea surselor oficiale și a calendarului",
+      "attributionType": "organization",
+      "personalNameConsent": false,
+      "datePublished": "2026-12-14",
+      "verifiedAt": "2026-12-14",
+      "officialSourceUpdatedAt": "DE_VALIDAT_UMAN",
+      "officialSourceName": "Banca de Investiții și Dezvoltare",
+      "officialSourceUrl": "https://www.bidromania.eu/produse/credite/fondul-de-participare-regional",
+      "sourceVersion": "Schema Investiții productive pentru IMM-uri finanțate prin Instrumente Financiare din 18.02.2026, art. 12, 18 și anexa 1",
+      "nextReviewAt": "2026-12-21",
+      "lastMeaningfulUpdate": "2026-12-14",
+      "statusSnapshot": "Schemă aprobată",
+      "changelog": [
+        {
+          "date": "2026-12-14",
+          "summary": "Schema Investiții productive pentru IMM-uri finanțate prin Instrumente Financiare din 18.02.2026, art. 12, 18 și anexa 1.",
+          "reviewer": "Revizie documentară FABER",
+          "meaningful": true
+        }
+      ]
+    },
+    {
+      "id": "pap-2-2-1-procesare-peste",
+      "route": "/pap-2-2-1-procesare-peste",
+      "contentType": "program",
+      "programId": null,
+      "governanceState": "public",
+      "author": "FABER – Atelier de Consultanță",
+      "authorRole": "Autor organizațional",
+      "reviewer": "Revizie documentară FABER",
+      "reviewerRole": "Verificarea surselor oficiale și a calendarului",
+      "attributionType": "organization",
+      "personalNameConsent": false,
+      "datePublished": "2026-12-14",
+      "verifiedAt": "2026-12-14",
+      "officialSourceUpdatedAt": "DE_VALIDAT_UMAN",
+      "officialSourceName": "DGP AM POPAM",
+      "officialSourceUrl": "https://ampeste.ro/informari/1835-dgp-am-popam-anunta-publicarea-varianta-consultativa-versiunea-3-a-ghidului-pentru-actiunea-2-2-1-prelucrarea-procesarea-produselor-pescaresti-si-de-acvacultura.html",
+      "sourceVersion": "Anunțul din 4 decembrie 2026 privind versiunea consultativă 3 a ghidului pentru Acțiunea 2.2.1",
+      "nextReviewAt": "2026-12-15",
+      "lastMeaningfulUpdate": "2026-12-14",
+      "statusSnapshot": "Ghid consultativ · versiunea 3",
+      "changelog": [
+        {
+          "date": "2026-12-14",
+          "summary": "Anunțul din 4 decembrie 2026 privind versiunea consultativă 3 a ghidului pentru Acțiunea 2.2.1.",
+          "reviewer": "Revizie documentară FABER",
+          "meaningful": true
+        }
+      ]
+    },
+    {
+      "id": "hg-486-2026-industria-prelucratoare",
+      "route": "/hg-486-2026-industria-prelucratoare",
+      "contentType": "program",
+      "programId": null,
+      "governanceState": "public",
+      "author": "FABER – Atelier de Consultanță",
+      "authorRole": "Autor organizațional",
+      "reviewer": "Revizie documentară FABER",
+      "reviewerRole": "Verificarea surselor oficiale și a calendarului",
+      "attributionType": "organization",
+      "personalNameConsent": false,
+      "datePublished": "2026-12-14",
+      "verifiedAt": "2026-12-14",
+      "officialSourceUpdatedAt": "DE_VALIDAT_UMAN",
+      "officialSourceName": "Ministerul Finanțelor",
+      "officialSourceUrl": "https://mfinante.gov.ro/domenii/ajutor-de-stat/anunturi-ajutor-de-stat",
+      "sourceVersion": "HG nr. 486/2026, articolele 7, 11, 15–17 și anexele 1, 3 și 4, cu modificarea din HG nr. 992/2026",
+      "nextReviewAt": "2026-12-21",
+      "lastMeaningfulUpdate": "2026-12-14",
+      "statusSnapshot": "Prima sesiune · termen prelungit",
+      "changelog": [
+        {
+          "date": "2026-12-14",
+          "summary": "HG nr. 486/2026, articolele 7, 11, 15–17 și anexele 1, 3 și 4, cu modificarea din HG nr. 992/2026.",
           "reviewer": "Revizie documentară FABER",
           "meaningful": true
         }

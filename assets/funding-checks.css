@@ -1,0 +1,55 @@
+.opportunity-intro .fund-status { color: #b6e4da; font-weight: 650; }
+.fund-metrics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(13rem, 100%), 1fr));
+  gap: 1.1rem;
+  margin: 1.5rem 0;
+  color: #fff;
+}
+.fund-metrics div { border-top: 2px solid #e6ba71; padding-top: .65rem; }
+.fund-metrics dt { font: 600 1.38rem/1.3 Georgia, serif; }
+.fund-metrics dd { margin: .2rem 0 0; color: #d3e6e5; }
+.opportunity-page .fund-nav ul { display: flex; flex-wrap: wrap; padding: 0; gap: .45rem .95rem; list-style: none; }
+.opportunity-page .fund-nav li { margin: 0; }
+.opportunity-page main .fund-nav a { display: block; padding-block: .4rem; }
+.opportunity-page .fund-tool:not([hidden]) {
+  display: grid;
+  align-items: center;
+  grid-template-columns: minmax(0, 1fr) minmax(10rem, 32%);
+  gap: .85rem;
+  margin: 1.25rem 0;
+  padding: clamp(1rem, 3vw, 1.75rem);
+  border-left: .3rem solid #236663;
+  border-radius: .3rem;
+  background: #eaf5f3;
+  color: #143b42;
+}
+.fund-tool :is(input, select) {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  padding: .8rem;
+  border: 1px solid #537579;
+  color: #173847;
+  border-radius: .25rem;
+  background: #fff;
+  font: inherit;
+  font-size: 1rem;
+}
+.fund-tool label { font-weight: 650; }
+.fund-tool output { grid-column: 1 / -1; padding-top: 1rem; border-top: 1px solid #9dbbb9; line-height: 1.6; }
+.opportunity-page main .fund-contact { display: inline-block; background: #155856; color: white; text-decoration: none; padding: .85rem 1.25rem; border-radius: .3rem; font-weight: 650; }
+.opportunity-page main .fund-contact:hover { background: #123942; }
+.fund-article details summary { cursor: pointer; padding: .7rem 0; font-weight: 600; }
+.fund-article :is(summary, select, input):focus-visible { outline: 3px solid #98671c; outline-offset: 3px; }
+.opportunity-page main .fund-article li { line-height: 1.55; }
+.fund-article #servicii-faber { padding: 1.2rem 0 0; margin-top: 1.5rem; }
+@media (max-width: 40rem) {
+  .opportunity-page .fund-tool:not([hidden]) { grid-template-columns: minmax(0, 1fr); }
+  .fund-tool label { margin-bottom: -.45rem; }
+  .fund-metrics { grid-template-columns: minmax(0, 1fr); gap: .75rem; }
+  .fund-metrics dt { font-size: 1.2rem; }
+}
+
+.opportunity-page main .fund-jump { display: inline-block; padding: .7rem 0; color: #ffe3b1; font-weight: 650; }
+.opportunity-page main .fund-jump:focus-visible { outline-color: #ffe3b1; }
