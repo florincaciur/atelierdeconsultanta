@@ -11,29 +11,7 @@ const GOOGLE_TAG_ID = "G-P2ZNZV4TNW";
 const GOOGLE_TAG_START = "<!-- Google tag (gtag.js) -->";
 const GOOGLE_TAG_END = "<!-- /Google tag (gtag.js) -->";
 const GOOGLE_TAG_SNIPPET = `${GOOGLE_TAG_START}
-<script async src="https://www.googletagmanager.com/gtag/js?id=${GOOGLE_TAG_ID}"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  // Respect an existing refusal before initialization and later changes.
-  function gtag(){
-    var command = arguments;
-    if (command[0] === 'consent' && command[2] && command[2].analytics_storage) {
-      window['ga-disable-' + faberMeasurement] = faberPrivacySignal || command[2].analytics_storage !== 'granted';
-    }
-    dataLayer.push(command);
-  }
-  var faberPrivacySignal = navigator.globalPrivacyControl === true || navigator.doNotTrack === '1';
-  var faberMeasurement = new URL(document.currentScript.previousElementSibling.src).searchParams.get('id');
-  var faberStoredDecision = window.dataLayer.slice().reverse().find(function (entry) {
-    return entry && entry[0] === 'consent' && entry[2] && entry[2].analytics_storage;
-  });
-  if (faberPrivacySignal || (faberStoredDecision && faberStoredDecision[2].analytics_storage !== 'granted')) {
-    window['ga-disable-' + faberMeasurement] = true;
-  }
-  gtag('js', new Date());
-
-  gtag('config', '${GOOGLE_TAG_ID}');
-</script>
+<script defer src="/assets/measurement-choice.js" data-measurement="${GOOGLE_TAG_ID}"></script>
 ${GOOGLE_TAG_END}`;
 
 function count(text, token) {
@@ -59,12 +37,13 @@ function validateGoogleTag(html) {
   const errors = [];
   if (count(html, GOOGLE_TAG_START) !== 1) errors.push(`${GOOGLE_TAG_START} nu apare exact o dată`);
   if (count(html, GOOGLE_TAG_END) !== 1) errors.push(`${GOOGLE_TAG_END} nu apare exact o dată`);
-  if (count(html, GOOGLE_TAG_ID) !== 2) errors.push(`${GOOGLE_TAG_ID} nu apare exact de două ori`);
+  if (count(html, GOOGLE_TAG_ID) !== 1) errors.push(`${GOOGLE_TAG_ID} nu apare exact o dată`);
   if (!/<head\b[^>]*>\s*<!-- Google tag \(gtag\.js\) -->/i.test(html)) {
     errors.push("Google tag nu este imediat după <head>");
   }
-  if (!new RegExp(`gtag\\(['"]config['"],\\s*['"]${GOOGLE_TAG_ID}['"]\\)`).test(html)) {
-    errors.push(`lipsește configurarea ${GOOGLE_TAG_ID}`);
+  if (!html.includes('src="/assets/measurement-choice.js" data-measurement="' + GOOGLE_TAG_ID + '"') ||
+      html.includes('googletagmanager.com/gtag/js')) {
+    errors.push("Încărcarea măsurării trebuie să respecte opțiunea vizitatorului");
   }
   return errors;
 }

@@ -95,7 +95,7 @@
   }
 
   function loadClarity() {
-    if (window.__faberClarityLoaded || analyticsDecision() === "denied") return;
+    if (window.__faberClarityLoaded || analyticsDecision() !== "granted") return;
     if (typeof window.clarity === "function" && !window.clarity.__faberQueue) {
       window.__faberClarityLoaded = true;
       return;
@@ -105,7 +105,7 @@
       return;
     }
     window.__faberClarityLoaded = true;
-    clarityQueue();
+    clarityQueue()("consentv2", { ad_Storage: "denied", analytics_Storage: "granted" });
     try {
       var script = document.createElement("script");
       script.async = true;
@@ -121,7 +121,13 @@
     window.setTimeout(loadClarity, 1500);
   }
 
-  clarityQueue();
+  document.addEventListener("faber:measurement", function (event) {
+    if (!event.detail.allowed) return;
+    if (window.__faberClarityLoaded) {
+      clarityQueue()("consentv2", { ad_Storage: "denied", analytics_Storage: "granted" });
+      clarityQueue()("start");
+    } else loadClarity();
+  });
   if (document.readyState === "complete") scheduleClarity();
   else window.addEventListener("load", scheduleClarity, { once: true });
   ["pointerdown", "keydown", "scroll"].forEach(function (eventName) {
@@ -243,6 +249,7 @@
   // Read the latest decision for each interaction, including withdrawal.
   function analyticsDecision() {
     if (navigator.globalPrivacyControl || navigator.doNotTrack === "1" || window["ga-disable-G-P2ZNZV4TNW"]) return "denied";
+    if (window.FaberMeasurement) return window.FaberMeasurement.allowed() ? "granted" : "denied";
     var queue = window.dataLayer || [];
     for (var i = queue.length - 1; i >= 0; i--) {
       var entry = queue[i];
@@ -254,7 +261,7 @@
 
   function publishDiagnostic(name, payload) {
     var consent = analyticsDecision();
-    if (consent === "denied") return;
+    if (consent !== "granted") return;
     var fields = {};
     ["page_type", "program_slug", "program_family", "cta_id", "step", "field_name_generic",
       "source_channel", "error_type", "form_version"].forEach(function (key) {

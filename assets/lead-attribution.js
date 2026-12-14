@@ -36,6 +36,7 @@
   }
 
   function capture() {
+    if (window.FaberMeasurement && !window.FaberMeasurement.allowed()) return { source_channel: "unknown" };
     var existing = {};
     try { existing = JSON.parse(window.sessionStorage.getItem(STORAGE_KEY) || "{}"); } catch (_) {}
     if (existing && existing.captured_at) return existing;
@@ -60,6 +61,10 @@
   }
 
   var attribution = capture();
+  document.addEventListener("faber:measurement", function () {
+    attribution = capture();
+    document.dispatchEvent(new CustomEvent("faber:attribution-ready"));
+  });
   window.FaberAttribution = Object.freeze({
     getCrmAttribution: function () { return Object.assign({}, attribution); },
     sourceChannel: function () { return attribution.source_channel || "direct"; }
