@@ -48,6 +48,7 @@ for (const [slug, type, values, pattern] of checks) {
   listeners.change({ type: "change" });
   assert.deepEqual(events, [["calculator_start", ["cta_id", "program_slug"]], ["calculator_complete", ["cta_id", "program_slug"]]]);
   if (type === "caen") {
+    assert.equal($('main a[href="https://regionordest.ro/wp-content/uploads/2026/02/Schema-ajutor-stat-instrumente-financiare-feb-2026.zip"]').length, 1);
     assert.equal(new Set(box.attr("data-rev2").split(" ")).size, 432);
     assert.equal(new Set(box.attr("data-rev3").split(" ")).size, 462);
     fields[1].value = "0210";
