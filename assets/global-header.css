@@ -483,13 +483,22 @@ main :where(a, p, li, dd, dt, h1, h2, h3, h4) {
 /* Linkuri de navigare și referințe din tabele pe ecrane tactile. */
 @media (max-width: 768px) {
   main :is(li,dd,td,th,nav) > a:not([class]), main dd > a.program-factual-status__document,
-  main :is(ul,ol,nav,table) span > a:not([class]) {
+  main :is(ul,ol,nav,table) span > a:not([class]),
+  main :is(.program-visual__footer,.related-links,.article-toc div,.official-sources__item,
+           .footer,.footer-contact-direct,.edrive-notice,.answer-box,.consent-label) > a {
     display:inline-block;
     min-height:28px;
     min-width:24px;
     max-width:100%;
     line-height:1.55;
     padding-block:3px;
+    overflow-wrap:anywhere;
+  }
+  main .cofinantare-form fieldset button.btn {
+    min-height:44px;
+    max-width:100%;
+    padding:8px 14px;
+    white-space:normal;
     overflow-wrap:anywhere;
   }
   main :is(a,summary,button,input,select):focus-visible {
