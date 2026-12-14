@@ -16,16 +16,18 @@
   function sourceChannel(value, referrer) {
     var source = token(value);
     if (/chatgpt|openai/.test(source)) return "chatgpt";
+    if (/copilot|perplexity|claude|gemini/.test(source)) return "ai_referral";
+    if (/calendar_faber|chrome_extension/.test(source)) return "extension";
     if (/google/.test(source)) return "google";
     if (/bing/.test(source)) return "bing";
     if (/facebook|instagram|meta/.test(source)) return "meta";
     if (/linkedin/.test(source)) return "linkedin";
-    if (/newsletter|email|mail/.test(source)) return "email";
+    if (/newsletter|email|mail|buletin_faber/.test(source)) return "email";
     if (source) return "campaign";
     try {
       if (!referrer) return "direct";
       var url = new URL(referrer);
-      if (url.origin === window.location.origin) return "internal";
+      if (url.hostname.replace(/^www\./, "") === window.location.hostname.replace(/^www\./, "")) return "internal";
       var classified = sourceChannel(url.hostname, "");
       return classified === "campaign" ? "referral" : classified;
     } catch (_) {
@@ -48,7 +50,7 @@
       utm_campaign: clean(params ? params.get("utm_campaign") || "" : "", 200),
       utm_term: clean(params ? params.get("utm_term") || "" : "", 200),
       utm_content: clean(params ? params.get("utm_content") || "" : "", 200),
-      landing_referrer: clean(document.referrer || "", 500),
+      landing_referrer: clean((document.referrer || "").split(/[?#]/)[0], 500),
       landing_page_path: window.location.pathname || "/",
       captured_at: new Date().toISOString()
     };

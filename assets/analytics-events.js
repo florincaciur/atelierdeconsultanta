@@ -31,7 +31,10 @@
     "source_document_click",
     "next_step_click",
     "carousel_interaction",
-    "program_card_click"
+    "program_card_click",
+    "form_submit_attempt",
+    "form_submit_error",
+    "resource_download"
   ]);
   var LEGACY_ALIASES = Object.freeze({
     eligibility_cta_click: "cta_click",
@@ -92,7 +95,7 @@
   }
 
   function loadClarity() {
-    if (window.__faberClarityLoaded) return;
+    if (window.__faberClarityLoaded || analyticsDecision() === "denied") return;
     if (typeof window.clarity === "function" && !window.clarity.__faberQueue) {
       window.__faberClarityLoaded = true;
       return;
@@ -236,15 +239,43 @@
     return LEGACY_ALIASES[name] || name;
   }
 
+  // Only an explicit analytics grant can enable additional Google events.
+  // Read the latest decision for each interaction, including withdrawal.
+  function analyticsDecision() {
+    if (navigator.globalPrivacyControl || navigator.doNotTrack === "1") return "denied";
+    var queue = window.dataLayer || [];
+    for (var i = queue.length - 1; i >= 0; i--) {
+      var entry = queue[i];
+      if (!entry || entry[0] !== "consent" || !entry[2]) continue;
+      if (entry[2].analytics_storage) return entry[2].analytics_storage;
+    }
+    return "unknown";
+  }
+
+  function publishDiagnostic(name, payload) {
+    var consent = analyticsDecision();
+    if (consent === "denied") return;
+    var fields = {};
+    ["page_type", "program_slug", "program_family", "cta_id", "step", "field_name_generic",
+      "source_channel", "error_type", "form_version"].forEach(function (key) {
+      if (payload[key]) fields[key] = payload[key];
+    });
+    try {
+      var clarity = clarityQueue();
+      Object.keys(fields).forEach(function (key) { clarity("set", TAG_PREFIX + key, fields[key]); });
+      clarity("event", name);
+      if (consent === "granted" && typeof window.gtag === "function") {
+        // Avoid collisions with automatic GA4 form events.
+        window.gtag("event", "faber_" + name, Object.assign({ send_to: "G-P2ZNZV4TNW" }, fields));
+      }
+    } catch (_) {}
+  }
+
   function track(name, input) {
     name = canonicalEventName(name);
     if (!FUNNEL_EVENTS.has(name) && !SUPPORTING_EVENTS.has(name)) return false;
     var payload = safePayload(input);
-    var clarity = clarityQueue();
-    PAYLOAD_KEYS.forEach(function (key) {
-      if (payload[key]) clarity("set", TAG_PREFIX + key, payload[key]);
-    });
-    clarity("event", name);
+    publishDiagnostic(name, payload);
     emitBrowserEvent(name, payload);
     return true;
   }
@@ -341,6 +372,19 @@
       names.forEach(function (name) { if (name) track(name, payloadFromElement(target)); });
     }
 
+    var link = event.target && event.target.closest ? event.target.closest("main a[href]") : null;
+    if (link && !target) {
+      var path = link.pathname || "";
+      var resource = link.hasAttribute("download") || /\.(?:csv|xlsx?|docx?|zip)$/i.test(path);
+      var external = link.hostname && link.hostname !== window.location.hostname;
+      if (resource || external || link.closest("#repere-solicitant, [data-funding-choices], .decision-guide, .funding-jump, #servicii-faber")) {
+        var type = resource ? "resource_download" : external ? "source_document_click" : "next_step_click";
+        if (/^https?:$/.test(link.protocol)) track(type, {
+          cta_id: link.getAttribute("data-analytics-cta-id") || (link.closest("#servicii-faber") ? "service_" : "guide_") +
+            (external ? link.hostname + "_" + path.split("/").filter(Boolean).pop() : link.hash || path)
+        });
+      }
+    }
     var calculatorAction = event.target && event.target.closest ? event.target.closest("[data-calculator-action]") : null;
     if (calculatorAction) {
       var calculator = calculatorAction.closest("[data-analytics-calculator]");

@@ -8,7 +8,7 @@
     "audit:program-facts": "node tests/program-copy-state-contract.mjs && node tools/audit-program-factual-consistency.js",
     "audit:funding-status": "node tools/audit-funding-status.js",
     "test:funding-status": "node tests/funding-status-audit-contract.mjs",
-    "prebuild": "npm run test:funding-status && npm run audit:funding-status && npm run test:brand-entity && npm run test:trust-evidence && npm run test:contact-nap",
+    "prebuild": "node tools/check-program-surfaces.js && npm run test:funding-status && npm run audit:funding-status && npm run test:brand-entity && npm run test:trust-evidence && npm run test:contact-nap",
     "audit:program-growth": "node tools/audit-program-page-growth.js",
     "check:program-growth": "node tools/audit-program-page-growth.js --check",
     "migrate:program-registry": "node scripts/migrate-program-registry.js",

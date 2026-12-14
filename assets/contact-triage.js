@@ -353,6 +353,7 @@
     if (isSubmitting || !validateStepOne()) return;
 
     setLoading(true);
+    if (window.FaberAnalytics) window.FaberAnalytics.track("form_submit_attempt", { step: "2" });
     clearAlert();
 
     try {
@@ -378,6 +379,9 @@
       success.focus({ preventScroll: true });
       success.scrollIntoView({ behavior: scrollBehavior(), block: "center" });
     } catch (error) {
+      if (window.FaberAnalytics) window.FaberAnalytics.track("form_submit_error", {
+        step: "2", error_type: response ? "server" : "network"
+      });
       setLoading(false);
       showAlert(error.message || "Solicitarea nu a putut fi trimisă. Valorile au fost păstrate; folosește butonul de reîncercare.", true);
     }
