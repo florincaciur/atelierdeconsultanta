@@ -479,3 +479,22 @@ main :where(a, p, li, dd, dt, h1, h2, h3, h4) {
   .eligibility-whatsapp-card { padding: 32px 20px 22px; }
   .eligibility-whatsapp-options { grid-template-columns: 1fr; }
 }
+
+/* Linkuri de navigare și referințe din tabele pe ecrane tactile. */
+@media (max-width: 768px) {
+  main :is(li,dd,td,th,nav) > a:not([class]), main dd > a.program-factual-status__document,
+  main :is(ul,ol,nav,table) span > a:not([class]) {
+    display:inline-block;
+    min-height:28px;
+    min-width:24px;
+    max-width:100%;
+    line-height:1.55;
+    padding-block:3px;
+    overflow-wrap:anywhere;
+  }
+  main :is(a,summary,button,input,select):focus-visible {
+    outline:3px solid #b96316;
+    outline-offset:3px;
+    scroll-margin-block:96px;
+  }
+}

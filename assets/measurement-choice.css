@@ -1,13 +1,13 @@
 #masurare-faber[hidden] {display:none!important}
 #masurare-faber {
-  position:fixed; z-index:9998; left:1rem; bottom:calc(1rem + env(safe-area-inset-bottom));
-  box-sizing:border-box; width:min(26rem,calc(100% - 2rem)); max-height:55vh; overflow:auto;
+  position:relative; margin:1rem auto; grid-column:1/-1;
+  box-sizing:border-box; width:min(52rem,calc(100% - 2rem));
   padding:1rem; background:#fff; color:#142d40; border:1px solid #aebfc6; border-radius:14px;
   box-shadow:0 6px 24px #001c3026; text-align:left; font:normal 15px/1.45 system-ui,sans-serif;
 }
 #masurare-faber p {margin:0 0 .75rem; color:inherit; font:inherit}
 #masurare-faber a {color:#07546c; text-decoration:underline}
-#masurare-faber div {display:flex; gap:.625rem}
+#masurare-faber div {max-width:22rem; display:flex; gap:.625rem}
 #masurare-faber button,button.faber-cookie-control {
   font:600 14px/1.25 system-ui,sans-serif; flex:1; min-height:44px; cursor:pointer;
   background:#113f50; border:1px solid #fff; padding:8px 12px; color:white; border-radius:8px;
@@ -16,6 +16,6 @@ button.faber-cookie-control {display:block; margin:.75rem auto; max-width:100%; 
 #masurare-faber button:hover,button.faber-cookie-control:hover {background:#07586f}
 #masurare-faber :focus-visible,button.faber-cookie-control:focus-visible {outline:3px solid #cc6414; outline-offset:2px}
 @media (max-width:767px) {
-  #masurare-faber {left:.5rem; width:calc(100% - 1rem); bottom:calc(.5rem + env(safe-area-inset-bottom)); padding:.75rem; font-size:14px}
+  #masurare-faber {width:calc(100% - 1rem); padding:.75rem; font-size:14px}
 }
 @media print {#masurare-faber,button.faber-cookie-control {display:none!important}}

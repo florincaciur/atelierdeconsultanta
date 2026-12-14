@@ -219,3 +219,11 @@ body[data-site-immersive] main:has(> .post-container):has(> .funding-guidance) {
   .funding-main .funding-choices{gap:.4rem}
   .funding-main .funding-choices .funding-jump{font-size:.92rem;margin:0}
 }
+
+.territory-matches:empty {display:none}
+.territory-matches li {padding-block:.75rem; border-bottom:1px solid #8da1aa}
+.territory-matches a {display:inline-block; padding:.45rem .25rem; text-decoration:underline}
+.territory-matches p {margin:.3rem 0}
+:is(#alegere-ptj,#alegere-gal) [data-choice-controls] label {display:grid; gap:.3rem; min-width:0}
+:is(#alegere-ptj,#alegere-gal) :is(select,input) {width:100%; min-width:0; max-width:100%; min-height:44px; font-size:16px}
+:is(#alegere-ptj,#alegere-gal) [role=status] {grid-column:1/-1}

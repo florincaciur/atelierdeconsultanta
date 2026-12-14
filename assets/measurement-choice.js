@@ -103,12 +103,13 @@
   function close() {
     panel.hidden = true;
     reflect();
-    if (opener.dataset.used) opener.focus({ preventScroll: true });
+    if (opener.dataset.used) opener.focus();
   }
   opener.addEventListener("click", () => {
     opener.dataset.used = "1";
     panel.hidden = false;
     reflect();
+    panel.scrollIntoView({ block: "center" });
     panel.querySelector("button").focus({ preventScroll: true });
   });
   panel.addEventListener("keydown", e => { if (e.key === "Escape") close(); });
@@ -127,7 +128,9 @@
   window.addEventListener("pageshow", e => {
     if (e.persisted && started && saved() !== "granted") { apply("denied", false); close(); }
   });
-  document.body.appendChild(panel);
+  const intro = document.querySelector("main .opportunity-intro, main .fund-intro, main > :first-child");
+  if (intro) intro.after(panel);
+  else document.body.appendChild(panel);
   const footer = document.querySelector("footer") || document.body;
   footer.appendChild(opener);
   reflect();
