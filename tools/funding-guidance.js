@@ -12,6 +12,8 @@ function formatLinks(items) {
 }
 
 function formatGuidance(entry) {
+  const decision = entry.decision ? '<div class="decision-guide"' + (entry.decisionAnchor ? ' id="' + escapeText(entry.decisionAnchor) + '"' : '') + '><h3>' + escapeText(entry.decision[0]) +
+    '</h3><p>' + escapeText(entry.decision[1]) + '</p></div>' : '';
   const table = entry.table;
   const comparison = table ? '<div class="funding-table" role="region" tabindex="0" aria-label="' + escapeText(table.caption) + '"><table><caption>' +
     escapeText(table.caption) + '</caption><thead><tr>' + table.columns.map(label => '<th scope="col">' + escapeText(label) + '</th>').join('') +
@@ -26,10 +28,10 @@ function formatGuidance(entry) {
   const services = entry.services ? '<section id="servicii-faber" aria-labelledby="titlu-servicii-faber"><h3 id="titlu-servicii-faber">Servicii FABER pentru acest program</h3>' +
     Object.entries(entry.services).map(([name, description]) =>
       '<details><summary>' + escapeText(name) + '</summary><p>' + escapeText(description) + '</p></details>').join('') +
-    '<ul><li><a href="/contact">Solicită o ofertă prin formular</a></li>' +
+    '<ul><li><a href="/contact" data-analytics-event="cta_click" data-analytics-cta-id="program_offer">Solicită o ofertă prin formular</a></li>' +
     '<li><a href="/contact" data-whatsapp-dialog-open aria-haspopup="dialog" aria-controls="eligibility-whatsapp-dialog">Discută pe WhatsApp</a></li></ul></section>' : '';
   return '<section class="funding-guidance" id="repere-solicitant" aria-labelledby="repere-solicitant-titlu"><h2 id="repere-solicitant-titlu">' +
-    escapeText(entry.question) + '</h2><p>' + escapeText(entry.answer) + '</p>' +
+    escapeText(entry.question) + '</h2><p>' + escapeText(entry.answer) + '</p>' + decision +
     (entry.example ? '<p>' + escapeText(entry.example) + '</p>' : '') + steps + comparison + choices + formatLinks(entry.links) + details + services + '</section>';
 }
 

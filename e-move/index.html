@@ -3,7 +3,22 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-P2ZNZV4TNW"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
+  // Respect an existing refusal before initialization and later changes.
+  function gtag(){
+    var command = arguments;
+    if (command[0] === 'consent' && command[2] && command[2].analytics_storage) {
+      window['ga-disable-' + faberMeasurement] = faberPrivacySignal || command[2].analytics_storage !== 'granted';
+    }
+    dataLayer.push(command);
+  }
+  var faberPrivacySignal = navigator.globalPrivacyControl === true || navigator.doNotTrack === '1';
+  var faberMeasurement = new URL(document.currentScript.previousElementSibling.src).searchParams.get('id');
+  var faberStoredDecision = window.dataLayer.slice().reverse().find(function (entry) {
+    return entry && entry[0] === 'consent' && entry[2] && entry[2].analytics_storage;
+  });
+  if (faberPrivacySignal || (faberStoredDecision && faberStoredDecision[2].analytics_storage !== 'granted')) {
+    window['ga-disable-' + faberMeasurement] = true;
+  }
   gtag('js', new Date());
 
   gtag('config', 'G-P2ZNZV4TNW');
@@ -164,7 +179,7 @@
           "@id": "https://atelierdeconsultanta.ro/e-move#official-source"
         }
       ],
-      "dateModified": "2026-12-03",
+      "dateModified": "2026-12-14",
       "description": "MTI a stabilit depunerea pentru Submăsura 3 între 2 decembrie 2026 și 15 ianuarie 2027. Consultă codul MySMIS, condițiile de racordare și grila.",
       "inLanguage": "ro-RO",
       "isPartOf": {
@@ -223,7 +238,7 @@
           "@id": "https://atelierdeconsultanta.ro/e-move#official-source"
         }
       ],
-      "dateModified": "2026-12-03",
+      "dateModified": "2026-12-14",
       "description": "MTI a stabilit depunerea pentru Submăsura 3 între 2 decembrie 2026 și 15 ianuarie 2027. Consultă codul MySMIS, condițiile de racordare și grila.",
       "headline": "e-MOVE RO – Submăsura 3 pentru stații publice de încărcare",
       "inLanguage": "ro-RO",
@@ -361,7 +376,7 @@
   <script src="/assets/lead-attribution.js" defer></script>
   <script src="/assets/analytics-events.js" defer></script>
 </head>
-<body class="page-family-energy" data-program-id="e-move-ro" data-analytics-page-type="program" data-analytics-program-slug="e-move-ro" data-analytics-program-family="mobilitate-energie" data-editorial-record="e-move" data-governance-state="public" data-editorial-verified-at="2026-12-14" data-date-modified="2026-12-03" data-site-immersive="faber-20260901" data-publication-state="public" data-program-registry="config/seo-programs.json#programs" data-program-status="apel_deschis" data-status-label="Submăsura 3 deschisă · termen 15 ianuarie 2027, ora 23.59" data-verified-at="2026-12-14" data-source-url="https://fonduri.mt.ro/documente-si-publicatii/finantari-fm/scheme-de-ajutor-de-stat/schema-de-ajutor-de-stat-5/apeluri-de-proiecte" data-official-source-updated-at="2026-11-27" data-long-form-page="true" data-long-form-type="program" data-long-form-word-count="2636">
+<body class="page-family-energy" data-program-id="e-move-ro" data-analytics-page-type="program" data-analytics-program-slug="e-move-ro" data-analytics-program-family="mobilitate-energie" data-editorial-record="e-move" data-governance-state="public" data-editorial-verified-at="2026-12-14" data-date-modified="2026-12-14" data-site-immersive="faber-20260901" data-publication-state="public" data-program-registry="config/seo-programs.json#programs" data-program-status="apel_deschis" data-status-label="Submăsura 3 deschisă · termen 15 ianuarie 2027, ora 23.59" data-verified-at="2026-12-14" data-source-url="https://fonduri.mt.ro/documente-si-publicatii/finantari-fm/scheme-de-ajutor-de-stat/schema-de-ajutor-de-stat-5/apeluri-de-proiecte" data-official-source-updated-at="2026-11-27" data-long-form-page="true" data-long-form-type="program" data-long-form-word-count="2636">
 <a class="skip-link global-skip-link" href="#main-content">Sari la conținut</a>
   <!-- GLOBAL_HEADER_START --><link rel="stylesheet" href="/assets/global-header.css?v=20261110-1">
 <nav id="navbar" aria-label="Navigare principală" data-navigation-config="config/main-navigation.json">
@@ -567,8 +582,8 @@
 <!-- PROGRAM_HERO_START -->
   <main class="funding-main" id="main-content" tabindex="-1"><header class="hero hero--image hero--energy program-hero program-hero--immersive program-visual" data-design-family="energy" data-program-route="/e-move" data-banner-id="slide-e-move" data-banner-image="/assets/hero/hero-solar.webp" style="--hero-image:url('/assets/hero/hero-solar.webp')" data-program-visual="immersive-verification" data-program-family="mobilitate-energie" data-active-step="1" data-immersive-card>
 <span class="eyebrow design-badge design-badge--energy">Submăsura 3 deschisă · termen 15 ianuarie 2027, ora 23.59</span>
-    <h1>e-MOVE RO – Submăsura 3 pentru stații publice de încărcare</h1><a class="funding-jump" data-guidance-link href="#repere-solicitant">Vezi perioada și codul MySMIS</a>
-    <p>Apel de 77 mil. EUR pentru stații publice de încărcare cu producție regenerabilă locală și stocare integrată.</p>
+    <h1>e-MOVE RO – Submăsura 3 pentru stații publice de încărcare</h1><div class="funding-choices" data-funding-choices><a class="funding-jump" href="https://fonduri.mt.ro/documente/omt_1218_apel_e_move_ro_3_1.pdf">Ordinul 1.218 (PDF)</a> <a class="funding-jump" href="https://fonduri.mt.ro/documente/Monitorul_oficial_nr._990_si_bis.pdf">Ghid și grilă</a> <a class="funding-jump" href="#repere-solicitant">Cod MySMIS</a></div>
+    <p>PFM/1247/PFM_P9/NA/P9_OS3/FM_9.3 · Bugetul apelului este de 77 milioane EUR pentru stații publice cu producție locală și stocare integrată.</p>
 
     <div class="hero-actions">
       <a class="btn btn-primary" href="/verificare-eligibilitate-fonduri-europene">Verifică eligibilitatea e-MOVE</a>
@@ -609,7 +624,7 @@
     </div>
   </div>
   <!-- PROGRAM_HERO_VISUAL_END -->
-</header><section class="funding-guidance" id="repere-solicitant" aria-labelledby="repere-solicitant-titlu"><h2 id="repere-solicitant-titlu">Ce trebuie verificat pentru amplasament, punctaj și documentația stației?</h2><p>Pentru e-MOVE RO, Submăsura 3, Ordinul MTI nr. 1.218/2026 fixează depunerea între 2 decembrie 2026 și 15 ianuarie 2027. La 3 decembrie MySMIS afișează DESCHIS. Caută PFM/1247/PFM_P9/NA/P9_OS3/FM_9.3. Verifică dreptul asupra terenului, accesul public și documentul de racordare pentru fiecare locație.</p><p>FABER poate corela planul stației, producția locală și bateria cu devizul și cu cererea. Pentru grila din anexa 2.2, verifică ajutorul cerut pe kW disponibil simultan la încărcare și pe MW de producție pentru regenerabile și stocare. La e-Mobility, amplasamentul se verifică față de sectoarele de drum din harta MTI.</p><ul><li><a href="https://fonduri.mt.ro/documente/omt_1218_apel_e_move_ro_3_1.pdf">Ordinul MTI de lansare a Submăsurii 3 (PDF)</a></li><li><a href="https://resurse.mysmis2021.gov.ro/ords/repo_bo/r/mysmis-2021/finantari-programe-2021-2027">Fișele apelurilor în MySMIS</a></li><li><a href="#sectiune-de-ce-racordarea-este-un-filtru-critic">Documentele de racordare</a></li><li><a href="/e-mobility">Amplasamente pe rețeaua rutieră e-Mobility</a></li><li><a href="https://fonduri.mt.ro/documente-si-publicatii/finantari-fm/scheme-de-ajutor-de-stat/schema-de-ajutor-de-stat-5/apeluri-de-proiecte">MTI · lansarea Submăsurii 3 și calendarul aprobat</a></li><li><a href="/proiectare-fonduri-europene">Proiectarea stației, a producției locale și a stocării</a></li><li><a href="/contact">Solicită verificarea amplasamentului și a bugetului stației</a></li></ul><section id="servicii-faber" aria-labelledby="titlu-servicii-faber"><h3 id="titlu-servicii-faber">Servicii FABER pentru acest program</h3><details><summary>Consultanță pentru pregătirea dosarului de finanțare</summary><p>Pregătim dosarul pentru stații publice de încărcare. Corelăm dreptul asupra terenului, accesul public, puterea propusă și condițiile de racordare pentru fiecare locație.</p></details><details><summary>Consultanță și management în implementarea proiectului</summary><p>Urmărim instalarea stațiilor, recepțiile pe amplasamente, puterea realizată și documentele pentru raportare.</p></details><details><summary>Consultanță în achiziții publice și proceduri pentru beneficiari privați</summary><p>Pentru stațiile de încărcare, lucrările de amplasare și conexiunile electrice, stabilim regimul de achiziție al beneficiarului. Pentru achiziții publice pregătim cerințele, documentația de atribuire și răspunsurile la clarificări. Pentru achizițiile private urmărim procedura finanțatorului.</p></details><details><summary>Proiectare pentru sisteme de stocare a energiei</summary><p>Pentru o stație cu vârfuri de sarcină, proiectăm la cerere o baterie tampon. Verificăm separat includerea stocării în schema și bugetul stației. FABER PUBLISHING întocmește ca proiectant general documentația din faza contractată, SF, PTh sau DDE.</p></details><ul><li><a href="/contact">Solicită o ofertă prin formular</a></li><li><a href="/contact" data-whatsapp-dialog-open aria-haspopup="dialog" aria-controls="eligibility-whatsapp-dialog">Discută pe WhatsApp</a></li></ul></section></section>
+</header><section class="funding-guidance" id="repere-solicitant" aria-labelledby="repere-solicitant-titlu"><h2 id="repere-solicitant-titlu">Ce trebuie verificat pentru amplasament, punctaj și documentația stației?</h2><p>Pentru e-MOVE RO, Submăsura 3, Ordinul MTI nr. 1.218/2026 fixează depunerea între 2 decembrie 2026 și 15 ianuarie 2027. La 3 decembrie MySMIS afișează DESCHIS. Caută PFM/1247/PFM_P9/NA/P9_OS3/FM_9.3. Verifică dreptul asupra terenului, accesul public și documentul de racordare pentru fiecare locație.</p><div class="decision-guide"><h3>Cum verifici un amplasament</h3><p>O parcare accesibilă doar angajaților ridică o problemă la criteriul accesului public. Înainte de calculul din anexa 2.2, documentează accesul, puterea disponibilă prin racord și numărul punctelor de încărcare din plan. Termenul anunțat este 15 ianuarie 2027, ora 23.59.</p></div><p>FABER poate corela planul stației, producția locală și bateria cu devizul și cu cererea. Pentru grila din anexa 2.2, verifică ajutorul cerut pe kW disponibil simultan la încărcare și pe MW de producție pentru regenerabile și stocare. La e-Mobility, amplasamentul se verifică față de sectoarele de drum din harta MTI.</p><ul><li><a href="https://fonduri.mt.ro/documente/omt_1218_apel_e_move_ro_3_1.pdf">Ordinul MTI de lansare a Submăsurii 3 (PDF)</a></li><li><a href="https://resurse.mysmis2021.gov.ro/ords/repo_bo/r/mysmis-2021/finantari-programe-2021-2027">Fișele apelurilor în MySMIS</a></li><li><a href="#sectiune-de-ce-racordarea-este-un-filtru-critic">Documentele de racordare</a></li><li><a href="/e-mobility">Amplasamente pe rețeaua rutieră e-Mobility</a></li><li><a href="https://fonduri.mt.ro/documente-si-publicatii/finantari-fm/scheme-de-ajutor-de-stat/schema-de-ajutor-de-stat-5/apeluri-de-proiecte">MTI · lansarea Submăsurii 3 și calendarul aprobat</a></li><li><a href="/proiectare-fonduri-europene">Proiectarea stației, a producției locale și a stocării</a></li><li><a href="/metodologie-verificare-eligibilitate">Cum verifică FABER dosarul</a></li></ul><section id="servicii-faber" aria-labelledby="titlu-servicii-faber"><h3 id="titlu-servicii-faber">Servicii FABER pentru acest program</h3><details><summary>Consultanță pentru pregătirea dosarului de finanțare</summary><p>Pregătim dosarul pentru stații publice de încărcare. Corelăm dreptul asupra terenului, accesul public, puterea propusă și condițiile de racordare pentru fiecare locație.</p></details><details><summary>Consultanță și management în implementarea proiectului</summary><p>Urmărim instalarea stațiilor, recepțiile pe amplasamente, puterea realizată și documentele pentru raportare.</p></details><details><summary>Consultanță în achiziții publice și proceduri pentru beneficiari privați</summary><p>Pentru stațiile de încărcare, lucrările de amplasare și conexiunile electrice, stabilim regimul de achiziție al beneficiarului. Pentru achiziții publice pregătim cerințele, documentația de atribuire și răspunsurile la clarificări. Pentru achizițiile private urmărim procedura finanțatorului.</p></details><details><summary>Verificarea grilei pe locații</summary><p>Confruntăm ipotezele de punctaj cu oferta, planul stației și documentele de racordare pentru fiecare adresă.</p></details><ul><li><a href="/contact" data-analytics-event="cta_click" data-analytics-cta-id="program_offer">Solicită o ofertă prin formular</a></li><li><a href="/contact" data-whatsapp-dialog-open aria-haspopup="dialog" aria-controls="eligibility-whatsapp-dialog">Discută pe WhatsApp</a></li></ul></section></section>
   <!-- PROGRAM_HERO_END -->
 <div class="container" data-long-form-layout="wide" data-long-form-content="true">
 <article class="panel">
@@ -815,7 +830,7 @@
 <!-- EDITORIAL_GOVERNANCE_START -->
 <section class="editorial-governance" aria-label="Autor, sursă și actualizări" data-editorial-record="e-move" data-governance-state="public">
   <p class="editorial-governance__byline">Material de FABER – Atelier de Consultanță. <a href="/metodologie-verificare-eligibilitate#metodologie-editoriala">Cum verificăm informațiile</a>.</p>
-  <p>Pagina a fost actualizată la <time datetime="2026-12-03">2026-12-03</time>.</p>
+  <p>Pagina a fost actualizată la <time datetime="2026-12-14">2026-12-14</time>.</p>
   <dl class="editorial-governance__sources">
     <div><dt>Document consultat</dt> <dd><a href="https://fonduri.mt.ro/documente-si-publicatii/finantari-fm/scheme-de-ajutor-de-stat/schema-de-ajutor-de-stat-5/apeluri-de-proiecte" target="_blank" rel="noopener noreferrer" data-analytics-event="source_document_click" data-analytics-component="editorial_governance" data-analytics-cta-id="official_source">OMTI nr. 1.218/27.11.2026 – lansarea și calendarul apelului e-MOVE RO, Submăsura 3</a></dd></div>
     <div><dt>Sursă verificată la</dt> <dd><time datetime="2026-12-14">2026-12-14</time>. <span>Sursa oficială a fost actualizată la <time datetime="2026-11-27">2026-11-27</time>.</span></dd></div>
@@ -823,10 +838,10 @@
   <details id="editorial-changelog-e-move" class="editorial-governance__changelog">
     <summary>Istoricul modificărilor</summary>
     <ol>
+      <li><time datetime="2026-12-14">2026-12-14</time> · Exemplu de verificare pentru solicitant. Cum verifici un amplasament.</li>
       <li><time datetime="2026-12-03">2026-12-03</time> · Exportul public MySMIS confirmă deschiderea Submăsurii 3 e-MOVE RO.</li>
       <li><time datetime="2026-11-29">2026-11-29</time> · Ghidul final și ordinul de lansare stabilesc eligibilitatea, punctajul și calendarul de depunere pentru Submăsura 3.</li>
       <li><time datetime="2026-11-26">2026-11-26</time> · Actualizate racordarea, durabilitatea și condițiile tehnice conform OMTI 1.161/2026. Adăugate răspunsurile MTI la consultarea Submăsurii 3.</li>
-      <li><time datetime="2026-11-25">2026-11-25</time> · Accesul privat, public și mixt pe submăsuri.</li>
     </ol>
   </details>
 </section>

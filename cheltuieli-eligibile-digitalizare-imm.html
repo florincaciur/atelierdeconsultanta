@@ -3,7 +3,22 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-P2ZNZV4TNW"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
+  // Respect an existing refusal before initialization and later changes.
+  function gtag(){
+    var command = arguments;
+    if (command[0] === 'consent' && command[2] && command[2].analytics_storage) {
+      window['ga-disable-' + faberMeasurement] = faberPrivacySignal || command[2].analytics_storage !== 'granted';
+    }
+    dataLayer.push(command);
+  }
+  var faberPrivacySignal = navigator.globalPrivacyControl === true || navigator.doNotTrack === '1';
+  var faberMeasurement = new URL(document.currentScript.previousElementSibling.src).searchParams.get('id');
+  var faberStoredDecision = window.dataLayer.slice().reverse().find(function (entry) {
+    return entry && entry[0] === 'consent' && entry[2] && entry[2].analytics_storage;
+  });
+  if (faberPrivacySignal || (faberStoredDecision && faberStoredDecision[2].analytics_storage !== 'granted')) {
+    window['ga-disable-' + faberMeasurement] = true;
+  }
   gtag('js', new Date());
 
   gtag('config', 'G-P2ZNZV4TNW');
@@ -384,7 +399,7 @@
     </div>
 
     <div class="hero-actions"><a class="btn btn-primary" href="#categorii-cheltuieli">Compară cheltuielile</a><a class="btn btn-secondary" href="/fonduri-europene-digitalizare">Vezi familia Digitalizare</a></div>
-</section><section class="funding-guidance" id="repere-solicitant" aria-labelledby="repere-solicitant-titlu"><h2 id="repere-solicitant-titlu">Ce justificare însoțește un abonament software într-un buget de digitalizare?</h2><p>Leagă abonamentul software de un proces al firmei, de perioada utilizării și de livrabilul verificabil. Verifică în ghidul apelului dacă acel cost recurent este acceptat, în ce perioadă și în ce limită.</p><p>Pentru 12 luni de abonament la o aplicație de gestiune, precizează perioada, numărul utilizatorilor și raportul de activitate care dovedește utilizarea. Verifică perioada eligibilă în contract înainte de a include lunile în buget.</p><ul><li><a href="/digitalizare-imm-regiunea-centru-apel-2">Digitalizare IMM în Regiunea Centru – Acțiunea 2.2, Apelul 2</a></li></ul></section><div class="post-container">
+</section><section class="funding-guidance" id="repere-solicitant" aria-labelledby="repere-solicitant-titlu"><h2 id="repere-solicitant-titlu">Ce justificare însoțește un abonament software într-un buget de digitalizare?</h2><p>Leagă abonamentul software de un proces al firmei, de perioada utilizării și de livrabilul verificabil. Verifică în ghidul apelului dacă acel cost recurent este acceptat, în ce perioadă și în ce limită.</p><div class="decision-guide"><h3>Ce intră în bugetul unui ERP?</h3><p>Exemplu fără TVA. Licențele costă 18.000 lei, configurarea 7.000 lei, migrarea datelor 5.000 lei. Pentru cei 30.000 lei, caută fiecare categorie în ghidul regional. Pentru un contract PNRR existent, pornește de la liniile aprobate și de la documentele de recepție.</p></div><p>Pentru 12 luni de abonament la o aplicație de gestiune, precizează perioada, numărul utilizatorilor și raportul de activitate care dovedește utilizarea. Verifică perioada eligibilă în contract înainte de a include lunile în buget.</p><ul><li><a href="/digitalizare-imm-regiunea-centru-apel-2">Digitalizare IMM în Regiunea Centru – Acțiunea 2.2, Apelul 2</a></li><li><a href="/pnrr-digitalizare-imm-cheltuieli-eligibile">PNRR Digitalizare IMM: cheltuieli eligibile</a></li></ul></section><div class="post-container">
     <article class="post-body"><div class="editorial-cluster" data-cluster="digitalizare" data-intent-id="evaluate_digitalization_expenses">
       <section class="editorial-cluster__answer" aria-label="Răspuns direct">
         <p class="intro" data-direct-answer="" data-aeo-primary-answer="" data-aeo-direct-answer="">Software-ul, hardware-ul, serviciile cloud, securitatea și consultanța tehnică pot avea sens numai când rezolvă un proces identificat și sunt permise de documentul programului analizat. Bugetul trebuie să lege fiecare cost de utilizatori, date, integrare, indicatori și operare. Lista de mai jos ajută la justificare, dar eligibilitatea finală se confirmă în ghidul și anexele apelului.</p>

@@ -3,7 +3,22 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-P2ZNZV4TNW"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
+  // Respect an existing refusal before initialization and later changes.
+  function gtag(){
+    var command = arguments;
+    if (command[0] === 'consent' && command[2] && command[2].analytics_storage) {
+      window['ga-disable-' + faberMeasurement] = faberPrivacySignal || command[2].analytics_storage !== 'granted';
+    }
+    dataLayer.push(command);
+  }
+  var faberPrivacySignal = navigator.globalPrivacyControl === true || navigator.doNotTrack === '1';
+  var faberMeasurement = new URL(document.currentScript.previousElementSibling.src).searchParams.get('id');
+  var faberStoredDecision = window.dataLayer.slice().reverse().find(function (entry) {
+    return entry && entry[0] === 'consent' && entry[2] && entry[2].analytics_storage;
+  });
+  if (faberPrivacySignal || (faberStoredDecision && faberStoredDecision[2].analytics_storage !== 'granted')) {
+    window['ga-disable-' + faberMeasurement] = true;
+  }
   gtag('js', new Date());
 
   gtag('config', 'G-P2ZNZV4TNW');
@@ -347,7 +362,7 @@
       <span class="hero-summary__item"><strong>Risc</strong><em>cheltuieli nedocumentate</em></span>
     </div>
   </header>
-  <main class="container" id="main-content" tabindex="-1">
+  <main class="container" id="main-content" tabindex="-1"><section class="decision-guide decision-guide--standalone" aria-labelledby="decizie-proiect"><h2 id="decizie-proiect">Când trebuie să ai banii disponibili?</h2><p>Exemplu fără TVA. Dacă plătești o factură eligibilă de 80.000 lei în aprilie și încasezi grantul de 48.000 lei în iunie, finanțezi temporar 80.000 lei. Contribuția finală este 32.000 lei, dacă întreaga cheltuială este acceptată.</p><ul><li><a href="/cum-se-calculeaza-cofinantarea-fonduri-europene#calculator-cofinantare">Calculează contribuția</a></li><li><a href="/fonduri-europene">Fonduri europene: alege traseul potrivit investiției</a></li></ul></section>
     <article class="panel"><div class="editorial-cluster" data-cluster="fonduri" data-intent-id="understand_grant_cashflow_obligations">
       <section class="editorial-cluster__answer" aria-label="Răspuns direct">
         <p class="intro" data-direct-answer="" data-aeo-primary-answer="" data-aeo-direct-answer="">Finanțarea nerambursabilă acoperă numai cheltuielile și procentul acceptate de program. Beneficiarul rămâne responsabil pentru contribuția proprie, cheltuielile neeligibile, diferențele de preț și, după caz, TVA sau finanțarea temporară a plăților. Mecanismul poate include avans, cereri de plată ori rambursare, dar regula exactă se confirmă în documentul oficial și în contractul proiectului.</p>

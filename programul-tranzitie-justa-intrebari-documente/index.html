@@ -3,7 +3,22 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-P2ZNZV4TNW"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
+  // Respect an existing refusal before initialization and later changes.
+  function gtag(){
+    var command = arguments;
+    if (command[0] === 'consent' && command[2] && command[2].analytics_storage) {
+      window['ga-disable-' + faberMeasurement] = faberPrivacySignal || command[2].analytics_storage !== 'granted';
+    }
+    dataLayer.push(command);
+  }
+  var faberPrivacySignal = navigator.globalPrivacyControl === true || navigator.doNotTrack === '1';
+  var faberMeasurement = new URL(document.currentScript.previousElementSibling.src).searchParams.get('id');
+  var faberStoredDecision = window.dataLayer.slice().reverse().find(function (entry) {
+    return entry && entry[0] === 'consent' && entry[2] && entry[2].analytics_storage;
+  });
+  if (faberPrivacySignal || (faberStoredDecision && faberStoredDecision[2].analytics_storage !== 'granted')) {
+    window['ga-disable-' + faberMeasurement] = true;
+  }
   gtag('js', new Date());
 
   gtag('config', 'G-P2ZNZV4TNW');
@@ -422,7 +437,7 @@
       <span class="hero-summary__item"><strong>Analiză</strong><em>decide prudent pasul următor</em></span>
       <span class="hero-summary__item"><strong>Sursă</strong><em>confirmă apelul activ</em></span>
     </div>
-  </header><section class="funding-guidance" id="repere-solicitant" aria-labelledby="repere-solicitant-titlu"><h2 id="repere-solicitant-titlu">Ce acte trebuie să am la depunerea unui proiect PTJ cu lucrări?</h2><p>Pentru un proiect PTJ cu lucrări identifică dreptul asupra terenului, documentele tehnice și dovada cofinanțării pe care le cere apelul concret. Consultă coloana sau anexa aferentă etapei de depunere și pregătește separat documentele cerute la contractare.</p><p>Exemplu pentru microîntreprinderi în ITI Valea Jiului, PTJ/670. La depunere, confruntă amplasamentul și dreptul invocat cu ghidul specific. La contractare, actualizează documentele cu valabilitate limitată solicitate în notificare.</p><div class="funding-table" role="region" tabindex="0" aria-label="Actele pentru amplasament în ITI Valea Jiului (PTJ/670)"><table><caption>Actele pentru amplasament în ITI Valea Jiului (PTJ/670)</caption><thead><tr><th scope="col">Etapă</th><th scope="col">Ce verifică firma</th></tr></thead><tbody><tr><th scope="row">La depunere</th><td>Identificarea amplasamentului și actul care conferă dreptul invocat în cerere</td></tr><tr><th scope="row">La contractare</th><td>Valabilitatea actelor și documentele de actualizare solicitate în notificare</td></tr></tbody></table></div><ul><li><a href="https://resurse.mysmis2021.gov.ro/ords/repo_bo/r/mysmis-2021/finantari-programe-2021-2027">Ministerul Investițiilor și Proiectelor Europene – MySMIS2021</a></li><li><a href="/programul-tranzitie-justa">Programul Tranziție Justă: județe, apeluri și verificări</a></li></ul></section>
+  </header><section class="funding-guidance" id="repere-solicitant" aria-labelledby="repere-solicitant-titlu"><h2 id="repere-solicitant-titlu">Ce acte trebuie să am la depunerea unui proiect PTJ cu lucrări?</h2><p>Pentru un proiect PTJ cu lucrări identifică dreptul asupra terenului, documentele tehnice și dovada cofinanțării pe care le cere apelul concret. Consultă coloana sau anexa aferentă etapei de depunere și pregătește separat documentele cerute la contractare.</p><div class="decision-guide" id="documente-judete"><h3>Ce acte verifici pentru fiecare amplasament PTJ?</h3><p>Pentru Gorj, Hunedoara, Dolj, Galați, Prahova sau Mureș, identifică mai întâi apelul teritorial. Confruntă adresa imobilului, durata dreptului de folosință și dovada cofinanțării cu anexele lui. Pentru Hunedoara verifică distinct delimitarea ITI Valea Jiului.</p></div><p>Exemplu pentru microîntreprinderi în ITI Valea Jiului, PTJ/670. La depunere, confruntă amplasamentul și dreptul invocat cu ghidul specific. La contractare, actualizează documentele cu valabilitate limitată solicitate în notificare.</p><div class="funding-table" role="region" tabindex="0" aria-label="Actele pentru amplasament în ITI Valea Jiului (PTJ/670)"><table><caption>Actele pentru amplasament în ITI Valea Jiului (PTJ/670)</caption><thead><tr><th scope="col">Etapă</th><th scope="col">Ce verifică firma</th></tr></thead><tbody><tr><th scope="row">La depunere</th><td>Identificarea amplasamentului și actul care conferă dreptul invocat în cerere</td></tr><tr><th scope="row">La contractare</th><td>Valabilitatea actelor și documentele de actualizare solicitate în notificare</td></tr></tbody></table></div><ul><li><a href="/resurse/descarcari/documente-ptj.pdf">Verificarea locației PTJ · PDF imprimabil, 47,1 KiB</a></li><li><a href="/programul-tranzitie-justa">Programul Tranziție Justă: județe, apeluri și verificări</a></li><li><a href="/cum-se-calculeaza-cofinantarea-fonduri-europene#calculator-cofinantare">Calculează contribuția</a></li><li><a href="https://resurse.mysmis2021.gov.ro/ords/repo_bo/r/mysmis-2021/finantari-programe-2021-2027">Ministerul Investițiilor și Proiectelor Europene – MySMIS2021</a></li></ul></section>
 
   <div class="container">
 <p class="source-note" data-finantare-sursa="2026-11-29">Verifică în MySMIS anexa cu teritoriul eligibil și ultimele corrigendumuri ale apelului din județul investiției. <a href="https://resurse.mysmis2021.gov.ro/ords/repo_bo/r/mysmis-2021/finantari-programe-2021-2027" data-analytics-event="source_document_click" data-analytics-component="official_source" data-analytics-cta-id="source_document" data-analytics-target="https://resurse.mysmis2021.gov.ro/ords/repo_bo/r/mysmis-2021/finantari-programe-2021-2027">Ministerul Investițiilor și Proiectelor Europene – MySMIS2021</a>.</p>

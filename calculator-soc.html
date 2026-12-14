@@ -3,7 +3,22 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-P2ZNZV4TNW"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
+  // Respect an existing refusal before initialization and later changes.
+  function gtag(){
+    var command = arguments;
+    if (command[0] === 'consent' && command[2] && command[2].analytics_storage) {
+      window['ga-disable-' + faberMeasurement] = faberPrivacySignal || command[2].analytics_storage !== 'granted';
+    }
+    dataLayer.push(command);
+  }
+  var faberPrivacySignal = navigator.globalPrivacyControl === true || navigator.doNotTrack === '1';
+  var faberMeasurement = new URL(document.currentScript.previousElementSibling.src).searchParams.get('id');
+  var faberStoredDecision = window.dataLayer.slice().reverse().find(function (entry) {
+    return entry && entry[0] === 'consent' && entry[2] && entry[2].analytics_storage;
+  });
+  if (faberPrivacySignal || (faberStoredDecision && faberStoredDecision[2].analytics_storage !== 'granted')) {
+    window['ga-disable-' + faberMeasurement] = true;
+  }
   gtag('js', new Date());
 
   gtag('config', 'G-P2ZNZV4TNW');
@@ -556,7 +571,7 @@
   <div class="hero-deco" aria-hidden="true"></div>
   <div class="hero-inner">
     <div class="hero-tag">🌾 Calculator Agricol</div>
-    <h1>Calculator SO/SOC pentru AFIR DR12 și DR14</h1><a class="funding-jump" data-guidance-link href="#repere-solicitant">Verifică exemplul mixt de calcul</a>
+    <h1>Calculator SO/SOC pentru AFIR DR12 și DR14</h1><div class="funding-choices" data-funding-choices><a class="funding-jump" href="#calculator">Începe calculul</a> <a class="funding-jump" href="#repere-solicitant">Exemplu mixt</a></div>
     <p class="hero-sub" data-aeo-primary-answer="" data-aeo-direct-answer="">Calculează orientativ dimensiunea economică a fermei pentru culturi, animale sau exploatații mixte. Rezultatul nu confirmă eligibilitatea finală și trebuie verificat în documentele APIA, ANSVSA, ANZ și în ghidul activ.</p>
   </div>
 

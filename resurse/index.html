@@ -3,7 +3,22 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-P2ZNZV4TNW"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
+  // Respect an existing refusal before initialization and later changes.
+  function gtag(){
+    var command = arguments;
+    if (command[0] === 'consent' && command[2] && command[2].analytics_storage) {
+      window['ga-disable-' + faberMeasurement] = faberPrivacySignal || command[2].analytics_storage !== 'granted';
+    }
+    dataLayer.push(command);
+  }
+  var faberPrivacySignal = navigator.globalPrivacyControl === true || navigator.doNotTrack === '1';
+  var faberMeasurement = new URL(document.currentScript.previousElementSibling.src).searchParams.get('id');
+  var faberStoredDecision = window.dataLayer.slice().reverse().find(function (entry) {
+    return entry && entry[0] === 'consent' && entry[2] && entry[2].analytics_storage;
+  });
+  if (faberPrivacySignal || (faberStoredDecision && faberStoredDecision[2].analytics_storage !== 'granted')) {
+    window['ga-disable-' + faberMeasurement] = true;
+  }
   gtag('js', new Date());
 
   gtag('config', 'G-P2ZNZV4TNW');
@@ -382,7 +397,7 @@
       <span class="hero-summary__item"><strong>Risc</strong><em>documente neactualizate</em></span>
     </div>
   </header>
-  <main class="container" id="main-content" tabindex="-1">
+  <main class="container" id="main-content" tabindex="-1"><section class="decision-guide decision-guide--standalone" aria-labelledby="decizie-proiect"><h2 id="decizie-proiect">Ce conține fiecare fișier?</h2><p>Lista generală acoperă solicitantul și investiția. Lista AFIR separă datele fermei și calculul SO. În buget completezi poziții și costuri. În calendar treci responsabilul și termenul. Modelele sunt instrumente de lucru pentru beneficiar. Formularele oficiale se descarcă de la emitent.</p><ul><li><a href="/surse-oficiale-fonduri-europene">Surse oficiale pentru fonduri europene | FABER</a></li><li><a href="/resurse/descarcari/checklist-documente-fonduri-europene.pdf">Acte generale · PDF · 40,4 KiB · c6fa3c5</a></li><li><a href="/resurse/descarcari/buget-digitalizare-imm.xlsx">Buget digitalizare · XLSX · 6,7 KiB · dffe2aa</a></li><li><a href="/resurse/descarcari/calendar-pregatire-depunere.xlsx">Calendar pregătire · XLSX · 6,6 KiB · d3ccb42</a></li><li><a href="/resurse/descarcari/checklist-afir-dr12-dr14.pdf">Documente DR-12 și DR-14 · PDF · 42,1 KiB · 24a359a</a></li></ul></section>
     <article class="panel">
 <section class="design-card-grid design-card-grid--editorial" aria-label="Criterii pentru Resurse descarcabile">
         <h2 class="design-card-grid__title">Repere pentru verificare</h2>

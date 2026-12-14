@@ -3,7 +3,22 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-P2ZNZV4TNW"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
+  // Respect an existing refusal before initialization and later changes.
+  function gtag(){
+    var command = arguments;
+    if (command[0] === 'consent' && command[2] && command[2].analytics_storage) {
+      window['ga-disable-' + faberMeasurement] = faberPrivacySignal || command[2].analytics_storage !== 'granted';
+    }
+    dataLayer.push(command);
+  }
+  var faberPrivacySignal = navigator.globalPrivacyControl === true || navigator.doNotTrack === '1';
+  var faberMeasurement = new URL(document.currentScript.previousElementSibling.src).searchParams.get('id');
+  var faberStoredDecision = window.dataLayer.slice().reverse().find(function (entry) {
+    return entry && entry[0] === 'consent' && entry[2] && entry[2].analytics_storage;
+  });
+  if (faberPrivacySignal || (faberStoredDecision && faberStoredDecision[2].analytics_storage !== 'granted')) {
+    window['ga-disable-' + faberMeasurement] = true;
+  }
   gtag('js', new Date());
 
   gtag('config', 'G-P2ZNZV4TNW');
@@ -487,7 +502,7 @@
       <span class="hero-summary__item"><strong>Documente</strong><em>documente și buget</em></span>
       <span class="hero-summary__item"><strong>Risc</strong><em>eligibilitatea depinde de apelul vizat</em></span>
     </div>
-  </header><section class="funding-guidance" id="repere-solicitant" aria-labelledby="repere-solicitant-titlu"><h2 id="repere-solicitant-titlu">Cum demonstrez punctajul declarat într-un dosar PoCIDIF 2.1?</h2><p>Pentru fiecare criteriu, notează punctajul solicitat, afirmația făcută în cerere și anexa care o susține. La indicatori folosește aceeași valoare și aceeași unitate în planul tehnic, buget și cererea de finanțare.</p><p>Exemplu de trasabilitate pentru un produs software. Pentru îmbunătățirea preciziei, indică valoarea inițială, ținta din planul tehnic și raportul de testare care va măsura rezultatul. Acordă punctele numai după confruntarea cu grila sesiunii.</p><div class="funding-table" role="region" tabindex="0" aria-label="Exemplu de verificare a rezultatului tehnic"><table><caption>Exemplu de verificare a rezultatului tehnic</caption><thead><tr><th scope="col">Rezultat urmărit</th><th scope="col">Locul în dosar</th><th scope="col">Dovadă</th></tr></thead><tbody><tr><th scope="row">Creșterea preciziei unui modul de detecție</th><td>Planul tehnic, secțiunea despre indicatorii produsului</td><td>Raport de testare pe același set de date, înainte și după dezvoltare</td></tr></tbody></table></div><ul><li><a href="https://mfe.gov.ro/ghiduri_pocidif/pocidif-ghidul-solicitantului-dezvoltarea-de-noi-servicii-aplicatii-produse-prin-inovare-si-adoptarea-de-tehnologii-avansate-2/">Ministerul Investițiilor și Proiectelor Europene</a></li><li><a href="https://mfe.gov.ro/wp-content/uploads/2026/06/3b7daf66f17fdaad63fef93466d155e3-1.zip">Ghidul aprobat și anexele Acțiunii 2.1</a></li><li><a href="/pocidif-21">PoCIDIF – Acțiunea 2.1 Dezvoltarea de noi servicii, aplicații și produse prin inovare și adoptarea de tehnologii avansate</a></li></ul></section>
+  </header><section class="funding-guidance" id="repere-solicitant" aria-labelledby="repere-solicitant-titlu"><h2 id="repere-solicitant-titlu">Cum demonstrez punctajul declarat într-un dosar PoCIDIF 2.1?</h2><p>Pentru fiecare criteriu, notează punctajul solicitat, afirmația făcută în cerere și anexa care o susține. La indicatori folosește aceeași valoare și aceeași unitate în planul tehnic, buget și cererea de finanțare.</p><div class="decision-guide"><h3>Cum organizezi probele pentru punctaj?</h3><p>Exemplu de index pentru dosarul TIC. La criteriul de inovare, indică pagina 8 din memoriu și testul din anexa tehnică. Pentru costul prototipului, indică pagina 14 din buget și poziția 2 din ofertă. Renumerotează trimiterile după exportul documentului final.</p></div><p>Exemplu de trasabilitate pentru un produs software. Pentru îmbunătățirea preciziei, indică valoarea inițială, ținta din planul tehnic și raportul de testare care va măsura rezultatul. Acordă punctele numai după confruntarea cu grila sesiunii.</p><div class="funding-table" role="region" tabindex="0" aria-label="Exemplu de verificare a rezultatului tehnic"><table><caption>Exemplu de verificare a rezultatului tehnic</caption><thead><tr><th scope="col">Rezultat urmărit</th><th scope="col">Locul în dosar</th><th scope="col">Dovadă</th></tr></thead><tbody><tr><th scope="row">Creșterea preciziei unui modul de detecție</th><td>Planul tehnic, secțiunea despre indicatorii produsului</td><td>Raport de testare pe același set de date, înainte și după dezvoltare</td></tr></tbody></table></div><ul><li><a href="/eligibilitate-pocidif-21">Eligibilitate PoCIDIF 2.1 – IMM TIC, coduri CAEN și parteneriate</a></li><li><a href="/cheltuieli-eligibile-pocidif-21">Cheltuieli eligibile PoCIDIF 2.1 – hardware, software și servicii CDI</a></li><li><a href="https://mfe.gov.ro/ghiduri_pocidif/pocidif-ghidul-solicitantului-dezvoltarea-de-noi-servicii-aplicatii-produse-prin-inovare-si-adoptarea-de-tehnologii-avansate-2/">Ministerul Investițiilor și Proiectelor Europene</a></li><li><a href="https://mfe.gov.ro/wp-content/uploads/2026/06/3b7daf66f17fdaad63fef93466d155e3-1.zip">Ghidul aprobat și anexele Acțiunii 2.1</a></li><li><a href="/pocidif-21">PoCIDIF – Acțiunea 2.1 Dezvoltarea de noi servicii, aplicații și produse prin inovare și adoptarea de tehnologii avansate</a></li></ul></section>
   <div class="container" data-long-form-layout="rail" data-long-form-content="true">
 <!-- P1_09_LONG_FORM_TOC_START -->
   <aside class="long-form-toc" data-long-form-toc="" aria-label="Navigare în pagina lungă">

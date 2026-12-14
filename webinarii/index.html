@@ -3,7 +3,22 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-P2ZNZV4TNW"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
+  // Respect an existing refusal before initialization and later changes.
+  function gtag(){
+    var command = arguments;
+    if (command[0] === 'consent' && command[2] && command[2].analytics_storage) {
+      window['ga-disable-' + faberMeasurement] = faberPrivacySignal || command[2].analytics_storage !== 'granted';
+    }
+    dataLayer.push(command);
+  }
+  var faberPrivacySignal = navigator.globalPrivacyControl === true || navigator.doNotTrack === '1';
+  var faberMeasurement = new URL(document.currentScript.previousElementSibling.src).searchParams.get('id');
+  var faberStoredDecision = window.dataLayer.slice().reverse().find(function (entry) {
+    return entry && entry[0] === 'consent' && entry[2] && entry[2].analytics_storage;
+  });
+  if (faberPrivacySignal || (faberStoredDecision && faberStoredDecision[2].analytics_storage !== 'granted')) {
+    window['ga-disable-' + faberMeasurement] = true;
+  }
   gtag('js', new Date());
 
   gtag('config', 'G-P2ZNZV4TNW');
@@ -388,7 +403,7 @@
       <span class="hero-summary__item"><strong>Risc</strong><em>promisiuni de finanțare</em></span>
     </div>
   </header>
-  <main class="container" id="main-content" tabindex="-1">
+  <main class="container" id="main-content" tabindex="-1"><section class="decision-guide decision-guide--standalone" aria-labelledby="decizie-proiect"><h2 id="decizie-proiect">Când are loc următorul webinar?</h2><p>Pe această pagină nu este anunțată o sesiune viitoare cu dată confirmată. Pentru pregătirea unui proiect, consultă ghidurile despre eligibilitate, buget și documente. Termenele programelor sunt publicate separat în calendar.</p><ul><li><a href="/ghiduri">Ghiduri și resurse pentru fonduri europene</a></li><li><a href="/calendar-fonduri-europene">Calendar fonduri europene – termene și surse oficiale</a></li></ul></section>
     <article class="panel">
 <section class="design-card-grid design-card-grid--generic" aria-label="Criterii pentru Webinarii fonduri europene">
         <h2 class="design-card-grid__title">Repere pentru verificare</h2>

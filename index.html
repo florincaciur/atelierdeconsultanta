@@ -3,7 +3,22 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-P2ZNZV4TNW"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
+  // Respect an existing refusal before initialization and later changes.
+  function gtag(){
+    var command = arguments;
+    if (command[0] === 'consent' && command[2] && command[2].analytics_storage) {
+      window['ga-disable-' + faberMeasurement] = faberPrivacySignal || command[2].analytics_storage !== 'granted';
+    }
+    dataLayer.push(command);
+  }
+  var faberPrivacySignal = navigator.globalPrivacyControl === true || navigator.doNotTrack === '1';
+  var faberMeasurement = new URL(document.currentScript.previousElementSibling.src).searchParams.get('id');
+  var faberStoredDecision = window.dataLayer.slice().reverse().find(function (entry) {
+    return entry && entry[0] === 'consent' && entry[2] && entry[2].analytics_storage;
+  });
+  if (faberPrivacySignal || (faberStoredDecision && faberStoredDecision[2].analytics_storage !== 'granted')) {
+    window['ga-disable-' + faberMeasurement] = true;
+  }
   gtag('js', new Date());
 
   gtag('config', 'G-P2ZNZV4TNW');
@@ -880,7 +895,7 @@
           </div>
         </div>
 
-        <aside class="homepage-hero__panel hero-flow" aria-label="Măsuri de finanțare" data-homepage-hero-latest-program data-program-id="sme-eco-tech" data-program-status="apel_deschis" data-status-label="Înscrieri până la 30 decembrie 2026, ora 20:00" data-verified-at="2026-11-29" data-source-url="https://economie.gov.ro/termenul-de-inscriere-in-cadrul-programului-sme-eco-tech-se-prelungeste-pana-la-30-decembrie-2026/" data-public-program-count="28">
+        <aside class="homepage-hero__panel hero-flow" aria-label="Măsuri de finanțare" data-homepage-hero-latest-program data-program-id="digitalizare-imm-regiunea-centru-apel-2" data-program-status="apel_deschis" data-status-label="Apelul 2 deschis · termen 2 februarie 2027, ora 12.00" data-verified-at="2026-12-14" data-source-url="https://www.regiocentru.ro/actiuni/2-2-intreprinderi-digitale-pentru-o-economie-avansata-apel-2/" data-public-program-count="28">
           <div class="hero-programs" data-hero-programs aria-labelledby="hero-programs-title">
             <div class="hero-programs__heading"><h2 id="hero-programs-title">Măsuri de finanțare</h2><span data-hero-program-count>1 / 16</span></div>
             <div class="hero-program-visuals" id="hero-program-visuals" aria-hidden="true">
@@ -973,7 +988,7 @@
     </section>
 <!-- HOMEPAGE_DECISION_HERO_END -->
 <!-- P1_21_HOMEPAGE_FLOW_START -->
-<section id="homepage-method" class="homepage-flow-section homepage-method" aria-labelledby="homepage-method-title" data-homepage-method="">
+<section class="decision-guide decision-guide--standalone" id="ghiduri-si-programe"><h2>Finanțări pentru firme, ferme și instituții publice</h2><ul class="decision-grid"><li><a href="/e-drive#repere-solicitant" data-analytics-event="next_step_click" data-analytics-cta-id="home_shortcut_14">e-DRIVE · documentele MTI</a></li><li><a href="/e-move#repere-solicitant" data-analytics-event="next_step_click" data-analytics-cta-id="home_shortcut_16">e-MOVE · ghid și grilă</a></li><li><a href="/calculator-soc#calculator" data-analytics-event="next_step_click" data-analytics-cta-id="home_shortcut_68">Calculator SO</a></li><li><a href="/dr26-afir-irigatii" data-analytics-event="next_step_click" data-analytics-cta-id="home_shortcut_110">DR-26 · irigații</a></li><li><a href="/instrumente-financiare-imm" data-analytics-event="next_step_click" data-analytics-cta-id="home_shortcut_111">IMM · împrumut și CAEN</a></li><li><a href="/pap-2-2-1-procesare-peste" data-analytics-event="next_step_click" data-analytics-cta-id="home_shortcut_112">PAP · procesarea peștelui</a></li><li><a href="/hg-486-2026-industria-prelucratoare" data-analytics-event="next_step_click" data-analytics-cta-id="home_shortcut_113">HG 486 · investiții industriale</a></li><li><a href="/fonduri-europene#alegere-program" data-analytics-event="next_step_click" data-analytics-cta-id="home_shortcut_65">Toate fișele</a></li></ul></section><section id="homepage-method" class="homepage-flow-section homepage-method" aria-labelledby="homepage-method-title" data-homepage-method="">
   <div class="homepage-flow-inner homepage-method-layout">
     <header class="homepage-flow-heading"><span class="homepage-eyebrow">Metoda FABER</span><h2 id="homepage-method-title">Cum decidem dacă merită continuat</h2><p>Cinci verificări, într-o singură secvență. Alege etapa sau glisează pentru a vedea următorul filtru de decizie.</p></header>
     <div class="homepage-method-experience">

@@ -3,7 +3,22 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-P2ZNZV4TNW"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
+  // Respect an existing refusal before initialization and later changes.
+  function gtag(){
+    var command = arguments;
+    if (command[0] === 'consent' && command[2] && command[2].analytics_storage) {
+      window['ga-disable-' + faberMeasurement] = faberPrivacySignal || command[2].analytics_storage !== 'granted';
+    }
+    dataLayer.push(command);
+  }
+  var faberPrivacySignal = navigator.globalPrivacyControl === true || navigator.doNotTrack === '1';
+  var faberMeasurement = new URL(document.currentScript.previousElementSibling.src).searchParams.get('id');
+  var faberStoredDecision = window.dataLayer.slice().reverse().find(function (entry) {
+    return entry && entry[0] === 'consent' && entry[2] && entry[2].analytics_storage;
+  });
+  if (faberPrivacySignal || (faberStoredDecision && faberStoredDecision[2].analytics_storage !== 'granted')) {
+    window['ga-disable-' + faberMeasurement] = true;
+  }
   gtag('js', new Date());
 
   gtag('config', 'G-P2ZNZV4TNW');
@@ -15,7 +30,7 @@
 <meta charset="UTF-8">
   <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Fonduri europene pentru CAEN 4321 - instalații electrice</title>
+  <title>CAEN 4321 – ce echipamente pot finanța firmele de instalații electrice?</title>
   <meta name="description" content="Află ce finanțări pot fi relevante pentru instalații electrice și cum verifici eligibilitatea codului CAEN 4321, a echipamentelor și a bugetului.">
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
   <meta name="seo-depth" content="true">
@@ -24,16 +39,16 @@
   <link rel="canonical" href="https://atelierdeconsultanta.ro/fonduri-europene-caen/4321-instalatii-electrice">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ro_RO">
-  <meta property="og:title" content="Fonduri europene pentru CAEN 4321 - instalații electrice">
+  <meta property="og:title" content="CAEN 4321 – ce echipamente pot finanța firmele de instalații electrice?">
   <meta property="og:description" content="Află ce finanțări pot fi relevante pentru instalații electrice și cum verifici eligibilitatea codului CAEN 4321, a echipamentelor și a bugetului.">
   <meta property="og:url" content="https://atelierdeconsultanta.ro/fonduri-europene-caen/4321-instalatii-electrice">
   <meta property="og:image" content="https://atelierdeconsultanta.ro/og-image.jpg">
-  <meta property="og:image:alt" content="Fonduri europene pentru CAEN 4321 - instalații electrice — FABER">
+  <meta property="og:image:alt" content="CAEN 4321 – ce echipamente pot finanța firmele de instalații electrice? — FABER">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Fonduri europene pentru CAEN 4321 - instalații electrice">
+  <meta name="twitter:title" content="CAEN 4321 – ce echipamente pot finanța firmele de instalații electrice?">
   <meta name="twitter:description" content="Află ce finanțări pot fi relevante pentru instalații electrice și cum verifici eligibilitatea codului CAEN 4321, a echipamentelor și a bugetului.">
   <meta name="twitter:image" content="https://atelierdeconsultanta.ro/og-image.jpg">
-  <meta name="twitter:image:alt" content="Fonduri europene pentru CAEN 4321 - instalații electrice — FABER">
+  <meta name="twitter:image:alt" content="CAEN 4321 – ce echipamente pot finanța firmele de instalații electrice? — FABER">
   <link rel="stylesheet" href="/assets/seo-hub.css">
   <link rel="stylesheet" href="/assets/see-also.css">
   <script type="application/ld+json">{
@@ -90,7 +105,7 @@
       "mainEntity": {
         "@id": "https://atelierdeconsultanta.ro/fonduri-europene-caen/4321-instalatii-electrice#article"
       },
-      "name": "Fonduri europene pentru CAEN 4321 - instalații electrice",
+      "name": "CAEN 4321 – ce echipamente pot finanța firmele de instalații electrice?",
       "publisher": {
         "@id": "https://atelierdeconsultanta.ro/#organization"
       },
@@ -127,7 +142,7 @@
         "@id": "https://atelierdeconsultanta.ro/#organization"
       },
       "description": "Află ce finanțări pot fi relevante pentru instalații electrice și cum verifici eligibilitatea codului CAEN 4321, a echipamentelor și a bugetului.",
-      "headline": "Fonduri europene pentru CAEN 4321 - instalații electrice",
+      "headline": "CAEN 4321 – ce echipamente pot finanța firmele de instalații electrice?",
       "inLanguage": "ro-RO",
       "mainEntityOfPage": {
         "@id": "https://atelierdeconsultanta.ro/fonduri-europene-caen/4321-instalatii-electrice#webpage"
@@ -437,7 +452,7 @@
   <header class="hero hero--image hero--caen" data-design-family="caen" style="--hero-image:url('/assets/hero/hero-digital.webp')">
     <span class="hero-icon" aria-hidden="true"><i class="ph-duotone ph-file-text"></i></span>
     <span class="eyebrow design-badge design-badge--caen">CAEN | eligibilitatea depinde de apel</span>
-    <h1>Fonduri europene pentru CAEN 4321 - instalații electrice</h1>
+    <h1>CAEN 4321 – ce echipamente pot finanța firmele de instalații electrice?</h1>
     <p>Ghid pentru CAEN 4321: programe posibile, investiții eligibile, documente, punctaj și checklist pentru instalații electrice.</p>
     <div class="hero-actions">
       <a class="btn btn-primary" href="/verificare-eligibilitate-fonduri-europene">Verifică eligibilitatea</a>
@@ -450,7 +465,7 @@
       <span class="hero-summary__item"><strong>Risc</strong><em>program incompatibil</em></span>
     </div>
   </header>
-  <main class="container" id="main-content" tabindex="-1">
+  <main class="container" id="main-content" tabindex="-1"><section class="decision-guide decision-guide--standalone" aria-labelledby="decizie-proiect"><h2 id="decizie-proiect">Ce echipamente folosește o firmă de instalații?</h2><p>Pentru un aparat de măsură verifică tipurile de probe cerute la recepție. Pentru o presă de sertizat arată secțiunile cablurilor. Pentru o platformă de lucru justifică înălțimea și verifică restricțiile privind echipamentele mobile. Consultă lista cheltuielilor admise de apel.</p><ul><li><a href="/fonduri-europene-imm">Programe pentru antreprenoriat și inițiative GAL</a></li><li><a href="/instrumente-financiare-imm">Instrumente financiare pentru investiții productive ale IMM-urilor</a></li></ul></section>
 <article class="panel">
       <h2 id="sectiune-ce-trebuie-sa-stii">Ce trebuie să știi</h2>
       <p class="intro">Pentru CAEN 4321, fondurile europene se aleg după program, regiune, investiție și documente, nu doar după denumirea codului.</p>

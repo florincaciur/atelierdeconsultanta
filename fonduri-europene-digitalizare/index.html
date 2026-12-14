@@ -3,7 +3,22 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-P2ZNZV4TNW"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
+  // Respect an existing refusal before initialization and later changes.
+  function gtag(){
+    var command = arguments;
+    if (command[0] === 'consent' && command[2] && command[2].analytics_storage) {
+      window['ga-disable-' + faberMeasurement] = faberPrivacySignal || command[2].analytics_storage !== 'granted';
+    }
+    dataLayer.push(command);
+  }
+  var faberPrivacySignal = navigator.globalPrivacyControl === true || navigator.doNotTrack === '1';
+  var faberMeasurement = new URL(document.currentScript.previousElementSibling.src).searchParams.get('id');
+  var faberStoredDecision = window.dataLayer.slice().reverse().find(function (entry) {
+    return entry && entry[0] === 'consent' && entry[2] && entry[2].analytics_storage;
+  });
+  if (faberPrivacySignal || (faberStoredDecision && faberStoredDecision[2].analytics_storage !== 'granted')) {
+    window['ga-disable-' + faberMeasurement] = true;
+  }
   gtag('js', new Date());
 
   gtag('config', 'G-P2ZNZV4TNW');
@@ -389,7 +404,7 @@
       <a class="btn btn-primary" href="/verificare-eligibilitate-fonduri-europene" data-analytics-event="cta_click" data-analytics-component="program_family_hub" data-analytics-cta-id="project_check" data-analytics-target="/verificare-eligibilitate-fonduri-europene" data-analytics-copy-variant="family_hub" data-analytics-cta-view="true">Începe verificarea proiectului</a>
       <a class="btn btn-secondary" href="#cum-alegi">Cum alegi programul</a>
     </div>
-  </header><section class="funding-guidance" id="repere-solicitant" aria-labelledby="repere-solicitant-titlu"><h2 id="repere-solicitant-titlu">Care este diferența dintre digitalizarea internă a unui IMM și finanțarea unui produs TIC?</h2><p>Digitalizarea internă schimbă un proces al firmei, de exemplu gestiunea comenzilor. Dezvoltarea unui produs TIC urmărește un produs sau serviciu inovator pentru piață. Alege ruta programului după obiectiv, regiune și condițiile apelului.</p><p>O fabrică poate dori un ERP pentru stocurile proprii sau poate dezvolta o aplicație de optimizare pe care să o vândă altor fabrici. Pentru primul obiectiv verifică apelul regional de digitalizare, iar pentru produsul TIC consultă criteriile de inovare.</p><ul><li><a href="/digitalizare-imm-regiunea-centru-apel-2">Digitalizare IMM în Regiunea Centru – Acțiunea 2.2, Apelul 2</a></li><li><a href="/pocidif-21">Produs TIC pentru piață – PoCIDIF 2.1</a></li><li><a href="https://regiobucuresti-ilfov.ro/calendar-apeluri">ADR București–Ilfov – calendarul apelurilor</a></li><li><a href="https://mfe.gov.ro/pnrr-ordinul-nr-607-28-04-2026-pentru-modificarea-ghidului-solicitantului-digitalizarea-imm-urilor-grant-de-pana-la-100-000-euro-pe-intreprindere-care-sa-sprijine-imm-urile-in-adoptarea-tehnologii/">MIPE – Ordinul nr. 607/2026 privind ghidul Digitalizarea IMM</a></li></ul></section>
+  </header><section class="funding-guidance" id="repere-solicitant" aria-labelledby="repere-solicitant-titlu"><h2 id="repere-solicitant-titlu">Care este diferența dintre digitalizarea internă a unui IMM și finanțarea unui produs TIC?</h2><p>Digitalizarea internă schimbă un proces al firmei, de exemplu gestiunea comenzilor. Dezvoltarea unui produs TIC urmărește un produs sau serviciu inovator pentru piață. Alege ruta programului după obiectiv, regiune și condițiile apelului.</p><div class="decision-guide"><h3>Este un proiect nou sau un contract în implementare?</h3><p>Pentru o investiție nouă, identifică regiunea punctului de lucru și ghidul ADR. În Centru verifică Acțiunea 2.2. Pentru contractul PNRR verifică mai întâi bugetul aprobat, apoi licențele, facturile și recepția.</p></div><p>O fabrică poate dori un ERP pentru stocurile proprii sau poate dezvolta o aplicație de optimizare pe care să o vândă altor fabrici. Pentru primul obiectiv verifică apelul regional de digitalizare, iar pentru produsul TIC consultă criteriile de inovare.</p><ul><li><a href="/fonduri-regionale">Programe regionale și apeluri ADR</a></li><li><a href="/digitalizare-imm-regiunea-centru-apel-2">Digitalizare IMM în Regiunea Centru – Acțiunea 2.2, Apelul 2</a></li><li><a href="/pnrr-digitalizare-imm-cheltuieli-eligibile">PNRR Digitalizare IMM: cheltuieli eligibile</a></li><li><a href="/pocidif-21">Produs TIC pentru piață – PoCIDIF 2.1</a></li><li><a href="https://regiobucuresti-ilfov.ro/calendar-apeluri">ADR București–Ilfov – calendarul apelurilor</a></li><li><a href="https://mfe.gov.ro/pnrr-ordinul-nr-607-28-04-2026-pentru-modificarea-ghidului-solicitantului-digitalizarea-imm-urilor-grant-de-pana-la-100-000-euro-pe-intreprindere-care-sa-sprijine-imm-urile-in-adoptarea-tehnologii/">MIPE – Ordinul nr. 607/2026 privind ghidul Digitalizarea IMM</a></li></ul></section>
   <div class="container program-family-hub" data-program-family-hub="digitalizare-inovare">
   <section class="program-family-filter-panel" aria-labelledby="program-family-filter-title">
     <div class="program-family-filter-panel__heading">

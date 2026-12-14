@@ -3,7 +3,22 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-P2ZNZV4TNW"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
+  // Respect an existing refusal before initialization and later changes.
+  function gtag(){
+    var command = arguments;
+    if (command[0] === 'consent' && command[2] && command[2].analytics_storage) {
+      window['ga-disable-' + faberMeasurement] = faberPrivacySignal || command[2].analytics_storage !== 'granted';
+    }
+    dataLayer.push(command);
+  }
+  var faberPrivacySignal = navigator.globalPrivacyControl === true || navigator.doNotTrack === '1';
+  var faberMeasurement = new URL(document.currentScript.previousElementSibling.src).searchParams.get('id');
+  var faberStoredDecision = window.dataLayer.slice().reverse().find(function (entry) {
+    return entry && entry[0] === 'consent' && entry[2] && entry[2].analytics_storage;
+  });
+  if (faberPrivacySignal || (faberStoredDecision && faberStoredDecision[2].analytics_storage !== 'granted')) {
+    window['ga-disable-' + faberMeasurement] = true;
+  }
   gtag('js', new Date());
 
   gtag('config', 'G-P2ZNZV4TNW');
@@ -411,7 +426,7 @@
       <a class="btn btn-secondary" href="/proiectare-fonduri-europene">Vezi proiectarea tehnică</a></div>
     <div class="hero-summary" aria-label="Date esențiale pentru Consultanță pentru fonduri europene"><span class="hero-summary__item"><strong>Prima decizie</strong><em>merită sau nu pregătit dosarul</em></span><span class="hero-summary__item"><strong>Livrabile</strong><em>cerere, buget, anexe și clarificări</em></span><span class="hero-summary__item"><strong>Date necesare</strong><em>solicitant, CAEN, locație, investiție</em></span><span class="hero-summary__item"><strong>Limită</strong><em>aprobarea aparține autorității</em></span></div>
   </header>
-  <main class="container" id="main-content" tabindex="-1">
+  <main class="container" id="main-content" tabindex="-1"><section class="decision-guide decision-guide--standalone" aria-labelledby="decizie-proiect"><h2 id="decizie-proiect">Ce primești în fiecare etapă?</h2><p>Pentru verificarea inițială primești lista condițiilor și a documentelor lipsă. La pregătirea cererii, oferta precizează responsabilul pentru buget, anexe și depunere. Clarificările, proiectarea și implementarea se includ în funcție de contract. Pentru ofertă, precizează beneficiarul, județul, investiția și bugetul.</p><ul><li><a href="/resurse">Resurse descărcabile pentru pregătirea dosarului</a></li><li><a href="/cat-costa-consultanta-fonduri-europene">Cât costă consultanța pentru fonduri europene</a></li><li><a href="/contact">Trimite datele proiectului</a></li></ul></section>
     <article class="panel">
       <section class="core-lead" aria-label="Înainte de pregătirea dosarului">
         <div class="core-lead__copy">

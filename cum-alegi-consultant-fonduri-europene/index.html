@@ -3,7 +3,22 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-P2ZNZV4TNW"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
+  // Respect an existing refusal before initialization and later changes.
+  function gtag(){
+    var command = arguments;
+    if (command[0] === 'consent' && command[2] && command[2].analytics_storage) {
+      window['ga-disable-' + faberMeasurement] = faberPrivacySignal || command[2].analytics_storage !== 'granted';
+    }
+    dataLayer.push(command);
+  }
+  var faberPrivacySignal = navigator.globalPrivacyControl === true || navigator.doNotTrack === '1';
+  var faberMeasurement = new URL(document.currentScript.previousElementSibling.src).searchParams.get('id');
+  var faberStoredDecision = window.dataLayer.slice().reverse().find(function (entry) {
+    return entry && entry[0] === 'consent' && entry[2] && entry[2].analytics_storage;
+  });
+  if (faberPrivacySignal || (faberStoredDecision && faberStoredDecision[2].analytics_storage !== 'granted')) {
+    window['ga-disable-' + faberMeasurement] = true;
+  }
   gtag('js', new Date());
 
   gtag('config', 'G-P2ZNZV4TNW');
@@ -350,7 +365,7 @@
       <span class="hero-summary__item"><strong>Risc</strong><em>cheltuieli fără legătura cu investiția</em></span>
     </div>
   </header>
-  <main class="container" id="main-content" tabindex="-1">
+  <main class="container" id="main-content" tabindex="-1"><section class="decision-guide decision-guide--standalone" aria-labelledby="decizie-proiect"><h2 id="decizie-proiect">Ce criterii compari între consultanți?</h2><p>Cere ambilor furnizori aceleași livrabile și termene. Notează responsabilul pentru buget, disponibilitatea la clarificări, condițiile de plată și clauzele de încetare. Separă evaluarea muncii propuse de comparația onorariilor.</p><ul><li><a href="/resurse/descarcari/comparatie-consultanti.pdf">Compară două oferte · PDF imprimabil, 46,5 KiB</a></li><li><a href="/cat-costa-consultanta-fonduri-europene">Cât costă consultanța pentru fonduri europene</a></li><li><a href="/firma-consultanta-fonduri-europene">Firmă de consultanță pentru fonduri europene</a></li></ul></section>
     <article class="panel">
 <section class="design-card-grid design-card-grid--editorial" aria-label="Criterii pentru Alegere consultant fonduri europene">
         <h2 class="design-card-grid__title">Repere pentru verificare</h2>

@@ -3,7 +3,22 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-P2ZNZV4TNW"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
+  // Respect an existing refusal before initialization and later changes.
+  function gtag(){
+    var command = arguments;
+    if (command[0] === 'consent' && command[2] && command[2].analytics_storage) {
+      window['ga-disable-' + faberMeasurement] = faberPrivacySignal || command[2].analytics_storage !== 'granted';
+    }
+    dataLayer.push(command);
+  }
+  var faberPrivacySignal = navigator.globalPrivacyControl === true || navigator.doNotTrack === '1';
+  var faberMeasurement = new URL(document.currentScript.previousElementSibling.src).searchParams.get('id');
+  var faberStoredDecision = window.dataLayer.slice().reverse().find(function (entry) {
+    return entry && entry[0] === 'consent' && entry[2] && entry[2].analytics_storage;
+  });
+  if (faberPrivacySignal || (faberStoredDecision && faberStoredDecision[2].analytics_storage !== 'granted')) {
+    window['ga-disable-' + faberMeasurement] = true;
+  }
   gtag('js', new Date());
 
   gtag('config', 'G-P2ZNZV4TNW');
@@ -73,7 +88,7 @@
           "@id": "https://atelierdeconsultanta.ro/fondul-modernizare-pc1-stocare#official-source"
         }
       ],
-      "dateModified": "2026-11-29",
+      "dateModified": "2026-12-14",
       "description": "Vezi cum se aplică plafoanele pe MWh și pe beneficiar în apelul încheiat la 15 noiembrie 2026, cu exemple pentru capacități de stocare independente.",
       "inLanguage": "ro-RO",
       "isPartOf": {
@@ -210,7 +225,7 @@
 <!-- SITE_IMMERSIVE_HEAD_END -->
   <script src="/assets/lead-attribution.js" defer></script>
   <script src="/assets/analytics-events.js" defer></script>
-</head><body class="program-showcase-page page-family-program" data-page-type="program" data-program-id="fondul-modernizare-pc1-stocare" data-publication-state="public" data-program-registry="config/seo-programs.json#programs" data-program-status="apel_inchis" data-status-label="Apel închis — termenul prelungit a fost 15 noiembrie 2026" data-verified-at="2026-11-29" data-source-url="https://energie.gov.ro/lansare-apel-sprijinirea-investitiilor-in-dezvoltarea-instalatiilor-autonome-stand-alone-de-stocare-in-baterii-a-energiei-electrice-cu-finantare-din-fondul-pentru-modernizare-p/" data-analytics-page-type="program" data-analytics-program-slug="fondul-modernizare-pc1-stocare" data-analytics-program-family="energie" data-editorial-record="fondul-modernizare-pc1-stocare" data-governance-state="public" data-editorial-verified-at="2026-11-29" data-date-modified="2026-11-29" data-official-source-updated-at="2026-10-22" data-site-immersive="faber-20260901">
+</head><body class="program-showcase-page page-family-program" data-page-type="program" data-program-id="fondul-modernizare-pc1-stocare" data-publication-state="public" data-program-registry="config/seo-programs.json#programs" data-program-status="apel_inchis" data-status-label="Apel închis — termenul prelungit a fost 15 noiembrie 2026" data-verified-at="2026-11-29" data-source-url="https://energie.gov.ro/lansare-apel-sprijinirea-investitiilor-in-dezvoltarea-instalatiilor-autonome-stand-alone-de-stocare-in-baterii-a-energiei-electrice-cu-finantare-din-fondul-pentru-modernizare-p/" data-analytics-page-type="program" data-analytics-program-slug="fondul-modernizare-pc1-stocare" data-analytics-program-family="energie" data-editorial-record="fondul-modernizare-pc1-stocare" data-governance-state="public" data-editorial-verified-at="2026-11-29" data-date-modified="2026-12-14" data-official-source-updated-at="2026-10-22" data-site-immersive="faber-20260901">
 <a class="skip-link global-skip-link" href="#main-content">Sari la conținut</a>
 <!-- GLOBAL_HEADER_START --><link rel="stylesheet" href="/assets/global-header.css?v=20261110-1">
 <nav id="navbar" aria-label="Navigare principală" data-navigation-config="config/main-navigation.json">
@@ -415,7 +430,7 @@
 <main id="main-content" tabindex="-1">
   <section class="program-hero program-hero--immersive program-visual" aria-labelledby="program-title" data-program-visual="immersive-verification" data-program-family="energie" data-active-step="1" data-immersive-card>
     <div class="program-hero__content">
-<p class="program-eyebrow">Fondul pentru Modernizare · Program-cheie 1</p><h1 id="program-title">Fondul pentru Modernizare – PC1 Stocare stand-alone</h1><a class="funding-jump" data-guidance-link href="#repere-solicitant">Ce plafon limitează grantul pentru o baterie stand-alone de o capacitate dată?</a><p class="program-lead">Un cadru de pregătire pentru capacități noi de stocare stand-alone racordate la rețea, construit pe ghidul aprobat prin Ordinul Ministerului Energiei nr. 915/14.08.2026.</p>
+<p class="program-eyebrow">Fondul pentru Modernizare · Program-cheie 1</p><h1 id="program-title">Fondul pentru Modernizare – PC1 Stocare stand-alone</h1><div class="funding-choices" data-funding-choices><a class="funding-jump" href="https://energie.gov.ro/lansare-apel-sprijinirea-investitiilor-in-dezvoltarea-instalatiilor-autonome-stand-alone-de-stocare-in-baterii-a-energiei-electrice-cu-finantare-din-fondul-pentru-modernizare-p/">Documentul sursă</a> <a class="funding-jump" href="#repere-solicitant">Exemplu și acte</a></div><p class="program-lead">Un cadru de pregătire pentru capacități noi de stocare stand-alone racordate la rețea, construit pe ghidul aprobat prin Ordinul Ministerului Energiei nr. 915/14.08.2026.</p>
       <div class="program-status" data-program-status="apel_inchis"><span aria-hidden="true"></span>Apel închis — termenul prelungit a fost 15 noiembrie 2026</div>
       <div class="program-hero__actions"><a class="program-button program-button--primary" href="/contact#program_slug=fondul-modernizare-pc1-stocare" data-analytics-event="cta_click" data-analytics-component="contact_cta" data-analytics-cta-id="fondul_modernizare_pc1_stocare_contact_1" data-analytics-target="/contact" data-analytics-cta-view="true" data-analytics-copy-variant="default">Verifică proiectul</a><a class="program-button" href="#raspuns-rapid">Vezi condițiile</a></div>
     </div>
@@ -455,7 +470,7 @@
     </div>
   </div>
   <!-- PROGRAM_HERO_VISUAL_END -->
-</section><section class="funding-guidance" id="repere-solicitant" aria-labelledby="repere-solicitant-titlu"><h2 id="repere-solicitant-titlu">Cum se documentează separat puterea în MW, capacitatea în MWh și costurile eligibile?</h2><p>În SF pentru o baterie autonomă, indică puterea de încărcare și descărcare în MW și energia stocată în MWh. La amplasamentul ales verifică limitele racordului. Pentru un ciclu precizează durata, energia utilă și pierderile. FABER poate corela fișele tehnice cu devizul, distingând costurile eligibile, costurile suportate de beneficiar și ajutorul solicitat.</p><p>Exemple ipotetice pentru apelul încheiat, conform ghidului aprobat prin Ordinul nr. 915/2026. La 100 MWh × 69.000 EUR/MWh rezultă 6,9 milioane EUR. Dacă numai 5 milioane EUR sunt eligibile, acea valoare limitează sprijinul. La 250 MWh rezultă 17,25 milioane EUR înainte de plafonul de 15 milioane EUR pe întreprindere. Verifică și ajutoarele cumulate în cadrul schemei.</p><ul><li><a href="https://energie.gov.ro/lansare-apel-sprijinirea-investitiilor-in-dezvoltarea-instalatiilor-autonome-stand-alone-de-stocare-in-baterii-a-energiei-electrice-cu-finantare-din-fondul-pentru-modernizare-p/">Ministerul Energiei · Ordinul nr. 915/2026 și anexa privind bateriile autonome</a></li><li><a href="https://energie.gov.ro/wp-content/uploads/2026/10/Anunt-prelungire-apel-proiecte-STOCARE-STAND-ALONE.docx">Ministerul Energiei: anunțul de prelungire</a></li><li><a href="/fondul-modernizare-pc1-stocare-entitati-publice">PC1 Stocare 2026 pentru entități publice – baterii în spatele contorului</a></li><li><a href="/studiu-fezabilitate-fonduri-europene">Studiu de fezabilitate pentru stocarea energiei</a></li><li><a href="/contact">Solicită analiza tehnico-economică a sistemului de stocare</a></li></ul><section id="servicii-faber" aria-labelledby="titlu-servicii-faber"><h3 id="titlu-servicii-faber">Servicii FABER pentru acest program</h3><details><summary>Consultanță pentru pregătirea dosarului de finanțare</summary><p>Corelăm condițiile de racordare, puterea în MW, capacitatea în MWh, devizul și indicatorii din cererea pentru o instalație autonomă.</p></details><details><summary>Consultanță și management în implementarea proiectului</summary><p>Urmărim etapele de racordare, livrarea echipamentelor, probele și documentele care dovedesc capacitatea instalată.</p></details><details><summary>Consultanță în achiziții publice și proceduri pentru beneficiari privați</summary><p>Pentru sistemul de baterii, conversia de putere și racordarea instalației autonome, stabilim regimul de achiziție al beneficiarului. Pentru achiziții publice pregătim cerințele, documentația de atribuire și răspunsurile la clarificări. Pentru achizițiile private urmărim procedura finanțatorului.</p></details><details><summary>Proiectare pentru sisteme de stocare a energiei</summary><p>Proiectăm sisteme BESS autonome după regimul de încărcare și descărcare, capacitatea utilă și limitele racordului. Documentația acoperă configurația echipamentelor și interfețele de control. FABER PUBLISHING întocmește ca proiectant general documentația din faza contractată, SF, PTh sau DDE.</p></details><ul><li><a href="/contact">Solicită o ofertă prin formular</a></li><li><a href="/contact" data-whatsapp-dialog-open aria-haspopup="dialog" aria-controls="eligibility-whatsapp-dialog">Discută pe WhatsApp</a></li></ul></section></section>
+</section><section class="funding-guidance" id="repere-solicitant" aria-labelledby="repere-solicitant-titlu"><h2 id="repere-solicitant-titlu">Cum se documentează separat puterea în MW, capacitatea în MWh și costurile eligibile?</h2><p>În SF pentru o baterie autonomă, indică puterea de încărcare și descărcare în MW și energia stocată în MWh. La amplasamentul ales verifică limitele racordului. Pentru un ciclu precizează durata, energia utilă și pierderile. FABER poate corela fișele tehnice cu devizul, distingând costurile eligibile, costurile suportate de beneficiar și ajutorul solicitat.</p><div class="decision-guide"><h3>Puterea și durata descărcării</h3><p>Pentru o baterie autonomă de 2 MW și 4 MWh, durata teoretică la putere nominală este 4 ÷ 2 = 2 ore. La 69.000 EUR/MWh, calculul pur aritmetic este 276.000 EUR. Verifică separat pragurile apelului și energia utilizabilă după pierderi.</p></div><ul><li><a href="https://energie.gov.ro/lansare-apel-sprijinirea-investitiilor-in-dezvoltarea-instalatiilor-autonome-stand-alone-de-stocare-in-baterii-a-energiei-electrice-cu-finantare-din-fondul-pentru-modernizare-p/">Ministerul Energiei · Ordinul nr. 915/2026 și anexa privind bateriile autonome</a></li><li><a href="https://energie.gov.ro/wp-content/uploads/2026/10/Anunt-prelungire-apel-proiecte-STOCARE-STAND-ALONE.docx">Ministerul Energiei: anunțul de prelungire</a></li><li><a href="/fondul-modernizare-pc1-stocare-entitati-publice">PC1 Stocare 2026 pentru entități publice – baterii în spatele contorului</a></li><li><a href="/studiu-fezabilitate-fonduri-europene">Studiu de fezabilitate pentru stocarea energiei</a></li><li><a href="/metodologie-verificare-eligibilitate">Cum verifică FABER dosarul</a></li></ul><section id="servicii-faber" aria-labelledby="titlu-servicii-faber"><h3 id="titlu-servicii-faber">Servicii FABER pentru acest program</h3><details><summary>Consultanță pentru pregătirea dosarului de finanțare</summary><p>Corelăm condițiile de racordare, puterea în MW, capacitatea în MWh, devizul și indicatorii din cererea pentru o instalație autonomă.</p></details><details><summary>Consultanță și management în implementarea proiectului</summary><p>Urmărim etapele de racordare, livrarea echipamentelor, probele și documentele care dovedesc capacitatea instalată.</p></details><details><summary>Consultanță în achiziții publice și proceduri pentru beneficiari privați</summary><p>Pentru sistemul de baterii, conversia de putere și racordarea instalației autonome, stabilim regimul de achiziție al beneficiarului. Pentru achiziții publice pregătim cerințele, documentația de atribuire și răspunsurile la clarificări. Pentru achizițiile private urmărim procedura finanțatorului.</p></details><details><summary>Proiectare pentru sisteme de stocare a energiei</summary><p>Proiectăm sisteme BESS autonome după regimul de încărcare și descărcare, capacitatea utilă și limitele racordului. Documentația acoperă configurația echipamentelor și interfețele de control. FABER PUBLISHING întocmește ca proiectant general documentația din faza contractată, SF, PTh sau DDE.</p></details><ul><li><a href="/contact" data-analytics-event="cta_click" data-analytics-cta-id="program_offer">Solicită o ofertă prin formular</a></li><li><a href="/contact" data-whatsapp-dialog-open aria-haspopup="dialog" aria-controls="eligibility-whatsapp-dialog">Discută pe WhatsApp</a></li></ul></section></section>
   <section class="program-metrics" aria-label="Repere de finanțare"><div><strong>150 mil. €</strong><span>bugetul ghidului aprobat</span></div><div><strong>max. 15 mil. €</strong><span>per întreprindere</span></div><div><strong>69.000 €/MWh</strong><span>plafon al ajutorului</span></div><div><strong>15 noiembrie</strong><span>termen prelungit în MySMIS 2021</span></div></section>
 
 
@@ -566,7 +581,7 @@
 <!-- EDITORIAL_GOVERNANCE_START -->
 <section class="editorial-governance" aria-label="Autor, sursă și actualizări" data-editorial-record="fondul-modernizare-pc1-stocare" data-governance-state="public">
   <p class="editorial-governance__byline">Material de FABER – Atelier de Consultanță. <a href="/metodologie-verificare-eligibilitate#metodologie-editoriala">Cum verificăm informațiile</a>.</p>
-  <p>Pagina a fost actualizată la <time datetime="2026-11-29">2026-11-29</time>.</p>
+  <p>Pagina a fost actualizată la <time datetime="2026-12-14">2026-12-14</time>.</p>
   <dl class="editorial-governance__sources">
     <div><dt>Document consultat</dt> <dd><a href="https://energie.gov.ro/lansare-apel-sprijinirea-investitiilor-in-dezvoltarea-instalatiilor-autonome-stand-alone-de-stocare-in-baterii-a-energiei-electrice-cu-finantare-din-fondul-pentru-modernizare-p/" target="_blank" rel="noopener noreferrer" data-analytics-event="source_document_click" data-analytics-component="editorial_governance" data-analytics-cta-id="official_source">Anunț de lansare 14.08.2026 și prelungire 22.10.2026: depuneri 01.09–15.11.2026; ghid aprobat prin OME nr. 915/2026</a></dd></div>
     <div><dt>Sursă verificată la</dt> <dd><time datetime="2026-11-29">2026-11-29</time>. <span>Sursa oficială a fost actualizată la <time datetime="2026-10-22">2026-10-22</time>.</span></dd></div>
@@ -574,10 +589,10 @@
   <details id="editorial-changelog-fondul-modernizare-pc1-stocare" class="editorial-governance__changelog">
     <summary>Istoricul modificărilor</summary>
     <ol>
+      <li><time datetime="2026-12-14">2026-12-14</time> · Exemplu de verificare pentru solicitant. Puterea și durata descărcării.</li>
       <li><time datetime="2026-11-29">2026-11-29</time> · Apelul pentru baterii stand-alone s-a încheiat la 15 noiembrie 2026. Consultă ghidul și limitele de 15 milioane EUR pe firmă și 69.000 EUR/MWh.</li>
       <li><time datetime="2026-11-25">2026-11-25</time> · Termenul și plafonul pe MWh pentru stocare autonomă.</li>
       <li><time datetime="2026-11-10">2026-11-10</time> · Calendarul de depunere și documentele oficiale au fost precizate după reverificarea surselor.</li>
-      <li><time datetime="2026-11-04">2026-11-04</time> · Sesiune prelungită – depuneri până la 15 noiembrie 2026.</li>
     </ol>
   </details>
 </section>

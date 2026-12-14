@@ -3,7 +3,22 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-P2ZNZV4TNW"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
+  // Respect an existing refusal before initialization and later changes.
+  function gtag(){
+    var command = arguments;
+    if (command[0] === 'consent' && command[2] && command[2].analytics_storage) {
+      window['ga-disable-' + faberMeasurement] = faberPrivacySignal || command[2].analytics_storage !== 'granted';
+    }
+    dataLayer.push(command);
+  }
+  var faberPrivacySignal = navigator.globalPrivacyControl === true || navigator.doNotTrack === '1';
+  var faberMeasurement = new URL(document.currentScript.previousElementSibling.src).searchParams.get('id');
+  var faberStoredDecision = window.dataLayer.slice().reverse().find(function (entry) {
+    return entry && entry[0] === 'consent' && entry[2] && entry[2].analytics_storage;
+  });
+  if (faberPrivacySignal || (faberStoredDecision && faberStoredDecision[2].analytics_storage !== 'granted')) {
+    window['ga-disable-' + faberMeasurement] = true;
+  }
   gtag('js', new Date());
 
   gtag('config', 'G-P2ZNZV4TNW');
@@ -95,7 +110,7 @@
           "@id": "https://atelierdeconsultanta.ro/dr14#official-source"
         }
       ],
-      "dateModified": "2026-11-29",
+      "dateModified": "2026-12-14",
       "description": "Verifică dimensiunea fermei, componenta DR-14 și documentele de montaj folosind ghidul și grila sesiunii 2026. Consultă separat data închiderii fiecărei componente.",
       "inLanguage": "ro-RO",
       "isPartOf": {
@@ -154,7 +169,7 @@
           "@id": "https://atelierdeconsultanta.ro/dr14#official-source"
         }
       ],
-      "dateModified": "2026-11-29",
+      "dateModified": "2026-12-14",
       "description": "Verifică dimensiunea fermei, componenta DR-14 și documentele de montaj folosind ghidul și grila sesiunii 2026. Consultă separat data închiderii fiecărei componente.",
       "headline": "DR-14 AFIR – investiții în ferme mici",
       "inLanguage": "ro-RO",
@@ -296,7 +311,7 @@
   <script src="/assets/lead-attribution.js" defer></script>
   <script src="/assets/analytics-events.js" defer></script>
 </head>
-<body class="page-family-afir" data-program-id="dr14-afir" data-program-status="apel_inchis" data-status-label="Apel închis — depunerile s-au încheiat la 16 noiembrie 2026" data-verified-at="2026-11-29" data-source-url="https://depunerepspac.afir.ro/Sesiune/Lista" data-publication-state="public" data-program-registry="config/seo-programs.json#programs" data-analytics-page-type="program" data-analytics-program-slug="dr14-afir" data-analytics-program-family="afir-agricultura" data-editorial-record="dr14" data-governance-state="public" data-editorial-verified-at="2026-11-29" data-date-modified="2026-11-29" data-site-immersive="faber-20260901">
+<body class="page-family-afir" data-program-id="dr14-afir" data-program-status="apel_inchis" data-status-label="Apel închis — depunerile s-au încheiat la 16 noiembrie 2026" data-verified-at="2026-11-29" data-source-url="https://depunerepspac.afir.ro/Sesiune/Lista" data-publication-state="public" data-program-registry="config/seo-programs.json#programs" data-analytics-page-type="program" data-analytics-program-slug="dr14-afir" data-analytics-program-family="afir-agricultura" data-editorial-record="dr14" data-governance-state="public" data-editorial-verified-at="2026-11-29" data-date-modified="2026-12-14" data-site-immersive="faber-20260901">
 <a class="skip-link global-skip-link" href="#main-content">Sari la conținut</a>
   <!-- GLOBAL_HEADER_START --><link rel="stylesheet" href="/assets/global-header.css?v=20261110-1">
 <nav id="navbar" aria-label="Navigare principală" data-navigation-config="config/main-navigation.json">
@@ -501,7 +516,7 @@
   <!-- PROGRAM_HERO_START -->
   <main class="funding-main" id="main-content" tabindex="-1"><header class="hero hero--image hero--afir program-hero program-hero--immersive program-visual" data-design-family="afir" data-program-route="/dr14" data-banner-id="slide-dr14-afir" data-banner-image="/assets/hero/hero-agriculture.webp" style="--hero-image:url('/assets/hero/hero-agriculture.webp')" data-program-visual="immersive-verification" data-program-family="afir-agricultura" data-active-step="1" data-immersive-card>
 <span class="eyebrow design-badge design-badge--afir">Sesiunea 2026 încheiată</span>
-    <h1>DR-14 AFIR – investiții în ferme mici</h1>
+    <h1>DR-14 AFIR – investiții în ferme mici</h1><div class="funding-choices" data-funding-choices><a class="funding-jump" href="/calculator-soc#calculator">Calcul SO</a> <a class="funding-jump" href="https://www.afir.ro/domenii-de-interventie/detalii-si-anexe-dr-14/">Grile AFIR</a> <a class="funding-jump" href="#repere-solicitant">Dosar depus</a></div>
     <p>DR-14 în 2026: calendar încheiat, ghidul final, praguri SO și calculator de punctaj pe componentă.</p>
 
     <div class="hero-actions">
@@ -543,7 +558,7 @@
     </div>
   </div>
   <!-- PROGRAM_HERO_VISUAL_END -->
-</header><section class="funding-guidance" id="repere-solicitant" aria-labelledby="repere-solicitant-titlu"><h2 id="repere-solicitant-titlu">Cum verific dimensiunea economică și documentele pentru o fermă mică?</h2><p>Pentru DR-14, însumează producția standard a culturilor și a animalelor înregistrate pe exploatație. Folosește codul, unitatea și coeficientul AFIR pentru fiecare poziție. Compară totalul și sectorul majoritar cu intervalul SO și categoria de fermă din ghidul sesiunii.</p><p>Exemplu ipotetic pentru o fermă vegetală cultivată exclusiv cu grâu comun. În anexa SOC 2020, C1110T are 777,94 euro/ha. Pentru 10 ha, calculul este 10 × 777,94 = 7.779,40 euro SO. FABER poate confrunta suprafața cu declarația APIA, efectivele cu registrul exploatației și componenta cu oferta, inclusiv montajul.</p><ul><li><a href="#dr14-calculator">Simulează dimensiunea fermei</a></li><li><a href="#dr14-dosar">Documentele dosarului</a></li><li><a href="https://www.afir.ro/domenii-de-interventie/detalii-si-anexe-dr-14/">AFIR – ghidul și anexele DR-14</a></li><li><a href="/dr-14-afir-conditii-eligibilitate-greseli-frecvente">DR14 AFIR: condiții, eligibilitate și greșeli frecvente</a></li><li><a href="/fonduri-europene-agricultura#dr16-legume-cartofi">DR-16 – legume și cartofi, fonduri epuizate</a></li><li><a href="/consultanta-afir">Consultanță AFIR pentru investiții în ferme mici</a></li><li><a href="https://www.afir.ro/api/file?filename=Lista+detaliata+a+Coeficientilor+standard+output+SOC+2020+nov+2024&amp;filetype=pdf&amp;url=%2Fmedia%2Fye3ppryg%2Flista-detaliata-a-coeficientilor-standard-output-soc-2020-nov-2024.pdf#page=1">AFIR · SOC 2020, anexa 1, rândul C1110T</a></li><li><a href="/calculator-soc">Calculator SO pentru verificarea dimensiunii fermei</a></li><li><a href="/contact">Solicită verificarea calculului SO și a investiției</a></li></ul><section id="servicii-faber" aria-labelledby="titlu-servicii-faber"><h3 id="titlu-servicii-faber">Servicii FABER pentru acest program</h3><details><summary>Consultanță pentru pregătirea dosarului de finanțare</summary><p>Calculăm dimensiunea economică pe baza culturilor și efectivelor declarate și verificăm investițiile propuse. Pentru dosarele depuse, pregătim explicațiile și documentele solicitate la evaluare.</p></details><details><summary>Consultanță și management în implementarea proiectului</summary><p>Urmărim achizițiile, recepția și cererile de plată ale fermei conform investiției aprobate.</p></details><details><summary>Consultanță în achiziții publice și proceduri pentru beneficiari privați</summary><p>Pentru utilajele, dotările și lucrările aprobate pentru ferma mică, stabilim procedura de achiziție aplicabilă beneficiarului. Pentru beneficiarii privați pregătim cerințele, documentele de selecție și dosarul achiziției după regulile finanțatorului. Asistența în achiziții publice se aplică atunci când beneficiarul are această obligație.</p></details><details><summary>Proiectare pentru sisteme de stocare a energiei</summary><p>Pentru o fermă cu producție fotovoltaică, analizăm consumul sezonier și proiectăm la cerere stocarea. Bugetarea prin DR-14 presupune verificarea ghidului aplicabil. FABER PUBLISHING întocmește ca proiectant general documentația din faza contractată, SF, PTh sau DDE.</p></details><ul><li><a href="/contact">Solicită o ofertă prin formular</a></li><li><a href="/contact" data-whatsapp-dialog-open aria-haspopup="dialog" aria-controls="eligibility-whatsapp-dialog">Discută pe WhatsApp</a></li></ul></section></section>
+</header><section class="funding-guidance" id="repere-solicitant" aria-labelledby="repere-solicitant-titlu"><h2 id="repere-solicitant-titlu">Cum verific dimensiunea economică și documentele pentru o fermă mică?</h2><p>Pentru DR-14, însumează producția standard a culturilor și a animalelor înregistrate pe exploatație. Folosește codul, unitatea și coeficientul AFIR pentru fiecare poziție. Compară totalul și sectorul majoritar cu intervalul SO și categoria de fermă din ghidul sesiunii.</p><div class="decision-guide"><h3>Calcul SO pentru o fermă mixtă</h3><p>Exemplu cu coeficienții SOC 2020. La 8 ha de grâu comun și 4 bovine sub un an, calculul este 8 × 777,94 + 4 × 270,76 = 7.306,56 euro SO. Compară suprafața APIA și efectivele din registru la data cerută pentru componenta depusă. Pentru construcții verifică și actele imobilului.</p></div><ul><li><a href="#dr14-calculator">Simulează dimensiunea fermei</a></li><li><a href="#dr14-dosar">Documentele dosarului</a></li><li><a href="https://www.afir.ro/domenii-de-interventie/detalii-si-anexe-dr-14/">AFIR – ghidul și anexele DR-14</a></li><li><a href="/dr-14-afir-conditii-eligibilitate-greseli-frecvente">DR14 AFIR: condiții, eligibilitate și greșeli frecvente</a></li><li><a href="/fonduri-europene-agricultura#dr16-legume-cartofi">DR-16 – legume și cartofi, fonduri epuizate</a></li><li><a href="/consultanta-afir">Consultanță AFIR pentru investiții în ferme mici</a></li><li><a href="https://www.afir.ro/api/file?filename=Lista+detaliata+a+Coeficientilor+standard+output+SOC+2020+nov+2024&amp;filetype=pdf&amp;url=%2Fmedia%2Fye3ppryg%2Flista-detaliata-a-coeficientilor-standard-output-soc-2020-nov-2024.pdf#page=1">AFIR · SOC 2020, anexa 1, rândul C1110T</a></li><li><a href="/calculator-soc">Calculator SO pentru verificarea dimensiunii fermei</a></li><li><a href="/metodologie-verificare-eligibilitate">Cum verifică FABER dosarul</a></li></ul><section id="servicii-faber" aria-labelledby="titlu-servicii-faber"><h3 id="titlu-servicii-faber">Servicii FABER pentru acest program</h3><details><summary>Consultanță pentru pregătirea dosarului de finanțare</summary><p>Calculăm dimensiunea economică pe baza culturilor și efectivelor declarate și verificăm investițiile propuse. Pentru dosarele depuse, pregătim explicațiile și documentele solicitate la evaluare.</p></details><details><summary>Consultanță și management în implementarea proiectului</summary><p>Urmărim achizițiile, recepția și cererile de plată ale fermei conform investiției aprobate.</p></details><details><summary>Consultanță în achiziții publice și proceduri pentru beneficiari privați</summary><p>Pentru utilajele, dotările și lucrările aprobate pentru ferma mică, stabilim procedura de achiziție aplicabilă beneficiarului. Pentru beneficiarii privați pregătim cerințele, documentele de selecție și dosarul achiziției după regulile finanțatorului. Asistența în achiziții publice se aplică atunci când beneficiarul are această obligație.</p></details><details><summary>Recalcularea SO la clarificări</summary><p>Refacem centralizatorul pe cultură și categorie de vârstă, pornind de la evidențele fermei.</p></details><ul><li><a href="/contact" data-analytics-event="cta_click" data-analytics-cta-id="program_offer">Solicită o ofertă prin formular</a></li><li><a href="/contact" data-whatsapp-dialog-open aria-haspopup="dialog" aria-controls="eligibility-whatsapp-dialog">Discută pe WhatsApp</a></li></ul></section></section>
   <!-- PROGRAM_HERO_END -->
   <div class="container">
     <article class="panel">
@@ -921,10 +936,11 @@
     </details>
   </section>
 <!-- PROGRAM_CONTEXTUAL_LINKS_END -->
+</div>
 <!-- EDITORIAL_GOVERNANCE_START -->
 <section class="editorial-governance" aria-label="Autor, sursă și actualizări" data-editorial-record="dr14" data-governance-state="public">
   <p class="editorial-governance__byline">Material de FABER – Atelier de Consultanță. <a href="/metodologie-verificare-eligibilitate#metodologie-editoriala">Cum verificăm informațiile</a>.</p>
-  <p>Pagina a fost actualizată la <time datetime="2026-11-29">2026-11-29</time>.</p>
+  <p>Pagina a fost actualizată la <time datetime="2026-12-14">2026-12-14</time>.</p>
   <dl class="editorial-governance__sources">
     <div><dt>Document consultat</dt> <dd><a href="https://depunerepspac.afir.ro/Sesiune/Lista" target="_blank" rel="noopener noreferrer" data-analytics-event="source_document_click" data-analytics-component="editorial_governance" data-analytics-cta-id="official_source">Cerere DR-14 v1.1/25.08.2026, clarificare 21.08.2026 și comunicat AFIR de prelungire din 30.10.2026</a></dd></div>
     <div><dt>Sursă verificată la</dt> <dd><time datetime="2026-11-29">2026-11-29</time>.</dd></div>
@@ -932,15 +948,15 @@
   <details id="editorial-changelog-dr14" class="editorial-governance__changelog">
     <summary>Istoricul modificărilor</summary>
     <ol>
+      <li><time datetime="2026-12-14">2026-12-14</time> · Exemplu de verificare pentru solicitant. Calcul SO pentru o fermă mixtă.</li>
       <li><time datetime="2026-11-29">2026-11-29</time> · Trei componente s-au închis pe 16 noiembrie 2026. Componenta Achiziții simple se închisese pe 6 octombrie.</li>
       <li><time datetime="2026-11-26">2026-11-26</time> · Contorul AFIR și referința pentru termenul prelungit, lângă informațiile despre sesiune.</li>
       <li><time datetime="2026-11-25">2026-11-25</time> · Închiderea sesiunii și dovezile pentru grilă.</li>
-      <li><time datetime="2026-11-10">2026-11-10</time> · Calendarul de depunere și documentele oficiale au fost precizate după reverificarea surselor.</li>
     </ol>
   </details>
 </section>
 <!-- EDITORIAL_GOVERNANCE_END -->
-</div></main>
+</main>
   <!-- PREFERRED_SOURCE_START -->
 <aside class="preferred-source-cta" aria-labelledby="preferred-source-title">
   <div class="preferred-source-cta__copy">

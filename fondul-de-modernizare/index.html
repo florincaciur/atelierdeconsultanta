@@ -3,7 +3,22 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-P2ZNZV4TNW"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
+  // Respect an existing refusal before initialization and later changes.
+  function gtag(){
+    var command = arguments;
+    if (command[0] === 'consent' && command[2] && command[2].analytics_storage) {
+      window['ga-disable-' + faberMeasurement] = faberPrivacySignal || command[2].analytics_storage !== 'granted';
+    }
+    dataLayer.push(command);
+  }
+  var faberPrivacySignal = navigator.globalPrivacyControl === true || navigator.doNotTrack === '1';
+  var faberMeasurement = new URL(document.currentScript.previousElementSibling.src).searchParams.get('id');
+  var faberStoredDecision = window.dataLayer.slice().reverse().find(function (entry) {
+    return entry && entry[0] === 'consent' && entry[2] && entry[2].analytics_storage;
+  });
+  if (faberPrivacySignal || (faberStoredDecision && faberStoredDecision[2].analytics_storage !== 'granted')) {
+    window['ga-disable-' + faberMeasurement] = true;
+  }
   gtag('js', new Date());
 
   gtag('config', 'G-P2ZNZV4TNW');
@@ -94,7 +109,7 @@
           "@id": "https://atelierdeconsultanta.ro/fondul-de-modernizare#official-source"
         }
       ],
-      "dateModified": "2026-11-29",
+      "dateModified": "2026-12-14",
       "description": "Identifică apelul pentru producție, autoconsum, stocare sau transport după beneficiar, echipamentul existent și autoritatea care publică documentele.",
       "inLanguage": "ro-RO",
       "isPartOf": {
@@ -240,7 +255,7 @@
   <script src="/assets/lead-attribution.js" defer></script>
   <script src="/assets/analytics-events.js" defer></script>
 </head>
-<body class="page-family-energy" data-program-id="fondul-de-modernizare" data-program-status="calendar_estimativ" data-status-label="Program în implementare – statutul se verifică pentru fiecare apel în MySMIS" data-verified-at="2026-11-29" data-source-url="https://resurse.mysmis2021.gov.ro/ords/repo_bo/r/mysmis-2021/finantari-programe-2021-2027" data-publication-state="public" data-program-registry="config/seo-programs.json#programs" data-analytics-page-type="program" data-analytics-program-slug="fondul-de-modernizare" data-analytics-program-family="energie" data-editorial-record="fondul-de-modernizare" data-governance-state="public" data-editorial-verified-at="2026-11-29" data-date-modified="2026-11-29" data-site-immersive="faber-20260901" data-long-form-page="true" data-long-form-type="program" data-long-form-word-count="2656">
+<body class="page-family-energy" data-program-id="fondul-de-modernizare" data-program-status="calendar_estimativ" data-status-label="Program în implementare – statutul se verifică pentru fiecare apel în MySMIS" data-verified-at="2026-11-29" data-source-url="https://resurse.mysmis2021.gov.ro/ords/repo_bo/r/mysmis-2021/finantari-programe-2021-2027" data-publication-state="public" data-program-registry="config/seo-programs.json#programs" data-analytics-page-type="program" data-analytics-program-slug="fondul-de-modernizare" data-analytics-program-family="energie" data-editorial-record="fondul-de-modernizare" data-governance-state="public" data-editorial-verified-at="2026-11-29" data-date-modified="2026-12-14" data-site-immersive="faber-20260901" data-long-form-page="true" data-long-form-type="program" data-long-form-word-count="2656">
 <a class="skip-link global-skip-link" href="#main-content">Sari la conținut</a>
   <!-- GLOBAL_HEADER_START --><link rel="stylesheet" href="/assets/global-header.css?v=20261110-1">
 <nav id="navbar" aria-label="Navigare principală" data-navigation-config="config/main-navigation.json">
@@ -491,7 +506,7 @@
     </div>
   </div>
   <!-- PROGRAM_HERO_VISUAL_END -->
-</header><section class="funding-guidance" id="repere-solicitant" aria-labelledby="repere-solicitant-titlu"><h2 id="repere-solicitant-titlu">Ce fișă aleg pentru producție, autoconsum sau baterii?</h2><p>Alege fișa după beneficiarul investiției, destinația energiei și instalația existentă. Pentru o centrală nouă de producție verifică ghidul producătorilor. Pentru reducerea consumului din rețea, alege fișa de autoconsum a firmei, fermei sau instituției. Pentru baterii, verifică dacă echipamentul se adaugă unei centrale existente sau funcționează autonom.</p><p>Trimite tipul beneficiarului, locul de consum, puterea existentă și obiectul investiției. FABER poate identifica programul relevant și documentația tehnică necesară. Fiecare fișă de mai jos are propriul ghid și calendar, inclusiv pentru instituțiile care instalează simultan panouri și baterii.</p><ul><li><a href="/autoconsum-public-fotovoltaice-institutii-publice">Panouri noi pentru instituții publice</a></li><li><a href="/fondul-modernizare-pc1-stocare-entitati-publice">Stocare la centrala publică existentă</a></li><li><a href="/fondul-modernizare-pc1-stocare">Baterie independentă</a></li><li><a href="https://resurse.mysmis2021.gov.ro/ords/repo_bo/r/mysmis-2021/finantari-programe-2021-2027">MySMIS · apeluri de energie cu stare individuală</a></li><li><a href="https://www.afir.ro/info-la-zi/comunicat-derulare-sesiune-autoconsum-si-stocare-energie-electrica-beneficiari-publici/">Calendar AFIR</a></li><li><a href="/finantari-panouri-fotovoltaice">Finanțări pentru centrale fotovoltaice și eficiență energetică</a></li><li><a href="/fondul-modernizare-energie-regenerabila-2026">Capacități noi de producere a energiei regenerabile</a></li><li><a href="/fondul-de-modernizare-finantari-energie-fotovoltaice-autoconsum">Autoconsum pentru întreprinderi</a></li><li><a href="/afir-autoconsum-agroalimentar">Autoconsum pentru ferme și procesatori</a></li><li><a href="/contact">Descrie beneficiarul și obiectul investiției</a></li></ul><section id="servicii-faber" aria-labelledby="titlu-servicii-faber"><h3 id="titlu-servicii-faber">Servicii FABER pentru acest program</h3><details><summary>Consultanță pentru pregătirea dosarului de finanțare</summary><p>Identificăm schema potrivită în funcție de beneficiar și de obiectul investiției, apoi pregătim dosarul conform ghidului pentru producție, autoconsum sau stocare.</p></details><details><summary>Consultanță și management în implementarea proiectului</summary><p>Urmărim documentația tehnică și financiară și indicatorii specifici schemei din contractul beneficiarului.</p></details><details><summary>Consultanță în achiziții publice și proceduri pentru beneficiari privați</summary><p>Pentru instalațiile de producție, stocare sau autoconsum prevăzute de schema selectată, stabilim regimul de achiziție al beneficiarului. Pentru achiziții publice pregătim cerințele, documentația de atribuire și răspunsurile la clarificări. Pentru achizițiile private urmărim procedura finanțatorului.</p></details><details><summary>Proiectare pentru sisteme de stocare a energiei</summary><p>Proiectăm sisteme autonome de stocare, baterii integrate în centrale noi sau echipamente asociate unei centrale existente. Alegerea soluției ține de racord, consum și obiectul schemei. FABER PUBLISHING întocmește ca proiectant general documentația din faza contractată, SF, PTh sau DDE.</p></details><ul><li><a href="/contact">Solicită o ofertă prin formular</a></li><li><a href="/contact" data-whatsapp-dialog-open aria-haspopup="dialog" aria-controls="eligibility-whatsapp-dialog">Discută pe WhatsApp</a></li></ul></section></section>
+</header><section class="funding-guidance" id="repere-solicitant" aria-labelledby="repere-solicitant-titlu"><h2 id="repere-solicitant-titlu">Ce fișă aleg pentru producție, autoconsum sau baterii?</h2><p>Alege fișa după beneficiarul investiției, destinația energiei și instalația existentă. Pentru o centrală nouă de producție verifică ghidul producătorilor. Pentru reducerea consumului din rețea, alege fișa de autoconsum a firmei, fermei sau instituției. Pentru baterii, verifică dacă echipamentul se adaugă unei centrale existente sau funcționează autonom.</p><div class="decision-guide"><h3>Vânzare, consum sau baterie</h3><p>Pentru vânzarea energiei produse verifică schema capacităților noi. Pentru o fabrică ce își alimentează linia tehnologică folosește curba de consum. Pentru o instituție cu panouri deja instalate pornește de la excedentul măsurat.</p></div><p>Trimite tipul beneficiarului, locul de consum, puterea existentă și obiectul investiției. FABER poate identifica programul relevant și documentația tehnică necesară. Fiecare fișă de mai jos are propriul ghid și calendar, inclusiv pentru instituțiile care instalează simultan panouri și baterii.</p><ul><li><a href="/autoconsum-public-fotovoltaice-institutii-publice">Panouri noi pentru instituții publice</a></li><li><a href="/fondul-modernizare-pc1-stocare-entitati-publice">Stocare la centrala publică existentă</a></li><li><a href="/fondul-modernizare-pc1-stocare">Baterie independentă</a></li><li><a href="https://resurse.mysmis2021.gov.ro/ords/repo_bo/r/mysmis-2021/finantari-programe-2021-2027">MySMIS · apeluri de energie cu stare individuală</a></li><li><a href="https://www.afir.ro/info-la-zi/comunicat-derulare-sesiune-autoconsum-si-stocare-energie-electrica-beneficiari-publici/">Calendar AFIR</a></li><li><a href="/finantari-panouri-fotovoltaice">Finanțări pentru centrale fotovoltaice și eficiență energetică</a></li><li><a href="/fondul-modernizare-energie-regenerabila-2026">Capacități noi de producere a energiei regenerabile</a></li><li><a href="/fondul-de-modernizare-finantari-energie-fotovoltaice-autoconsum">Autoconsum pentru întreprinderi</a></li><li><a href="/afir-autoconsum-agroalimentar">Autoconsum pentru ferme și procesatori</a></li><li><a href="/metodologie-verificare-eligibilitate">Cum verifică FABER dosarul</a></li></ul><section id="servicii-faber" aria-labelledby="titlu-servicii-faber"><h3 id="titlu-servicii-faber">Servicii FABER pentru acest program</h3><details><summary>Consultanță pentru pregătirea dosarului de finanțare</summary><p>Identificăm schema potrivită în funcție de beneficiar și de obiectul investiției, apoi pregătim dosarul conform ghidului pentru producție, autoconsum sau stocare.</p></details><details><summary>Consultanță și management în implementarea proiectului</summary><p>Urmărim documentația tehnică și financiară și indicatorii specifici schemei din contractul beneficiarului.</p></details><details><summary>Consultanță în achiziții publice și proceduri pentru beneficiari privați</summary><p>Pentru instalațiile de producție, stocare sau autoconsum prevăzute de schema selectată, stabilim regimul de achiziție al beneficiarului. Pentru achiziții publice pregătim cerințele, documentația de atribuire și răspunsurile la clarificări. Pentru achizițiile private urmărim procedura finanțatorului.</p></details><details><summary>Proiectare pentru sisteme de stocare a energiei</summary><p>Proiectăm sisteme autonome de stocare, baterii integrate în centrale noi sau echipamente asociate unei centrale existente. Alegerea soluției ține de racord, consum și obiectul schemei. FABER PUBLISHING întocmește ca proiectant general documentația din faza contractată, SF, PTh sau DDE.</p></details><ul><li><a href="/contact" data-analytics-event="cta_click" data-analytics-cta-id="program_offer">Solicită o ofertă prin formular</a></li><li><a href="/contact" data-whatsapp-dialog-open aria-haspopup="dialog" aria-controls="eligibility-whatsapp-dialog">Discută pe WhatsApp</a></li></ul></section></section>
   <div class="container" data-long-form-layout="wide" data-long-form-content="true">
     <article class="panel">
 <!-- PROGRAM_FACTUAL_STATUS_START -->
@@ -774,10 +789,11 @@
     </details>
   </section>
 <!-- PROGRAM_CONTEXTUAL_LINKS_END -->
+</div>
 <!-- EDITORIAL_GOVERNANCE_START -->
 <section class="editorial-governance" aria-label="Autor, sursă și actualizări" data-editorial-record="fondul-de-modernizare" data-governance-state="public">
   <p class="editorial-governance__byline">Material de FABER – Atelier de Consultanță. <a href="/metodologie-verificare-eligibilitate#metodologie-editoriala">Cum verificăm informațiile</a>.</p>
-  <p>Pagina a fost actualizată la <time datetime="2026-11-29">2026-11-29</time>.</p>
+  <p>Pagina a fost actualizată la <time datetime="2026-12-14">2026-12-14</time>.</p>
   <dl class="editorial-governance__sources">
     <div><dt>Document consultat</dt> <dd><a href="https://resurse.mysmis2021.gov.ro/ords/repo_bo/r/mysmis-2021/finantari-programe-2021-2027" target="_blank" rel="noopener noreferrer" data-analytics-event="source_document_click" data-analytics-component="editorial_governance" data-analytics-cta-id="official_source">Catalogul oficial al finanțărilor 2021–2027; Fondul pentru Modernizare are statut distinct pentru fiecare apel</a></dd></div>
     <div><dt>Sursă verificată la</dt> <dd><time datetime="2026-11-29">2026-11-29</time>.</dd></div>
@@ -785,15 +801,15 @@
   <details id="editorial-changelog-fondul-de-modernizare" class="editorial-governance__changelog">
     <summary>Istoricul modificărilor</summary>
     <ol>
+      <li><time datetime="2026-12-14">2026-12-14</time> · Exemplu de verificare pentru solicitant. Vânzare, consum sau baterie.</li>
       <li><time datetime="2026-11-29">2026-11-29</time> · Explorează finanțările pentru producție de energie, autoconsum, stocare și transport. Verifică în MySMIS codul, beneficiarii și stadiul fiecărui apel.</li>
       <li><time datetime="2026-11-25">2026-11-25</time> · Stările și codurile apelurilor PC1 și PC9.</li>
       <li><time datetime="2026-09-10">2026-09-10</time> · Catalogul oficial MySMIS2021 a fost reverificat, iar pagina-cadru a fost extinsă cu diferențierea apelurilor, condițiile tehnice, documentele, bugetul și FAQ.</li>
-      <li><time datetime="2026-08-18">2026-08-18</time> · Statutul și sursa oficială pentru Fondul pentru Modernizare au fost actualizate din registrul factual unic.</li>
     </ol>
   </details>
 </section>
 <!-- EDITORIAL_GOVERNANCE_END -->
-</div></main>
+</main>
   <!-- PREFERRED_SOURCE_START -->
 <aside class="preferred-source-cta" aria-labelledby="preferred-source-title">
   <div class="preferred-source-cta__copy">

@@ -3,7 +3,22 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-P2ZNZV4TNW"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
+  // Respect an existing refusal before initialization and later changes.
+  function gtag(){
+    var command = arguments;
+    if (command[0] === 'consent' && command[2] && command[2].analytics_storage) {
+      window['ga-disable-' + faberMeasurement] = faberPrivacySignal || command[2].analytics_storage !== 'granted';
+    }
+    dataLayer.push(command);
+  }
+  var faberPrivacySignal = navigator.globalPrivacyControl === true || navigator.doNotTrack === '1';
+  var faberMeasurement = new URL(document.currentScript.previousElementSibling.src).searchParams.get('id');
+  var faberStoredDecision = window.dataLayer.slice().reverse().find(function (entry) {
+    return entry && entry[0] === 'consent' && entry[2] && entry[2].analytics_storage;
+  });
+  if (faberPrivacySignal || (faberStoredDecision && faberStoredDecision[2].analytics_storage !== 'granted')) {
+    window['ga-disable-' + faberMeasurement] = true;
+  }
   gtag('js', new Date());
 
   gtag('config', 'G-P2ZNZV4TNW');
@@ -367,7 +382,7 @@
       <span class="hero-summary__item"><strong>Documente</strong><em>verificare solicitant și cod CAEN; documente actualizate pentru firmă sau proiect</em></span>
       <span class="hero-summary__item"><strong>Risc</strong><em>cheltuieli începute înainte de momentul permis</em></span>
     </div>
-  </header><section class="funding-guidance" id="repere-solicitant" aria-labelledby="repere-solicitant-titlu"><h2 id="repere-solicitant-titlu">Ce primesc în urma verificării unui plan Start-Up Nation?</h2><p>Pentru analiza firmei poți cere verificarea legăturii dintre activitatea CAEN, investiție și buget, împreună cu observații asupra ipotezelor financiare.</p><p>În solicitarea de ofertă poți cere trei livrabile distincte – verificarea încadrării CAEN, observații la buget și analiza necesarului de numerar. De exemplu, o activitate de comerț declarată poate fi în neconcordanță cu un utilaj destinat producției.</p><ul><li><a href="/contact">Cere analiza planului firmei</a></li><li><a href="/start-up-nation-2026-conditii">Condițiile de acces la curs</a></li><li><a href="https://minimis.imm.gov.ro/sn2024/transparenta_cursanti">Situația cursanților în MINIMIS</a></li><li><a href="https://economie.gov.ro/start-up-nation-inscrierile-la-cursurile-gratuite-de-formare-antreprenoriala-continua-pana-la-finalul-anului-peste-8-600-de-aplicanti-inscrisi-cu-succes/">Comunicatul MEDAT din 27 noiembrie</a></li><li><a href="/start-up-nation-2026-plan-de-afaceri">Start Up Nation 2026: plan de afaceri</a></li></ul></section>
+  </header><section class="funding-guidance" id="repere-solicitant" aria-labelledby="repere-solicitant-titlu"><h2 id="repere-solicitant-titlu">Ce primesc în urma verificării unui plan Start-Up Nation?</h2><p>Pentru analiza firmei poți cere verificarea legăturii dintre activitatea CAEN, investiție și buget, împreună cu observații asupra ipotezelor financiare.</p><div class="decision-guide"><h3>Ce pregătește firma după absolvire?</h3><p>Solicitantul aduce certificatul de absolvire, actele firmei, estimarea vânzărilor și ofertele. FABER verifică relația dintre activitatea CAEN, cheltuieli și proiecțiile planului. Pentru locurile la curs și înscriere, consultă pagina ediției.</p></div><p>În solicitarea de ofertă poți cere trei livrabile distincte – verificarea încadrării CAEN, observații la buget și analiza necesarului de numerar. De exemplu, o activitate de comerț declarată poate fi în neconcordanță cu un utilaj destinat producției.</p><ul><li><a href="/start-up-nation-2026">Start-Up Nation, ediția 2024</a></li><li><a href="/cod-caen-start-up-nation-2026">Cod CAEN Start Up Nation 2026: cum verifici activitatea eligibilă</a></li><li><a href="/start-up-nation-2026-plan-de-afaceri">Start Up Nation 2026: plan de afaceri</a></li><li><a href="/contact">Cere analiza planului firmei</a></li><li><a href="/start-up-nation-2026-conditii">Condițiile de acces la curs</a></li><li><a href="https://minimis.imm.gov.ro/sn2024/transparenta_cursanti">Situația cursanților în MINIMIS</a></li><li><a href="https://economie.gov.ro/start-up-nation-inscrierile-la-cursurile-gratuite-de-formare-antreprenoriala-continua-pana-la-finalul-anului-peste-8-600-de-aplicanti-inscrisi-cu-succes/">Comunicatul MEDAT din 27 noiembrie</a></li></ul></section>
   <div class="container">
 <p class="source-note" data-finantare-sursa="2026-11-29">Pentru întrebări despre locurile la cursuri și înscrierea persoanelor fizice, consultă platforma MINIMIS. <a href="https://minimis.imm.gov.ro/sn2024/transparenta_cursanti" data-analytics-event="source_document_click" data-analytics-component="official_source" data-analytics-cta-id="source_document" data-analytics-target="https://minimis.imm.gov.ro/sn2024/transparenta_cursanti">Situația cursanților în MINIMIS</a> · <a href="https://economie.gov.ro/start-up-nation-inscrierile-la-cursurile-gratuite-de-formare-antreprenoriala-continua-pana-la-finalul-anului-peste-8-600-de-aplicanti-inscrisi-cu-succes/" data-analytics-event="source_document_click" data-analytics-component="official_source" data-analytics-cta-id="source_document" data-analytics-target="https://economie.gov.ro/start-up-nation-inscrierile-la-cursurile-gratuite-de-formare-antreprenoriala-continua-pana-la-finalul-anului-peste-8-600-de-aplicanti-inscrisi-cu-succes/">Comunicatul MEDAT din 27 noiembrie</a>.</p>
     <article class="panel">

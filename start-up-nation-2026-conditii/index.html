@@ -3,7 +3,22 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-P2ZNZV4TNW"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
+  // Respect an existing refusal before initialization and later changes.
+  function gtag(){
+    var command = arguments;
+    if (command[0] === 'consent' && command[2] && command[2].analytics_storage) {
+      window['ga-disable-' + faberMeasurement] = faberPrivacySignal || command[2].analytics_storage !== 'granted';
+    }
+    dataLayer.push(command);
+  }
+  var faberPrivacySignal = navigator.globalPrivacyControl === true || navigator.doNotTrack === '1';
+  var faberMeasurement = new URL(document.currentScript.previousElementSibling.src).searchParams.get('id');
+  var faberStoredDecision = window.dataLayer.slice().reverse().find(function (entry) {
+    return entry && entry[0] === 'consent' && entry[2] && entry[2].analytics_storage;
+  });
+  if (faberPrivacySignal || (faberStoredDecision && faberStoredDecision[2].analytics_storage !== 'granted')) {
+    window['ga-disable-' + faberMeasurement] = true;
+  }
   gtag('js', new Date());
 
   gtag('config', 'G-P2ZNZV4TNW');
@@ -412,7 +427,7 @@
       <span class="hero-summary__item"><strong>Documente</strong><em>verificare solicitant și cod CAEN; documente actualizate pentru firmă sau proiect</em></span>
       <span class="hero-summary__item"><strong>Risc</strong><em>cheltuieli începute înainte de momentul permis</em></span>
     </div>
-  </header><section class="funding-guidance" id="repere-solicitant" aria-labelledby="repere-solicitant-titlu"><h2 id="repere-solicitant-titlu">Pot înscrie firma în aceeași etapă în care mă înscriu la curs?</h2><p>Înscrierea la curs este destinată persoanei fizice și are propriile condiții. Cererea firmei se depune în etapa de finanțare prevăzută de procedură. Verifică în MINIMIS modulul și calendarul etapei în care te afli.</p><p>Cursantul verifică actele personale și încadrarea în grupul-țintă la înscriere. Firma verifică la etapa sa constituirea societății, activitatea CAEN și bugetul proiectului.</p><ul><li><a href="https://minimis.imm.gov.ro/sn2024/transparenta_cursanti">Situația cursanților în MINIMIS</a></li><li><a href="/start-up-nation-2026-cheltuieli-eligibile">Firmă – bugetul proiectului</a></li><li><a href="/start-up-nation-2026">Start-Up Nation, ediția 2024</a></li></ul></section>
+  </header><section class="funding-guidance" id="repere-solicitant" aria-labelledby="repere-solicitant-titlu"><h2 id="repere-solicitant-titlu">Pot înscrie firma în aceeași etapă în care mă înscriu la curs?</h2><p>Înscrierea la curs este destinată persoanei fizice și are propriile condiții. Cererea firmei se depune în etapa de finanțare prevăzută de procedură. Verifică în MINIMIS modulul și calendarul etapei în care te afli.</p><div class="decision-guide"><h3>Ce urmează după curs?</h3><p>Cursantul păstrează confirmarea înscrierii și certificatul de absolvire. Pentru firmă verifică actul constitutiv, calitatea absolventului și codul activității. Înainte de cerere, compară planul și bugetul cu procedura ediției.</p></div><p>Cursantul verifică actele personale și încadrarea în grupul-țintă la înscriere. Firma verifică la etapa sa constituirea societății, activitatea CAEN și bugetul proiectului.</p><ul><li><a href="/start-up-nation-2026">Start-Up Nation, ediția 2024</a></li><li><a href="/cod-caen-start-up-nation-2026">Cod CAEN Start Up Nation 2026: cum verifici activitatea eligibilă</a></li><li><a href="/start-up-nation-2026-plan-de-afaceri">Start Up Nation 2026: plan de afaceri</a></li><li><a href="https://minimis.imm.gov.ro/sn2024/transparenta_cursanti">Situația cursanților în MINIMIS</a></li><li><a href="/start-up-nation-2026-cheltuieli-eligibile">Firmă – bugetul proiectului</a></li></ul></section>
   <div class="container">
 <p class="source-note" data-finantare-sursa="2026-11-29">Înscrierile la cursuri din sesiunea a doua continuă până la 30 decembrie 2026, ora 20:00. Cererile de finanțare ale firmelor se depun într-o etapă separată. <a href="https://minimis.imm.gov.ro/sn2024/transparenta_cursanti" data-analytics-event="source_document_click" data-analytics-component="official_source" data-analytics-cta-id="source_document" data-analytics-target="https://minimis.imm.gov.ro/sn2024/transparenta_cursanti">Situația cursanților în MINIMIS</a> · <a href="https://economie.gov.ro/start-up-nation-inscrierile-la-cursurile-gratuite-de-formare-antreprenoriala-continua-pana-la-finalul-anului-peste-8-600-de-aplicanti-inscrisi-cu-succes/" data-analytics-event="source_document_click" data-analytics-component="official_source" data-analytics-cta-id="source_document" data-analytics-target="https://economie.gov.ro/start-up-nation-inscrierile-la-cursurile-gratuite-de-formare-antreprenoriala-continua-pana-la-finalul-anului-peste-8-600-de-aplicanti-inscrisi-cu-succes/">Comunicatul MEDAT din 27 noiembrie</a>.</p>
 <article class="panel">

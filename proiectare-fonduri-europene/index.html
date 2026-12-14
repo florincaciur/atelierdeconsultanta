@@ -3,7 +3,22 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-P2ZNZV4TNW"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
+  // Respect an existing refusal before initialization and later changes.
+  function gtag(){
+    var command = arguments;
+    if (command[0] === 'consent' && command[2] && command[2].analytics_storage) {
+      window['ga-disable-' + faberMeasurement] = faberPrivacySignal || command[2].analytics_storage !== 'granted';
+    }
+    dataLayer.push(command);
+  }
+  var faberPrivacySignal = navigator.globalPrivacyControl === true || navigator.doNotTrack === '1';
+  var faberMeasurement = new URL(document.currentScript.previousElementSibling.src).searchParams.get('id');
+  var faberStoredDecision = window.dataLayer.slice().reverse().find(function (entry) {
+    return entry && entry[0] === 'consent' && entry[2] && entry[2].analytics_storage;
+  });
+  if (faberPrivacySignal || (faberStoredDecision && faberStoredDecision[2].analytics_storage !== 'granted')) {
+    window['ga-disable-' + faberMeasurement] = true;
+  }
   gtag('js', new Date());
 
   gtag('config', 'G-P2ZNZV4TNW');
@@ -15,7 +30,7 @@
 <meta charset="UTF-8">
   <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Servicii de proiectare: SF, DALI, DTAC și PT | FABER</title>
+  <title>Proiectare fonduri europene – SF, DALI, DTAC și proiect tehnic</title>
   <meta name="description" content="Află când ai nevoie de studiu de fezabilitate, DALI, DTAC, proiect tehnic sau deviz. Vezi ce date să pregătești pentru o ofertă de proiectare.">
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
   <meta name="seo-depth" content="true">
@@ -24,7 +39,7 @@
   <link rel="canonical" href="https://atelierdeconsultanta.ro/proiectare-fonduri-europene">
   <link rel="icon" type="image/png" href="/favicon.png">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <meta property="og:title" content="Servicii de proiectare: SF, DALI, DTAC și PT | FABER">
+  <meta property="og:title" content="Proiectare fonduri europene – SF, DALI, DTAC și proiect tehnic">
   <meta property="og:description" content="Află când ai nevoie de studiu de fezabilitate, DALI, DTAC, proiect tehnic sau deviz. Vezi ce date să pregătești pentru o ofertă de proiectare.">
   <meta property="og:url" content="https://atelierdeconsultanta.ro/proiectare-fonduri-europene">
   <meta property="og:type" content="website">
@@ -185,7 +200,7 @@
   <link rel="stylesheet" href="/assets/aeo-question-blocks.css?v=20260722-1">
   <link rel="stylesheet" href="/assets/projectare-refresh-2026.css?v=20260809-1">
   <meta property="og:image:alt" content="Proiectare pentru investiții finanțate din fonduri europene — FABER">
-  <meta name="twitter:title" content="Servicii de proiectare: SF, DALI, DTAC și PT | FABER">
+  <meta name="twitter:title" content="Proiectare fonduri europene – SF, DALI, DTAC și proiect tehnic">
   <meta name="twitter:description" content="Află când ai nevoie de studiu de fezabilitate, DALI, DTAC, proiect tehnic sau deviz. Vezi ce date să pregătești pentru o ofertă de proiectare.">
   <meta name="twitter:image" content="https://atelierdeconsultanta.ro/og-image.jpg">
   <meta name="twitter:image:alt" content="Proiectare pentru investiții finanțate din fonduri europene — FABER">
@@ -414,7 +429,7 @@
       <span class="hero-summary__item"><strong>Prudență</strong><em>fără promisiuni de aprobare</em></span>
     </div>
   </header>
-  <main class="container" id="main-content" tabindex="-1">
+  <main class="container" id="main-content" tabindex="-1"><section class="decision-guide decision-guide--standalone" aria-labelledby="decizie-proiect"><h2 id="decizie-proiect">Ce documentație de proiectare îți trebuie?</h2><p>Pentru un obiectiv nou, pornește de la tema de proiectare și scenariile din studiul de fezabilitate. Pentru intervenții la o clădire existentă, verifică necesitatea DALI și a expertizei. Oferta precizează dacă include DTAC, proiectul tehnic și detaliile de execuție.</p><ul><li><a href="/studiu-fezabilitate-fonduri-europene">Studiu de fezabilitate pentru proiecte cu fonduri europene</a></li><li><a href="/dte2-nord-vest-documentatii-tehnico-economice">DTE2 Nord-Vest – pregătirea documentațiilor tehnico-economice</a></li><li><a href="/contact">Trimite datele proiectului</a></li></ul></section>
     <article class="panel">
 <!-- P1_18_AEO_QUESTIONS_START -->
 <section class="aeo-question-set" aria-label="Întrebări despre documentația tehnică" data-aeo-question-set="" data-aeo-route="/proiectare-fonduri-europene">

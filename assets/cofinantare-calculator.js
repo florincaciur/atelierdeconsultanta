@@ -30,6 +30,7 @@
       output.textContent = euros.format(values[output.dataset.cofinantare] / 100);
     }
     results.hidden = false;
+    if (window.FaberAnalytics) window.FaberAnalytics.track("calculator_complete", {cta_id: "cofinantare"});
     status.textContent = `Grant estimat ${euros.format(grant / 100)}. Cost propriu după recuperarea TVA ${euros.format(values.netOwn / 100)}.`;
   });
 
@@ -38,5 +39,8 @@
     results.hidden = true;
     status.textContent = "Valorile s-au schimbat. Calculează din nou contribuția.";
   });
+  calculator.addEventListener("input", function () {
+    if (window.FaberAnalytics) window.FaberAnalytics.trackOnce("calculator_start", {cta_id: "cofinantare"});
+  }, {once: true});
   calculator.hidden = false;
 })();

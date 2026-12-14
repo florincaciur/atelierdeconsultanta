@@ -3,7 +3,22 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-P2ZNZV4TNW"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
+  // Respect an existing refusal before initialization and later changes.
+  function gtag(){
+    var command = arguments;
+    if (command[0] === 'consent' && command[2] && command[2].analytics_storage) {
+      window['ga-disable-' + faberMeasurement] = faberPrivacySignal || command[2].analytics_storage !== 'granted';
+    }
+    dataLayer.push(command);
+  }
+  var faberPrivacySignal = navigator.globalPrivacyControl === true || navigator.doNotTrack === '1';
+  var faberMeasurement = new URL(document.currentScript.previousElementSibling.src).searchParams.get('id');
+  var faberStoredDecision = window.dataLayer.slice().reverse().find(function (entry) {
+    return entry && entry[0] === 'consent' && entry[2] && entry[2].analytics_storage;
+  });
+  if (faberPrivacySignal || (faberStoredDecision && faberStoredDecision[2].analytics_storage !== 'granted')) {
+    window['ga-disable-' + faberMeasurement] = true;
+  }
   gtag('js', new Date());
 
   gtag('config', 'G-P2ZNZV4TNW');
@@ -389,7 +404,7 @@
   </header>
 
 
-  <main class="container" id="main-content" tabindex="-1">
+  <main class="container" id="main-content" tabindex="-1"><section class="decision-guide decision-guide--standalone" aria-labelledby="decizie-proiect"><h2 id="decizie-proiect">Cine cumpără și ce trebuie să achiziționezi?</h2><p>Un fermier care livrează legume magazinelor compară costul sortării și al răcirii. O firmă de instalații care lucrează pentru constructori estimează sculele și aparatele de măsură. Pentru un atelier nou, verifică întâi comenzile probabile și costurile fixe.</p><ul><li><a href="/fonduri-europene-agricultura">Fonduri europene pentru agricultură</a></li><li><a href="/fonduri-europene-caen/4321-instalatii-electrice">Fonduri europene pentru CAEN 4321 - instalații electrice</a></li><li><a href="/start-up-nation-2026-idei-afaceri">Start Up Nation 2026: idei de afaceri</a></li></ul></section>
     <article class="panel">
       <h2>Ce trebuie să știi</h2>
       <p class="intro">O idee nu este finanțabilă doar pentru că sună bine. Ea trebuie validată prin CAEN, program, buget, documente, cofinanțare și capacitatea de implementare. Exemplele de aici sunt direcții de analiză, nu promisiuni de finanțare.</p>

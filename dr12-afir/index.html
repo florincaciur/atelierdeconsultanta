@@ -3,7 +3,22 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-P2ZNZV4TNW"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
+  // Respect an existing refusal before initialization and later changes.
+  function gtag(){
+    var command = arguments;
+    if (command[0] === 'consent' && command[2] && command[2].analytics_storage) {
+      window['ga-disable-' + faberMeasurement] = faberPrivacySignal || command[2].analytics_storage !== 'granted';
+    }
+    dataLayer.push(command);
+  }
+  var faberPrivacySignal = navigator.globalPrivacyControl === true || navigator.doNotTrack === '1';
+  var faberMeasurement = new URL(document.currentScript.previousElementSibling.src).searchParams.get('id');
+  var faberStoredDecision = window.dataLayer.slice().reverse().find(function (entry) {
+    return entry && entry[0] === 'consent' && entry[2] && entry[2].analytics_storage;
+  });
+  if (faberPrivacySignal || (faberStoredDecision && faberStoredDecision[2].analytics_storage !== 'granted')) {
+    window['ga-disable-' + faberMeasurement] = true;
+  }
   gtag('js', new Date());
 
   gtag('config', 'G-P2ZNZV4TNW');
@@ -95,7 +110,7 @@
           "@id": "https://atelierdeconsultanta.ro/dr12-afir#official-source"
         }
       ],
-      "dateModified": "2026-11-29",
+      "dateModified": "2026-12-14",
       "datePublished": "2026-05-19",
       "description": "Ambele componente DR-12 s-au închis prin epuizare. Vezi datele pe sector, grila AFIR și dovezile cu care verifici punctajul dosarului depus.",
       "inLanguage": "ro-RO",
@@ -155,7 +170,7 @@
           "@id": "https://atelierdeconsultanta.ro/dr12-afir#official-source"
         }
       ],
-      "dateModified": "2026-11-29",
+      "dateModified": "2026-12-14",
       "datePublished": "2026-05-19",
       "description": "Ambele componente DR-12 s-au închis prin epuizare. Vezi datele pe sector, grila AFIR și dovezile cu care verifici punctajul dosarului depus.",
       "headline": "DR 12 AFIR 2026: ghid final, eligibilitate și punctaj",
@@ -304,7 +319,7 @@
   <script src="/assets/lead-attribution.js" defer></script>
   <script src="/assets/analytics-events.js" defer></script>
 </head>
-<body class="page-family-afir" data-program-id="dr12-afir" data-program-status="apel_inchis" data-status-label="Apel închis — fonduri epuizate la ambele componente" data-verified-at="2026-11-29" data-source-url="https://www.afir.ro/domenii-de-interventie/detalii-si-anexe-dr-12/" data-publication-state="public" data-program-registry="config/seo-programs.json#programs" data-editorial-record="dr12-afir" data-governance-state="public" data-editorial-verified-at="2026-11-29" data-date-modified="2026-11-29" data-date-published="2026-05-19" data-analytics-page-type="program" data-analytics-program-slug="dr12-afir" data-analytics-program-family="afir-agricultura" data-site-immersive="faber-20260901" data-long-form-page="true" data-long-form-type="program" data-long-form-word-count="4084">
+<body class="page-family-afir" data-program-id="dr12-afir" data-program-status="apel_inchis" data-status-label="Apel închis — fonduri epuizate la ambele componente" data-verified-at="2026-11-29" data-source-url="https://www.afir.ro/domenii-de-interventie/detalii-si-anexe-dr-12/" data-publication-state="public" data-program-registry="config/seo-programs.json#programs" data-editorial-record="dr12-afir" data-governance-state="public" data-editorial-verified-at="2026-11-29" data-date-modified="2026-12-14" data-date-published="2026-05-19" data-analytics-page-type="program" data-analytics-program-slug="dr12-afir" data-analytics-program-family="afir-agricultura" data-site-immersive="faber-20260901" data-long-form-page="true" data-long-form-type="program" data-long-form-word-count="4084">
 <a class="skip-link global-skip-link" href="#main-content">Sari la conținut</a>
   <!-- GLOBAL_HEADER_START --><link rel="stylesheet" href="/assets/global-header.css?v=20261110-1">
 <nav id="navbar" aria-label="Navigare principală" data-navigation-config="config/main-navigation.json">
@@ -509,7 +524,7 @@
   <!-- PROGRAM_HERO_START -->
   <main class="funding-main" id="main-content" tabindex="-1"><header class="hero hero--image hero--afir program-hero program-hero--immersive program-visual" data-design-family="afir" data-program-route="/dr12-afir" data-banner-id="slide-dr12-afir" data-banner-image="/assets/hero/hero-agriculture.webp" style="--hero-image:url('/assets/hero/hero-agriculture.webp')" data-program-visual="immersive-verification" data-program-family="afir-agricultura" data-active-step="1" data-immersive-card>
 <span class="eyebrow design-badge design-badge--afir">Apel închis — fonduri epuizate la ambele componente</span>
-    <h1>DR 12 AFIR 2026: ghid final, eligibilitate și punctaj</h1><div class="funding-choices" data-funding-choices><a class="funding-jump" href="#dr12-punctaj">Verifică punctajul depus</a> <a class="funding-jump" href="https://www.afir.ro/media/nzghktz5/nota-clarificare-dr12_06112026.pdf">Nota AFIR pentru istoricul de la criteriul 6.2</a></div>
+    <h1>DR 12 AFIR 2026: ghid final, eligibilitate și punctaj</h1><div class="funding-choices" data-funding-choices><a class="funding-jump" href="https://www.afir.ro/media/aqtlitop/ghidul-solicitantului-dr-12.pdf#page=48">Grila AFIR · p. 48</a> <a class="funding-jump" href="#dr12-punctaj">Punctaj</a> <a class="funding-jump" href="https://depunerepspac.afir.ro/Sesiune/Lista">Contor AFIR</a> <a class="funding-jump" href="/intrebari/ce-documente-sunt-necesare-pentru-dr12">Acte</a></div>
     <p>DR-12: maximum 200.000 EUR pe proiect. Consultă ghidul, grila de punctaj și datele de închidere pe componente.</p>
     <aside class="program-hero__estimate program-hero__calendar" aria-label="Calendar oficial" data-program-calendar="official">
       <strong>Apel închis — fonduri epuizate la ambele componente</strong>
@@ -555,7 +570,7 @@
     </div>
   </div>
   <!-- PROGRAM_HERO_VISUAL_END -->
-</header><section class="funding-guidance" id="repere-solicitant" aria-labelledby="repere-solicitant-titlu"><h2 id="repere-solicitant-titlu">Cum verific încadrarea pe componentă și ce documente justifică investiția după închiderea sesiunii?</h2><p>AFIR indică fonduri epuizate la ambele componente DR-12 din 2026. Alte sectoare s-a închis la 11 noiembrie, iar Sector zootehnic la 24 noiembrie. Pentru o cerere depusă compară sectorul investiției și componenta din recipisă cu suprafețele APIA, efectivele din registrul exploatației și calculul producției standard (SO).</p><p>Pentru criteriul 6.2, nota AFIR explică verificarea istoricului și după CUI dacă interogarea după CNP este insuficientă. FABER poate reconcilia calculul SO cu actele fermei și pregăti răspunsul la clarificări. Dacă proiectul include construcții, verificăm cu proiectantul capacitatea din temă, fluxul tehnologic, planurile și cantitățile din deviz.</p><ul><li><a href="https://www.afir.ro/media/nzghktz5/nota-clarificare-dr12_06112026.pdf">Nota AFIR pentru istoricul de la criteriul 6.2</a></li><li><a href="https://www.afir.ro/media/aqtlitop/ghidul-solicitantului-dr-12.pdf#page=48">Ghidul final AFIR DR-12, cap. 2.5–2.5.1, pp. 47–67</a></li><li><a href="/intrebari/ce-documente-sunt-necesare-pentru-dr12">Ce documente sunt necesare pentru DR-12?</a></li><li><a href="/calculator-soc">Calculează SO pentru culturile și animalele fermei</a></li><li><a href="https://depunerepspac.afir.ro/Sesiune/Lista">AFIR · componentele DR-12 și datele efective de închidere</a></li><li><a href="/consultanta-afir">Consultanță AFIR pentru dosarul DR-12</a></li><li><a href="/contact">Trimite componenta, structura fermei și investiția</a></li></ul><section id="servicii-faber" aria-labelledby="titlu-servicii-faber"><h3 id="titlu-servicii-faber">Servicii FABER pentru acest program</h3><details><summary>Consultanță pentru pregătirea dosarului de finanțare</summary><p>Pentru dezvoltarea exploatației, verificăm componenta sectorială, dimensiunea economică și documentele privind conducerea fermei. Pentru dosarele depuse, pregătim răspunsurile la clarificări pe baza cererii transmise.</p></details><details><summary>Consultanță și management în implementarea proiectului</summary><p>Corelăm utilajele și lucrările aprobate cu etapele investiției, cererile de plată și dovezile de punere în funcțiune.</p></details><details><summary>Consultanță în achiziții publice și proceduri pentru beneficiari privați</summary><p>Pentru utilajele agricole și lucrările prevăzute în buget, stabilim procedura de achiziție aplicabilă beneficiarului. Pentru beneficiarii privați pregătim cerințele, documentele de selecție și dosarul achiziției după regulile finanțatorului. Asistența în achiziții publice se aplică atunci când beneficiarul are această obligație.</p></details><details><summary>Proiectare pentru sisteme de stocare a energiei</summary><p>Pentru alimentarea fermei, proiectăm stocarea după vârfurile de consum și producția disponibilă. Includerea costului în DR-12 depinde de ghidul și bugetul proiectului. FABER PUBLISHING întocmește ca proiectant general documentația din faza contractată, SF, PTh sau DDE.</p></details><ul><li><a href="/contact">Solicită o ofertă prin formular</a></li><li><a href="/contact" data-whatsapp-dialog-open aria-haspopup="dialog" aria-controls="eligibility-whatsapp-dialog">Discută pe WhatsApp</a></li></ul></section></section>
+</header><section class="funding-guidance" id="repere-solicitant" aria-labelledby="repere-solicitant-titlu"><h2 id="repere-solicitant-titlu">Cum verific încadrarea pe componentă și ce documente justifică investiția după închiderea sesiunii?</h2><p>AFIR indică fonduri epuizate la ambele componente DR-12 din 2026. Alte sectoare s-a închis la 11 noiembrie, iar Sector zootehnic la 24 noiembrie. Pentru o cerere depusă compară sectorul investiției și componenta din recipisă cu suprafețele APIA, efectivele din registrul exploatației și calculul producției standard (SO).</p><div class="decision-guide"><h3>Ce verifici după depunere</h3><p>Identifică etapa din recipisă. În ghid, pragurile sunt 80 de puncte în prima etapă și 45 în următoarea. Închiderea anticipată poate împiedica trecerea la etapa a doua. Justifică fiecare punct printr-un document valabil la data cererii.</p></div><p>Pentru criteriul 6.2, nota AFIR explică verificarea istoricului și după CUI dacă interogarea după CNP este insuficientă. FABER poate reconcilia calculul SO cu actele fermei și pregăti răspunsul la clarificări. Dacă proiectul include construcții, verificăm cu proiectantul capacitatea din temă, fluxul tehnologic, planurile și cantitățile din deviz.</p><div class="funding-table" role="region" tabindex="0" aria-label="Componentele DR-12 în 2026"><table><caption>Componentele DR-12 în 2026</caption><thead><tr><th scope="col">Componentă</th><th scope="col">Închidere efectivă</th><th scope="col">Document de confruntat</th></tr></thead><tbody><tr><th scope="row">Alte sectoare</th><td>11 noiembrie</td><td>Recipisă și suprafețele declarate la APIA</td></tr><tr><th scope="row">Sector zootehnic</th><td>24 noiembrie</td><td>Recipisă și extras din registrul exploatației</td></tr></tbody></table></div><ul><li><a href="https://www.afir.ro/media/nzghktz5/nota-clarificare-dr12_06112026.pdf">Nota AFIR pentru istoricul de la criteriul 6.2</a></li><li><a href="https://www.afir.ro/media/aqtlitop/ghidul-solicitantului-dr-12.pdf#page=48">Ghidul final AFIR DR-12, cap. 2.5–2.5.1, pp. 47–67</a></li><li><a href="/intrebari/ce-documente-sunt-necesare-pentru-dr12">Ce documente sunt necesare pentru DR-12?</a></li><li><a href="/calculator-soc">Calculează SO pentru culturile și animalele fermei</a></li><li><a href="https://depunerepspac.afir.ro/Sesiune/Lista">AFIR · componentele DR-12 și datele efective de închidere</a></li><li><a href="/consultanta-afir">Consultanță AFIR pentru dosarul DR-12</a></li><li><a href="/dr12-vs-dr14">DR 12 vs DR 14: cum diferă încadrarea și investiția</a></li><li><a href="/metodologie-verificare-eligibilitate">Cum verifică FABER dosarul</a></li></ul><section id="servicii-faber" aria-labelledby="titlu-servicii-faber"><h3 id="titlu-servicii-faber">Servicii FABER pentru acest program</h3><details><summary>Consultanță pentru pregătirea dosarului de finanțare</summary><p>Pentru dezvoltarea exploatației, verificăm componenta sectorială, dimensiunea economică și documentele privind conducerea fermei. Pentru dosarele depuse, pregătim răspunsurile la clarificări pe baza cererii transmise.</p></details><details><summary>Consultanță și management în implementarea proiectului</summary><p>Corelăm utilajele și lucrările aprobate cu etapele investiției, cererile de plată și dovezile de punere în funcțiune.</p></details><details><summary>Consultanță în achiziții publice și proceduri pentru beneficiari privați</summary><p>Pentru utilajele agricole și lucrările prevăzute în buget, stabilim procedura de achiziție aplicabilă beneficiarului. Pentru beneficiarii privați pregătim cerințele, documentele de selecție și dosarul achiziției după regulile finanțatorului. Asistența în achiziții publice se aplică atunci când beneficiarul are această obligație.</p></details><details><summary>Răspuns la clarificări DR-12</summary><p>La primirea notificării, legăm fiecare întrebare de criteriul evaluat și de pagina din dosarul depus.</p></details><ul><li><a href="/contact" data-analytics-event="cta_click" data-analytics-cta-id="program_offer">Solicită o ofertă prin formular</a></li><li><a href="/contact" data-whatsapp-dialog-open aria-haspopup="dialog" aria-controls="eligibility-whatsapp-dialog">Discută pe WhatsApp</a></li></ul></section></section>
   <!-- PROGRAM_HERO_END -->
   <div class="container" data-long-form-layout="wide" data-long-form-content="true">
     <article class="panel">
@@ -814,10 +829,11 @@
     </details>
   </section>
 <!-- PROGRAM_CONTEXTUAL_LINKS_END -->
+</div>
 <!-- EDITORIAL_GOVERNANCE_START -->
 <section class="editorial-governance" aria-label="Autor, sursă și actualizări" data-editorial-record="dr12-afir" data-governance-state="public">
   <p class="editorial-governance__byline">Material de FABER – Atelier de Consultanță. <a href="/metodologie-verificare-eligibilitate#metodologie-editoriala">Cum verificăm informațiile</a>.</p>
-  <p>Pagina a fost actualizată la <time datetime="2026-11-29">2026-11-29</time>. Publicat la <time datetime="2026-05-19">2026-05-19</time>.</p>
+  <p>Pagina a fost actualizată la <time datetime="2026-12-14">2026-12-14</time>. Publicat la <time datetime="2026-05-19">2026-05-19</time>.</p>
   <dl class="editorial-governance__sources">
     <div><dt>Document consultat</dt> <dd><a href="https://www.afir.ro/domenii-de-interventie/detalii-si-anexe-dr-12/" target="_blank" rel="noopener noreferrer" data-analytics-event="source_document_click" data-analytics-component="editorial_governance" data-analytics-cta-id="official_source">Ghid DR-12, Ediția I, Revizia 0, OMADR 268/17.09.2026, și contorul AFIR: fonduri epuizate la ambele componente</a></dd></div>
     <div><dt>Sursă verificată la</dt> <dd><time datetime="2026-11-29">2026-11-29</time>.</dd></div>
@@ -825,15 +841,15 @@
   <details id="editorial-changelog-dr12-afir" class="editorial-governance__changelog">
     <summary>Istoricul modificărilor</summary>
     <ol>
+      <li><time datetime="2026-12-14">2026-12-14</time> · Exemplu de verificare pentru solicitant. Ce verifici după depunere.</li>
       <li><time datetime="2026-11-29">2026-11-29</time> · AFIR a închis pe 11 noiembrie componenta Alte sectoare și pe 24 noiembrie componenta Sector zootehnic, după epuizarea fondurilor.</li>
       <li><time datetime="2026-11-26">2026-11-26</time> · Citirea contorului AFIR și diferența dintre termenul planificat și închiderea efectivă pe componente.</li>
       <li><time datetime="2026-11-25">2026-11-25</time> · Dovezile și punctajul pe componente.</li>
-      <li><time datetime="2026-11-25">2026-11-25</time> · Am precizat diferența dintre termenul general AFIR și închiderile efective pe cele două componente.</li>
     </ol>
   </details>
 </section>
 <!-- EDITORIAL_GOVERNANCE_END -->
-</div></main>
+</main>
   <!-- PREFERRED_SOURCE_START -->
 <aside class="preferred-source-cta" aria-labelledby="preferred-source-title">
   <div class="preferred-source-cta__copy">

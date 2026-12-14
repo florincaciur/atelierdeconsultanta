@@ -3,7 +3,22 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-P2ZNZV4TNW"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
+  // Respect an existing refusal before initialization and later changes.
+  function gtag(){
+    var command = arguments;
+    if (command[0] === 'consent' && command[2] && command[2].analytics_storage) {
+      window['ga-disable-' + faberMeasurement] = faberPrivacySignal || command[2].analytics_storage !== 'granted';
+    }
+    dataLayer.push(command);
+  }
+  var faberPrivacySignal = navigator.globalPrivacyControl === true || navigator.doNotTrack === '1';
+  var faberMeasurement = new URL(document.currentScript.previousElementSibling.src).searchParams.get('id');
+  var faberStoredDecision = window.dataLayer.slice().reverse().find(function (entry) {
+    return entry && entry[0] === 'consent' && entry[2] && entry[2].analytics_storage;
+  });
+  if (faberPrivacySignal || (faberStoredDecision && faberStoredDecision[2].analytics_storage !== 'granted')) {
+    window['ga-disable-' + faberMeasurement] = true;
+  }
   gtag('js', new Date());
 
   gtag('config', 'G-P2ZNZV4TNW');
@@ -94,7 +109,7 @@
           "@id": "https://atelierdeconsultanta.ro/programul-tranzitie-justa#official-source"
         }
       ],
-      "dateModified": "2026-11-29",
+      "dateModified": "2026-12-14",
       "description": "Găsește apelul PTJ după județ, teritoriu și tipul întreprinderii. Confirmă codul și termenul în MySMIS sau la organismul intermediar.",
       "inLanguage": "ro-RO",
       "isPartOf": {
@@ -239,8 +254,9 @@
   <script src="/assets/long-form-layout.js?v=20260909-1" defer="" data-long-form-layout-script="p1_09"></script>
   <script src="/assets/lead-attribution.js" defer></script>
   <script src="/assets/analytics-events.js" defer></script>
+<script defer src="/assets/decision-filters.js"></script>
 </head>
-<body class="page-family-generic" data-program-id="programul-tranzitie-justa" data-program-status="calendar_estimativ" data-status-label="Program în implementare – statutul se verifică pentru fiecare apel în MySMIS" data-verified-at="2026-11-29" data-source-url="https://resurse.mysmis2021.gov.ro/ords/repo_bo/r/mysmis-2021/finantari-programe-2021-2027" data-publication-state="public" data-program-registry="config/seo-programs.json#programs" data-analytics-page-type="program" data-analytics-program-slug="programul-tranzitie-justa" data-analytics-program-family="tranzitie-justa" data-editorial-record="programul-tranzitie-justa" data-governance-state="public" data-editorial-verified-at="2026-11-29" data-date-modified="2026-11-29" data-site-immersive="faber-20260901" data-long-form-page="true" data-long-form-type="program" data-long-form-word-count="2898">
+<body class="page-family-generic" data-program-id="programul-tranzitie-justa" data-program-status="calendar_estimativ" data-status-label="Program în implementare – statutul se verifică pentru fiecare apel în MySMIS" data-verified-at="2026-11-29" data-source-url="https://resurse.mysmis2021.gov.ro/ords/repo_bo/r/mysmis-2021/finantari-programe-2021-2027" data-publication-state="public" data-program-registry="config/seo-programs.json#programs" data-analytics-page-type="program" data-analytics-program-slug="programul-tranzitie-justa" data-analytics-program-family="tranzitie-justa" data-editorial-record="programul-tranzitie-justa" data-governance-state="public" data-editorial-verified-at="2026-11-29" data-date-modified="2026-12-14" data-site-immersive="faber-20260901" data-long-form-page="true" data-long-form-type="program" data-long-form-word-count="2898">
 <a class="skip-link global-skip-link" href="#main-content">Sari la conținut</a>
   <!-- GLOBAL_HEADER_START --><link rel="stylesheet" href="/assets/global-header.css?v=20261110-1">
 <nav id="navbar" aria-label="Navigare principală" data-navigation-config="config/main-navigation.json">
@@ -491,7 +507,7 @@
     </div>
   </div>
   <!-- PROGRAM_HERO_VISUAL_END -->
-</header><section class="funding-guidance" id="repere-solicitant" aria-labelledby="repere-solicitant-titlu"><h2 id="repere-solicitant-titlu">Cum identific apelul corect pentru Hunedoara sau ITI Valea Jiului?</h2><p>Pentru apelurile PTJ de microîntreprinderi, verifică localitatea punctului de lucru în anexa teritorială înainte de a selecta codul. ADR Vest publică informațiile regionale pentru județul Hunedoara și ITI Valea Jiului. În registrul MySMIS din 3 decembrie 2026, ambele apeluri de microîntreprinderi din tabel figurează finalizate.</p><p>Pentru un dosar depus la Petroșani, compară adresa, codul de pe recipisă și teritoriul ITI. FABER poate verifica dreptul asupra imobilului, ofertele și bugetul în raport cu anexele folosite la depunere. Alte apeluri PTJ au propriul obiect și calendar.</p><div class="funding-table" role="region" tabindex="0" aria-label="Apelurile pentru microîntreprinderi din Hunedoara"><table><caption>Apelurile pentru microîntreprinderi din Hunedoara</caption><thead><tr><th scope="col">Teritoriu</th><th scope="col">Codul apelului</th><th scope="col">Organism intermediar</th><th scope="col">Stadiu MySMIS la 3 decembrie 2026</th></tr></thead><tbody><tr><th scope="row">Hunedoara, conform anexei teritoriale</th><td>PTJ/669</td><td>ADR Vest</td><td>Finalizat</td></tr><tr><th scope="row">ITI Valea Jiului</th><td>PTJ/670</td><td>ADR Vest</td><td>Finalizat</td></tr></tbody></table></div><ul><li><a href="https://adrvest.ro/wp-content/uploads/2025/11/Comunicat_ultima_luna_PTJ.pdf">ADR Vest · termenul pentru Hunedoara și ITI</a></li><li><a href="https://commission.europa.eu/funding-and-tenders/find-funding/eu-funding-programmes/just-transition-fund_en">Comisia Europeană – Fondul pentru o tranziție justă</a></li><li><a href="/programul-tranzitie-justa-intrebari-documente">Documente pentru investițiile din Programul Tranziție Justă</a></li><li><a href="https://resurse.mysmis2021.gov.ro/ords/repo_bo/r/mysmis-2021/finantari-programe-2021-2027">MySMIS · starea apelurilor HD și HD-ITI Valea Jiului pentru microîntreprinderi</a></li><li><a href="/contact">Trimite localitatea și investiția pentru verificarea apelului</a></li></ul><section id="servicii-faber" aria-labelledby="titlu-servicii-faber"><h3 id="titlu-servicii-faber">Servicii FABER pentru acest program</h3><details><summary>Consultanță pentru pregătirea dosarului de finanțare</summary><p>Verificăm județul, localitatea, activitatea și codul apelului înainte de pregătirea documentației. Pentru sesiuni încheiate, lucrăm pe dosarul depus și pe solicitările de clarificare.</p></details><details><summary>Consultanță și management în implementarea proiectului</summary><p>Urmărim investiția și indicatorii teritoriali sau de ocupare asumați în contract, împreună cu documentele de cheltuieli și recepție.</p></details><details><summary>Consultanță în achiziții publice și proceduri pentru beneficiari privați</summary><p>Pentru echipamentele, lucrările și serviciile din proiectul teritorial aprobat, stabilim regimul de achiziție al beneficiarului. Pentru achiziții publice pregătim cerințele, documentația de atribuire și răspunsurile la clarificări. Pentru achizițiile private urmărim procedura finanțatorului.</p></details><details><summary>Proiectare pentru sisteme de stocare a energiei</summary><p>Proiectăm stocarea pentru investiții cu o componentă energetică documentată. Încadrarea costurilor se verifică în ghidul PTJ și în bugetul proiectului. FABER PUBLISHING întocmește ca proiectant general documentația din faza contractată, SF, PTh sau DDE.</p></details><ul><li><a href="/contact">Solicită o ofertă prin formular</a></li><li><a href="/contact" data-whatsapp-dialog-open aria-haspopup="dialog" aria-controls="eligibility-whatsapp-dialog">Discută pe WhatsApp</a></li></ul></section></section>
+</header><section class="decision-guide decision-guide--standalone" id="alegere-ptj"><h2>Pentru ce teritoriu cauți documentele?</h2><p>Verifică întotdeauna UAT-ul din anexa apelului. Exemplele din Hunedoara sunt pentru dosare depuse.</p><div data-choice-controls hidden><label>Județ sau localitate din Valea Jiului<input autocomplete="off" type="search" data-clarity-mask="true" maxlength="60"></label><p role="status" aria-live="polite"></p></div><ul><li data-choice-row="">Gorj · <a href="/programul-tranzitie-justa-intrebari-documente#documente-judete">Actele amplasamentului</a></li><li data-choice-row="">Dolj · <a href="/programul-tranzitie-justa-intrebari-documente#documente-judete">Actele amplasamentului</a></li><li data-choice-row="">Mureș · <a href="/programul-tranzitie-justa-intrebari-documente#documente-judete">Actele amplasamentului</a></li><li data-choice-row="">Prahova · <a href="/programul-tranzitie-justa-intrebari-documente#documente-judete">Actele amplasamentului</a></li><li data-choice-row="">Galați · <a href="/programul-tranzitie-justa-intrebari-documente#documente-judete">Actele amplasamentului</a></li><li data-choice-row="">Hunedoara · PTJ/669 în afara ITI · <a href="/programul-tranzitie-justa-intrebari-documente#documente-judete">Actele amplasamentului</a></li><li data-choice-row="">Hunedoara · ITI Valea Jiului · Petroșani, Petrila, Vulcan, Lupeni, Uricani, Aninoasa · PTJ/670 · <a href="/programul-tranzitie-justa-intrebari-documente#documente-judete">Actele amplasamentului</a></li></ul></section><section class="funding-guidance" id="repere-solicitant" aria-labelledby="repere-solicitant-titlu"><h2 id="repere-solicitant-titlu">Cum identific apelul corect pentru Hunedoara sau ITI Valea Jiului?</h2><p>Pentru apelurile PTJ de microîntreprinderi, verifică localitatea punctului de lucru în anexa teritorială înainte de a selecta codul. ADR Vest publică informațiile regionale pentru județul Hunedoara și ITI Valea Jiului. În registrul MySMIS din 3 decembrie 2026, ambele apeluri de microîntreprinderi din tabel figurează finalizate.</p><div class="decision-guide"><h3>Investiție în județul Hunedoara</h3><p>Pentru un punct de lucru la Petroșani, caută localitatea în anexa ITI Valea Jiului și verifică pe recipisă codul PTJ/670. Pentru celelalte localități ale județului verifică delimitarea din PTJ/669. Ambele exemple privesc apeluri încheiate.</p></div><div class="funding-table" role="region" tabindex="0" aria-label="Apelurile pentru microîntreprinderi din Hunedoara"><table><caption>Apelurile pentru microîntreprinderi din Hunedoara</caption><thead><tr><th scope="col">Teritoriu</th><th scope="col">Codul apelului</th><th scope="col">Organism intermediar</th><th scope="col">Stadiu MySMIS la 3 decembrie 2026</th></tr></thead><tbody><tr><th scope="row">Hunedoara, conform anexei teritoriale</th><td>PTJ/669</td><td>ADR Vest</td><td>Finalizat</td></tr><tr><th scope="row">ITI Valea Jiului</th><td>PTJ/670</td><td>ADR Vest</td><td>Finalizat</td></tr></tbody></table></div><ul><li><a href="https://adrvest.ro/wp-content/uploads/2025/11/Comunicat_ultima_luna_PTJ.pdf">ADR Vest · termenul pentru Hunedoara și ITI</a></li><li><a href="https://commission.europa.eu/funding-and-tenders/find-funding/eu-funding-programmes/just-transition-fund_en">Comisia Europeană – Fondul pentru o tranziție justă</a></li><li><a href="https://resurse.mysmis2021.gov.ro/ords/repo_bo/r/mysmis-2021/finantari-programe-2021-2027">MySMIS · starea apelurilor HD și HD-ITI Valea Jiului pentru microîntreprinderi</a></li><li><a href="/metodologie-verificare-eligibilitate">Cum verifică FABER dosarul</a></li><li><a href="/programul-tranzitie-justa-intrebari-documente#documente-judete">Acte pe județe</a></li></ul><section id="servicii-faber" aria-labelledby="titlu-servicii-faber"><h3 id="titlu-servicii-faber">Servicii FABER pentru acest program</h3><details><summary>Consultanță pentru pregătirea dosarului de finanțare</summary><p>Verificăm județul, localitatea, activitatea și codul apelului înainte de pregătirea documentației. Pentru sesiuni încheiate, lucrăm pe dosarul depus și pe solicitările de clarificare.</p></details><details><summary>Consultanță și management în implementarea proiectului</summary><p>Urmărim investiția și indicatorii teritoriali sau de ocupare asumați în contract, împreună cu documentele de cheltuieli și recepție.</p></details><details><summary>Consultanță în achiziții publice și proceduri pentru beneficiari privați</summary><p>Pentru echipamentele, lucrările și serviciile din proiectul teritorial aprobat, stabilim regimul de achiziție al beneficiarului. Pentru achiziții publice pregătim cerințele, documentația de atribuire și răspunsurile la clarificări. Pentru achizițiile private urmărim procedura finanțatorului.</p></details><details><summary>Încadrarea teritorială PTJ</summary><p>Comparăm adresa investiției, documentul asupra imobilului și anexa teritorială a apelului depus.</p></details><ul><li><a href="/contact" data-analytics-event="cta_click" data-analytics-cta-id="program_offer">Solicită o ofertă prin formular</a></li><li><a href="/contact" data-whatsapp-dialog-open aria-haspopup="dialog" aria-controls="eligibility-whatsapp-dialog">Discută pe WhatsApp</a></li></ul></section></section>
   <div class="container" data-long-form-layout="wide" data-long-form-content="true">
     <article class="panel">
 <!-- PROGRAM_FACTUAL_STATUS_START -->
@@ -776,10 +792,11 @@
     </details>
   </section>
 <!-- PROGRAM_CONTEXTUAL_LINKS_END -->
+</div>
 <!-- EDITORIAL_GOVERNANCE_START -->
 <section class="editorial-governance" aria-label="Autor, sursă și actualizări" data-editorial-record="programul-tranzitie-justa" data-governance-state="public">
   <p class="editorial-governance__byline">Material de FABER – Atelier de Consultanță. <a href="/metodologie-verificare-eligibilitate#metodologie-editoriala">Cum verificăm informațiile</a>.</p>
-  <p>Pagina a fost actualizată la <time datetime="2026-11-29">2026-11-29</time>.</p>
+  <p>Pagina a fost actualizată la <time datetime="2026-12-14">2026-12-14</time>.</p>
   <dl class="editorial-governance__sources">
     <div><dt>Document consultat</dt> <dd><a href="https://resurse.mysmis2021.gov.ro/ords/repo_bo/r/mysmis-2021/finantari-programe-2021-2027" target="_blank" rel="noopener noreferrer" data-analytics-event="source_document_click" data-analytics-component="editorial_governance" data-analytics-cta-id="official_source">Catalogul oficial al finanțărilor 2021–2027; apelurile sunt afișate în cadrul Programului Dezvoltare Durabilă și Tranziție Justă (fost PTJ), cu statut distinct pentru fiecare apel</a></dd></div>
     <div><dt>Sursă verificată la</dt> <dd><time datetime="2026-11-29">2026-11-29</time>.</dd></div>
@@ -787,15 +804,15 @@
   <details id="editorial-changelog-programul-tranzitie-justa" class="editorial-governance__changelog">
     <summary>Istoricul modificărilor</summary>
     <ol>
+      <li><time datetime="2026-12-14">2026-12-14</time> · Exemplu de verificare pentru solicitant. Investiție în județul Hunedoara.</li>
       <li><time datetime="2026-11-29">2026-11-29</time> · Consultă apelurile PTJ după județ, prioritate și tipul investiției. Verifică teritoriul, solicitanții și calendarul în ghidul apelului din MySMIS.</li>
       <li><time datetime="2026-11-25">2026-11-25</time> · Codurile MySMIS pe județe și ITI.</li>
       <li><time datetime="2026-09-10">2026-09-10</time> · Catalogul MySMIS2021 și sursele Comisiei Europene au fost reverificate; pagina a fost extinsă cu teritorii, solicitanți, investiții, documente și reguli de verificare pe apel.</li>
-      <li><time datetime="2026-08-18">2026-08-18</time> · Statutul și sursa oficială pentru Programul Tranziție Justă au fost actualizate din registrul factual unic.</li>
     </ol>
   </details>
 </section>
 <!-- EDITORIAL_GOVERNANCE_END -->
-</div></main>
+</main>
   <!-- PREFERRED_SOURCE_START -->
 <aside class="preferred-source-cta" aria-labelledby="preferred-source-title">
   <div class="preferred-source-cta__copy">

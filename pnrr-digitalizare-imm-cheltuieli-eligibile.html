@@ -3,7 +3,22 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-P2ZNZV4TNW"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
+  // Respect an existing refusal before initialization and later changes.
+  function gtag(){
+    var command = arguments;
+    if (command[0] === 'consent' && command[2] && command[2].analytics_storage) {
+      window['ga-disable-' + faberMeasurement] = faberPrivacySignal || command[2].analytics_storage !== 'granted';
+    }
+    dataLayer.push(command);
+  }
+  var faberPrivacySignal = navigator.globalPrivacyControl === true || navigator.doNotTrack === '1';
+  var faberMeasurement = new URL(document.currentScript.previousElementSibling.src).searchParams.get('id');
+  var faberStoredDecision = window.dataLayer.slice().reverse().find(function (entry) {
+    return entry && entry[0] === 'consent' && entry[2] && entry[2].analytics_storage;
+  });
+  if (faberPrivacySignal || (faberStoredDecision && faberStoredDecision[2].analytics_storage !== 'granted')) {
+    window['ga-disable-' + faberMeasurement] = true;
+  }
   gtag('js', new Date());
 
   gtag('config', 'G-P2ZNZV4TNW');
@@ -12,10 +27,10 @@
 <!-- PREFERRED_SOURCE_HEAD_START -->
 <link rel="stylesheet" href="/assets/preferred-source.css?v=20261110-1">
 <!-- PREFERRED_SOURCE_HEAD_END -->
-<meta name="twitter:description" content="Pentru un proiect contractat, verifică factura, recepția, plata și utilizarea activului. Corelează cererea finală cu termenul din contract și modificările aprobate."><meta name="twitter:title" content="PNRR Digitalizare IMM – dovada cheltuielii la transfer">  <link rel="stylesheet" href="/assets/design-profiles.css">
+<meta name="twitter:description" content="Pentru un proiect contractat, verifică factura, recepția, plata și utilizarea activului. Corelează cererea finală cu termenul din contract și modificările aprobate."><meta name="twitter:title" content="Cheltuieli eligibile PNRR Digitalizare IMM – de la factură la transfer">  <link rel="stylesheet" href="/assets/design-profiles.css">
 
   <link rel="stylesheet" href="/assets/seo-plan-execution.css">  <link rel="stylesheet" href="/assets/breadcrumbs.css">
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>PNRR Digitalizare IMM – dovada cheltuielii la transfer</title><meta name="description" content="Pentru un proiect contractat, verifică factura, recepția, plata și utilizarea activului. Corelează cererea finală cu termenul din contract și modificările aprobate."><meta name="author" content="FABER – Atelier de Consultanță"><meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"><link rel="canonical" href="https://atelierdeconsultanta.ro/pnrr-digitalizare-imm-cheltuieli-eligibile"><meta property="og:type" content="article"><meta property="og:title" content="PNRR Digitalizare IMM – dovada cheltuielii la transfer"><meta property="og:description" content="Pentru un proiect contractat, verifică factura, recepția, plata și utilizarea activului. Corelează cererea finală cu termenul din contract și modificările aprobate."><meta property="og:url" content="https://atelierdeconsultanta.ro/pnrr-digitalizare-imm-cheltuieli-eligibile"><link rel="icon" type="image/png" href="favicon.png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin=""><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"><link rel="stylesheet" href="/assets/official-sources.css"><script type="application/ld+json">{
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Cheltuieli eligibile PNRR Digitalizare IMM – de la factură la transfer</title><meta name="description" content="Pentru un proiect contractat, verifică factura, recepția, plata și utilizarea activului. Corelează cererea finală cu termenul din contract și modificările aprobate."><meta name="author" content="FABER – Atelier de Consultanță"><meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"><link rel="canonical" href="https://atelierdeconsultanta.ro/pnrr-digitalizare-imm-cheltuieli-eligibile"><meta property="og:type" content="article"><meta property="og:title" content="Cheltuieli eligibile PNRR Digitalizare IMM – de la factură la transfer"><meta property="og:description" content="Pentru un proiect contractat, verifică factura, recepția, plata și utilizarea activului. Corelează cererea finală cu termenul din contract și modificările aprobate."><meta property="og:url" content="https://atelierdeconsultanta.ro/pnrr-digitalizare-imm-cheltuieli-eligibile"><link rel="icon" type="image/png" href="favicon.png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin=""><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"><link rel="stylesheet" href="/assets/official-sources.css"><script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
     {
@@ -624,7 +639,7 @@
       <a class="btn-primary" href="/contact" data-analytics-event="cta_click" data-analytics-component="contact_cta" data-analytics-cta-id="pnrr_digitalizare_imm_cheltuieli_eligibile_contact_1" data-analytics-target="/contact" data-analytics-cta-view="true" data-analytics-copy-variant="default">Verifică eligibilitatea</a>
       <a class="btn-secondary" href="/resurse">Vezi sursa oficială</a>
     </div>
-</section><section class="funding-guidance" id="repere-solicitant" aria-labelledby="repere-solicitant-titlu"><h2 id="repere-solicitant-titlu">Ce documente leagă o factură de software de cererea de transfer PNRR?</h2><p>Urmărește factura de software până la contract, recepție și dovada plății. Verifică eligibilitatea perioadei în care operațiunea a fost efectuată și păstrează dovada de utilizare pentru indicatorul asumat.</p><p>Exemplu ipotetic. Pentru o licență recepționată la 10 iunie și plătită în două tranșe la 12 și 26 iunie, asociază fiecărei plăți extrasul bancar, aceeași factură și poziția bugetară. Verifică datele în raport cu perioada stabilită prin contract.</p><ul><li><a href="https://mfe.gov.ro/ghidul-specific-conditii-de-accesare-a-fondurilor-europene-aferente-planului-national-de-redresare-si-rezilienta-in-cadrul-apelului-de-proiecte-digitalizarea-imm-urilor-grant-de-pana-la-100-000-e/">Digitalizare IMM / PNRR</a></li><li><a href="/digitalizare-imm-pnrr">Digitalizare IMM PNRR: de la bugetul aprobat la dovezile implementării</a></li></ul></section>
+</section><section class="funding-guidance" id="repere-solicitant" aria-labelledby="repere-solicitant-titlu"><h2 id="repere-solicitant-titlu">Ce documente leagă o factură de software de cererea de transfer PNRR?</h2><p>Urmărește factura de software până la contract, recepție și dovada plății. Verifică eligibilitatea perioadei în care operațiunea a fost efectuată și păstrează dovada de utilizare pentru indicatorul asumat.</p><div class="decision-guide"><h3>Cum trece factura în cererea de transfer?</h3><p>Identifică poziția din bugetul PNRR și contractul de achiziție. Verifică factura cu oferta, licențele activate și procesul-verbal de recepție. Atașează documentele de plată în etapa cerută de mecanismul de transfer din contract.</p></div><p>Exemplu ipotetic. Pentru o licență recepționată la 10 iunie și plătită în două tranșe la 12 și 26 iunie, asociază fiecărei plăți extrasul bancar, aceeași factură și poziția bugetară. Verifică datele în raport cu perioada stabilită prin contract.</p><ul><li><a href="/digitalizare-imm">Digitalizarea IMM-urilor prin PNRR</a></li><li><a href="/digitalizare-imm-pnrr">Digitalizare IMM PNRR: de la bugetul aprobat la dovezile implementării</a></li><li><a href="https://mfe.gov.ro/ghidul-specific-conditii-de-accesare-a-fondurilor-europene-aferente-planului-national-de-redresare-si-rezilienta-in-cadrul-apelului-de-proiecte-digitalizarea-imm-urilor-grant-de-pana-la-100-000-e/">Digitalizare IMM / PNRR</a></li></ul></section>
 
 <div class="post-container">
 <p class="source-note" data-finantare-sursa="2026-11-29">Ordinul MIPE nr. 964/23.06.2026 permitea prelungirea implementării până cel târziu la 31 iulie 2026, prin notificare. Cererea finală de transfer se putea depune până la aceeași dată pentru cheltuielile efectuate și plătite integral în perioada de implementare. Apelul pentru cereri noi s-a încheiat. <a href="https://fonduri-structurale-media.s3.eu-central-1.amazonaws.com/Ordinul_nr_964_din_23_06_2026_88463a5e4f.pdf" data-analytics-event="source_document_click" data-analytics-component="official_source" data-analytics-cta-id="source_document" data-analytics-target="https://fonduri-structurale-media.s3.eu-central-1.amazonaws.com/Ordinul_nr_964_din_23_06_2026_88463a5e4f.pdf">Ordinul MIPE nr. 964/23.06.2026 (PDF)</a>.</p>

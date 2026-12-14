@@ -3,7 +3,22 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-P2ZNZV4TNW"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
+  // Respect an existing refusal before initialization and later changes.
+  function gtag(){
+    var command = arguments;
+    if (command[0] === 'consent' && command[2] && command[2].analytics_storage) {
+      window['ga-disable-' + faberMeasurement] = faberPrivacySignal || command[2].analytics_storage !== 'granted';
+    }
+    dataLayer.push(command);
+  }
+  var faberPrivacySignal = navigator.globalPrivacyControl === true || navigator.doNotTrack === '1';
+  var faberMeasurement = new URL(document.currentScript.previousElementSibling.src).searchParams.get('id');
+  var faberStoredDecision = window.dataLayer.slice().reverse().find(function (entry) {
+    return entry && entry[0] === 'consent' && entry[2] && entry[2].analytics_storage;
+  });
+  if (faberPrivacySignal || (faberStoredDecision && faberStoredDecision[2].analytics_storage !== 'granted')) {
+    window['ga-disable-' + faberMeasurement] = true;
+  }
   gtag('js', new Date());
 
   gtag('config', 'G-P2ZNZV4TNW');
@@ -497,7 +512,7 @@
       <a class="btn-primary" href="/contact#source_page=%2Fdr12-vs-dr14" data-analytics-event="cta_click" data-analytics-component="comparison_hero" data-analytics-cta-id="dr12_vs_dr14_compare_project" data-analytics-target="/contact" data-analytics-cta-view="true" data-analytics-copy-variant="p1_19">Compară proiectul tău cu DR 12 și DR 14</a>
       <a class="btn-secondary" href="#comparatie-documentata">Vezi comparația documentată</a>
     </div>
-  </section><section class="funding-guidance" id="repere-solicitant" aria-labelledby="repere-solicitant-titlu"><h2 id="repere-solicitant-titlu">Sunt suficiente aceleași valori SO pentru a alege între DR-12 și DR-14?</h2><p>Aceeași dimensiune SO poate apărea la ferme cu istoric și investiții diferite. Compară și momentul instalării, sectorul, componenta și condițiile specifice din cele două ghiduri înainte de a decide ce intervenție merită analizată.</p><p>Două ferme ipotetice de câte 15.000 EUR SO pot avea istorii diferite. Prima are un șef de exploatație instalat recent, iar a doua funcționează de mai mulți ani sub aceeași conducere. Pentru fiecare compară actul instalării și sectorul cu pragul și componenta din ghid.</p><ul><li><a href="https://www.afir.ro/domenii-de-interventie/detalii-si-anexe-dr-12/">AFIR – ghidul final DR-12, capitolele 2.1–2.6</a></li><li><a href="https://www.afir.ro/api/file?url=%2Fmedia%2Fgk1nhmzi%2Fghidul-solicitantului-dr-14.pdf&amp;filename=Ghidul%20Solicitantului%20DR%2014&amp;filetype=pdf">AFIR – ghidul final DR-14 pentru ferme mici</a></li><li><a href="/calculator-soc">Calculator SO/SOC pentru AFIR DR12 și DR14</a></li></ul></section><div class="post-container" data-expert-analysis="dr12-vs-dr14">
+  </section><section class="funding-guidance" id="repere-solicitant" aria-labelledby="repere-solicitant-titlu"><h2 id="repere-solicitant-titlu">Sunt suficiente aceleași valori SO pentru a alege între DR-12 și DR-14?</h2><p>Aceeași dimensiune SO poate apărea la ferme cu istoric și investiții diferite. Compară și momentul instalării, sectorul, componenta și condițiile specifice din cele două ghiduri înainte de a decide ce intervenție merită analizată.</p><div class="decision-guide"><h3>Ce verifici după închiderea sesiunilor?</h3><p>Dacă ai depus pentru consolidarea fermei, revino la componenta DR-12 de pe recipisă. Pentru o fermă mică verifică pragul DR-14 al sectorului și tipul de achiziție. Pentru ambele, refă calculul SO cu datele exploatației din perioada de referință.</p></div><p>Două ferme ipotetice de câte 15.000 EUR SO pot avea istorii diferite. Prima are un șef de exploatație instalat recent, iar a doua funcționează de mai mulți ani sub aceeași conducere. Pentru fiecare compară actul instalării și sectorul cu pragul și componenta din ghid.</p><ul><li><a href="/calculator-soc#calculator">Începe calculul SO</a></li><li><a href="/dr12-afir#dr12-punctaj">Grila DR-12</a></li><li><a href="/dr14">DR-14 AFIR – investiții în ferme mici</a></li><li><a href="https://www.afir.ro/domenii-de-interventie/detalii-si-anexe-dr-12/">AFIR – ghidul final DR-12, capitolele 2.1–2.6</a></li><li><a href="https://www.afir.ro/api/file?url=%2Fmedia%2Fgk1nhmzi%2Fghidul-solicitantului-dr-14.pdf&amp;filename=Ghidul%20Solicitantului%20DR%2014&amp;filetype=pdf">AFIR – ghidul final DR-14 pentru ferme mici</a></li></ul></section><div class="post-container" data-expert-analysis="dr12-vs-dr14">
 <article class="post-body">
       <div class="expert-status-panel" role="status" aria-label="Statutul documentelor DR 12 și DR 14">
         <span class="expert-status-panel__icon" aria-hidden="true">◐</span>

@@ -3,7 +3,22 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-P2ZNZV4TNW"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
+  // Respect an existing refusal before initialization and later changes.
+  function gtag(){
+    var command = arguments;
+    if (command[0] === 'consent' && command[2] && command[2].analytics_storage) {
+      window['ga-disable-' + faberMeasurement] = faberPrivacySignal || command[2].analytics_storage !== 'granted';
+    }
+    dataLayer.push(command);
+  }
+  var faberPrivacySignal = navigator.globalPrivacyControl === true || navigator.doNotTrack === '1';
+  var faberMeasurement = new URL(document.currentScript.previousElementSibling.src).searchParams.get('id');
+  var faberStoredDecision = window.dataLayer.slice().reverse().find(function (entry) {
+    return entry && entry[0] === 'consent' && entry[2] && entry[2].analytics_storage;
+  });
+  if (faberPrivacySignal || (faberStoredDecision && faberStoredDecision[2].analytics_storage !== 'granted')) {
+    window['ga-disable-' + faberMeasurement] = true;
+  }
   gtag('js', new Date());
 
   gtag('config', 'G-P2ZNZV4TNW');
@@ -73,7 +88,7 @@
           "@id": "https://atelierdeconsultanta.ro/digitalizare-imm-regiunea-centru-apel-2#official-source"
         }
       ],
-      "dateModified": "2026-12-03",
+      "dateModified": "2026-12-14",
       "description": "Digitalizare IMM Centru 2.2 are perioada de depunere 2 decembrie 2026 – 2 februarie 2027, ora 12.00 la ambele capete. Verifică amplasamentul, CAEN și grantul.",
       "inLanguage": "ro-RO",
       "isPartOf": {
@@ -220,7 +235,7 @@
   <script src="/assets/long-form-layout.js?v=20260909-1" defer="" data-long-form-layout-script="p1_09"></script>
   <script src="/assets/lead-attribution.js" defer></script>
   <script src="/assets/analytics-events.js" defer></script>
-</head><body class="program-showcase-page page-family-program" data-page-type="program" data-program-id="digitalizare-imm-regiunea-centru-apel-2" data-publication-state="public" data-program-registry="config/seo-programs.json#programs" data-program-status="apel_deschis" data-status-label="Apelul 2 deschis · termen 2 februarie 2027, ora 12.00" data-verified-at="2026-12-14" data-source-url="https://www.regiocentru.ro/actiuni/2-2-intreprinderi-digitale-pentru-o-economie-avansata-apel-2/" data-analytics-page-type="program" data-analytics-program-slug="digitalizare-imm-regiunea-centru-apel-2" data-analytics-program-family="digitalizare" data-editorial-record="digitalizare-imm-regiunea-centru-apel-2" data-governance-state="public" data-editorial-verified-at="2026-12-14" data-date-modified="2026-12-03" data-official-source-updated-at="2026-11-25" data-site-immersive="faber-20260901" data-long-form-page="true" data-long-form-type="program" data-long-form-word-count="2495">
+</head><body class="program-showcase-page page-family-program" data-page-type="program" data-program-id="digitalizare-imm-regiunea-centru-apel-2" data-publication-state="public" data-program-registry="config/seo-programs.json#programs" data-program-status="apel_deschis" data-status-label="Apelul 2 deschis · termen 2 februarie 2027, ora 12.00" data-verified-at="2026-12-14" data-source-url="https://www.regiocentru.ro/actiuni/2-2-intreprinderi-digitale-pentru-o-economie-avansata-apel-2/" data-analytics-page-type="program" data-analytics-program-slug="digitalizare-imm-regiunea-centru-apel-2" data-analytics-program-family="digitalizare" data-editorial-record="digitalizare-imm-regiunea-centru-apel-2" data-governance-state="public" data-editorial-verified-at="2026-12-14" data-date-modified="2026-12-14" data-official-source-updated-at="2026-11-25" data-site-immersive="faber-20260901" data-long-form-page="true" data-long-form-type="program" data-long-form-word-count="2495">
 <a class="skip-link global-skip-link" href="#main-content">Sari la conținut</a>
 <!-- GLOBAL_HEADER_START --><link rel="stylesheet" href="/assets/global-header.css?v=20261110-1">
 <nav id="navbar" aria-label="Navigare principală" data-navigation-config="config/main-navigation.json">
@@ -465,7 +480,7 @@
     </div>
   </div>
   <!-- PROGRAM_HERO_VISUAL_END -->
-</section><section class="funding-guidance" id="repere-solicitant" aria-labelledby="repere-solicitant-titlu"><h2 id="repere-solicitant-titlu">Cum verific versiunea ghidului, eligibilitatea firmei și bugetul digital?</h2><p>Pentru PRC/1059, folosește versiunea 2 a ghidului 2.2, Corrigendum 1 și răspunsurile ADR Centru. Verifică anul fiscal integral de activitate și profitul pe baza exercițiului anterior depunerii. ADR stabilește intervalul 2 decembrie 2026 – 2 februarie 2027, ora 12.00 la ambele capete. La 3 decembrie, MySMIS afișează apelul 2 ca DESCHIS.</p><p>Pentru un ERP, descrie procesul actual, utilizatorii și rezultatul măsurabil după instalare. FABER poate verifica datele firmei și poate asocia fiecărui indicator licențele, serviciile, ofertele și dovezile prevăzute în planul de digitalizare. Dacă depui în 2027, verifică aprobarea situațiilor financiare pentru 2026.</p><ul><li><a href="https://www.regiocentru.ro/wp-content/uploads/2026/09/Intrebari-frecvente-Ghid-2.2-Intreprinderi-digitale-pentru-o-economie-ava.pdf">Clarificările ADR Centru privind dosarul (PDF)</a></li><li><a href="https://www.regiocentru.ro/corrigendum-la-ghidul-solicitantului-aferent-actiunii-2-2-intreprinderi-digitale-pentru-o-economie-avansata-apel-2/">Corrigendumul publicat de ADR Centru</a></li><li><a href="https://www.regiocentru.ro/actiuni/2-2-intreprinderi-digitale-pentru-o-economie-avansata-apel-2/">ADR Centru · ghidul 2.2, versiunea 2, corrigendum și întrebări frecvente</a></li><li><a href="#exemplu-plan-erp">Exemplu de plan ERP</a></li><li><a href="/competitivitate-imm-iti-centru">Investiție productivă într-un teritoriu ITI</a></li><li><a href="https://resurse.mysmis2021.gov.ro/ords/repo_bo/r/mysmis-2021/finantari-programe-2021-2027">MySMIS · Acțiunea 2.2, apelul 2</a></li><li><a href="/consultanta-fonduri-europene">Consultanță pentru digitalizarea IMM în Regiunea Centru</a></li><li><a href="/contact">Trimite județul, aplicațiile vizate și situația firmei</a></li></ul><section id="servicii-faber" aria-labelledby="titlu-servicii-faber"><h3 id="titlu-servicii-faber">Servicii FABER pentru acest program</h3><details><summary>Consultanță pentru pregătirea dosarului de finanțare</summary><p>Pregătim dosarul de digitalizare pentru punctul de lucru din regiune. Corelăm procesele vizate, aplicațiile și echipamentele cu indicatorii și bugetul.</p></details><details><summary>Consultanță și management în implementarea proiectului</summary><p>Organizăm dovezile de instalare, integrare și utilizare a soluțiilor digitale și documentele aferente raportării.</p></details><details><summary>Consultanță în achiziții publice și proceduri pentru beneficiari privați</summary><p>Pentru aplicațiile, serviciile de integrare și echipamentele digitale, stabilim procedura de achiziție aplicabilă beneficiarului. Pentru beneficiarii privați pregătim cerințele, documentele de selecție și dosarul achiziției după regulile finanțatorului. Asistența în achiziții publice se aplică atunci când beneficiarul are această obligație.</p></details><details><summary>Proiectare pentru sisteme de stocare a energiei</summary><p>Pentru un proiect energetic separat la sediul IMM-ului, proiectăm o soluție de stocare după consumul clădirii. Oferta pentru baterii este distinctă de documentația de digitalizare. FABER PUBLISHING întocmește ca proiectant general documentația din faza contractată, SF, PTh sau DDE.</p></details><ul><li><a href="/contact">Solicită o ofertă prin formular</a></li><li><a href="/contact" data-whatsapp-dialog-open aria-haspopup="dialog" aria-controls="eligibility-whatsapp-dialog">Discută pe WhatsApp</a></li></ul></section></section>
+</section><section class="funding-guidance" id="repere-solicitant" aria-labelledby="repere-solicitant-titlu"><h2 id="repere-solicitant-titlu">Cum verific versiunea ghidului, eligibilitatea firmei și bugetul digital?</h2><p>Pentru PRC/1059, folosește versiunea 2 a ghidului 2.2, Corrigendum 1 și răspunsurile ADR Centru. Verifică anul fiscal integral de activitate și profitul pe baza exercițiului anterior depunerii. ADR stabilește intervalul 2 decembrie 2026 – 2 februarie 2027, ora 12.00 la ambele capete. La 3 decembrie, MySMIS afișează apelul 2 ca DESCHIS.</p><div class="decision-guide"><h3>Licență ERP în bugetul PRC/1059</h3><p>În exemplul unei firme de distribuție, urmărește aceeași activitate CAEN în cerere și în fluxul de comenzi. Evidențiază separat licențele, configurarea și instruirea. Păstrează raportul cu durata procesării înainte și după instalare și verifică indicatorul în ghidul versiunea 2 și în Corrigendum 1.</p></div><ul><li><a href="https://www.regiocentru.ro/wp-content/uploads/2026/09/Intrebari-frecvente-Ghid-2.2-Intreprinderi-digitale-pentru-o-economie-ava.pdf">Clarificările ADR Centru privind dosarul (PDF)</a></li><li><a href="https://www.regiocentru.ro/corrigendum-la-ghidul-solicitantului-aferent-actiunii-2-2-intreprinderi-digitale-pentru-o-economie-avansata-apel-2/">Corrigendumul publicat de ADR Centru</a></li><li><a href="https://www.regiocentru.ro/actiuni/2-2-intreprinderi-digitale-pentru-o-economie-avansata-apel-2/">ADR Centru · ghidul 2.2, versiunea 2, corrigendum și întrebări frecvente</a></li><li><a href="#exemplu-plan-erp">Exemplu de plan ERP</a></li><li><a href="/competitivitate-imm-iti-centru">Investiție productivă într-un teritoriu ITI</a></li><li><a href="https://resurse.mysmis2021.gov.ro/ords/repo_bo/r/mysmis-2021/finantari-programe-2021-2027">MySMIS · Acțiunea 2.2, apelul 2</a></li><li><a href="/consultanta-fonduri-europene">Consultanță pentru digitalizarea IMM în Regiunea Centru</a></li><li><a href="/cheltuieli-eligibile-digitalizare-imm">Cheltuieli pentru Digitalizare IMM: ce justifici înainte de buget</a></li><li><a href="/metodologie-verificare-eligibilitate">Cum verifică FABER dosarul</a></li></ul><section id="servicii-faber" aria-labelledby="titlu-servicii-faber"><h3 id="titlu-servicii-faber">Servicii FABER pentru acest program</h3><details><summary>Consultanță pentru pregătirea dosarului de finanțare</summary><p>Pregătim dosarul de digitalizare pentru punctul de lucru din regiune. Corelăm procesele vizate, aplicațiile și echipamentele cu indicatorii și bugetul.</p></details><details><summary>Consultanță și management în implementarea proiectului</summary><p>Organizăm dovezile de instalare, integrare și utilizare a soluțiilor digitale și documentele aferente raportării.</p></details><details><summary>Consultanță în achiziții publice și proceduri pentru beneficiari privați</summary><p>Pentru aplicațiile, serviciile de integrare și echipamentele digitale, stabilim procedura de achiziție aplicabilă beneficiarului. Pentru beneficiarii privați pregătim cerințele, documentele de selecție și dosarul achiziției după regulile finanțatorului. Asistența în achiziții publice se aplică atunci când beneficiarul are această obligație.</p></details><details><summary>Corelarea bugetului cu indicatorii</summary><p>Înainte de depunere, legăm fiecare achiziție de procesul digitalizat și de proba realizării lui.</p></details><ul><li><a href="/contact" data-analytics-event="cta_click" data-analytics-cta-id="program_offer">Solicită o ofertă prin formular</a></li><li><a href="/contact" data-whatsapp-dialog-open aria-haspopup="dialog" aria-controls="eligibility-whatsapp-dialog">Discută pe WhatsApp</a></li></ul></section></section>
   <section class="program-metrics" aria-label="Repere de finanțare"><div><strong>15.000–200.000 €</strong><span>grant pe proiect</span></div><div><strong>Maximum 90%</strong><span>din cheltuielile eligibile, în limita de minimis</span></div><div><strong>14.113.032 €</strong><span>bugetul apelului</span></div><div class="program-metric--calendar"><strong>2 dec. 2026 – 2 feb. 2027</strong><span>interval de depunere în MySMIS</span></div></section>
 
 
@@ -581,7 +596,7 @@
 <!-- EDITORIAL_GOVERNANCE_START -->
 <section class="editorial-governance" aria-label="Autor, sursă și actualizări" data-editorial-record="digitalizare-imm-regiunea-centru-apel-2" data-governance-state="public">
   <p class="editorial-governance__byline">Material de FABER – Atelier de Consultanță. <a href="/metodologie-verificare-eligibilitate#metodologie-editoriala">Cum verificăm informațiile</a>.</p>
-  <p>Pagina a fost actualizată la <time datetime="2026-12-03">2026-12-03</time>.</p>
+  <p>Pagina a fost actualizată la <time datetime="2026-12-14">2026-12-14</time>.</p>
   <dl class="editorial-governance__sources">
     <div><dt>Document consultat</dt> <dd><a href="https://www.regiocentru.ro/actiuni/2-2-intreprinderi-digitale-pentru-o-economie-avansata-apel-2/" target="_blank" rel="noopener noreferrer" data-analytics-event="source_document_click" data-analytics-component="editorial_governance" data-analytics-cta-id="official_source">Ghidul solicitantului, versiunea 2, cu Corrigendum 1 publicat de ADR Centru la 25.11.2026</a></dd></div>
     <div><dt>Sursă verificată la</dt> <dd><time datetime="2026-12-14">2026-12-14</time>. <span>Sursa oficială a fost actualizată la <time datetime="2026-11-25">2026-11-25</time>.</span></dd></div>
@@ -589,10 +604,10 @@
   <details id="editorial-changelog-digitalizare-imm-regiunea-centru-apel-2" class="editorial-governance__changelog">
     <summary>Istoricul modificărilor</summary>
     <ol>
+      <li><time datetime="2026-12-14">2026-12-14</time> · Exemplu de verificare pentru solicitant. Licență ERP în bugetul PRC/1059.</li>
       <li><time datetime="2026-12-03">2026-12-03</time> · Exportul public MySMIS confirmă deschiderea apelului 2 din Acțiunea 2.2.</li>
       <li><time datetime="2026-11-29">2026-11-29</time> · Corrigendum 1 stabilește anul financiar de referință pentru firmele care depun în 2027 și modifică punctajul pentru numărul de utilizatori.</li>
       <li><time datetime="2026-11-25">2026-11-25</time> · Dovezile ERP și calendarul apelului.</li>
-      <li><time datetime="2026-11-10">2026-11-10</time> · Reverificare a ghidului, anexelor și termenelor. Exemplu ERP cu buget, audit și indicator de rezultat.</li>
     </ol>
   </details>
 </section>

@@ -3,7 +3,22 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-P2ZNZV4TNW"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
+  // Respect an existing refusal before initialization and later changes.
+  function gtag(){
+    var command = arguments;
+    if (command[0] === 'consent' && command[2] && command[2].analytics_storage) {
+      window['ga-disable-' + faberMeasurement] = faberPrivacySignal || command[2].analytics_storage !== 'granted';
+    }
+    dataLayer.push(command);
+  }
+  var faberPrivacySignal = navigator.globalPrivacyControl === true || navigator.doNotTrack === '1';
+  var faberMeasurement = new URL(document.currentScript.previousElementSibling.src).searchParams.get('id');
+  var faberStoredDecision = window.dataLayer.slice().reverse().find(function (entry) {
+    return entry && entry[0] === 'consent' && entry[2] && entry[2].analytics_storage;
+  });
+  if (faberPrivacySignal || (faberStoredDecision && faberStoredDecision[2].analytics_storage !== 'granted')) {
+    window['ga-disable-' + faberMeasurement] = true;
+  }
   gtag('js', new Date());
 
   gtag('config', 'G-P2ZNZV4TNW');
@@ -384,7 +399,7 @@
       <span class="hero-summary__item"><strong>Risc</strong><em>rezultate folosite ca garanție</em></span>
     </div>
   </header>
-  <main class="container" id="main-content" tabindex="-1">
+  <main class="container" id="main-content" tabindex="-1"><section class="decision-guide decision-guide--standalone" aria-labelledby="decizie-proiect"><h2 id="decizie-proiect">Cu ce date începi calculul?</h2><p>Pentru SO pregătește culturile, hectare și efective pe categorii. Pentru cofinanțare ai nevoie de suma eligibilă, procent, plafon, costuri neeligibile și regimul TVA. Compară rezultatul cu anexa sesiunii.</p><ul><li><a href="/calculator-soc#calculator">Începe calculul SO</a></li><li><a href="/cum-se-calculeaza-cofinantarea-fonduri-europene#calculator-cofinantare">Calculează contribuția</a></li></ul></section>
     <article class="panel">
 <section class="design-card-grid design-card-grid--tool" aria-label="Criterii pentru Instrumente fonduri europene">
         <h2 class="design-card-grid__title">Repere pentru verificare</h2>

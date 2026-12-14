@@ -3,7 +3,22 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-P2ZNZV4TNW"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
+  // Respect an existing refusal before initialization and later changes.
+  function gtag(){
+    var command = arguments;
+    if (command[0] === 'consent' && command[2] && command[2].analytics_storage) {
+      window['ga-disable-' + faberMeasurement] = faberPrivacySignal || command[2].analytics_storage !== 'granted';
+    }
+    dataLayer.push(command);
+  }
+  var faberPrivacySignal = navigator.globalPrivacyControl === true || navigator.doNotTrack === '1';
+  var faberMeasurement = new URL(document.currentScript.previousElementSibling.src).searchParams.get('id');
+  var faberStoredDecision = window.dataLayer.slice().reverse().find(function (entry) {
+    return entry && entry[0] === 'consent' && entry[2] && entry[2].analytics_storage;
+  });
+  if (faberPrivacySignal || (faberStoredDecision && faberStoredDecision[2].analytics_storage !== 'granted')) {
+    window['ga-disable-' + faberMeasurement] = true;
+  }
   gtag('js', new Date());
 
   gtag('config', 'G-P2ZNZV4TNW');
@@ -12,7 +27,7 @@
 <!-- PREFERRED_SOURCE_HEAD_START -->
 <link rel="stylesheet" href="/assets/preferred-source.css?v=20261110-1">
 <!-- PREFERRED_SOURCE_HEAD_END -->
-<meta name="twitter:description" content="Compară programele de fonduri europene după solicitant, investiție, buget și contribuția proprie. Vezi ce verifici înainte de pregătirea dosarului."><meta name="twitter:title" content="fonduri europene 2026 | ghid FABER">  <link rel="stylesheet" href="/assets/design-profiles.css">
+<meta name="twitter:description" content="Compară programele de fonduri europene după solicitant, investiție, buget și contribuția proprie. Vezi ce verifici înainte de pregătirea dosarului."><meta name="twitter:title" content="Cum alegi programul de fonduri europene pentru proiectul tău">  <link rel="stylesheet" href="/assets/design-profiles.css">
 
   <link rel="stylesheet" href="/assets/seo-plan-execution.css">  <link rel="stylesheet" href="/assets/breadcrumbs.css">
 
@@ -83,7 +98,7 @@
 
 
 
-<meta charset="UTF-8"><meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>fonduri europene 2026 | ghid FABER</title><meta name="description" content="Compară programele de fonduri europene după solicitant, investiție, buget și contribuția proprie. Vezi ce verifici înainte de pregătirea dosarului."><meta name="author" content="FABER – Atelier de Consultanță"><meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"><link rel="canonical" href="https://atelierdeconsultanta.ro/cum-alegi-programul-potrivit-fonduri-europene-2026"><meta property="og:type" content="article"><meta property="og:title" content="fonduri europene 2026 | ghid FABER"><meta property="og:description" content="Compară programele de fonduri europene după solicitant, investiție, buget și contribuția proprie. Vezi ce verifici înainte de pregătirea dosarului."><meta property="og:url" content="https://atelierdeconsultanta.ro/cum-alegi-programul-potrivit-fonduri-europene-2026"><meta property="og:image" content="https://atelierdeconsultanta.ro/assets/hero/hero-business.webp"><link rel="icon" type="image/png" href="favicon.png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin=""><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"><script type="application/ld+json">{
+<meta charset="UTF-8"><meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Cum alegi programul de fonduri europene pentru proiectul tău</title><meta name="description" content="Compară programele de fonduri europene după solicitant, investiție, buget și contribuția proprie. Vezi ce verifici înainte de pregătirea dosarului."><meta name="author" content="FABER – Atelier de Consultanță"><meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"><link rel="canonical" href="https://atelierdeconsultanta.ro/cum-alegi-programul-potrivit-fonduri-europene-2026"><meta property="og:type" content="article"><meta property="og:title" content="Cum alegi programul de fonduri europene pentru proiectul tău"><meta property="og:description" content="Compară programele de fonduri europene după solicitant, investiție, buget și contribuția proprie. Vezi ce verifici înainte de pregătirea dosarului."><meta property="og:url" content="https://atelierdeconsultanta.ro/cum-alegi-programul-potrivit-fonduri-europene-2026"><meta property="og:image" content="https://atelierdeconsultanta.ro/assets/hero/hero-business.webp"><link rel="icon" type="image/png" href="favicon.png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin=""><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"><script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
     {
@@ -539,7 +554,7 @@
       <a class="btn-primary" href="/contact" data-analytics-event="cta_click" data-analytics-component="contact_cta" data-analytics-cta-id="cum_alegi_programul_potrivit_fonduri_europene_2026_contact_1" data-analytics-target="/contact" data-analytics-cta-view="true" data-analytics-copy-variant="default">Verifică situatia ta</a>
       <a class="btn-secondary" href="/resurse">Vezi resursele</a>
     </div>
-</section><section id="seo-plan-alegere-program" class="seo-plan-block" aria-labelledby="seo-plan-alegere-program-title">
+</section><section class="decision-guide decision-guide--standalone" aria-labelledby="decizie-proiect"><h2 id="decizie-proiect">Cum alegi între două programe?</h2><p>Un atelier din Brașov are nevoie de un ERP și de un utilaj. Pentru ERP verifică digitalizarea Centru 2.2. Pentru utilaj caută localitatea în anexa ITI 1.4.3. Dacă localitatea lipsește, caută alt apel productiv. Calculează contribuția numai pentru ruta rămasă posibilă.</p><ul><li><a href="/digitalizare-imm-regiunea-centru-apel-2">Digitalizare IMM în Regiunea Centru – Acțiunea 2.2, Apelul 2</a></li><li><a href="/competitivitate-imm-iti-centru">Competitivitatea IMM în teritoriile ITI din Regiunea Centru</a></li><li><a href="/cum-se-calculeaza-cofinantarea-fonduri-europene#calculator-cofinantare">Calculează contribuția</a></li></ul></section><section id="seo-plan-alegere-program" class="seo-plan-block" aria-labelledby="seo-plan-alegere-program-title">
     <div class="seo-plan-block__inner">
       <p class="seo-plan-block__eyebrow">Alegerea programului</p>
       <h2 id="seo-plan-alegere-program-title">Matrice decizională pentru alegerea programului</h2>

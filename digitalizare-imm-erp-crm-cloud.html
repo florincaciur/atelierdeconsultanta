@@ -3,7 +3,22 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-P2ZNZV4TNW"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
+  // Respect an existing refusal before initialization and later changes.
+  function gtag(){
+    var command = arguments;
+    if (command[0] === 'consent' && command[2] && command[2].analytics_storage) {
+      window['ga-disable-' + faberMeasurement] = faberPrivacySignal || command[2].analytics_storage !== 'granted';
+    }
+    dataLayer.push(command);
+  }
+  var faberPrivacySignal = navigator.globalPrivacyControl === true || navigator.doNotTrack === '1';
+  var faberMeasurement = new URL(document.currentScript.previousElementSibling.src).searchParams.get('id');
+  var faberStoredDecision = window.dataLayer.slice().reverse().find(function (entry) {
+    return entry && entry[0] === 'consent' && entry[2] && entry[2].analytics_storage;
+  });
+  if (faberPrivacySignal || (faberStoredDecision && faberStoredDecision[2].analytics_storage !== 'granted')) {
+    window['ga-disable-' + faberMeasurement] = true;
+  }
   gtag('js', new Date());
 
   gtag('config', 'G-P2ZNZV4TNW');
@@ -384,7 +399,7 @@
       <a class="btn-primary" href="/contact" data-analytics-event="cta_click" data-analytics-component="contact_cta" data-analytics-cta-id="digitalizare_imm_erp_crm_cloud_contact_1" data-analytics-target="/contact" data-analytics-cta-view="true" data-analytics-copy-variant="default">Verifică eligibilitatea</a>
       <a class="btn-secondary" href="/resurse">Vezi sursa oficială</a>
     </div>
-</section><section class="funding-guidance" id="repere-solicitant" aria-labelledby="repere-solicitant-titlu"><h2 id="repere-solicitant-titlu">Cum evit să bugetez de două ori aceeași funcție în ERP și CRM?</h2><p>Pornește de la un flux real, de exemplu o comandă de la ofertare până la gestiune. Alocă funcția și responsabilitatea fiecărui sistem. Dacă două oferte includ aceeași funcție, delimitează livrabilele și integrarea înainte de bugetare.</p><p>Exemplu de comandă. CRM păstrează clientul și oferta. ERP rezervă cantitatea, actualizează stocul și transmite informația pentru facturare. Serviciul cloud poate găzdui aplicațiile. Identificatorul comun al comenzii permite testarea integrării.</p><ol><li>CRM înregistrează clientul, oferta acceptată și numărul comenzii.</li><li>ERP preia comanda, rezervă cantitatea, descarcă stocul și pregătește facturarea.</li><li>Verifică același identificator în ambele aplicații. Găzduirea în cloud privește infrastructura pe care rulează aplicațiile.</li></ol><ul><li><a href="https://mfe.gov.ro/ghidul-specific-conditii-de-accesare-a-fondurilor-europene-aferente-planului-national-de-redresare-si-rezilienta-in-cadrul-apelului-de-proiecte-digitalizarea-imm-urilor-grant-de-pana-la-100-000-e/">MIPE - ghid specific Digitalizarea IMM-urilor / PNRR</a></li><li><a href="/cheltuieli-eligibile-digitalizare-imm">Cheltuieli pentru Digitalizare IMM: ce justifici înainte de buget</a></li></ul></section><div class="post-container">
+</section><section class="funding-guidance" id="repere-solicitant" aria-labelledby="repere-solicitant-titlu"><h2 id="repere-solicitant-titlu">Cum evit să bugetez de două ori aceeași funcție în ERP și CRM?</h2><p>Pornește de la un flux real, de exemplu o comandă de la ofertare până la gestiune. Alocă funcția și responsabilitatea fiecărui sistem. Dacă două oferte includ aceeași funcție, delimitează livrabilele și integrarea înainte de bugetare.</p><div class="decision-guide"><h3>Ce alegi pentru aceeași comandă?</h3><p>CRM urmărește oferta și discuțiile cu clientul. ERP rezervă stocul și emite factura. Găzduirea în cloud poate susține ambele aplicații. Pentru buget, măsoară timpul de la acceptarea comenzii până la facturare și identifică operațiile care îl reduc.</p></div><p>Exemplu de comandă. CRM păstrează clientul și oferta. ERP rezervă cantitatea, actualizează stocul și transmite informația pentru facturare. Serviciul cloud poate găzdui aplicațiile. Identificatorul comun al comenzii permite testarea integrării.</p><ol><li>CRM înregistrează clientul, oferta acceptată și numărul comenzii.</li><li>ERP preia comanda, rezervă cantitatea, descarcă stocul și pregătește facturarea.</li><li>Verifică același identificator în ambele aplicații. Găzduirea în cloud privește infrastructura pe care rulează aplicațiile.</li></ol><ul><li><a href="/cheltuieli-eligibile-digitalizare-imm">Cheltuieli pentru Digitalizare IMM: ce justifici înainte de buget</a></li><li><a href="/digitalizare-imm-regiunea-centru-apel-2">Digitalizare IMM în Regiunea Centru – Acțiunea 2.2, Apelul 2</a></li><li><a href="https://mfe.gov.ro/ghidul-specific-conditii-de-accesare-a-fondurilor-europene-aferente-planului-national-de-redresare-si-rezilienta-in-cadrul-apelului-de-proiecte-digitalizarea-imm-urilor-grant-de-pana-la-100-000-e/">MIPE - ghid specific Digitalizarea IMM-urilor / PNRR</a></li></ul></section><div class="post-container">
     <article class="post-body">
       <nav class="article-toc" aria-label="Cuprins articol">
         <strong>Cuprins</strong>

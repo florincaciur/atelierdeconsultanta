@@ -3,7 +3,22 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-P2ZNZV4TNW"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
+  // Respect an existing refusal before initialization and later changes.
+  function gtag(){
+    var command = arguments;
+    if (command[0] === 'consent' && command[2] && command[2].analytics_storage) {
+      window['ga-disable-' + faberMeasurement] = faberPrivacySignal || command[2].analytics_storage !== 'granted';
+    }
+    dataLayer.push(command);
+  }
+  var faberPrivacySignal = navigator.globalPrivacyControl === true || navigator.doNotTrack === '1';
+  var faberMeasurement = new URL(document.currentScript.previousElementSibling.src).searchParams.get('id');
+  var faberStoredDecision = window.dataLayer.slice().reverse().find(function (entry) {
+    return entry && entry[0] === 'consent' && entry[2] && entry[2].analytics_storage;
+  });
+  if (faberPrivacySignal || (faberStoredDecision && faberStoredDecision[2].analytics_storage !== 'granted')) {
+    window['ga-disable-' + faberMeasurement] = true;
+  }
   gtag('js', new Date());
 
   gtag('config', 'G-P2ZNZV4TNW');
@@ -388,7 +403,7 @@
     </div>
   </header>
 
-<main class="container" id="main-content" tabindex="-1">
+<main class="container" id="main-content" tabindex="-1"><section class="decision-guide decision-guide--standalone" aria-labelledby="decizie-proiect"><h2 id="decizie-proiect">Cum se citesc valorile din ghid?</h2><p>SO exprimă dimensiunea economică a fermei. Intensitatea este procentul aplicat bazei eligibile, în limita plafonului. Cofinanțarea eligibilă este partea rămasă în sarcina beneficiarului. Costurile excluse se calculează separat.</p><dl><dt id="definitie-so">SO</dt><dd>10 ha de grâu comun × 777,94 euro/ha = 7.779,40 euro SO în SOC 2020.</dd><dt id="definitie-intensitate">Intensitate</dt><dd>60% × 100.000 lei eligibili = 60.000 lei grant înainte de plafonare.</dd><dt id="definitie-cofinantare">Cofinanțare</dt><dd>100.000 − 60.000 = 40.000 lei.</dd></dl><ul><li><a href="/calculator-soc#calculator">Începe calculul SO</a></li><li><a href="/cum-se-calculeaza-cofinantarea-fonduri-europene#calculator-cofinantare">Calculează contribuția</a></li></ul></section>
     <article class="panel">
       <p class="intro">Glosarul explică termenii de baza în limbaj simplu. Definitia exacta poate varia între programe, de aceea pentru depunere se verifică intotdeauna ghidul activ și anexele apelului activ.</p>
 

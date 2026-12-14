@@ -3,7 +3,22 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-P2ZNZV4TNW"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
+  // Respect an existing refusal before initialization and later changes.
+  function gtag(){
+    var command = arguments;
+    if (command[0] === 'consent' && command[2] && command[2].analytics_storage) {
+      window['ga-disable-' + faberMeasurement] = faberPrivacySignal || command[2].analytics_storage !== 'granted';
+    }
+    dataLayer.push(command);
+  }
+  var faberPrivacySignal = navigator.globalPrivacyControl === true || navigator.doNotTrack === '1';
+  var faberMeasurement = new URL(document.currentScript.previousElementSibling.src).searchParams.get('id');
+  var faberStoredDecision = window.dataLayer.slice().reverse().find(function (entry) {
+    return entry && entry[0] === 'consent' && entry[2] && entry[2].analytics_storage;
+  });
+  if (faberPrivacySignal || (faberStoredDecision && faberStoredDecision[2].analytics_storage !== 'granted')) {
+    window['ga-disable-' + faberMeasurement] = true;
+  }
   gtag('js', new Date());
 
   gtag('config', 'G-P2ZNZV4TNW');
@@ -15,7 +30,7 @@
 <meta charset="UTF-8">
   <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Acte necesare pentru dosarul de fonduri europene</title>
+  <title>Acte necesare fonduri europene – listă pe tip de solicitant</title>
   <meta name="description" content="Pregătește actele firmei, documentele financiare și tehnice, ofertele și declarațiile. Verifică ce lipsește înainte de depunere.">
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
   <meta name="seo-depth" content="true">
@@ -24,7 +39,7 @@
   <link rel="canonical" href="https://atelierdeconsultanta.ro/acte-necesare-fonduri-europene-nerambursabile">
   <link rel="icon" type="image/png" href="/favicon.png">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <meta property="og:title" content="Acte necesare pentru dosarul de fonduri europene">
+  <meta property="og:title" content="Acte necesare fonduri europene – listă pe tip de solicitant">
   <meta property="og:description" content="Pregătește actele firmei, documentele financiare și tehnice, ofertele și declarațiile. Verifică ce lipsește înainte de depunere.">
   <meta property="og:url" content="https://atelierdeconsultanta.ro/acte-necesare-fonduri-europene-nerambursabile">
   <meta property="og:type" content="website">
@@ -161,7 +176,7 @@
 <link rel="stylesheet" href="/assets/editorial-governance.css">
   <link rel="stylesheet" href="/assets/breadcrumbs.css">
 <meta property="og:image:alt" content="Acte necesare pentru fonduri europene nerambursabile — FABER">
-  <meta name="twitter:title" content="Acte necesare pentru dosarul de fonduri europene">
+  <meta name="twitter:title" content="Acte necesare fonduri europene – listă pe tip de solicitant">
   <meta name="twitter:description" content="Pregătește actele firmei, documentele financiare și tehnice, ofertele și declarațiile. Verifică ce lipsește înainte de depunere.">
   <meta name="twitter:image" content="https://atelierdeconsultanta.ro/og-image.jpg">
   <meta name="twitter:image:alt" content="Acte necesare pentru fonduri europene nerambursabile — FABER">
@@ -391,7 +406,7 @@
       <span class="hero-summary__item"><strong>Risc</strong><em>documente expirate</em></span>
     </div>
   </header>
-  <main class="container" id="main-content" tabindex="-1">
+  <main class="container" id="main-content" tabindex="-1"><section class="decision-guide decision-guide--standalone" aria-labelledby="decizie-proiect"><h2 id="decizie-proiect">Ce documente ceri prima dată?</h2><p>Firma cere certificatul constatator și verifică sediul și punctul de lucru. Ferma confruntă suprafețele APIA cu registrul exploatației. Instituția publică verifică actele imobilului și hotărârea pentru investiție. Pentru fiecare act notează emitentul, data emiterii, valabilitatea cerută și termenul real pentru reînnoire.</p><ul><li><a href="/resurse/descarcari/control-acte.pdf">Acte pentru depunere · PDF imprimabil, 46,4 KiB</a></li><li><a href="/resurse">Resurse descărcabile pentru pregătirea dosarului</a></li><li><a href="/ce-acte-sunt-necesare-fonduri-europene">Ce acte sunt necesare pentru fonduri europene?</a></li></ul></section>
     <article class="panel">
 <section class="design-card-grid design-card-grid--editorial" aria-label="Criterii pentru Acte necesare fonduri europene">
         <h2 class="design-card-grid__title">Repere pentru verificare</h2>

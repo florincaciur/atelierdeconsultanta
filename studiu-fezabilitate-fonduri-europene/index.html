@@ -3,7 +3,22 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-P2ZNZV4TNW"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
+  // Respect an existing refusal before initialization and later changes.
+  function gtag(){
+    var command = arguments;
+    if (command[0] === 'consent' && command[2] && command[2].analytics_storage) {
+      window['ga-disable-' + faberMeasurement] = faberPrivacySignal || command[2].analytics_storage !== 'granted';
+    }
+    dataLayer.push(command);
+  }
+  var faberPrivacySignal = navigator.globalPrivacyControl === true || navigator.doNotTrack === '1';
+  var faberMeasurement = new URL(document.currentScript.previousElementSibling.src).searchParams.get('id');
+  var faberStoredDecision = window.dataLayer.slice().reverse().find(function (entry) {
+    return entry && entry[0] === 'consent' && entry[2] && entry[2].analytics_storage;
+  });
+  if (faberPrivacySignal || (faberStoredDecision && faberStoredDecision[2].analytics_storage !== 'granted')) {
+    window['ga-disable-' + faberMeasurement] = true;
+  }
   gtag('js', new Date());
 
   gtag('config', 'G-P2ZNZV4TNW');
@@ -411,7 +426,7 @@
       <span class="hero-summary__item"><strong>Control</strong><em>coerență între soluție, buget și cerere</em></span>
       <span class="hero-summary__item"><strong>Prudență</strong><em>fără promisiuni de aprobare</em></span>
     </div>
-  </header><section class="funding-guidance" id="repere-solicitant" aria-labelledby="repere-solicitant-titlu"><h2 id="repere-solicitant-titlu">Pregătești documentația pentru un proiect DTE2 în Nord-Vest?</h2><p>Verifică întâi dacă fișa proiectului face parte din selecția parteneriatului ADR Nord-Vest. Compară apoi obiectul studiului cu livrabilele și anexele aferente fișei selectate.</p><ul><li><a href="/dte2-nord-vest-documentatii-tehnico-economice">DTE2 – parteneriat, documente și termen</a></li><li><a href="https://www.nord-vest.ro/dezvoltare-regionala/planificare-strategica/dte-v-2-0/">Selecția fișelor și a partenerilor ADR Nord-Vest</a></li></ul></section>
+  </header><section class="funding-guidance" id="repere-solicitant" aria-labelledby="repere-solicitant-titlu"><h2 id="repere-solicitant-titlu">Pregătești documentația pentru un proiect DTE2 în Nord-Vest?</h2><p>Verifică întâi dacă fișa proiectului face parte din selecția parteneriatului ADR Nord-Vest. Compară apoi obiectul studiului cu livrabilele și anexele aferente fișei selectate.</p><div class="decision-guide"><h3>Ce primești la finalul studiului de fezabilitate?</h3><p>Pentru o hală, pregătește planul terenului, capacitatea liniei și necesarul de utilități. Compară două soluții de amplasare după racorduri, costuri și durată. Studiul prezintă alternativa recomandată, indicatorii și devizul general.</p></div><ul><li><a href="/proiectare-fonduri-europene">Proiectare pentru investiții finanțate din fonduri europene</a></li><li><a href="/dte2-nord-vest-documentatii-tehnico-economice">DTE2 Nord-Vest – pregătirea documentațiilor tehnico-economice</a></li><li><a href="https://www.nord-vest.ro/dezvoltare-regionala/planificare-strategica/dte-v-2-0/">Selecția fișelor și a partenerilor ADR Nord-Vest</a></li></ul></section>
   <div class="container">
     <article class="panel">
       <section aria-labelledby="raspuns-rapid">

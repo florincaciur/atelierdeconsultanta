@@ -3,7 +3,22 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-P2ZNZV4TNW"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
+  // Respect an existing refusal before initialization and later changes.
+  function gtag(){
+    var command = arguments;
+    if (command[0] === 'consent' && command[2] && command[2].analytics_storage) {
+      window['ga-disable-' + faberMeasurement] = faberPrivacySignal || command[2].analytics_storage !== 'granted';
+    }
+    dataLayer.push(command);
+  }
+  var faberPrivacySignal = navigator.globalPrivacyControl === true || navigator.doNotTrack === '1';
+  var faberMeasurement = new URL(document.currentScript.previousElementSibling.src).searchParams.get('id');
+  var faberStoredDecision = window.dataLayer.slice().reverse().find(function (entry) {
+    return entry && entry[0] === 'consent' && entry[2] && entry[2].analytics_storage;
+  });
+  if (faberPrivacySignal || (faberStoredDecision && faberStoredDecision[2].analytics_storage !== 'granted')) {
+    window['ga-disable-' + faberMeasurement] = true;
+  }
   gtag('js', new Date());
 
   gtag('config', 'G-P2ZNZV4TNW');
@@ -458,7 +473,7 @@
       <span class="hero-summary__item"><strong>Risc</strong><em>program incompatibil</em></span>
     </div>
   </header>
-  <main class="container" id="main-content" tabindex="-1">
+  <main class="container" id="main-content" tabindex="-1"><section class="decision-guide decision-guide--standalone" aria-labelledby="decizie-proiect"><h2 id="decizie-proiect">Cum se schimbă codul 6201?</h2><p>Activitatea de realizare a software-ului la comandă trece de la CAEN Rev. 2 6201 la Rev. 3 6210. Pentru dezvoltarea unui produs propriu verifică cerințele de inovare. Pentru o firmă care cumpără software, verifică activitatea beneficiarului și procesul digitalizat.</p><ul><li><a href="https://www.onrc.ro/documente/anunturi/Corespondenta-CAEN-Rev.2-CAEN-Rev.3.pdf">ONRC · corespondența Rev. 2–Rev. 3</a></li><li><a href="/pocidif-21">PoCIDIF 2.1 – inovare pentru IMM-uri TIC</a></li><li><a href="/fonduri-europene-digitalizare">Programe pentru digitalizare și inovare</a></li></ul></section>
 <article class="panel"><section id="caen-rev3-software" aria-labelledby="caen-rev3-software-title"><h2 id="caen-rev3-software-title">Codul CAEN pentru software la comandă în Rev. 3</h2><p>ONRC indică 6210 în Rev. 3 pentru activitatea de realizare a software-ului la comandă încadrată la 6201 în Rev. 2. Pentru finanțare, verifică activitatea autorizată, versiunea CAEN cerută în apel și lista de coduri eligibile.</p><p><a href="https://www.onrc.ro/documente/caen/Monitorul_Oficial_385_CAEN_Rev.3.pdf" data-analytics-event="source_document_click" data-analytics-component="official_source" data-analytics-cta-id="source_document" data-analytics-target="https://www.onrc.ro/documente/caen/Monitorul_Oficial_385_CAEN_Rev.3.pdf">Clasificarea CAEN Rev. 3 publicată de ONRC</a></p></section>
       <h2 id="sectiune-ce-trebuie-sa-stii">Ce trebuie să știi</h2>
       <p class="intro">Pentru CAEN 6201, fondurile europene se aleg după program, regiune, investiție și documente, nu doar după denumirea codului.</p>

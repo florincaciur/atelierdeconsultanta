@@ -3,7 +3,22 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-P2ZNZV4TNW"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
+  // Respect an existing refusal before initialization and later changes.
+  function gtag(){
+    var command = arguments;
+    if (command[0] === 'consent' && command[2] && command[2].analytics_storage) {
+      window['ga-disable-' + faberMeasurement] = faberPrivacySignal || command[2].analytics_storage !== 'granted';
+    }
+    dataLayer.push(command);
+  }
+  var faberPrivacySignal = navigator.globalPrivacyControl === true || navigator.doNotTrack === '1';
+  var faberMeasurement = new URL(document.currentScript.previousElementSibling.src).searchParams.get('id');
+  var faberStoredDecision = window.dataLayer.slice().reverse().find(function (entry) {
+    return entry && entry[0] === 'consent' && entry[2] && entry[2].analytics_storage;
+  });
+  if (faberPrivacySignal || (faberStoredDecision && faberStoredDecision[2].analytics_storage !== 'granted')) {
+    window['ga-disable-' + faberMeasurement] = true;
+  }
   gtag('js', new Date());
 
   gtag('config', 'G-P2ZNZV4TNW');
@@ -15,13 +30,13 @@
 <meta charset="UTF-8">
   <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>verificare eligibilitate fonduri europene | ghid FABER</title>
+  <title>Cum verifici eligibilitatea unui proiect în trei pași</title>
   <meta name="description" content="Verifică solicitantul, codul CAEN, amplasamentul, cheltuielile, punctajul și contribuția proprie în ghidul apelului pentru care pregătești dosarul.">
   <meta name="author" content="FABER – Atelier de Consultanță">
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
   <link rel="canonical" href="https://atelierdeconsultanta.ro/cum-se-verifica-eligibilitatea-fonduri-europene">
   <meta property="og:type" content="article">
-  <meta property="og:title" content="verificare eligibilitate fonduri europene | ghid FABER">
+  <meta property="og:title" content="Cum verifici eligibilitatea unui proiect în trei pași">
   <meta property="og:description" content="Verifică solicitantul, codul CAEN, amplasamentul, cheltuielile, punctajul și contribuția proprie în ghidul apelului pentru care pregătești dosarul.">
   <meta property="og:url" content="https://atelierdeconsultanta.ro/cum-se-verifica-eligibilitatea-fonduri-europene">
   <meta property="og:image" content="https://atelierdeconsultanta.ro/assets/hero/hero-business.webp">
@@ -155,7 +170,7 @@
     @media(max-width:700px){.post-body{padding:26px 18px}.navbar-links .nav-blog,.navbar-links .nav-pgm{display:none}table{display:block;overflow-x:auto;white-space:normal}.post-container{padding-inline:16px}}
   </style>
   <link rel="stylesheet" href="/assets/see-also.css">
-<meta name="twitter:description" content="Verifică solicitantul, codul CAEN, amplasamentul, cheltuielile, punctajul și contribuția proprie în ghidul apelului pentru care pregătești dosarul."><meta name="twitter:title" content="verificare eligibilitate fonduri europene | ghid FABER">  <link rel="stylesheet" href="/assets/design-profiles.css">
+<meta name="twitter:description" content="Verifică solicitantul, codul CAEN, amplasamentul, cheltuielile, punctajul și contribuția proprie în ghidul apelului pentru care pregătești dosarul."><meta name="twitter:title" content="Cum verifici eligibilitatea unui proiect în trei pași">  <link rel="stylesheet" href="/assets/design-profiles.css">
 
 
   <link rel="stylesheet" href="/assets/breadcrumbs.css">
@@ -384,7 +399,7 @@
       <a class="btn-primary" href="/contact" data-analytics-event="cta_click" data-analytics-component="contact_cta" data-analytics-cta-id="cum_se_verifica_eligibilitatea_fonduri_europene_contact_1" data-analytics-target="/contact" data-analytics-cta-view="true" data-analytics-copy-variant="default">Verifică situatia ta</a>
       <a class="btn-secondary" href="/resurse">Vezi resursele</a>
     </div>
-</section><div class="post-container">
+</section><section class="decision-guide decision-guide--standalone" aria-labelledby="decizie-proiect"><h2 id="decizie-proiect">Cum verifici eligibilitatea în trei pași?</h2><p>1. Identifică solicitantul și activitatea autorizată. 2. Compară locul și obiectul investiției cu anexele apelului. 3. Confruntă costurile, contribuția și termenul cu documentele disponibile. Notează separat condițiile pe care încă nu le poți demonstra.</p><ul><li><a href="/metodologie-verificare-eligibilitate">Metodologia FABER pentru verificarea eligibilității</a></li><li><a href="/verificare-eligibilitate-fonduri-europene">Verificare inițială a eligibilității proiectului</a></li></ul></section><div class="post-container">
     <article class="post-body">
 
 

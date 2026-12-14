@@ -3,7 +3,22 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-P2ZNZV4TNW"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
+  // Respect an existing refusal before initialization and later changes.
+  function gtag(){
+    var command = arguments;
+    if (command[0] === 'consent' && command[2] && command[2].analytics_storage) {
+      window['ga-disable-' + faberMeasurement] = faberPrivacySignal || command[2].analytics_storage !== 'granted';
+    }
+    dataLayer.push(command);
+  }
+  var faberPrivacySignal = navigator.globalPrivacyControl === true || navigator.doNotTrack === '1';
+  var faberMeasurement = new URL(document.currentScript.previousElementSibling.src).searchParams.get('id');
+  var faberStoredDecision = window.dataLayer.slice().reverse().find(function (entry) {
+    return entry && entry[0] === 'consent' && entry[2] && entry[2].analytics_storage;
+  });
+  if (faberPrivacySignal || (faberStoredDecision && faberStoredDecision[2].analytics_storage !== 'granted')) {
+    window['ga-disable-' + faberMeasurement] = true;
+  }
   gtag('js', new Date());
 
   gtag('config', 'G-P2ZNZV4TNW');
@@ -462,7 +477,7 @@
       <span class="hero-summary__item"><strong>Risc</strong><em>eligibilitate neconfirmata</em></span>
     </div>
   </header>
-  <main class="container" id="main-content" tabindex="-1">
+  <main class="container" id="main-content" tabindex="-1"><section class="decision-guide decision-guide--standalone" aria-labelledby="decizie-proiect"><h2 id="decizie-proiect">Cum lucrăm pentru un proiect în București?</h2><p>Analiza pornește de la adresa investiției și activitatea efectivă. Putem examina electronic actele firmei, oferta și bugetul. Pentru lucrări, stabilim separat necesitatea unei vizite la amplasament. Verifică dacă apelul acoperă Bucureștiul sau numai anumite localități din Ilfov.</p><ul><li><a href="/fonduri-europene-bucuresti">Fonduri europene București-Ilfov: programe și apeluri</a></li><li><a href="/contact">Trimite datele proiectului</a></li></ul></section>
     <article class="panel">
       <h2>Ce trebuie să știi</h2>
       <p class="intro">Pentru consultanță privind o investiție în București sau Ilfov, pregătește activitatea firmei, locul implementării, bugetul și documentele disponibile. Verificarea pornește de la regulile apelului și de la amplasamentul real al proiectului. Serviciile pot include analiza inițială, dosarul, clarificările și implementarea, în limitele contractului. Dacă încă alegi finanțarea, consultă mai întâi orientarea pentru București-Ilfov și verifică separat programele regionale și cele naționale.</p>

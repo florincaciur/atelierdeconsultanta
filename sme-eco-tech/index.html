@@ -3,7 +3,22 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-P2ZNZV4TNW"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
+  // Respect an existing refusal before initialization and later changes.
+  function gtag(){
+    var command = arguments;
+    if (command[0] === 'consent' && command[2] && command[2].analytics_storage) {
+      window['ga-disable-' + faberMeasurement] = faberPrivacySignal || command[2].analytics_storage !== 'granted';
+    }
+    dataLayer.push(command);
+  }
+  var faberPrivacySignal = navigator.globalPrivacyControl === true || navigator.doNotTrack === '1';
+  var faberMeasurement = new URL(document.currentScript.previousElementSibling.src).searchParams.get('id');
+  var faberStoredDecision = window.dataLayer.slice().reverse().find(function (entry) {
+    return entry && entry[0] === 'consent' && entry[2] && entry[2].analytics_storage;
+  });
+  if (faberPrivacySignal || (faberStoredDecision && faberStoredDecision[2].analytics_storage !== 'granted')) {
+    window['ga-disable-' + faberMeasurement] = true;
+  }
   gtag('js', new Date());
 
   gtag('config', 'G-P2ZNZV4TNW');
@@ -73,7 +88,7 @@
           "@id": "https://atelierdeconsultanta.ro/sme-eco-tech#official-source"
         }
       ],
-      "dateModified": "2026-11-29",
+      "dateModified": "2026-12-14",
       "datePublished": "2026-11-09",
       "description": "Verifică eligibilitatea microîntreprinderii după eliminarea pragului de cifră de afaceri, condițiile pentru codul CAEN și termenul înscrierii la SME Eco-Tech.",
       "inLanguage": "ro-RO",
@@ -213,7 +228,7 @@
   <script src="/assets/long-form-layout.js?v=20260909-1" defer="" data-long-form-layout-script="p1_09"></script>
   <script src="/assets/lead-attribution.js" defer></script>
   <script src="/assets/analytics-events.js" defer></script>
-</head><body class="program-showcase-page page-family-program" data-page-type="program" data-program-id="sme-eco-tech" data-publication-state="public" data-program-registry="config/seo-programs.json#programs" data-program-status="apel_deschis" data-status-label="Înscrieri până la 30 decembrie 2026, ora 20:00" data-verified-at="2026-11-29" data-source-url="https://economie.gov.ro/termenul-de-inscriere-in-cadrul-programului-sme-eco-tech-se-prelungeste-pana-la-30-decembrie-2026/" data-analytics-page-type="program" data-analytics-program-slug="sme-eco-tech" data-analytics-program-family="antreprenoriat" data-editorial-record="sme-eco-tech" data-governance-state="public" data-editorial-verified-at="2026-11-29" data-date-modified="2026-11-29" data-date-published="2026-11-09" data-official-source-updated-at="2026-10-30" data-site-immersive="faber-20260901" data-long-form-page="true" data-long-form-type="program" data-long-form-word-count="1919">
+</head><body class="program-showcase-page page-family-program" data-page-type="program" data-program-id="sme-eco-tech" data-publication-state="public" data-program-registry="config/seo-programs.json#programs" data-program-status="apel_deschis" data-status-label="Înscrieri până la 30 decembrie 2026, ora 20:00" data-verified-at="2026-11-29" data-source-url="https://economie.gov.ro/termenul-de-inscriere-in-cadrul-programului-sme-eco-tech-se-prelungeste-pana-la-30-decembrie-2026/" data-analytics-page-type="program" data-analytics-program-slug="sme-eco-tech" data-analytics-program-family="antreprenoriat" data-editorial-record="sme-eco-tech" data-governance-state="public" data-editorial-verified-at="2026-11-29" data-date-modified="2026-12-14" data-date-published="2026-11-09" data-official-source-updated-at="2026-10-30" data-site-immersive="faber-20260901" data-long-form-page="true" data-long-form-type="program" data-long-form-word-count="1919">
 <a class="skip-link global-skip-link" href="#main-content">Sari la conținut</a>
 <!-- GLOBAL_HEADER_START --><link rel="stylesheet" href="/assets/global-header.css?v=20261110-1">
 <nav id="navbar" aria-label="Navigare principală" data-navigation-config="config/main-navigation.json">
@@ -418,7 +433,7 @@
 <main id="main-content" tabindex="-1" data-long-form-layout="wide" data-long-form-content="true">
   <section class="program-hero program-hero--immersive program-visual" aria-labelledby="program-title" data-program-visual="immersive-verification" data-program-family="antreprenoriat" data-active-step="1" data-immersive-card>
     <div class="program-hero__content">
-<p class="program-eyebrow">Programul de Cooperare Elvețiano-Român · MEDAT</p><h1 id="program-title">SME Eco-Tech 2026: ghid, cod CAEN, grant și credit</h1><div class="funding-choices" data-funding-choices><a class="funding-jump" href="https://legislatie.just.ro/Public/DetaliiDocument/299281">Procedura consolidată SME Eco-Tech</a></div><p class="program-lead">IMM-urile din România pot finanța echipamente verzi și digitale printr-un grant de până la 267.240 lei, combinat cu un credit de la o bancă parteneră. Termenul anunțat pentru înscriere este 30 decembrie 2026, ora 20:00.</p>
+<p class="program-eyebrow">Programul de Cooperare Elvețiano-Român · MEDAT</p><h1 id="program-title">SME Eco-Tech 2026: ghid, cod CAEN, grant și credit</h1><div class="funding-choices" data-funding-choices><a class="funding-jump" href="https://legislatie.just.ro/Public/DetaliiDocument/299281">Procedură</a> <a class="funding-jump" href="https://legislatie.just.ro/Public/DetaliiDocumentAfis/313400">Ordinul 1.241</a> <a class="funding-jump" href="https://legislatie.just.ro/Public/DetaliiDocumentAfis/315832">Ordinul 1.773</a></div><p class="program-lead">IMM-urile din România pot finanța echipamente verzi și digitale printr-un grant de până la 267.240 lei, combinat cu un credit de la o bancă parteneră. Termenul anunțat pentru înscriere este 30 decembrie 2026, ora 20:00.</p>
       <div class="program-status" data-program-status="apel_deschis"><span aria-hidden="true"></span>Înscrieri până la 30 decembrie 2026, ora 20:00</div>
       <div class="program-hero__actions"><a class="program-button program-button--primary" href="/contact#program_slug=sme-eco-tech" data-analytics-event="cta_click" data-analytics-component="contact_cta" data-analytics-cta-id="sme_eco_tech_contact_1" data-analytics-target="/contact" data-analytics-cta-view="true" data-analytics-copy-variant="default">Verifică proiectul</a><a class="program-button" href="#raspuns-rapid">Vezi condițiile</a></div>
     </div>
@@ -458,7 +473,7 @@
     </div>
   </div>
   <!-- PROGRAM_HERO_VISUAL_END -->
-</section><section class="funding-guidance" id="repere-solicitant" aria-labelledby="repere-solicitant-titlu"><h2 id="repere-solicitant-titlu">Cum verific aportul finanțat prin credit și investiția eligibilă înainte de solicitare?</h2><p>Pornește de la valoarea eligibilă a investiției și verifică pragurile din procedura SME Eco-Tech. Proiectul minim este de 668.100 lei. Grantul poate acoperi până la 40%, în limita a 267.240 lei, iar creditul de la o bancă parteneră acoperă cel puțin 60%. Banca decide acordarea creditului după analiza financiară.</p><p>Exemplu ipotetic la valoarea minimă eligibilă de 668.100 lei. Cu grantul maxim de 267.240 lei, diferența de finanțat este 400.860 lei. FABER poate compara ofertele cu activitatea eligibilă și poate modela rambursarea, contribuția firmei și costurile neeligibile. Înainte de cerere verifică procedura modificată și condițiile băncii.</p><ul><li><a href="https://legislatie.just.ro/Public/DetaliiDocumentAfis/313400">Ordinul nr. 1.241/2026, art. I</a></li><li><a href="https://legislatie.just.ro/Public/DetaliiDocument/299281">Procedura consolidată SME Eco-Tech</a></li><li><a href="https://legislatie.just.ro/Public/DetaliiDocumentAfis/315832">Modificarea procedurii prin Ordinul nr. 1.773/2026</a></li><li><a href="https://economie.gov.ro/termenul-de-inscriere-in-cadrul-programului-sme-eco-tech-se-prelungeste-pana-la-30-decembrie-2026/">MEDAT · termenul SME Eco-Tech și structura sprijinului financiar</a></li><li><a href="/plan-de-afaceri-fonduri-europene">Plan de afaceri și structură de finanțare pentru SME Eco-Tech</a></li><li><a href="/contact">Solicită verificarea investiției și a structurii de finanțare</a></li></ul><section id="servicii-faber" aria-labelledby="titlu-servicii-faber"><h3 id="titlu-servicii-faber">Servicii FABER pentru acest program</h3><details><summary>Consultanță pentru pregătirea dosarului de finanțare</summary><p>Corelăm planul investiției și bugetul cu structura de finanțare prin grant și credit. Pregătim documentele proiectului și informațiile solicitate de banca parteneră.</p></details><details><summary>Consultanță și management în implementarea proiectului</summary><p>Urmărim separat utilizarea creditului și justificarea grantului pe baza documentelor de achiziție, plată și recepție.</p></details><details><summary>Consultanță în achiziții publice și proceduri pentru beneficiari privați</summary><p>Pentru echipamentele și tehnologiile prevăzute în planul finanțat, stabilim procedura de achiziție aplicabilă beneficiarului. Pentru beneficiarii privați pregătim cerințele, documentele de selecție și dosarul achiziției după regulile finanțatorului. Asistența în achiziții publice se aplică atunci când beneficiarul are această obligație.</p></details><details><summary>Proiectare pentru sisteme de stocare a energiei</summary><p>Pentru un proiect de eficiență energetică, analizăm încadrarea bateriei înainte de a elabora soluția de stocare. Dimensionarea pornește de la consum și de la tema beneficiarului. FABER PUBLISHING întocmește ca proiectant general documentația din faza contractată, SF, PTh sau DDE.</p></details><ul><li><a href="/contact">Solicită o ofertă prin formular</a></li><li><a href="/contact" data-whatsapp-dialog-open aria-haspopup="dialog" aria-controls="eligibility-whatsapp-dialog">Discută pe WhatsApp</a></li></ul></section></section>
+</section><section class="funding-guidance" id="repere-solicitant" aria-labelledby="repere-solicitant-titlu"><h2 id="repere-solicitant-titlu">Cum verific aportul finanțat prin credit și investiția eligibilă înainte de solicitare?</h2><p>Pornește de la valoarea eligibilă a investiției și verifică pragurile din procedura SME Eco-Tech. Proiectul minim este de 668.100 lei. Grantul poate acoperi până la 40%, în limita a 267.240 lei, iar creditul de la o bancă parteneră acoperă cel puțin 60%. Banca decide acordarea creditului după analiza financiară.</p><div class="decision-guide"><h3>Bugetul prezentat băncii</h3><p>Exemplu cu 668.100 lei eligibili, 267.240 lei grant și 400.860 lei credit. Dacă firma plătește separat TVA de 140.301 lei, calculată ipotetic la 21%, necesarul brut ajunge la 808.401 lei. Verifică regimul TVA, codul CAEN și economia de energie estimată în kWh/an față de consumul documentat.</p></div><ul><li><a href="https://legislatie.just.ro/Public/DetaliiDocumentAfis/313400">Ordinul nr. 1.241/2026, art. I</a></li><li><a href="https://legislatie.just.ro/Public/DetaliiDocument/299281">Procedura consolidată SME Eco-Tech</a></li><li><a href="https://legislatie.just.ro/Public/DetaliiDocumentAfis/315832">Modificarea procedurii prin Ordinul nr. 1.773/2026</a></li><li><a href="https://economie.gov.ro/termenul-de-inscriere-in-cadrul-programului-sme-eco-tech-se-prelungeste-pana-la-30-decembrie-2026/">MEDAT · termenul SME Eco-Tech și structura sprijinului financiar</a></li><li><a href="/plan-de-afaceri-fonduri-europene">Plan de afaceri și structură de finanțare pentru SME Eco-Tech</a></li><li><a href="/fonduri-europene-imm">Programe pentru antreprenoriat și inițiative GAL</a></li><li><a href="/metodologie-verificare-eligibilitate">Cum verifică FABER dosarul</a></li></ul><section id="servicii-faber" aria-labelledby="titlu-servicii-faber"><h3 id="titlu-servicii-faber">Servicii FABER pentru acest program</h3><details><summary>Consultanță pentru pregătirea dosarului de finanțare</summary><p>Corelăm planul investiției și bugetul cu structura de finanțare prin grant și credit. Pregătim documentele proiectului și informațiile solicitate de banca parteneră.</p></details><details><summary>Consultanță și management în implementarea proiectului</summary><p>Urmărim separat utilizarea creditului și justificarea grantului pe baza documentelor de achiziție, plată și recepție.</p></details><details><summary>Consultanță în achiziții publice și proceduri pentru beneficiari privați</summary><p>Pentru echipamentele și tehnologiile prevăzute în planul finanțat, stabilim procedura de achiziție aplicabilă beneficiarului. Pentru beneficiarii privați pregătim cerințele, documentele de selecție și dosarul achiziției după regulile finanțatorului. Asistența în achiziții publice se aplică atunci când beneficiarul are această obligație.</p></details><details><summary>Fișa financiară pentru bancă</summary><p>Înaintea analizei bancare, centralizăm grantul, împrumutul, aportul firmei și costurile suplimentare.</p></details><ul><li><a href="/contact" data-analytics-event="cta_click" data-analytics-cta-id="program_offer">Solicită o ofertă prin formular</a></li><li><a href="/contact" data-whatsapp-dialog-open aria-haspopup="dialog" aria-controls="eligibility-whatsapp-dialog">Discută pe WhatsApp</a></li></ul></section></section>
   <section class="program-metrics" aria-label="Repere de finanțare"><div><strong>267.240 lei</strong><span>grant maxim pe beneficiar</span></div><div><strong>400.860 lei</strong><span>credit bancar minim · cel puțin 60%</span></div><div><strong>668.100 lei</strong><span>valoare eligibilă minimă a proiectului</span></div><div><strong>30 decembrie 2026</strong><span>termen de înscriere, ora 20:00</span></div></section>
 
 
@@ -576,7 +591,7 @@
 <!-- EDITORIAL_GOVERNANCE_START -->
 <section class="editorial-governance" aria-label="Autor, sursă și actualizări" data-editorial-record="sme-eco-tech" data-governance-state="public">
   <p class="editorial-governance__byline">Material de FABER – Atelier de Consultanță. <a href="/metodologie-verificare-eligibilitate#metodologie-editoriala">Cum verificăm informațiile</a>.</p>
-  <p>Pagina a fost actualizată la <time datetime="2026-11-29">2026-11-29</time>. Publicat la <time datetime="2026-11-09">2026-11-09</time>.</p>
+  <p>Pagina a fost actualizată la <time datetime="2026-12-14">2026-12-14</time>. Publicat la <time datetime="2026-11-09">2026-11-09</time>.</p>
   <dl class="editorial-governance__sources">
     <div><dt>Document consultat</dt> <dd><a href="https://economie.gov.ro/termenul-de-inscriere-in-cadrul-programului-sme-eco-tech-se-prelungeste-pana-la-30-decembrie-2026/" target="_blank" rel="noopener noreferrer" data-analytics-event="source_document_click" data-analytics-component="editorial_governance" data-analytics-cta-id="official_source">Comunicarea MEDAT din 22.09.2026 de prelungire a înscrierilor până la 30.12.2026, ora 20:00</a></dd></div>
     <div><dt>Sursă verificată la</dt> <dd><time datetime="2026-11-29">2026-11-29</time>. <span>Sursa oficială a fost actualizată la <time datetime="2026-10-30">2026-10-30</time>.</span></dd></div>
@@ -584,10 +599,10 @@
   <details id="editorial-changelog-sme-eco-tech" class="editorial-governance__changelog">
     <summary>Istoricul modificărilor</summary>
     <ol>
+      <li><time datetime="2026-12-14">2026-12-14</time> · Exemplu de verificare pentru solicitant. Bugetul prezentat băncii.</li>
       <li><time datetime="2026-11-29">2026-11-29</time> · Înscrierile continuă până la 30 decembrie 2026, ora 20:00. Procedura actualizată permite și activități CAEN secundare eligibile.</li>
       <li><time datetime="2026-11-25">2026-11-25</time> · Verificate procedura consolidată, ordinele și prelungirea înscrierii. Adăugate răspunsuri despre ghid, CAEN, înscriere, grant și credit, cu surse și exemplu de calcul.</li>
       <li><time datetime="2026-11-10">2026-11-10</time> · Calendarul de depunere și documentele oficiale au fost precizate după reverificarea surselor.</li>
-      <li><time datetime="2026-11-09">2026-11-09</time> · Publicate calendarul, eligibilitatea, mecanismul grant–credit și modificările procedurii până la Ordinul nr. 1.773/2026.</li>
     </ol>
   </details>
 </section>

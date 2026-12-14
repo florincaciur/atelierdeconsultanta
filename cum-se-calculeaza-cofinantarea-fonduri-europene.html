@@ -3,7 +3,22 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-P2ZNZV4TNW"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
+  // Respect an existing refusal before initialization and later changes.
+  function gtag(){
+    var command = arguments;
+    if (command[0] === 'consent' && command[2] && command[2].analytics_storage) {
+      window['ga-disable-' + faberMeasurement] = faberPrivacySignal || command[2].analytics_storage !== 'granted';
+    }
+    dataLayer.push(command);
+  }
+  var faberPrivacySignal = navigator.globalPrivacyControl === true || navigator.doNotTrack === '1';
+  var faberMeasurement = new URL(document.currentScript.previousElementSibling.src).searchParams.get('id');
+  var faberStoredDecision = window.dataLayer.slice().reverse().find(function (entry) {
+    return entry && entry[0] === 'consent' && entry[2] && entry[2].analytics_storage;
+  });
+  if (faberPrivacySignal || (faberStoredDecision && faberStoredDecision[2].analytics_storage !== 'granted')) {
+    window['ga-disable-' + faberMeasurement] = true;
+  }
   gtag('js', new Date());
 
   gtag('config', 'G-P2ZNZV4TNW');
@@ -375,7 +390,7 @@
 
 <main id="main-content" tabindex="-1"><section class="post-hero hero--editorial" data-design-family="editorial">
     <span class="post-category">Buget proiect</span>
-    <h1 class="post-title">Cum se calculează cofinanțarea la fonduri europene</h1>
+    <h1 class="post-title">Cum se calculează cofinanțarea la fonduri europene</h1><a class="funding-jump" href="#calculator-cofinantare">Începe calculul</a>
     <p class="post-excerpt">Cofinanțarea este partea din proiect pe care beneficiarul o acoperă din surse proprii sau credit. Calculul exact depinde de ghidul apelului.</p>
     <div class="post-meta">
       <span>Actualizat: 20 mai 2026</span>
@@ -387,7 +402,7 @@
       <a class="btn-primary" href="/contact" data-analytics-event="cta_click" data-analytics-component="contact_cta" data-analytics-cta-id="cum_se_calculeaza_cofinantarea_fonduri_europene_contact_1" data-analytics-target="/contact" data-analytics-cta-view="true" data-analytics-copy-variant="default">Verifică situatia ta</a>
       <a class="btn-secondary" href="/resurse">Vezi resursele</a>
     </div>
-</section><div class="post-container">
+</section><div class="post-container"><section class="decision-guide decision-guide--standalone" aria-labelledby="decizie-proiect"><h2 id="decizie-proiect">Ce introduci în calculator?</h2><p>Completează suma eligibilă, procentul de sprijin, plafonul și costurile excluse. Pentru 100.000 lei eligibili, 60% sprijin și 15.000 lei neeligibili, contribuția eligibilă este 40.000 lei. Dacă plătești integral înainte de decontare, poți avea nevoie temporar de 115.000 lei, fără alte taxe.</p><ul><li><a href="/intrebari/cum-se-calculeaza-cofinantarea-la-fonduri-europene">Cum se calculează cofinanțarea la fonduri europene?</a></li></ul></section>
     <article class="post-body">
 
 

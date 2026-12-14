@@ -3,7 +3,22 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-P2ZNZV4TNW"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
+  // Respect an existing refusal before initialization and later changes.
+  function gtag(){
+    var command = arguments;
+    if (command[0] === 'consent' && command[2] && command[2].analytics_storage) {
+      window['ga-disable-' + faberMeasurement] = faberPrivacySignal || command[2].analytics_storage !== 'granted';
+    }
+    dataLayer.push(command);
+  }
+  var faberPrivacySignal = navigator.globalPrivacyControl === true || navigator.doNotTrack === '1';
+  var faberMeasurement = new URL(document.currentScript.previousElementSibling.src).searchParams.get('id');
+  var faberStoredDecision = window.dataLayer.slice().reverse().find(function (entry) {
+    return entry && entry[0] === 'consent' && entry[2] && entry[2].analytics_storage;
+  });
+  if (faberPrivacySignal || (faberStoredDecision && faberStoredDecision[2].analytics_storage !== 'granted')) {
+    window['ga-disable-' + faberMeasurement] = true;
+  }
   gtag('js', new Date());
 
   gtag('config', 'G-P2ZNZV4TNW');
@@ -409,7 +424,7 @@
       <a class="btn btn-primary" href="/verificare-eligibilitate-fonduri-europene">Verifică eligibilitatea</a>
       <a class="btn btn-secondary" href="/surse-oficiale-fonduri-europene">Vezi surse oficiale</a>
     </div>
-    </header><section class="funding-guidance" id="repere-solicitant" aria-labelledby="repere-solicitant-titlu"><h2 id="repere-solicitant-titlu">Ce costuri pot apărea într-o ofertă ERP și cum le dovedesc?</h2><p>O ofertă ERP poate separa licența, implementarea și instruirea. Identifică pentru fiecare ce primește firma, perioada și dovada recepției, apoi verifică în ghidul apelului dacă poziția poate fi inclusă în buget.</p><p>Pentru licență, păstrează dreptul de utilizare. Pentru configurare, cere testul unui flux executat. Pentru instruire, păstrează agenda și dovada participării. Confruntă separat cele trei poziții cu ghidul apelului.</p><ul><li><a href="https://mfe.gov.ro/ghidul-specific-conditii-de-accesare-a-fondurilor-europene-aferente-planului-national-de-redresare-si-rezilienta-in-cadrul-apelului-de-proiecte-digitalizarea-imm-urilor-grant-de-pana-la-100-000-e/">ghidul specific MIPE</a></li><li><a href="/cheltuieli-eligibile-digitalizare-imm">Cheltuieli pentru Digitalizare IMM: ce justifici înainte de buget</a></li></ul></section>
+    </header><section class="funding-guidance" id="repere-solicitant" aria-labelledby="repere-solicitant-titlu"><h2 id="repere-solicitant-titlu">Ce costuri pot apărea într-o ofertă ERP și cum le dovedesc?</h2><p>O ofertă ERP poate separa licența, implementarea și instruirea. Identifică pentru fiecare ce primește firma, perioada și dovada recepției, apoi verifică în ghidul apelului dacă poziția poate fi inclusă în buget.</p><div class="decision-guide"><h3>Se poate include un ERP în proiect?</h3><p>Da, dacă ghidul permite soluția pentru activitatea finanțată și poți demonstra utilizarea. Prezintă separat licențele, configurarea și migrarea datelor. Pentru alegerea între ERP și CRM, pornește de la procesul pe care îl schimbi.</p></div><p>Pentru licență, păstrează dreptul de utilizare. Pentru configurare, cere testul unui flux executat. Pentru instruire, păstrează agenda și dovada participării. Confruntă separat cele trei poziții cu ghidul apelului.</p><ul><li><a href="/cheltuieli-eligibile-digitalizare-imm">Cheltuieli pentru Digitalizare IMM: ce justifici înainte de buget</a></li><li><a href="/digitalizare-imm-erp-crm-cloud">ERP, CRM și cloud în proiectele de digitalizare IMM</a></li><li><a href="https://mfe.gov.ro/ghidul-specific-conditii-de-accesare-a-fondurilor-europene-aferente-planului-national-de-redresare-si-rezilienta-in-cadrul-apelului-de-proiecte-digitalizarea-imm-urilor-grant-de-pana-la-100-000-e/">ghidul specific MIPE</a></li></ul></section>
   <div class="container">
 <p class="source-note" data-finantare-sursa="2026-11-29">Încadrarea cheltuielilor depinde de apel. Pentru proiectele PNRR contractate, folosește ghidul MIPE împreună cu modificările aferente. <a href="https://fonduri-structurale-media.s3.eu-central-1.amazonaws.com/Ordinul_nr_964_din_23_06_2026_88463a5e4f.pdf" data-analytics-event="source_document_click" data-analytics-component="official_source" data-analytics-cta-id="source_document" data-analytics-target="https://fonduri-structurale-media.s3.eu-central-1.amazonaws.com/Ordinul_nr_964_din_23_06_2026_88463a5e4f.pdf">Ordinul MIPE nr. 964/23.06.2026 (PDF)</a>.</p>
     <article class="panel">

@@ -188,3 +188,34 @@ body[data-site-immersive] main:has(> .post-container):has(> .funding-guidance) {
 .micro-evidence input { width: auto; flex: none; }
 .micro-evidence output { display: block; font-weight: 700; margin-top: .75rem; }
 @media print { .funding-table { overflow: visible; } .funding-guidance:has(table) { break-inside: auto; } }
+
+/* Repere de decizie și documente */
+.decision-guide, .funding-guidance .decision-guide {
+  box-sizing:border-box; margin:1.15rem auto; padding:clamp(1rem,3vw,1.65rem);
+  border-inline-start:.26rem solid #b75619; border-radius:.45rem; color:#152e43;
+  background:#f0f7f6; text-align:left; overflow-wrap:anywhere; min-width:0;
+}
+.decision-guide--standalone {width:min(100%,68rem)}
+.decision-guide :is(h2,h3,p,li,dt,dd,label) {color:#152e43!important; text-shadow:none; max-width:76ch;line-height:1.55}
+.decision-guide :is(h2,h3){margin:0 0 .4rem; font-size:clamp(1.15rem,2.1vw,1.5rem);line-height:1.24}
+.decision-guide dt {font-weight:700}
+.decision-guide :is(ul,ol){padding-inline-start:1.25rem}
+.decision-guide a,.funding-guidance .decision-guide a {color:#07576a!important; text-decoration:underline; text-underline-offset:.2em; display:inline-block; padding-block:.38rem}
+.decision-guide a:focus-visible, .decision-guide :is(select,input):focus-visible {outline:3px solid #aa4200;outline-offset:3px}
+.decision-guide input,.decision-guide select{display:block;color:#162944;background:#fff;box-sizing:border-box;border:1px solid #527280;border-radius:.35rem;min-height:44px;width:100%;padding:.55rem;font:inherit}
+.decision-guide [hidden], [data-faber-hidden]{display:none!important}
+.decision-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:.75rem;list-style:none;padding:0!important}
+.decision-grid li{border:1px solid #c8dedd;background:#fff;padding:.85rem;border-radius:.45rem}
+.decision-grid small{display:block;font:inherit;font-size:.92em;color:#3b5363}
+.decision-guide details summary {cursor:pointer;min-height:44px;font-weight:bold}
+.decision-guide .season {display:grid;grid-template-columns:2.5rem 1fr 5.2rem;align-items:center;gap:.45rem;font-size:.9rem}
+.season i,.season b{display:block;height:.5rem;background:#16566c}
+.season b{background:#b75619;margin-block:.1rem .42rem}
+.funding-choices{flex-wrap:wrap}
+.funding-choices .funding-jump{min-height:36px;display:inline-flex;align-items:center;overflow-wrap:anywhere}
+.program-hero .program-lead, .program-hero [data-funding-choices] {overflow-wrap:anywhere}
+@media (max-width:640px) {
+  .decision-guide--standalone {width:calc(100% - 1rem)}
+  .funding-main .funding-choices{gap:.4rem}
+  .funding-main .funding-choices .funding-jump{font-size:.92rem;margin:0}
+}

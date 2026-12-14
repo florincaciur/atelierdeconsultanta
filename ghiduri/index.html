@@ -3,7 +3,22 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-P2ZNZV4TNW"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
+  // Respect an existing refusal before initialization and later changes.
+  function gtag(){
+    var command = arguments;
+    if (command[0] === 'consent' && command[2] && command[2].analytics_storage) {
+      window['ga-disable-' + faberMeasurement] = faberPrivacySignal || command[2].analytics_storage !== 'granted';
+    }
+    dataLayer.push(command);
+  }
+  var faberPrivacySignal = navigator.globalPrivacyControl === true || navigator.doNotTrack === '1';
+  var faberMeasurement = new URL(document.currentScript.previousElementSibling.src).searchParams.get('id');
+  var faberStoredDecision = window.dataLayer.slice().reverse().find(function (entry) {
+    return entry && entry[0] === 'consent' && entry[2] && entry[2].analytics_storage;
+  });
+  if (faberPrivacySignal || (faberStoredDecision && faberStoredDecision[2].analytics_storage !== 'granted')) {
+    window['ga-disable-' + faberMeasurement] = true;
+  }
   gtag('js', new Date());
 
   gtag('config', 'G-P2ZNZV4TNW');
@@ -412,7 +427,7 @@
       <span class="hero-summary__item"><strong>Risc</strong><em>informații expirate</em></span>
     </div>
   </header>
-  <main class="container" id="main-content" tabindex="-1">
+  <main class="container" id="main-content" tabindex="-1"><section class="decision-guide decision-guide--standalone" aria-labelledby="decizie-proiect"><h2 id="decizie-proiect">De ce ghid ai nevoie acum?</h2><p>Înainte de investiție, verifică solicitantul și activitatea. Pentru depunere, pregătește bugetul și documentele. Dacă ai contract, urmărește recepția și plata. În decembrie 2026, ghidul consultativ DR-26 și versiunea 3 PAP privesc pregătirea proiectului.</p><ul><li><a href="/cum-se-verifica-eligibilitatea-fonduri-europene">Cum se verifică eligibilitatea pentru fonduri europene</a></li><li><a href="/acte-necesare-fonduri-europene-nerambursabile">Acte necesare pentru fonduri europene nerambursabile</a></li><li><a href="/cum-se-calculeaza-cofinantarea-fonduri-europene#calculator-cofinantare">Calculează contribuția</a></li><li><a href="/management-proiecte-fonduri-europene">Managementul proiectelor finanțate din fonduri europene</a></li><li><a href="/dr26-afir-irigatii">DR-26 AFIR pentru sisteme locale de irigații</a></li><li><a href="/pap-2-2-1-procesare-peste">PAP 2.2.1 pentru procesarea peștelui și a produselor de acvacultură</a></li></ul></section>
     <article class="panel">
 <section class="design-card-grid design-card-grid--editorial" aria-label="Criterii pentru Ghiduri fonduri europene">
         <h2 class="design-card-grid__title">Repere pentru verificare</h2>

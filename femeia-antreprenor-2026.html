@@ -3,7 +3,22 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-P2ZNZV4TNW"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
+  // Respect an existing refusal before initialization and later changes.
+  function gtag(){
+    var command = arguments;
+    if (command[0] === 'consent' && command[2] && command[2].analytics_storage) {
+      window['ga-disable-' + faberMeasurement] = faberPrivacySignal || command[2].analytics_storage !== 'granted';
+    }
+    dataLayer.push(command);
+  }
+  var faberPrivacySignal = navigator.globalPrivacyControl === true || navigator.doNotTrack === '1';
+  var faberMeasurement = new URL(document.currentScript.previousElementSibling.src).searchParams.get('id');
+  var faberStoredDecision = window.dataLayer.slice().reverse().find(function (entry) {
+    return entry && entry[0] === 'consent' && entry[2] && entry[2].analytics_storage;
+  });
+  if (faberPrivacySignal || (faberStoredDecision && faberStoredDecision[2].analytics_storage !== 'granted')) {
+    window['ga-disable-' + faberMeasurement] = true;
+  }
   gtag('js', new Date());
 
   gtag('config', 'G-P2ZNZV4TNW');
@@ -15,7 +30,7 @@
 <meta charset="UTF-8">
   <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Femeia Antreprenor 2024 – cum verifici rezultatul după RUE</title>
+  <title>Femeia Antreprenor – rezultate RUE 2024 și ediția 2026</title>
   <meta name="description" content="Caută numărul RUE în lista finală a ediției 2024. Vezi ce dovedește poziția în listă și unde se publică informații despre o ediție ulterioară.">
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
   <meta name="seo-depth" content="true">
@@ -24,14 +39,14 @@
   <link rel="canonical" href="https://atelierdeconsultanta.ro/femeia-antreprenor-2026">
   <link rel="icon" type="image/png" href="/favicon.png">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <meta property="og:title" content="Femeia Antreprenor 2024 – cum verifici rezultatul după RUE">
+  <meta property="og:title" content="Femeia Antreprenor – rezultate RUE 2024 și ediția 2026">
   <meta property="og:description" content="Caută numărul RUE în lista finală a ediției 2024. Vezi ce dovedește poziția în listă și unde se publică informații despre o ediție ulterioară.">
   <meta property="og:url" content="https://atelierdeconsultanta.ro/femeia-antreprenor-2026">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://atelierdeconsultanta.ro/assets/share/femeia-antreprenor-2026.jpg">
   <meta property="og:image:alt" content="Femeia Antreprenor 2024 – cum verifici rezultatul după RUE">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Femeia Antreprenor 2024 – cum verifici rezultatul după RUE">
+  <meta name="twitter:title" content="Femeia Antreprenor – rezultate RUE 2024 și ediția 2026">
   <meta name="twitter:description" content="Caută numărul RUE în lista finală a ediției 2024. Vezi ce dovedește poziția în listă și unde se publică informații despre o ediție ulterioară.">
   <meta name="twitter:image" content="https://atelierdeconsultanta.ro/assets/share/femeia-antreprenor-2026.jpg">
   <meta name="twitter:image:alt" content="Femeia Antreprenor 2024 – cum verifici rezultatul după RUE">
@@ -94,7 +109,7 @@
           "@id": "https://atelierdeconsultanta.ro/femeia-antreprenor-2026#official-source"
         }
       ],
-      "dateModified": "2026-11-29",
+      "dateModified": "2026-12-14",
       "description": "Caută numărul RUE în lista finală a ediției 2024. Vezi ce dovedește poziția în listă și unde se publică informații despre o ediție ulterioară.",
       "inLanguage": "ro-RO",
       "isPartOf": {
@@ -153,7 +168,7 @@
           "@id": "https://atelierdeconsultanta.ro/femeia-antreprenor-2026#official-source"
         }
       ],
-      "dateModified": "2026-11-29",
+      "dateModified": "2026-12-14",
       "description": "Caută numărul RUE în lista finală a ediției 2024. Vezi ce dovedește poziția în listă și unde se publică informații despre o ediție ulterioară.",
       "headline": "Femeia Antreprenor 2024 – rezultate și documente",
       "inLanguage": "ro-RO",
@@ -284,7 +299,7 @@
   <script src="/assets/lead-attribution.js" defer></script>
   <script src="/assets/analytics-events.js" defer></script>
 </head>
-<body class="page-family-startup" data-program-id="femeia-antreprenor" data-analytics-page-type="program" data-analytics-program-slug="femeia-antreprenor" data-analytics-program-family="antreprenoriat" data-editorial-record="femeia-antreprenor-2026" data-governance-state="public" data-editorial-verified-at="2026-11-29" data-date-modified="2026-11-29" data-site-immersive="faber-20260901" data-publication-state="public" data-program-registry="config/seo-programs.json#programs" data-program-status="apel_inchis" data-status-label="Apel 2024 închis – este publicată ordinea finală la evaluare" data-verified-at="2026-11-29" data-source-url="https://minimis.imm.gov.ro/fa2024/ordine_evaluare">
+<body class="page-family-startup" data-program-id="femeia-antreprenor" data-analytics-page-type="program" data-analytics-program-slug="femeia-antreprenor" data-analytics-program-family="antreprenoriat" data-editorial-record="femeia-antreprenor-2026" data-governance-state="public" data-editorial-verified-at="2026-11-29" data-date-modified="2026-12-14" data-site-immersive="faber-20260901" data-publication-state="public" data-program-registry="config/seo-programs.json#programs" data-program-status="apel_inchis" data-status-label="Apel 2024 închis – este publicată ordinea finală la evaluare" data-verified-at="2026-11-29" data-source-url="https://minimis.imm.gov.ro/fa2024/ordine_evaluare">
 <a class="skip-link global-skip-link" href="#main-content">Sari la conținut</a>
   <!-- GLOBAL_HEADER_START --><link rel="stylesheet" href="/assets/global-header.css?v=20261110-1">
 <nav id="navbar" aria-label="Navigare principală" data-navigation-config="config/main-navigation.json">
@@ -489,7 +504,7 @@
   <!-- PROGRAM_HERO_START -->
   <main class="funding-main" id="main-content" tabindex="-1"><header class="hero hero--image hero--startup program-hero program-hero--immersive program-visual" data-design-family="startup" data-program-route="/femeia-antreprenor-2026" data-banner-id="slide-femeia-antreprenor" data-banner-image="/assets/hero/hero-business.webp" style="--hero-image:url('/assets/hero/hero-business.webp')" data-program-visual="immersive-verification" data-program-family="antreprenoriat" data-active-step="1" data-immersive-card>
 <span class="eyebrow design-badge design-badge--startup">Apel 2024 închis – este publicată ordinea finală la evaluare</span>
-    <h1>Femeia Antreprenor 2024 – rezultate și documente</h1>
+    <h1>Femeia Antreprenor 2024 – rezultate și documente</h1><div class="funding-choices" data-funding-choices><a class="funding-jump" href="https://minimis.imm.gov.ro/fa2024/ordine_evaluare">Documentul sursă</a> <a class="funding-jump" href="#repere-solicitant">Exemplu și acte</a></div>
     <p>Femeia Antreprenor 2026 nu are încă o procedură confirmată. Vezi statusul oficial, ce documente poți pregăti și sursa MINIMIS 2024.</p>
 
     <div class="hero-actions">
@@ -531,7 +546,7 @@
     </div>
   </div>
   <!-- PROGRAM_HERO_VISUAL_END -->
-</header><section class="funding-guidance" id="repere-solicitant" aria-labelledby="repere-solicitant-titlu"><h2 id="repere-solicitant-titlu">Cum citesc ordinea finală și ce pot verifica după evaluare?</h2><p>Pentru Femeia Antreprenor, ediția 2024, caută în ordinea finală MINIMIS numărul RUE din confirmarea înscrierii. Compară punctajul și poziția cu înștiințarea din contul firmei. Situația individuală a cererii și eventualele termene de răspuns se citesc din notificare.</p><p>Dacă punctajul diferă de cel estimat, pregătește grila, justificările depuse și mesajul primit. FABER poate identifica criteriul care explică diferența și poate organiza actele cerute pentru etapa indicată în notificare.</p><ul><li><a href="https://minimis.imm.gov.ro/fa2024/ordine_evaluare">MINIMIS · Femeia Antreprenor 2024, ordinea finală la evaluare</a></li><li><a href="https://minimis.imm.gov.ro/transparenta-femeia-antreprenor">MINIMIS · transparență și informații despre sesiunea 2024</a></li><li><a href="/femeia-antreprenor-2026-conditii-idei-afaceri">Idei de afaceri și pregătirea dosarului Femeia Antreprenor</a></li><li><a href="/consultanta-fonduri-europene">Consultanță pentru analiza rezultatului Femeia Antreprenor</a></li><li><a href="/contact">Solicită analiza documentului de rezultat primit</a></li></ul><section id="servicii-faber" aria-labelledby="titlu-servicii-faber"><h3 id="titlu-servicii-faber">Servicii FABER pentru acest program</h3><details><summary>Consultanță pentru pregătirea dosarului de finanțare</summary><p>Pentru o cerere deja înregistrată verificăm identificatorul RUE, notificarea și documentația depusă. Pregătim anexele și răspunsurile solicitate în evaluare.</p></details><details><summary>Consultanță și management în implementarea proiectului</summary><p>Urmărim pentru proiectele contractate cheltuielile, achizițiile și documentele de decont conform acordului de finanțare.</p></details><details><summary>Consultanță în achiziții publice și proceduri pentru beneficiari privați</summary><p>Pentru dotările și serviciile incluse în acordul de finanțare, stabilim procedura de achiziție aplicabilă beneficiarului. Pentru beneficiarii privați pregătim cerințele, documentele de selecție și dosarul achiziției după regulile finanțatorului. Asistența în achiziții publice se aplică atunci când beneficiarul are această obligație.</p></details><details><summary>Proiectare pentru sisteme de stocare a energiei</summary><p>Proiectăm la cerere stocarea pentru sediul sau punctul de lucru al firmei, ca investiție energetică distinctă de dosarul ediției 2024. FABER PUBLISHING întocmește ca proiectant general documentația din faza contractată, SF, PTh sau DDE.</p></details><ul><li><a href="/contact">Solicită o ofertă prin formular</a></li><li><a href="/contact" data-whatsapp-dialog-open aria-haspopup="dialog" aria-controls="eligibility-whatsapp-dialog">Discută pe WhatsApp</a></li></ul></section></section>
+</header><section class="funding-guidance" id="repere-solicitant" aria-labelledby="repere-solicitant-titlu"><h2 id="repere-solicitant-titlu">Cum citesc ordinea finală și ce pot verifica după evaluare?</h2><p>Pentru Femeia Antreprenor, ediția 2024, caută în ordinea finală MINIMIS numărul RUE din confirmarea înscrierii. Compară punctajul și poziția cu înștiințarea din contul firmei. Situația individuală a cererii și eventualele termene de răspuns se citesc din notificare.</p><div class="decision-guide"><h3>Cum identifici rezultatul</h3><p>Pentru ediția 2024, copiază numărul RUE de pe recipisă, caută-l în ordinea finală și verifică notificările firmei în platformă. Pentru o înscriere nouă, urmărește separat publicarea procedurii și a perioadei de înscriere.</p></div><p>Dacă punctajul diferă de cel estimat, pregătește grila, justificările depuse și mesajul primit. FABER poate identifica criteriul care explică diferența și poate organiza actele cerute pentru etapa indicată în notificare.</p><ul><li><a href="https://minimis.imm.gov.ro/fa2024/ordine_evaluare">MINIMIS · Femeia Antreprenor 2024, ordinea finală la evaluare</a></li><li><a href="https://minimis.imm.gov.ro/transparenta-femeia-antreprenor">MINIMIS · transparență și informații despre sesiunea 2024</a></li><li><a href="/femeia-antreprenor-2026-conditii-idei-afaceri">Idei de afaceri și pregătirea dosarului Femeia Antreprenor</a></li><li><a href="/consultanta-fonduri-europene">Consultanță pentru analiza rezultatului Femeia Antreprenor</a></li><li><a href="/fonduri-europene-femei-antreprenor">Programe de finanțare pentru femei antreprenor</a></li><li><a href="/metodologie-verificare-eligibilitate">Cum verifică FABER dosarul</a></li></ul><section id="servicii-faber" aria-labelledby="titlu-servicii-faber"><h3 id="titlu-servicii-faber">Servicii FABER pentru acest program</h3><details><summary>Consultanță pentru pregătirea dosarului de finanțare</summary><p>Pentru o cerere deja înregistrată verificăm identificatorul RUE, notificarea și documentația depusă. Pregătim anexele și răspunsurile solicitate în evaluare.</p></details><details><summary>Consultanță și management în implementarea proiectului</summary><p>Urmărim pentru proiectele contractate cheltuielile, achizițiile și documentele de decont conform acordului de finanțare.</p></details><details><summary>Consultanță în achiziții publice și proceduri pentru beneficiari privați</summary><p>Pentru dotările și serviciile incluse în acordul de finanțare, stabilim procedura de achiziție aplicabilă beneficiarului. Pentru beneficiarii privați pregătim cerințele, documentele de selecție și dosarul achiziției după regulile finanțatorului. Asistența în achiziții publice se aplică atunci când beneficiarul are această obligație.</p></details><details><summary>Verificarea notificării RUE</summary><p>După comunicarea rezultatului, identificăm actele cerute firmei și termenul înscris în notificare.</p></details><ul><li><a href="/contact" data-analytics-event="cta_click" data-analytics-cta-id="program_offer">Solicită o ofertă prin formular</a></li><li><a href="/contact" data-whatsapp-dialog-open aria-haspopup="dialog" aria-controls="eligibility-whatsapp-dialog">Discută pe WhatsApp</a></li></ul></section></section>
   <!-- PROGRAM_HERO_END -->
   <div class="container">
     <article class="panel">
@@ -784,10 +799,11 @@
     </details>
   </section>
 <!-- PROGRAM_CONTEXTUAL_LINKS_END -->
+</div>
 <!-- EDITORIAL_GOVERNANCE_START -->
 <section class="editorial-governance" aria-label="Autor, sursă și actualizări" data-editorial-record="femeia-antreprenor-2026" data-governance-state="public">
   <p class="editorial-governance__byline">Material de FABER – Atelier de Consultanță. <a href="/metodologie-verificare-eligibilitate#metodologie-editoriala">Cum verificăm informațiile</a>.</p>
-  <p>Pagina a fost actualizată la <time datetime="2026-11-29">2026-11-29</time>.</p>
+  <p>Pagina a fost actualizată la <time datetime="2026-12-14">2026-12-14</time>.</p>
   <dl class="editorial-governance__sources">
     <div><dt>Document consultat</dt> <dd><a href="https://minimis.imm.gov.ro/fa2024/ordine_evaluare" target="_blank" rel="noopener noreferrer" data-analytics-event="source_document_click" data-analytics-component="editorial_governance" data-analytics-cta-id="official_source">Femeia Antreprenor 2024 – ordinea finală la evaluare</a></dd></div>
     <div><dt>Sursă verificată la</dt> <dd><time datetime="2026-11-29">2026-11-29</time>.</dd></div>
@@ -795,15 +811,15 @@
   <details id="editorial-changelog-femeia-antreprenor-2026" class="editorial-governance__changelog">
     <summary>Istoricul modificărilor</summary>
     <ol>
+      <li><time datetime="2026-12-14">2026-12-14</time> · Exemplu de verificare pentru solicitant. Cum identifici rezultatul.</li>
       <li><time datetime="2026-11-29">2026-11-29</time> · Verifică punctajul și poziția din ordinea finală a ediției 2024 în platforma MINIMIS. Pentru o ediție nouă, urmărește anunțul ministerului.</li>
       <li><time datetime="2026-11-26">2026-11-26</time> · Ediția 2024 și ordinea de evaluare în MINIMIS, cu o explicație separată pentru 2026.</li>
       <li><time datetime="2026-11-25">2026-11-25</time> · Ediția 2024 și ordinea la evaluare.</li>
-      <li><time datetime="2026-09-02">2026-09-02</time> · MINIMIS afișează ordinea de evaluare pentru ediția 2024.</li>
     </ol>
   </details>
 </section>
 <!-- EDITORIAL_GOVERNANCE_END -->
-</div></main>
+</main>
   <!-- PREFERRED_SOURCE_START -->
 <aside class="preferred-source-cta" aria-labelledby="preferred-source-title">
   <div class="preferred-source-cta__copy">

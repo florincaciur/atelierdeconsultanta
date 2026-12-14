@@ -3,7 +3,22 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-P2ZNZV4TNW"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
+  // Respect an existing refusal before initialization and later changes.
+  function gtag(){
+    var command = arguments;
+    if (command[0] === 'consent' && command[2] && command[2].analytics_storage) {
+      window['ga-disable-' + faberMeasurement] = faberPrivacySignal || command[2].analytics_storage !== 'granted';
+    }
+    dataLayer.push(command);
+  }
+  var faberPrivacySignal = navigator.globalPrivacyControl === true || navigator.doNotTrack === '1';
+  var faberMeasurement = new URL(document.currentScript.previousElementSibling.src).searchParams.get('id');
+  var faberStoredDecision = window.dataLayer.slice().reverse().find(function (entry) {
+    return entry && entry[0] === 'consent' && entry[2] && entry[2].analytics_storage;
+  });
+  if (faberPrivacySignal || (faberStoredDecision && faberStoredDecision[2].analytics_storage !== 'granted')) {
+    window['ga-disable-' + faberMeasurement] = true;
+  }
   gtag('js', new Date());
 
   gtag('config', 'G-P2ZNZV4TNW');
@@ -15,7 +30,7 @@
 <meta charset="UTF-8">
   <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Idei Start-Up Nation – cum verifici piața, investiția și costurile</title>
+  <title>Idei de afaceri Start-Up Nation – producție sau servicii?</title>
   <meta name="description" content="Compară o activitate de producție cu una de servicii: clienți, echipamente, costuri recurente și dovezi ale cererii. Verifică separat codul CAEN.">
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
   <meta name="seo-depth" content="true">
@@ -24,7 +39,7 @@
   <link rel="canonical" href="https://atelierdeconsultanta.ro/start-up-nation-2026-idei-afaceri">
   <link rel="icon" type="image/png" href="/favicon.png">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <meta property="og:title" content="Idei Start-Up Nation – cum verifici piața, investiția și costurile">
+  <meta property="og:title" content="Idei de afaceri Start-Up Nation – producție sau servicii?">
   <meta property="og:description" content="Compară o activitate de producție cu una de servicii: clienți, echipamente, costuri recurente și dovezi ale cererii. Verifică separat codul CAEN.">
   <meta property="og:url" content="https://atelierdeconsultanta.ro/start-up-nation-2026-idei-afaceri">
   <meta property="og:type" content="website">
@@ -185,7 +200,7 @@
 
 
   <meta property="og:image:alt" content="Idei Start-Up Nation – cum verifici piața, investiția și costurile">
-  <meta name="twitter:title" content="Idei Start-Up Nation – cum verifici piața, investiția și costurile">
+  <meta name="twitter:title" content="Idei de afaceri Start-Up Nation – producție sau servicii?">
   <meta name="twitter:description" content="Compară o activitate de producție cu una de servicii: clienți, echipamente, costuri recurente și dovezi ale cererii. Verifică separat codul CAEN.">
   <meta name="twitter:image" content="https://atelierdeconsultanta.ro/assets/share/start-up-nation-2026-idei-afaceri.jpg">
   <meta name="twitter:image:alt" content="Idei Start-Up Nation – cum verifici piața, investiția și costurile">
@@ -412,7 +427,7 @@
       <span class="hero-summary__item"><strong>Documente</strong><em>verificare solicitant și cod CAEN; documente actualizate pentru firmă sau proiect</em></span>
       <span class="hero-summary__item"><strong>Risc</strong><em>cheltuieli începute înainte de momentul permis</em></span>
     </div>
-  </header><section class="funding-guidance" id="repere-solicitant" aria-labelledby="repere-solicitant-titlu"><h2 id="repere-solicitant-titlu">Cum compar două idei de afaceri înainte de a scrie planul Start-Up Nation?</h2><p>Compară investiția inițială, costurile lunare, clienții probabili și marja pe vânzare. Calculează câte vânzări ar acoperi costurile și verifică apoi activitatea în anexa CAEN aplicabilă.</p><p>Exemplu ipotetic cu cheltuieli fixe lunare de 6.000 lei. Un atelier cu marjă de 120 lei pe comandă le acoperă în 50 de comenzi. Un serviciu cu marjă de 300 lei are nevoie de 20 de contracte. La 25 de vânzări, marjele totale sunt 3.000 și 7.500 lei.</p><div class="funding-table" role="region" tabindex="0" aria-label="Câte vânzări acoperă costurile fixe lunare? Exemple ipotetice"><table><caption>Câte vânzări acoperă costurile fixe lunare? Exemple ipotetice</caption><thead><tr><th scope="col">Activitate</th><th scope="col">Costuri fixe</th><th scope="col">Marjă pe vânzare</th><th scope="col">Prag lunar</th></tr></thead><tbody><tr><th scope="row">Atelier</th><td>6.000 lei</td><td>120 lei</td><td>50 de comenzi</td></tr><tr><th scope="row">Prestări servicii</th><td>6.000 lei</td><td>300 lei</td><td>20 de contracte</td></tr></tbody></table></div><ul><li><a href="https://minimis.imm.gov.ro/sn2024/transparenta_cursanti">Situația cursanților în MINIMIS</a></li><li><a href="https://economie.gov.ro/start-up-nation-inscrierile-la-cursurile-gratuite-de-formare-antreprenoriala-continua-pana-la-finalul-anului-peste-8-600-de-aplicanti-inscrisi-cu-succes/">Comunicatul MEDAT din 27 noiembrie</a></li><li><a href="/cod-caen-start-up-nation-2026">Cod CAEN Start Up Nation 2026: cum verifici activitatea eligibilă</a></li></ul></section>
+  </header><section class="funding-guidance" id="repere-solicitant" aria-labelledby="repere-solicitant-titlu"><h2 id="repere-solicitant-titlu">Cum compar două idei de afaceri înainte de a scrie planul Start-Up Nation?</h2><p>Compară investiția inițială, costurile lunare, clienții probabili și marja pe vânzare. Calculează câte vânzări ar acoperi costurile și verifică apoi activitatea în anexa CAEN aplicabilă.</p><div class="decision-guide"><h3>Producție sau servicii la același buget?</h3><p>Exemplu cu 100.000 lei disponibili. Un atelier alocă 75.000 lei utilajelor și 25.000 lei amenajării. Un studio alocă 60.000 lei echipamentelor și 40.000 lei software-ului și instalării. Compară numărul de comenzi necesar pentru a acoperi costurile lunare. Eligibilitatea fiecărei poziții depinde de procedură.</p></div><div class="funding-table" role="region" tabindex="0" aria-label="Câte vânzări acoperă costurile fixe lunare? Exemple ipotetice"><table><caption>Câte vânzări acoperă costurile fixe lunare? Exemple ipotetice</caption><thead><tr><th scope="col">Activitate</th><th scope="col">Costuri fixe</th><th scope="col">Marjă pe vânzare</th><th scope="col">Prag lunar</th></tr></thead><tbody><tr><th scope="row">Atelier</th><td>6.000 lei</td><td>120 lei</td><td>50 de comenzi</td></tr><tr><th scope="row">Prestări servicii</th><td>6.000 lei</td><td>300 lei</td><td>20 de contracte</td></tr></tbody></table></div><ul><li><a href="/start-up-nation-2026-cheltuieli-eligibile">Start Up Nation 2026: cheltuieli eligibile</a></li><li><a href="/start-up-nation-2026-plan-de-afaceri">Start Up Nation 2026: plan de afaceri</a></li><li><a href="https://minimis.imm.gov.ro/sn2024/transparenta_cursanti">Situația cursanților în MINIMIS</a></li><li><a href="https://economie.gov.ro/start-up-nation-inscrierile-la-cursurile-gratuite-de-formare-antreprenoriala-continua-pana-la-finalul-anului-peste-8-600-de-aplicanti-inscrisi-cu-succes/">Comunicatul MEDAT din 27 noiembrie</a></li><li><a href="/cod-caen-start-up-nation-2026">Cod CAEN Start Up Nation 2026: cum verifici activitatea eligibilă</a></li></ul></section>
   <div class="container">
 <p class="source-note" data-finantare-sursa="2026-11-29">Pentru a doua sesiune de cursuri, verifică locurile disponibile în MINIMIS până la 30 decembrie 2026, ora 20:00. <a href="https://minimis.imm.gov.ro/sn2024/transparenta_cursanti" data-analytics-event="source_document_click" data-analytics-component="official_source" data-analytics-cta-id="source_document" data-analytics-target="https://minimis.imm.gov.ro/sn2024/transparenta_cursanti">Situația cursanților în MINIMIS</a> · <a href="https://economie.gov.ro/start-up-nation-inscrierile-la-cursurile-gratuite-de-formare-antreprenoriala-continua-pana-la-finalul-anului-peste-8-600-de-aplicanti-inscrisi-cu-succes/" data-analytics-event="source_document_click" data-analytics-component="official_source" data-analytics-cta-id="source_document" data-analytics-target="https://economie.gov.ro/start-up-nation-inscrierile-la-cursurile-gratuite-de-formare-antreprenoriala-continua-pana-la-finalul-anului-peste-8-600-de-aplicanti-inscrisi-cu-succes/">Comunicatul MEDAT din 27 noiembrie</a>.</p>
 <article class="panel">

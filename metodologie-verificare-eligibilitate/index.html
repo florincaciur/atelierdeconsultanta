@@ -3,7 +3,22 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-P2ZNZV4TNW"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
+  // Respect an existing refusal before initialization and later changes.
+  function gtag(){
+    var command = arguments;
+    if (command[0] === 'consent' && command[2] && command[2].analytics_storage) {
+      window['ga-disable-' + faberMeasurement] = faberPrivacySignal || command[2].analytics_storage !== 'granted';
+    }
+    dataLayer.push(command);
+  }
+  var faberPrivacySignal = navigator.globalPrivacyControl === true || navigator.doNotTrack === '1';
+  var faberMeasurement = new URL(document.currentScript.previousElementSibling.src).searchParams.get('id');
+  var faberStoredDecision = window.dataLayer.slice().reverse().find(function (entry) {
+    return entry && entry[0] === 'consent' && entry[2] && entry[2].analytics_storage;
+  });
+  if (faberPrivacySignal || (faberStoredDecision && faberStoredDecision[2].analytics_storage !== 'granted')) {
+    window['ga-disable-' + faberMeasurement] = true;
+  }
   gtag('js', new Date());
 
   gtag('config', 'G-P2ZNZV4TNW');
@@ -385,7 +400,7 @@
     </div>
   </header>
 
-<main class="container" id="main-content" tabindex="-1">
+<main class="container" id="main-content" tabindex="-1"><section class="decision-guide decision-guide--standalone" aria-labelledby="decizie-proiect"><h2 id="decizie-proiect">Cum justifici un criteriu din grilă?</h2><p>Exemplu ipotetic. O firmă declară că instalează utilajul în hală. Consultantul compară adresa din cerere cu actul de folosință. Proiectantul verifică spațiul din plan. Dacă numărul cadastral diferă, concluzia rămâne deschisă până la clarificarea situației imobilului.</p><ul><li><a href="/acte-necesare-fonduri-europene-nerambursabile">Acte necesare pentru fonduri europene nerambursabile</a></li><li><a href="/verificare-eligibilitate-fonduri-europene">Verificare inițială a eligibilității proiectului</a></li><li><a href="https://www.regiocentru.ro/actiuni/1-4-3-cresterea-competitivitatii-imm-din-cadrul-iti/" data-analytics-event="source_document_click" data-analytics-component="official_source" data-analytics-cta-id="source_document" data-analytics-target="https://www.regiocentru.ro/actiuni/1-4-3-cresterea-competitivitatii-imm-din-cadrul-iti/">ADR Centru · ITI</a></li><li><a href="https://www.afir.ro/" data-analytics-event="source_document_click" data-analytics-component="official_source" data-analytics-cta-id="source_document" data-analytics-target="https://www.afir.ro/">Portalul AFIR</a></li><li><a href="https://resurse.mysmis2021.gov.ro/ords/repo_bo/r/mysmis-2021/finantari-programe-2021-2027" data-analytics-event="source_document_click" data-analytics-component="official_source" data-analytics-cta-id="source_document" data-analytics-target="https://resurse.mysmis2021.gov.ro/ords/repo_bo/r/mysmis-2021/finantari-programe-2021-2027">MySMIS · registrul apelurilor</a></li></ul></section>
     <article class="panel">
       <h2>Ce comparăm cu ghidul apelului</h2>
       <p class="intro">Metodologia FABER compară solicitantul, activitatea, locația, investiția și bugetul cu ghidul și anexele aplicabile. Analiza începe înaintea redactării dosarului, astfel încât documentele lipsă și necorelările să poată fi corectate ori asumate.</p>

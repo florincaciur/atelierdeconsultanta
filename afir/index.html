@@ -3,7 +3,22 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-P2ZNZV4TNW"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
+  // Respect an existing refusal before initialization and later changes.
+  function gtag(){
+    var command = arguments;
+    if (command[0] === 'consent' && command[2] && command[2].analytics_storage) {
+      window['ga-disable-' + faberMeasurement] = faberPrivacySignal || command[2].analytics_storage !== 'granted';
+    }
+    dataLayer.push(command);
+  }
+  var faberPrivacySignal = navigator.globalPrivacyControl === true || navigator.doNotTrack === '1';
+  var faberMeasurement = new URL(document.currentScript.previousElementSibling.src).searchParams.get('id');
+  var faberStoredDecision = window.dataLayer.slice().reverse().find(function (entry) {
+    return entry && entry[0] === 'consent' && entry[2] && entry[2].analytics_storage;
+  });
+  if (faberPrivacySignal || (faberStoredDecision && faberStoredDecision[2].analytics_storage !== 'granted')) {
+    window['ga-disable-' + faberMeasurement] = true;
+  }
   gtag('js', new Date());
 
   gtag('config', 'G-P2ZNZV4TNW');
@@ -389,7 +404,7 @@
       <a class="btn btn-primary" href="/verificare-eligibilitate-fonduri-europene" data-analytics-event="cta_click" data-analytics-component="program_family_hub" data-analytics-cta-id="project_check" data-analytics-target="/verificare-eligibilitate-fonduri-europene" data-analytics-copy-variant="family_hub" data-analytics-cta-view="true">Începe verificarea proiectului</a>
       <a class="btn btn-secondary" href="#cum-alegi">Cum alegi programul</a>
     </div>
-  </header><section class="funding-guidance" id="repere-solicitant" aria-labelledby="repere-solicitant-titlu"><h2 id="repere-solicitant-titlu">Unde pornesc dacă investiția mea este o unitate de procesare a produselor agricole?</h2><p>Pentru o unitate de procesare identifică materia primă și produsul final. La DR-23 contează natura produsului rezultat, raportarea la anexa I TFUE și componenta înființare sau modernizare. Consultă ghidul și raportul aferent sesiunii tale.</p><ul><li><a href="/dr14">Fermă – DR-14</a></li><li><a href="https://www.afir.ro/domenii-de-interventie/detalii-si-anexe-dr-23/">AFIR – investiții în procesare prin DR-23</a></li><li><a href="/apeluri-gal">Proiect local – apeluri GAL</a></li><li><a href="/fonduri-europene-agricultura">Fonduri europene pentru agricultură</a></li><li><a href="/dr26-afir-irigatii">DR-26 · irigații în fermă și calculul contribuției</a></li></ul><section id="procesare-dr23"><h3>DR-23 – selecția proiectelor pentru procesare</h3><p>Pentru o investiție în procesare, identifică materia primă și verifică încadrarea produsului rezultat față de anexa I la TFUE. La citirea rezultatelor, alege componenta de înființare sau modernizare și caută numărul cererii în raportul acelei sesiuni.</p><p>Pentru pregătirea contractării, pornește de la notificarea individuală și termenul comunicat beneficiarului.</p><ul><li><a href="https://www.afir.ro/domenii-de-interventie/detalii-si-anexe-dr-23/">AFIR – ghid și anexe DR-23</a></li><li><a href="https://www.afir.ro/rapoarte/rapoarte-feadr/selectie/">AFIR – rapoarte de selecție pe sesiuni și componente</a></li></ul></section></section>
+  </header><section class="funding-guidance" id="repere-solicitant" aria-labelledby="repere-solicitant-titlu"><h2 id="repere-solicitant-titlu">Unde pornesc dacă investiția mea este o unitate de procesare a produselor agricole?</h2><p>Pentru o unitate de procesare identifică materia primă și produsul final. La DR-23 contează natura produsului rezultat, raportarea la anexa I TFUE și componenta înființare sau modernizare. Consultă ghidul și raportul aferent sesiunii tale.</p><div class="decision-guide"><h3>Cum verifici un dosar AFIR?</h3><p>Pentru DR-12 și DR-14, sesiunile din 2026 sunt închise. Verifică recipisa, componenta, calculul SO și mesajele din cont. Pentru irigații, consultă separat documentele DR-26 propuse în decembrie și condițiile privind sursa de apă.</p></div><ul><li><a href="https://depunerepspac.afir.ro/Sesiune/Lista">AFIR · fonduri disponibile și închideri efective</a></li><li><a href="/calculator-soc#calculator">Începe calculul SO</a></li><li><a href="/intrebari/ce-documente-sunt-necesare-pentru-dr12">Ce documente sunt necesare pentru DR-12?</a></li><li><a href="/dr14">DR-14 AFIR – investiții în ferme mici</a></li><li><a href="/dr26-afir-irigatii">DR-26 AFIR pentru sisteme locale de irigații</a></li><li><a href="https://www.afir.ro/domenii-de-interventie/detalii-si-anexe-dr-23/">AFIR – investiții în procesare prin DR-23</a></li><li><a href="/apeluri-gal">Proiect local – apeluri GAL</a></li><li><a href="/fonduri-europene-agricultura">Fonduri europene pentru agricultură</a></li></ul><section id="procesare-dr23"><h3>DR-23 – selecția proiectelor pentru procesare</h3><p>Pentru o investiție în procesare, identifică materia primă și verifică încadrarea produsului rezultat față de anexa I la TFUE. La citirea rezultatelor, alege componenta de înființare sau modernizare și caută numărul cererii în raportul acelei sesiuni.</p><p>Pentru pregătirea contractării, pornește de la notificarea individuală și termenul comunicat beneficiarului.</p><ul><li><a href="https://www.afir.ro/domenii-de-interventie/detalii-si-anexe-dr-23/">AFIR – ghid și anexe DR-23</a></li><li><a href="https://www.afir.ro/rapoarte/rapoarte-feadr/selectie/">AFIR – rapoarte de selecție pe sesiuni și componente</a></li></ul></section></section>
   <div class="container program-family-hub" data-program-family-hub="afir-agricultura">
   <section class="program-family-filter-panel" aria-labelledby="program-family-filter-title">
     <div class="program-family-filter-panel__heading">

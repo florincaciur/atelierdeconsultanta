@@ -3,7 +3,22 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-P2ZNZV4TNW"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
+  // Respect an existing refusal before initialization and later changes.
+  function gtag(){
+    var command = arguments;
+    if (command[0] === 'consent' && command[2] && command[2].analytics_storage) {
+      window['ga-disable-' + faberMeasurement] = faberPrivacySignal || command[2].analytics_storage !== 'granted';
+    }
+    dataLayer.push(command);
+  }
+  var faberPrivacySignal = navigator.globalPrivacyControl === true || navigator.doNotTrack === '1';
+  var faberMeasurement = new URL(document.currentScript.previousElementSibling.src).searchParams.get('id');
+  var faberStoredDecision = window.dataLayer.slice().reverse().find(function (entry) {
+    return entry && entry[0] === 'consent' && entry[2] && entry[2].analytics_storage;
+  });
+  if (faberPrivacySignal || (faberStoredDecision && faberStoredDecision[2].analytics_storage !== 'granted')) {
+    window['ga-disable-' + faberMeasurement] = true;
+  }
   gtag('js', new Date());
 
   gtag('config', 'G-P2ZNZV4TNW');
@@ -73,7 +88,7 @@
           "@id": "https://atelierdeconsultanta.ro/e-mobility#official-source"
         }
       ],
-      "dateModified": "2026-11-29",
+      "dateModified": "2026-12-14",
       "description": "Consultă harta CNAIR și condițiile amplasamentului pentru Submăsura 1. Sesiunea s-a încheiat la 27 noiembrie 2026. Vezi și alternativa e-MOVE pentru stații.",
       "inLanguage": "ro-RO",
       "isPartOf": {
@@ -211,7 +226,7 @@
   <script src="/assets/long-form-layout.js?v=20260909-1" defer="" data-long-form-layout-script="p1_09"></script>
   <script src="/assets/lead-attribution.js" defer></script>
   <script src="/assets/analytics-events.js" defer></script>
-</head><body class="program-showcase-page page-family-program" data-page-type="program" data-program-id="e-mobility-ro" data-publication-state="public" data-program-registry="config/seo-programs.json#programs" data-program-status="apel_inchis" data-status-label="Submăsura 1 închisă · termen 27 noiembrie 2026" data-verified-at="2026-11-29" data-source-url="https://resurse.mysmis2021.gov.ro/ords/repo_bo/r/mysmis-2021/finantari-programe-2021-2027" data-analytics-page-type="program" data-analytics-program-slug="e-mobility-ro" data-analytics-program-family="mobilitate-energie" data-editorial-record="e-mobility-ro" data-governance-state="public" data-editorial-verified-at="2026-11-29" data-date-modified="2026-11-29" data-site-immersive="faber-20260901" data-long-form-page="true" data-long-form-type="program" data-long-form-word-count="1600">
+</head><body class="program-showcase-page page-family-program" data-page-type="program" data-program-id="e-mobility-ro" data-publication-state="public" data-program-registry="config/seo-programs.json#programs" data-program-status="apel_inchis" data-status-label="Submăsura 1 închisă · termen 27 noiembrie 2026" data-verified-at="2026-11-29" data-source-url="https://resurse.mysmis2021.gov.ro/ords/repo_bo/r/mysmis-2021/finantari-programe-2021-2027" data-analytics-page-type="program" data-analytics-program-slug="e-mobility-ro" data-analytics-program-family="mobilitate-energie" data-editorial-record="e-mobility-ro" data-governance-state="public" data-editorial-verified-at="2026-11-29" data-date-modified="2026-12-14" data-site-immersive="faber-20260901" data-long-form-page="true" data-long-form-type="program" data-long-form-word-count="1600">
 <a class="skip-link global-skip-link" href="#main-content">Sari la conținut</a>
 <!-- GLOBAL_HEADER_START --><link rel="stylesheet" href="/assets/global-header.css?v=20261110-1">
 <nav id="navbar" aria-label="Navigare principală" data-navigation-config="config/main-navigation.json">
@@ -416,7 +431,7 @@
 <main id="main-content" tabindex="-1" data-long-form-layout="wide" data-long-form-content="true">
   <section class="program-hero program-hero--immersive program-visual" aria-labelledby="program-title" data-program-visual="immersive-verification" data-program-family="mobilitate-energie" data-active-step="1" data-immersive-card>
     <div class="program-hero__content">
-<p class="program-eyebrow">Infrastructură rutieră · reîncărcare electrică</p><h1 id="program-title">e-Mobility RO 2026 – Submăsura 1 pentru stații de reîncărcare</h1><a class="funding-jump" data-guidance-link href="#repere-solicitant">Cum demonstrez că punctul meu de încărcare se află pe un sector eligibil CNAIR?</a><p class="program-lead">MySMIS 2021 a marcat apelul Submăsurii 1 drept finalizat. Termenul de depunere a fost 27 noiembrie 2026, ora 23:59.</p>
+<p class="program-eyebrow">Infrastructură rutieră · reîncărcare electrică</p><h1 id="program-title">e-Mobility RO 2026 – Submăsura 1 pentru stații de reîncărcare</h1><div class="funding-choices" data-funding-choices><a class="funding-jump" href="https://mtransporturi.maps.arcgis.com/apps/webappviewer/index.html?id=af599b237eb1476e8f20b6620b553d99">Harta CNAIR</a> <a class="funding-jump" href="https://legislatie.just.ro/Public/DetaliiDocumentAfis/314947">Ghid MTI</a></div><p class="program-lead">MySMIS 2021 a marcat apelul Submăsurii 1 drept finalizat. Termenul de depunere a fost 27 noiembrie 2026, ora 23:59.</p>
       <div class="program-status" data-program-status="apel_inchis"><span aria-hidden="true"></span>Submăsura 1 închisă · termen 27 noiembrie 2026</div>
       <div class="program-hero__actions"><a class="program-button program-button--primary" href="/contact#program_slug=e-mobility-ro" data-analytics-event="cta_click" data-analytics-component="contact_cta" data-analytics-cta-id="e_mobility_contact_1" data-analytics-target="/contact" data-analytics-cta-view="true" data-analytics-copy-variant="default">Verifică proiectul</a><a class="program-button" href="#raspuns-rapid">Vezi condițiile</a></div>
     </div>
@@ -456,7 +471,7 @@
     </div>
   </div>
   <!-- PROGRAM_HERO_VISUAL_END -->
-</section><section class="funding-guidance" id="repere-solicitant" aria-labelledby="repere-solicitant-titlu"><h2 id="repere-solicitant-titlu">Cum verific amplasamentul și racordarea unei stații pe rețeaua vizată?</h2><p>Pentru Submăsura 1 e-Mobility, finalizată în MySMIS, identifică pe harta MTI sectorul de drum și ieșirea eligibilă. Măsoară pe șosea până la accesul auto al parcelei. Verifică numărul cadastral și dreptul asupra terenului, apoi compară puterea simultană a stației cu cea aprobată la racord.</p><p>Exemplu ipotetic de traseu rutier. Trei segmente de 0,7 km, 1,2 km și 0,5 km însumează 2,4 km. FABER poate verifica planul cu coordonatele, traseul măsurat și bilanțul de putere. Operatorul de rețea stabilește condițiile de racordare. Folosește avizul tehnic și costul lucrărilor de racordare la revizuirea devizului.</p><ul><li><a href="https://mtransporturi.maps.arcgis.com/apps/webappviewer/index.html?id=af599b237eb1476e8f20b6620b553d99">MTI: harta sectoarelor de drum administrate de CNAIR</a></li><li><a href="https://legislatie.just.ro/Public/DetaliiDocumentAfis/314947">Ghidul Submăsurii 1, OMTI 886/2026, secțiunile 1.3 și 2.2</a></li><li><a href="/e-move">e-MOVE RO – Submăsura 3 pentru stații publice de încărcare</a></li><li><a href="https://resurse.mysmis2021.gov.ro/ords/repo_bo/r/mysmis-2021/finantari-programe-2021-2027">MySMIS · infrastructura de reîncărcare pe rețeaua națională de drumuri</a></li><li><a href="/proiectare-fonduri-europene">Proiectare pentru stații de reîncărcare e-Mobility</a></li><li><a href="/contact">Trimite amplasamentul și puterea disponibilă</a></li></ul><section id="servicii-faber" aria-labelledby="titlu-servicii-faber"><h3 id="titlu-servicii-faber">Servicii FABER pentru acest program</h3><details><summary>Consultanță pentru pregătirea dosarului de finanțare</summary><p>Pentru dosarele depuse verificăm sectorul rutier, accesul la amplasament, parcela și puterea aprobată pentru stația de reîncărcare. Pregătim documentele necesare clarificărilor.</p></details><details><summary>Consultanță și management în implementarea proiectului</summary><p>Urmărim execuția pe amplasamente și corespondența dintre caracteristicile stațiilor, documentele de recepție și contract.</p></details><details><summary>Consultanță în achiziții publice și proceduri pentru beneficiari privați</summary><p>Pentru stațiile de reîncărcare și lucrările de alimentare electrică, stabilim regimul de achiziție al beneficiarului. Pentru achiziții publice pregătim cerințele, documentația de atribuire și răspunsurile la clarificări. Pentru achizițiile private urmărim procedura finanțatorului.</p></details><details><summary>Proiectare pentru sisteme de stocare a energiei</summary><p>Analizăm posibilitatea unei baterii pentru limitarea vârfurilor simultane de încărcare. Proiectarea și eligibilitatea componentei au la bază tema și documentele proiectului contractat. FABER PUBLISHING întocmește ca proiectant general documentația din faza contractată, SF, PTh sau DDE.</p></details><ul><li><a href="/contact">Solicită o ofertă prin formular</a></li><li><a href="/contact" data-whatsapp-dialog-open aria-haspopup="dialog" aria-controls="eligibility-whatsapp-dialog">Discută pe WhatsApp</a></li></ul></section></section>
+</section><section class="funding-guidance" id="repere-solicitant" aria-labelledby="repere-solicitant-titlu"><h2 id="repere-solicitant-titlu">Cum verific amplasamentul și racordarea unei stații pe rețeaua vizată?</h2><p>Pentru Submăsura 1 e-Mobility, finalizată în MySMIS, identifică pe harta MTI sectorul de drum și ieșirea eligibilă. Măsoară pe șosea până la accesul auto al parcelei. Verifică numărul cadastral și dreptul asupra terenului, apoi compară puterea simultană a stației cu cea aprobată la racord.</p><div class="decision-guide"><h3>Stație lângă o ieșire de pe autostradă</h3><p>Localizează pe hartă tronsonul și sensul de mers. Trasează accesul până la teren și verifică dreptul de folosință, puterea simultană și soluția de racordare. Pentru încărcare publică cu producție locală și stocare, compară Submăsura 3 e-MOVE.</p></div><ul><li><a href="https://mtransporturi.maps.arcgis.com/apps/webappviewer/index.html?id=af599b237eb1476e8f20b6620b553d99">MTI: harta sectoarelor de drum administrate de CNAIR</a></li><li><a href="https://legislatie.just.ro/Public/DetaliiDocumentAfis/314947">Ghidul Submăsurii 1, OMTI 886/2026, secțiunile 1.3 și 2.2</a></li><li><a href="/e-move">e-MOVE RO – Submăsura 3 pentru stații publice de încărcare</a></li><li><a href="https://resurse.mysmis2021.gov.ro/ords/repo_bo/r/mysmis-2021/finantari-programe-2021-2027">MySMIS · infrastructura de reîncărcare pe rețeaua națională de drumuri</a></li><li><a href="/proiectare-fonduri-europene">Proiectare pentru stații de reîncărcare e-Mobility</a></li><li><a href="/metodologie-verificare-eligibilitate">Cum verifică FABER dosarul</a></li></ul><section id="servicii-faber" aria-labelledby="titlu-servicii-faber"><h3 id="titlu-servicii-faber">Servicii FABER pentru acest program</h3><details><summary>Consultanță pentru pregătirea dosarului de finanțare</summary><p>Pentru dosarele depuse verificăm sectorul rutier, accesul la amplasament, parcela și puterea aprobată pentru stația de reîncărcare. Pregătim documentele necesare clarificărilor.</p></details><details><summary>Consultanță și management în implementarea proiectului</summary><p>Urmărim execuția pe amplasamente și corespondența dintre caracteristicile stațiilor, documentele de recepție și contract.</p></details><details><summary>Consultanță în achiziții publice și proceduri pentru beneficiari privați</summary><p>Pentru stațiile de reîncărcare și lucrările de alimentare electrică, stabilim regimul de achiziție al beneficiarului. Pentru achiziții publice pregătim cerințele, documentația de atribuire și răspunsurile la clarificări. Pentru achizițiile private urmărim procedura finanțatorului.</p></details><details><summary>Documentația amplasamentului rutier</summary><p>Înaintea proiectării, confruntăm planul de acces, limitele terenului și racordul propus.</p></details><ul><li><a href="/contact" data-analytics-event="cta_click" data-analytics-cta-id="program_offer">Solicită o ofertă prin formular</a></li><li><a href="/contact" data-whatsapp-dialog-open aria-haspopup="dialog" aria-controls="eligibility-whatsapp-dialog">Discută pe WhatsApp</a></li></ul></section></section>
   <section class="program-metrics" aria-label="Repere de finanțare"><div><strong>49,5 mil. €</strong><span>bugetul apelului Submăsura 1</span></div><div><strong>max. 30 mil. €</strong><span>ajutor per beneficiar</span></div><div><strong>max. 3 km</strong><span>pe șosea de o ieșire TEN-T</span></div><div><strong>27 noiembrie</strong><span>termen de depunere în MySMIS 2021</span></div></section>
 
 
@@ -584,7 +599,7 @@
 <!-- EDITORIAL_GOVERNANCE_START -->
 <section class="editorial-governance" aria-label="Autor, sursă și actualizări" data-editorial-record="e-mobility-ro" data-governance-state="public">
   <p class="editorial-governance__byline">Material de FABER – Atelier de Consultanță. <a href="/metodologie-verificare-eligibilitate#metodologie-editoriala">Cum verificăm informațiile</a>.</p>
-  <p>Pagina a fost actualizată la <time datetime="2026-11-29">2026-11-29</time>.</p>
+  <p>Pagina a fost actualizată la <time datetime="2026-12-14">2026-12-14</time>.</p>
   <dl class="editorial-governance__sources">
     <div><dt>Document consultat</dt> <dd><a href="https://resurse.mysmis2021.gov.ro/ords/repo_bo/r/mysmis-2021/finantari-programe-2021-2027" target="_blank" rel="noopener noreferrer" data-analytics-event="source_document_click" data-analytics-component="editorial_governance" data-analytics-cta-id="official_source">Registrul MySMIS 2021, apelul PFM/1233/PFM_P9/NA/P9_OS3/FM_9.3, statut FINALIZAT</a></dd></div>
     <div><dt>Sursă verificată la</dt> <dd><time datetime="2026-11-29">2026-11-29</time>.</dd></div>
@@ -592,10 +607,10 @@
   <details id="editorial-changelog-e-mobility-ro" class="editorial-governance__changelog">
     <summary>Istoricul modificărilor</summary>
     <ol>
+      <li><time datetime="2026-12-14">2026-12-14</time> · Exemplu de verificare pentru solicitant. Stație lângă o ieșire de pe autostradă.</li>
       <li><time datetime="2026-11-29">2026-11-29</time> · Apelul pentru stații pe rețeaua rutieră eligibilă s-a încheiat pe 27 noiembrie 2026. Vezi ghidul și harta CNAIR pentru verificarea locației.</li>
       <li><time datetime="2026-11-25">2026-11-25</time> · Harta CNAIR și exemplul de amplasament.</li>
       <li><time datetime="2026-11-10">2026-11-10</time> · Calendarul de depunere și documentele oficiale au fost precizate după reverificarea surselor.</li>
-      <li><time datetime="2026-11-09">2026-11-09</time> · Adăugate trimiteri directe către explicațiile e-DRIVE pentru flotele IMM-urilor și transportatorii de pasageri, cu separarea vehiculelor de infrastructura de reîncărcare.</li>
     </ol>
   </details>
 </section>

@@ -3,7 +3,22 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-P2ZNZV4TNW"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
+  // Respect an existing refusal before initialization and later changes.
+  function gtag(){
+    var command = arguments;
+    if (command[0] === 'consent' && command[2] && command[2].analytics_storage) {
+      window['ga-disable-' + faberMeasurement] = faberPrivacySignal || command[2].analytics_storage !== 'granted';
+    }
+    dataLayer.push(command);
+  }
+  var faberPrivacySignal = navigator.globalPrivacyControl === true || navigator.doNotTrack === '1';
+  var faberMeasurement = new URL(document.currentScript.previousElementSibling.src).searchParams.get('id');
+  var faberStoredDecision = window.dataLayer.slice().reverse().find(function (entry) {
+    return entry && entry[0] === 'consent' && entry[2] && entry[2].analytics_storage;
+  });
+  if (faberPrivacySignal || (faberStoredDecision && faberStoredDecision[2].analytics_storage !== 'granted')) {
+    window['ga-disable-' + faberMeasurement] = true;
+  }
   gtag('js', new Date());
 
   gtag('config', 'G-P2ZNZV4TNW');
@@ -94,7 +109,7 @@
           "@id": "https://atelierdeconsultanta.ro/pocidif-21#official-source"
         }
       ],
-      "dateModified": "2026-11-29",
+      "dateModified": "2026-12-14",
       "description": "Consultă condițiile și documentele sesiunii PoCIDIF 2.1 încheiate la 30 octombrie 2026. Verifică separat inovarea produsului, cheltuielile și grila.",
       "inLanguage": "ro-RO",
       "isPartOf": {
@@ -153,7 +168,7 @@
           "@id": "https://atelierdeconsultanta.ro/pocidif-21#official-source"
         }
       ],
-      "dateModified": "2026-11-29",
+      "dateModified": "2026-12-14",
       "description": "Consultă condițiile și documentele sesiunii PoCIDIF 2.1 încheiate la 30 octombrie 2026. Verifică separat inovarea produsului, cheltuielile și grila.",
       "headline": "PoCIDIF 2.1 – inovare pentru IMM-uri TIC",
       "inLanguage": "ro-RO",
@@ -304,7 +319,7 @@
   <script src="/assets/lead-attribution.js" defer></script>
   <script src="/assets/analytics-events.js" defer></script>
 </head>
-<body class="page-family-digital" data-program-id="pocidif-21" data-program-status="apel_inchis" data-status-label="Apel închis – depuneri încheiate la 30 octombrie 2026" data-verified-at="2026-11-29" data-source-url="https://mfe.gov.ro/ghiduri_pocidif/pocidif-ghidul-solicitantului-dezvoltarea-de-noi-servicii-aplicatii-produse-prin-inovare-si-adoptarea-de-tehnologii-avansate-2/" data-publication-state="public" data-program-registry="config/seo-programs.json#programs" data-analytics-page-type="program" data-analytics-program-slug="pocidif-21" data-analytics-program-family="digitalizare-inovare" data-editorial-record="pocidif-21" data-governance-state="public" data-editorial-verified-at="2026-11-29" data-date-modified="2026-11-29" data-site-immersive="faber-20260901" data-long-form-page="true" data-long-form-type="program" data-long-form-word-count="2947">
+<body class="page-family-digital" data-program-id="pocidif-21" data-program-status="apel_inchis" data-status-label="Apel închis – depuneri încheiate la 30 octombrie 2026" data-verified-at="2026-11-29" data-source-url="https://mfe.gov.ro/ghiduri_pocidif/pocidif-ghidul-solicitantului-dezvoltarea-de-noi-servicii-aplicatii-produse-prin-inovare-si-adoptarea-de-tehnologii-avansate-2/" data-publication-state="public" data-program-registry="config/seo-programs.json#programs" data-analytics-page-type="program" data-analytics-program-slug="pocidif-21" data-analytics-program-family="digitalizare-inovare" data-editorial-record="pocidif-21" data-governance-state="public" data-editorial-verified-at="2026-11-29" data-date-modified="2026-12-14" data-site-immersive="faber-20260901" data-long-form-page="true" data-long-form-type="program" data-long-form-word-count="2947">
 <a class="skip-link global-skip-link" href="#main-content">Sari la conținut</a>
   <!-- GLOBAL_HEADER_START --><link rel="stylesheet" href="/assets/global-header.css?v=20261110-1">
 <nav id="navbar" aria-label="Navigare principală" data-navigation-config="config/main-navigation.json">
@@ -552,7 +567,7 @@
     </div>
   </div>
   <!-- PROGRAM_HERO_VISUAL_END -->
-</header><section class="funding-guidance" id="repere-solicitant" aria-labelledby="repere-solicitant-titlu"><h2 id="repere-solicitant-titlu">Cum demonstrez noutatea și legătura dintre activități, echipă și buget?</h2><p>Apelul PoCIDIF 2.1 pentru produse, aplicații și servicii TIC inovatoare este finalizat în MySMIS. Pentru a justifica noutatea unui produs, compară funcția dezvoltată cu soluțiile existente și explică dificultatea tehnică rezolvată. O licență cumpărată pentru uzul intern al firmei dovedește o achiziție, nu noutatea produsului.</p><p>De exemplu, la un modul pentru detectarea defectelor, compară performanța inițială și rezultatul pe același set de test. Pentru clarificări, FABER poate lega fiecare activitate de specialistul responsabil, orele bugetate, dovada testării și indicatorul din cerere.</p><ul><li><a href="/cheltuieli-eligibile-pocidif-21">Buget</a></li><li><a href="/documente-punctaj-pocidif-21">Documente și punctaj pentru proiectul TIC</a></li><li><a href="/eligibilitate-pocidif-21">Eligibilitate PoCIDIF 2.1 – IMM TIC, coduri CAEN și parteneriate</a></li><li><a href="https://mfe.gov.ro/ghiduri_pocidif/pocidif-ghidul-solicitantului-dezvoltarea-de-noi-servicii-aplicatii-produse-prin-inovare-si-adoptarea-de-tehnologii-avansate-2/">MIPE · Acțiunea 2.1, ghidul și Ordinul nr. 1.500/2026</a></li><li><a href="https://mfe.gov.ro/wp-content/uploads/2026/07/da09bb1133d05f75c137a6f1fa2cea4b.pdf">Ordinul MIPE 1500/29.09.2026 · modificări și termen</a></li><li><a href="/consultanta-fonduri-europene">Consultanță pentru clarificări tehnice și financiare</a></li><li><a href="/contact">Solicită analiza justificărilor tehnice și a bugetului</a></li></ul><section id="step-nord-vest"><h3>STEP Nord-Vest 961 – documente pentru proiecte depuse</h3><p>Apelul regional pentru proiecte în domeniile STEP figurează închis la 2 noiembrie 2026. Consultă versiunea ghidului și corrigendumul aplicabil datei depunerii, apoi urmărește solicitările și notificările pentru propria cerere.</p><p>Pentru un proiect de tehnologie strategică în Nord-Vest verifică domeniul STEP. Pentru un produs TIC inovator analizează separat condițiile PoCIDIF 2.1.</p><ul><li><a href="https://regionordvest.ro/961-sprijinirea-proiectelor-cu-aplicabilitate-in-domeniile-step-din-regiunea-de-dezvoltare-nord-vest/">ADR Nord-Vest – ghidul 961 și modificările</a></li><li><a href="https://regionordvest.ro/apeluri-de-proiecte/">ADR Nord-Vest – starea apelului</a></li></ul></section><section id="servicii-faber" aria-labelledby="titlu-servicii-faber"><h3 id="titlu-servicii-faber">Servicii FABER pentru acest program</h3><details><summary>Consultanță pentru pregătirea dosarului de finanțare</summary><p>Pentru dosarul de inovare documentăm funcționalitatea nouă, dificultatea tehnică, activitățile de dezvoltare și cheltuielile aferente. Pregătim clarificări pentru cererile depuse.</p></details><details><summary>Consultanță și management în implementarea proiectului</summary><p>Corelăm etapele de dezvoltare, rezultatele tehnice și documentele justificative cu indicatorii proiectului TIC.</p></details><details><summary>Consultanță în achiziții publice și proceduri pentru beneficiari privați</summary><p>Pentru echipamentele și serviciile de cercetare sau dezvoltare incluse în proiect, stabilim procedura de achiziție aplicabilă beneficiarului. Pentru beneficiarii privați pregătim cerințele, documentele de selecție și dosarul achiziției după regulile finanțatorului. Asistența în achiziții publice se aplică atunci când beneficiarul are această obligație.</p></details><details><summary>Proiectare pentru sisteme de stocare a energiei</summary><p>Prestăm separat proiectare pentru baterii staționare la amplasamentul beneficiarului. Proiectul energetic are temă și buget proprii, distincte de dezvoltarea produsului TIC. FABER PUBLISHING întocmește ca proiectant general documentația din faza contractată, SF, PTh sau DDE.</p></details><ul><li><a href="/contact">Solicită o ofertă prin formular</a></li><li><a href="/contact" data-whatsapp-dialog-open aria-haspopup="dialog" aria-controls="eligibility-whatsapp-dialog">Discută pe WhatsApp</a></li></ul></section></section>
+</header><section class="funding-guidance" id="repere-solicitant" aria-labelledby="repere-solicitant-titlu"><h2 id="repere-solicitant-titlu">Cum demonstrez noutatea și legătura dintre activități, echipă și buget?</h2><p>Apelul PoCIDIF 2.1 pentru produse, aplicații și servicii TIC inovatoare este finalizat în MySMIS. Pentru a justifica noutatea unui produs, compară funcția dezvoltată cu soluțiile existente și explică dificultatea tehnică rezolvată. O licență cumpărată pentru uzul intern al firmei dovedește o achiziție, nu noutatea produsului.</p><div class="decision-guide"><h3>Cum documentezi noutatea unui produs TIC</h3><p>La o solicitare privind inovarea, descrie funcția existentă, ce ați dezvoltat și cum ați testat rezultatul. Exemplu ipotetic cu același lot de date, de la 18 la 11 minute pentru procesare. Atașează protocolul, versiunile și raportul testului.</p></div><ul><li><a href="/cheltuieli-eligibile-pocidif-21">Buget</a></li><li><a href="/documente-punctaj-pocidif-21">Documente și punctaj pentru proiectul TIC</a></li><li><a href="/eligibilitate-pocidif-21">Eligibilitate PoCIDIF 2.1 – IMM TIC, coduri CAEN și parteneriate</a></li><li><a href="https://mfe.gov.ro/ghiduri_pocidif/pocidif-ghidul-solicitantului-dezvoltarea-de-noi-servicii-aplicatii-produse-prin-inovare-si-adoptarea-de-tehnologii-avansate-2/">MIPE · Acțiunea 2.1, ghidul și Ordinul nr. 1.500/2026</a></li><li><a href="https://mfe.gov.ro/wp-content/uploads/2026/07/da09bb1133d05f75c137a6f1fa2cea4b.pdf">Ordinul MIPE 1500/29.09.2026 · modificări și termen</a></li><li><a href="/consultanta-fonduri-europene">Consultanță pentru clarificări tehnice și financiare</a></li><li><a href="/metodologie-verificare-eligibilitate">Cum verifică FABER dosarul</a></li></ul><section id="step-nord-vest"><h3>STEP Nord-Vest 961 – documente pentru proiecte depuse</h3><p>Apelul regional pentru proiecte în domeniile STEP figurează închis la 2 noiembrie 2026. Consultă versiunea ghidului și corrigendumul aplicabil datei depunerii, apoi urmărește solicitările și notificările pentru propria cerere.</p><p>Pentru un proiect de tehnologie strategică în Nord-Vest verifică domeniul STEP. Pentru un produs TIC inovator analizează separat condițiile PoCIDIF 2.1.</p><ul><li><a href="https://regionordvest.ro/961-sprijinirea-proiectelor-cu-aplicabilitate-in-domeniile-step-din-regiunea-de-dezvoltare-nord-vest/">ADR Nord-Vest – ghidul 961 și modificările</a></li><li><a href="https://regionordvest.ro/apeluri-de-proiecte/">ADR Nord-Vest – starea apelului</a></li></ul></section><section id="servicii-faber" aria-labelledby="titlu-servicii-faber"><h3 id="titlu-servicii-faber">Servicii FABER pentru acest program</h3><details><summary>Consultanță pentru pregătirea dosarului de finanțare</summary><p>Pentru dosarul de inovare documentăm funcționalitatea nouă, dificultatea tehnică, activitățile de dezvoltare și cheltuielile aferente. Pregătim clarificări pentru cererile depuse.</p></details><details><summary>Consultanță și management în implementarea proiectului</summary><p>Corelăm etapele de dezvoltare, rezultatele tehnice și documentele justificative cu indicatorii proiectului TIC.</p></details><details><summary>Consultanță în achiziții publice și proceduri pentru beneficiari privați</summary><p>Pentru echipamentele și serviciile de cercetare sau dezvoltare incluse în proiect, stabilim procedura de achiziție aplicabilă beneficiarului. Pentru beneficiarii privați pregătim cerințele, documentele de selecție și dosarul achiziției după regulile finanțatorului. Asistența în achiziții publice se aplică atunci când beneficiarul are această obligație.</p></details><details><summary>Dosar de clarificare tehnică</summary><p>Legăm cerința evaluatorului de funcționalități, rezultate ale testării și capitolele tehnice deja depuse.</p></details><ul><li><a href="/contact" data-analytics-event="cta_click" data-analytics-cta-id="program_offer">Solicită o ofertă prin formular</a></li><li><a href="/contact" data-whatsapp-dialog-open aria-haspopup="dialog" aria-controls="eligibility-whatsapp-dialog">Discută pe WhatsApp</a></li></ul></section></section>
   <!-- PROGRAM_HERO_END -->
   <div class="container" data-long-form-layout="wide" data-long-form-content="true">
     <article class="panel">
@@ -851,10 +866,11 @@
     </details>
   </section>
 <!-- PROGRAM_CONTEXTUAL_LINKS_END -->
+</div>
 <!-- EDITORIAL_GOVERNANCE_START -->
 <section class="editorial-governance" aria-label="Autor, sursă și actualizări" data-editorial-record="pocidif-21" data-governance-state="public">
   <p class="editorial-governance__byline">Material de FABER – Atelier de Consultanță. <a href="/metodologie-verificare-eligibilitate#metodologie-editoriala">Cum verificăm informațiile</a>.</p>
-  <p>Pagina a fost actualizată la <time datetime="2026-11-29">2026-11-29</time>.</p>
+  <p>Pagina a fost actualizată la <time datetime="2026-12-14">2026-12-14</time>.</p>
   <dl class="editorial-governance__sources">
     <div><dt>Document consultat</dt> <dd><a href="https://mfe.gov.ro/ghiduri_pocidif/pocidif-ghidul-solicitantului-dezvoltarea-de-noi-servicii-aplicatii-produse-prin-inovare-si-adoptarea-de-tehnologii-avansate-2/" target="_blank" rel="noopener noreferrer" data-analytics-event="source_document_click" data-analytics-component="editorial_governance" data-analytics-cta-id="official_source">Ghid PoCIDIF 2.1, Ordinul MIPE 965/23.06.2026, modificat prin Ordinul 1500/29.09.2026</a></dd></div>
     <div><dt>Sursă verificată la</dt> <dd><time datetime="2026-11-29">2026-11-29</time>.</dd></div>
@@ -862,15 +878,15 @@
   <details id="editorial-changelog-pocidif-21" class="editorial-governance__changelog">
     <summary>Istoricul modificărilor</summary>
     <ol>
+      <li><time datetime="2026-12-14">2026-12-14</time> · Exemplu de verificare pentru solicitant. Cum documentezi noutatea unui produs TIC.</li>
       <li><time datetime="2026-11-29">2026-11-29</time> · Vezi ce servicii, aplicații și produse accepta PoCIDIF 2.1 pentru IMM-uri TIC. Consultă condițiile și grila sesiunii încheiate pe 30 octombrie.</li>
       <li><time datetime="2026-11-25">2026-11-25</time> · Exemplu de produs inovator și buget.</li>
       <li><time datetime="2026-11-10">2026-11-10</time> · Calendarul de depunere și documentele oficiale au fost precizate după reverificarea surselor.</li>
-      <li><time datetime="2026-11-04">2026-11-04</time> · Apel închis – depuneri încheiate la 30 octombrie 2026.</li>
     </ol>
   </details>
 </section>
 <!-- EDITORIAL_GOVERNANCE_END -->
-</div></main>
+</main>
   <!-- PREFERRED_SOURCE_START -->
 <aside class="preferred-source-cta" aria-labelledby="preferred-source-title">
   <div class="preferred-source-cta__copy">

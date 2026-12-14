@@ -3,7 +3,22 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-P2ZNZV4TNW"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
+  // Respect an existing refusal before initialization and later changes.
+  function gtag(){
+    var command = arguments;
+    if (command[0] === 'consent' && command[2] && command[2].analytics_storage) {
+      window['ga-disable-' + faberMeasurement] = faberPrivacySignal || command[2].analytics_storage !== 'granted';
+    }
+    dataLayer.push(command);
+  }
+  var faberPrivacySignal = navigator.globalPrivacyControl === true || navigator.doNotTrack === '1';
+  var faberMeasurement = new URL(document.currentScript.previousElementSibling.src).searchParams.get('id');
+  var faberStoredDecision = window.dataLayer.slice().reverse().find(function (entry) {
+    return entry && entry[0] === 'consent' && entry[2] && entry[2].analytics_storage;
+  });
+  if (faberPrivacySignal || (faberStoredDecision && faberStoredDecision[2].analytics_storage !== 'granted')) {
+    window['ga-disable-' + faberMeasurement] = true;
+  }
   gtag('js', new Date());
 
   gtag('config', 'G-P2ZNZV4TNW');
@@ -350,7 +365,7 @@
       <span class="hero-summary__item"><strong>Risc</strong><em>cheltuieli începute înainte de momentul permis</em></span>
     </div>
   </header>
-  <main class="container" id="main-content" tabindex="-1">
+  <main class="container" id="main-content" tabindex="-1"><section class="decision-guide decision-guide--standalone" aria-labelledby="decizie-proiect"><h2 id="decizie-proiect">Care este dimensiunea fermei?</h2><p>Calculează SO din suprafețe și efective, apoi identifică sectorul și tipul investiției. Dacă ai depus deja la DR-12 sau DR-14, verifică documentele sesiunii încheiate. Pentru irigații, pregătește actele sursei de apă și situația parcelelor.</p><ul><li><a href="/calculator-soc#calculator">Începe calculul SO</a></li><li><a href="/dr12-vs-dr14">DR 12 vs DR 14: cum diferă încadrarea și investiția</a></li><li><a href="/dr26-afir-irigatii">DR-26 AFIR pentru sisteme locale de irigații</a></li></ul></section>
     <article class="panel">
 <section class="design-card-grid design-card-grid--afir" aria-label="Criterii pentru Fonduri pentru ferme">
         <h2 class="design-card-grid__title">Repere pentru verificare</h2>

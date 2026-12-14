@@ -29,8 +29,8 @@
         "/proiectare-fonduri-europene"
       ],
       [
-        "Solicită verificarea amplasamentului și a bugetului stației",
-        "/contact"
+        "Cum verifică FABER dosarul",
+        "/metodologie-verificare-eligibilitate"
       ]
     ],
     "title": "e-MOVE RO – ghid Submăsura 3, cod MySMIS și termen",
@@ -42,13 +42,30 @@
       "Consultanță pentru pregătirea dosarului de finanțare": "Pregătim dosarul pentru stații publice de încărcare. Corelăm dreptul asupra terenului, accesul public, puterea propusă și condițiile de racordare pentru fiecare locație.",
       "Consultanță și management în implementarea proiectului": "Urmărim instalarea stațiilor, recepțiile pe amplasamente, puterea realizată și documentele pentru raportare.",
       "Consultanță în achiziții publice și proceduri pentru beneficiari privați": "Pentru stațiile de încărcare, lucrările de amplasare și conexiunile electrice, stabilim regimul de achiziție al beneficiarului. Pentru achiziții publice pregătim cerințele, documentația de atribuire și răspunsurile la clarificări. Pentru achizițiile private urmărim procedura finanțatorului.",
-      "Proiectare pentru sisteme de stocare a energiei": "Pentru o stație cu vârfuri de sarcină, proiectăm la cerere o baterie tampon. Verificăm separat includerea stocării în schema și bugetul stației. FABER PUBLISHING întocmește ca proiectant general documentația din faza contractată, SF, PTh sau DDE."
-    }
+      "Verificarea grilei pe locații": "Confruntăm ipotezele de punctaj cu oferta, planul stației și documentele de racordare pentru fiecare adresă."
+    },
+    "decision": [
+      "Cum verifici un amplasament",
+      "O parcare accesibilă doar angajaților ridică o problemă la criteriul accesului public. Înainte de calculul din anexa 2.2, documentează accesul, puterea disponibilă prin racord și numărul punctelor de încărcare din plan. Termenul anunțat este 15 ianuarie 2027, ora 23.59."
+    ],
+    "quick": [
+      [
+        "Ordinul 1.218 (PDF)",
+        "https://fonduri.mt.ro/documente/omt_1218_apel_e_move_ro_3_1.pdf"
+      ],
+      [
+        "Ghid și grilă",
+        "https://fonduri.mt.ro/documente/Monitorul_oficial_nr._990_si_bis.pdf"
+      ],
+      [
+        "Cod MySMIS",
+        "#repere-solicitant"
+      ]
+    ]
   },
   "/digitalizare-imm-regiunea-centru-apel-2": {
     "question": "Cum verific versiunea ghidului, eligibilitatea firmei și bugetul digital?",
     "answer": "Pentru PRC/1059, folosește versiunea 2 a ghidului 2.2, Corrigendum 1 și răspunsurile ADR Centru. Verifică anul fiscal integral de activitate și profitul pe baza exercițiului anterior depunerii. ADR stabilește intervalul 2 decembrie 2026 – 2 februarie 2027, ora 12.00 la ambele capete. La 3 decembrie, MySMIS afișează apelul 2 ca DESCHIS.",
-    "example": "Pentru un ERP, descrie procesul actual, utilizatorii și rezultatul măsurabil după instalare. FABER poate verifica datele firmei și poate asocia fiecărui indicator licențele, serviciile, ofertele și dovezile prevăzute în planul de digitalizare. Dacă depui în 2027, verifică aprobarea situațiilor financiare pentru 2026.",
     "links": [
       [
         "Clarificările ADR Centru privind dosarul (PDF)",
@@ -79,8 +96,12 @@
         "/consultanta-fonduri-europene"
       ],
       [
-        "Trimite județul, aplicațiile vizate și situația firmei",
-        "/contact"
+        "Cheltuieli pentru Digitalizare IMM: ce justifici înainte de buget",
+        "/cheltuieli-eligibile-digitalizare-imm"
+      ],
+      [
+        "Cum verifică FABER dosarul",
+        "/metodologie-verificare-eligibilitate"
       ]
     ],
     "title": "Digitalizare IMM Centru 2.2 – calendar, CAEN și grant",
@@ -98,13 +119,16 @@
       "Consultanță pentru pregătirea dosarului de finanțare": "Pregătim dosarul de digitalizare pentru punctul de lucru din regiune. Corelăm procesele vizate, aplicațiile și echipamentele cu indicatorii și bugetul.",
       "Consultanță și management în implementarea proiectului": "Organizăm dovezile de instalare, integrare și utilizare a soluțiilor digitale și documentele aferente raportării.",
       "Consultanță în achiziții publice și proceduri pentru beneficiari privați": "Pentru aplicațiile, serviciile de integrare și echipamentele digitale, stabilim procedura de achiziție aplicabilă beneficiarului. Pentru beneficiarii privați pregătim cerințele, documentele de selecție și dosarul achiziției după regulile finanțatorului. Asistența în achiziții publice se aplică atunci când beneficiarul are această obligație.",
-      "Proiectare pentru sisteme de stocare a energiei": "Pentru un proiect energetic separat la sediul IMM-ului, proiectăm o soluție de stocare după consumul clădirii. Oferta pentru baterii este distinctă de documentația de digitalizare. FABER PUBLISHING întocmește ca proiectant general documentația din faza contractată, SF, PTh sau DDE."
-    }
+      "Corelarea bugetului cu indicatorii": "Înainte de depunere, legăm fiecare achiziție de procesul digitalizat și de proba realizării lui."
+    },
+    "decision": [
+      "Licență ERP în bugetul PRC/1059",
+      "În exemplul unei firme de distribuție, urmărește aceeași activitate CAEN în cerere și în fluxul de comenzi. Evidențiază separat licențele, configurarea și instruirea. Păstrează raportul cu durata procesării înainte și după instalare și verifică indicatorul în ghidul versiunea 2 și în Corrigendum 1."
+    ]
   },
   "/sme-eco-tech": {
     "question": "Cum verific aportul finanțat prin credit și investiția eligibilă înainte de solicitare?",
     "answer": "Pornește de la valoarea eligibilă a investiției și verifică pragurile din procedura SME Eco-Tech. Proiectul minim este de 668.100 lei. Grantul poate acoperi până la 40%, în limita a 267.240 lei, iar creditul de la o bancă parteneră acoperă cel puțin 60%. Banca decide acordarea creditului după analiza financiară.",
-    "example": "Exemplu ipotetic la valoarea minimă eligibilă de 668.100 lei. Cu grantul maxim de 267.240 lei, diferența de finanțat este 400.860 lei. FABER poate compara ofertele cu activitatea eligibilă și poate modela rambursarea, contribuția firmei și costurile neeligibile. Înainte de cerere verifică procedura modificată și condițiile băncii.",
     "links": [
       [
         "Ordinul nr. 1.241/2026, art. I",
@@ -127,8 +151,12 @@
         "/plan-de-afaceri-fonduri-europene"
       ],
       [
-        "Solicită verificarea investiției și a structurii de finanțare",
-        "/contact"
+        "Programe pentru antreprenoriat și inițiative GAL",
+        "/fonduri-europene-imm"
+      ],
+      [
+        "Cum verifică FABER dosarul",
+        "/metodologie-verificare-eligibilitate"
       ]
     ],
     "title": "SME Eco-Tech 2026 – ghid, cod CAEN, grant și credit",
@@ -138,16 +166,28 @@
     "jump": "Verifică pragul pentru microîntreprinderi",
     "quick": [
       [
-        "Procedura consolidată SME Eco-Tech",
+        "Procedură",
         "https://legislatie.just.ro/Public/DetaliiDocument/299281"
+      ],
+      [
+        "Ordinul 1.241",
+        "https://legislatie.just.ro/Public/DetaliiDocumentAfis/313400"
+      ],
+      [
+        "Ordinul 1.773",
+        "https://legislatie.just.ro/Public/DetaliiDocumentAfis/315832"
       ]
     ],
     "services": {
       "Consultanță pentru pregătirea dosarului de finanțare": "Corelăm planul investiției și bugetul cu structura de finanțare prin grant și credit. Pregătim documentele proiectului și informațiile solicitate de banca parteneră.",
       "Consultanță și management în implementarea proiectului": "Urmărim separat utilizarea creditului și justificarea grantului pe baza documentelor de achiziție, plată și recepție.",
       "Consultanță în achiziții publice și proceduri pentru beneficiari privați": "Pentru echipamentele și tehnologiile prevăzute în planul finanțat, stabilim procedura de achiziție aplicabilă beneficiarului. Pentru beneficiarii privați pregătim cerințele, documentele de selecție și dosarul achiziției după regulile finanțatorului. Asistența în achiziții publice se aplică atunci când beneficiarul are această obligație.",
-      "Proiectare pentru sisteme de stocare a energiei": "Pentru un proiect de eficiență energetică, analizăm încadrarea bateriei înainte de a elabora soluția de stocare. Dimensionarea pornește de la consum și de la tema beneficiarului. FABER PUBLISHING întocmește ca proiectant general documentația din faza contractată, SF, PTh sau DDE."
-    }
+      "Fișa financiară pentru bancă": "Înaintea analizei bancare, centralizăm grantul, împrumutul, aportul firmei și costurile suplimentare."
+    },
+    "decision": [
+      "Bugetul prezentat băncii",
+      "Exemplu cu 668.100 lei eligibili, 267.240 lei grant și 400.860 lei credit. Dacă firma plătește separat TVA de 140.301 lei, calculată ipotetic la 21%, necesarul brut ajunge la 808.401 lei. Verifică regimul TVA, codul CAEN și economia de energie estimată în kWh/an față de consumul documentat."
+    ]
   },
   "/start-up-nation-2026": {
     "question": "Ce etapă se aplică persoanei înscrise la curs și ce etapă firmei?",
@@ -174,8 +214,20 @@
         "/consultanta-start-up-nation-2026"
       ],
       [
-        "Solicită analiza etapei și a planului de afaceri",
-        "/contact"
+        "Cod CAEN Start Up Nation 2026: cum verifici activitatea eligibilă",
+        "/cod-caen-start-up-nation-2026"
+      ],
+      [
+        "Start Up Nation 2026: cheltuieli eligibile",
+        "/start-up-nation-2026-cheltuieli-eligibile"
+      ],
+      [
+        "Start Up Nation 2026: plan de afaceri",
+        "/start-up-nation-2026-plan-de-afaceri"
+      ],
+      [
+        "Cum verifică FABER dosarul",
+        "/metodologie-verificare-eligibilitate"
       ]
     ],
     "title": "Start-Up Nation, ediția 2024 – cursuri și finanțarea firmelor",
@@ -192,13 +244,16 @@
     ],
     "shareImage": "https://atelierdeconsultanta.ro/assets/share/start-up-nation-2026.jpg",
     "shareAlt": "Start-Up Nation, ediția 2024 – cursuri și finanțarea firmelor",
-    "example": "Pentru etapa de curs verifică în MINIMIS grupul-țintă și locurile disponibile. Pentru firmă, FABER poate verifica certificatul de absolvire, codul CAEN, planul de afaceri și bugetul înainte de depunere. Prima sesiune de finanțare a firmelor s-a închis. Data-limită pentru cursuri privește înscrierea persoanelor fizice.",
     "services": {
       "Consultanță pentru pregătirea dosarului de finanțare": "Distingem etapa cursului de antreprenoriat de cererea societății înființate. Pregătim planul de afaceri, bugetul și documentele pentru etapa aplicabilă firmei.",
       "Consultanță și management în implementarea proiectului": "Urmărim achizițiile și obligațiile asumate de societate, inclusiv documentele care susțin indicatorii prevăzuți în contract.",
       "Consultanță în achiziții publice și proceduri pentru beneficiari privați": "Pentru dotările și serviciile din planul de afaceri aprobat, stabilim procedura de achiziție aplicabilă beneficiarului. Pentru beneficiarii privați pregătim cerințele, documentele de selecție și dosarul achiziției după regulile finanțatorului. Asistența în achiziții publice se aplică atunci când beneficiarul are această obligație.",
-      "Proiectare pentru sisteme de stocare a energiei": "Pentru sediul unei firme noi putem proiecta stocarea după necesarul energetic estimat și viitorul profil de consum. Costul se analizează separat față de dosarul Start-Up Nation. FABER PUBLISHING întocmește ca proiectant general documentația din faza contractată, SF, PTh sau DDE."
-    }
+      "Dosar după absolvire": "Verificăm corespondența dintre absolvent, societatea înființată, activitate și bugetul propus."
+    },
+    "decision": [
+      "Cursant sau firmă înființată",
+      "Pentru curs, verifică înscrierea și confirmarea locului în platformă. După absolvire, compară datele din certificat, actele societății și activitatea CAEN din proiect. Păstrează separat calendarul cererii de finanțare pentru firmă."
+    ]
   },
   "/e-drive": {
     "question": "Ce măsură verific pentru flota mea și ce documente pregătesc?",
@@ -225,8 +280,12 @@
         "/consultanta-fonduri-europene"
       ],
       [
-        "Solicită analiza flotei pentru măsura corespunzătoare",
-        "/contact"
+        "e-MOVE RO – Submăsura 3 pentru stații publice de încărcare",
+        "/e-move"
+      ],
+      [
+        "Cum verifică FABER dosarul",
+        "/metodologie-verificare-eligibilitate"
       ]
     ],
     "title": "e-DRIVE 2026 – proiecte de ghid, Măsurile 1 și 2 și calendar",
@@ -236,12 +295,16 @@
     "jump": "Alege între Măsura 1 și Măsura 2",
     "quick": [
       [
-        "Măsura 1 – flotele IMM",
+        "M1 · IMM",
         "#masura-1"
       ],
       [
-        "Măsura 2 – transport rutier de pasageri",
+        "M2 · pasageri",
         "#masura-2"
+      ],
+      [
+        "Proiecte MTI (ZIP)",
+        "https://fonduri.mt.ro/documente/GS_M1_%C8%99i_M2.zip"
       ]
     ],
     "example": "De exemplu, categoria din rubrica J a certificatului de înmatriculare se compară cu cea din cartea de identitate a vehiculului și cu oferta de înlocuire. Pentru consultanță e-DRIVE pregătește și istoricul utilizării, RCA, ITP și, pentru transportatori, actele de licențiere. FABER poate întocmi o fișă pe vehicul cu documentele lipsă și condițiile de reverificat la aprobarea ghidului.",
@@ -249,13 +312,53 @@
       "Consultanță pentru pregătirea dosarului de finanțare": "Pentru flote, identificăm măsura după activitatea operatorului și categoria vehiculului. Pregătim inventarul flotei și corelăm vehiculele propuse cu bugetul și ghidul aplicabil la depunere.",
       "Consultanță și management în implementarea proiectului": "Urmărim înlocuirea vehiculelor, termenele, recepțiile și documentele de plată prevăzute în contract.",
       "Consultanță în achiziții publice și proceduri pentru beneficiari privați": "Pentru vehiculele electrice și dotările prevăzute în proiect, stabilim regimul de achiziție al beneficiarului. Pentru achiziții publice pregătim cerințele, documentația de atribuire și răspunsurile la clarificări. Pentru achizițiile private urmărim procedura finanțatorului.",
-      "Proiectare pentru sisteme de stocare a energiei": "Pentru baza de încărcare a flotei putem dimensiona separat o baterie staționară pe baza sarcinii simultane și a puterii de racordare. Eligibilitatea vehiculului se analizează separat de investiția în baterie. FABER PUBLISHING întocmește ca proiectant general documentația din faza contractată, SF, PTh sau DDE."
+      "Fișa vehiculelor înlocuite": "La analiza flotei, grupăm vehiculele după activitate, categorie și documentele de înmatriculare."
+    },
+    "decision": [
+      "Ce s-a schimbat după consultare",
+      "MTI a publicat proiectele la 3 noiembrie 2026. Perioada pentru observații s-a încheiat la 18 noiembrie. Înainte de a decide achiziția, caută la MTI ordinul de aprobare și calendarul de depunere. Data consultării nu stabilește deschiderea apelului."
+    ],
+    "table": {
+      "caption": "Proiectele MTI din 3 noiembrie 2026",
+      "columns": [
+        "Măsură",
+        "Activitate",
+        "Documentul de pornire"
+      ],
+      "rows": [
+        [
+          "1 · minimis",
+          "Înlocuirea flotei unui IMM",
+          "Categoria vehiculului din CIV și oferta de înlocuire"
+        ],
+        [
+          "2 · ajutor de stat",
+          "Transport rutier de pasageri",
+          "Documentele operatorului și oferta pe vehicul"
+        ]
+      ]
     }
   },
   "/calendar-fonduri-europene": {
-    "question": "Ce se depune în decembrie 2026?",
-    "answer": "La e-MOVE RO Submăsura 3 și la Digitalizare IMM Centru 2.2, calendarul privește cererile de proiecte. La Start-Up Nation, termenul de 30 decembrie privește înscrierea persoanelor fizice la cursuri. La SME Eco-Tech, verifică înscrierea firmei și condițiile bancare ale programului. Pentru e-MOVE, exportul MySMIS consultat la 2 decembrie, ora 15.44 afișa „ÎNCHIS”.",
+    "question": "Ce termene urmează pentru proiecte, cursuri și consultări?",
+    "answer": "La 14 decembrie 2026, MySMIS indică deschiderea Submăsurii 3 e-MOVE. Pentru IMM-urile din teritoriile ITI Centru, termenul apropiat este 16 decembrie, ora 12.00. La PAP 2.2.1, data de 14 decembrie privește observațiile la proiectul de ghid.",
     "links": [
+      [
+        "ADR Centru · termenul ITI",
+        "https://www.regiocentru.ro/actiuni/1-4-3-cresterea-competitivitatii-imm-din-cadrul-iti/"
+      ],
+      [
+        "e-MOVE · ordin de lansare",
+        "https://fonduri.mt.ro/documente/omt_1218_apel_e_move_ro_3_1.pdf"
+      ],
+      [
+        "SME Eco-Tech · anunțul ministerului",
+        "https://economie.gov.ro/termenul-de-inscriere-in-cadrul-programului-sme-eco-tech-se-prelungeste-pana-la-30-decembrie-2026/"
+      ],
+      [
+        "Start-Up Nation · cursuri",
+        "https://economie.gov.ro/start-up-nation-inscrierile-la-cursurile-gratuite-de-formare-antreprenoriala-continua-pana-la-finalul-anului-peste-8-600-de-aplicanti-inscrisi-cu-succes/"
+      ],
       [
         "e-MOVE – codul MySMIS și perioada",
         "/e-move#repere-solicitant"
@@ -291,6 +394,18 @@
       [
         "PAP 2.2.1 · procesarea peștelui și capacitatea liniei",
         "/pap-2-2-1-procesare-peste"
+      ],
+      [
+        "Ministerul Finanțelor · înregistrare HG 486",
+        "https://mfinante.gov.ro/domenii/ajutor-de-stat/anunturi-ajutor-de-stat"
+      ],
+      [
+        "DR-12 · grilă",
+        "/dr12-afir"
+      ],
+      [
+        "DR-14 · calcul SO",
+        "/dr14"
       ]
     ],
     "title": "Calendar finanțări – termene pe apel, etapă și autoritate",
@@ -299,7 +414,7 @@
     "shareImage": "https://atelierdeconsultanta.ro/assets/share/calendar-fonduri-europene.jpg",
     "shareAlt": "Calendar finanțări – termene pe apel, etapă și autoritate",
     "table": {
-      "caption": "Trei termene din decembrie 2026, în ora României",
+      "caption": "Calendar decembrie 2026 – februarie 2027, ora României",
       "columns": [
         "Data și ora",
         "Program",
@@ -320,9 +435,29 @@
           "30 decembrie, 20.00",
           "SME Eco-Tech",
           "Înscrierea firmelor în program"
+        ],
+        [
+          "15 ianuarie 2027, 23.59",
+          "e-MOVE RO · Submăsura 3",
+          "Depunerea pentru stații publice"
+        ],
+        [
+          "2 februarie 2027, 12.00",
+          "Digitalizare IMM Centru 2.2",
+          "Depunerea proiectelor"
         ]
       ]
-    }
+    },
+    "choices": [
+      [
+        "HG 486/2026 · înregistrarea cererilor",
+        "Verifică la Ministerul Finanțelor ora pentru cerere și ora pentru încărcarea documentelor. Anunțurile privind prelungirea indică 21 decembrie 2026."
+      ],
+      [
+        "Sesiuni încheiate",
+        "Pentru DR-12 și DR-14, folosește recipisa și grila componentei depuse. Pentru e-DRIVE, consultarea proiectelor de ghid s-a încheiat la 18 noiembrie 2026."
+      ]
+    ]
   },
   "/digitalizare-imm": {
     "question": "Ce documente leagă achiziția IT de indicatorii proiectului contractat?",
@@ -341,11 +476,14 @@
         "/consultanta-pnrr-digitalizare"
       ],
       [
-        "Solicită verificarea documentelor de implementare",
-        "/contact"
+        "Digitalizare IMM în Regiunea Centru – Acțiunea 2.2, Apelul 2",
+        "/digitalizare-imm-regiunea-centru-apel-2"
+      ],
+      [
+        "Cum verifică FABER dosarul",
+        "/metodologie-verificare-eligibilitate"
       ]
     ],
-    "example": "Exemplu pentru un ERP de gestiune. La recepție, compară stocul înainte și după înregistrarea unei livrări. Păstrează raportul testului împreună cu procesul-verbal. FABER poate întocmi un centralizator al dovezilor pentru fiecare indicator și poate identifica lipsurile înaintea raportării.",
     "action": [
       "Vezi dosarul de recepție",
       "#repere-solicitant"
@@ -358,8 +496,22 @@
       "Consultanță pentru pregătirea dosarului de finanțare": "Pentru un dosar de digitalizare verificăm anexele, soluțiile informatice și indicatorii din cerere. Pentru proiectele contractate pregătim documentația cerută la clarificări sau modificări.",
       "Consultanță și management în implementarea proiectului": "Corelăm fiecare achiziție cu factura, plata, recepția și dovada utilizării efective a soluției digitale.",
       "Consultanță în achiziții publice și proceduri pentru beneficiari privați": "Pentru licențele, echipamentele IT și serviciile de implementare aprobate, stabilim procedura de achiziție aplicabilă beneficiarului. Pentru beneficiarii privați pregătim cerințele, documentele de selecție și dosarul achiziției după regulile finanțatorului. Asistența în achiziții publice se aplică atunci când beneficiarul are această obligație.",
-      "Proiectare pentru sisteme de stocare a energiei": "Proiectăm baterii staționare pentru o investiție energetică separată a firmei. Dosarul de digitalizare și documentația energetică au obiecte distincte. FABER PUBLISHING întocmește ca proiectant general documentația din faza contractată, SF, PTh sau DDE."
-    }
+      "Dosar de recepție": "La predarea soluției, centralizăm licențele, procesele-verbale și probele de utilizare pe fiecare indicator."
+    },
+    "decision": [
+      "Recepția unui ERP",
+      "Compară numărul de licențe din contract și din factură cu lista conturilor active. Pentru 12 licențe facturate și 10 utilizatori activi, explică diferența înaintea recepției. Atașează dovada activării, procesul-verbal și raportul pentru indicatorul asumat."
+    ],
+    "quick": [
+      [
+        "Documentul sursă",
+        "https://mfe.gov.ro/pnrr-ordinul-nr-607-28-04-2026-pentru-modificarea-ghidului-solicitantului-digitalizarea-imm-urilor-grant-de-pana-la-100-000-euro-pe-intreprindere-care-sa-sprijine-imm-urile-in-adoptarea-tehnologii/"
+      ],
+      [
+        "Exemplu și acte",
+        "#repere-solicitant"
+      ]
+    ]
   },
   "/dr12-afir": {
     "question": "Cum verific încadrarea pe componentă și ce documente justifică investiția după închiderea sesiunii?",
@@ -390,8 +542,12 @@
         "/consultanta-afir"
       ],
       [
-        "Trimite componenta, structura fermei și investiția",
-        "/contact"
+        "DR 12 vs DR 14: cum diferă încadrarea și investiția",
+        "/dr12-vs-dr14"
+      ],
+      [
+        "Cum verifică FABER dosarul",
+        "/metodologie-verificare-eligibilitate"
       ]
     ],
     "example": "Pentru criteriul 6.2, nota AFIR explică verificarea istoricului și după CUI dacă interogarea după CNP este insuficientă. FABER poate reconcilia calculul SO cu actele fermei și pregăti răspunsul la clarificări. Dacă proiectul include construcții, verificăm cu proiectantul capacitatea din temă, fluxul tehnologic, planurile și cantitățile din deviz.",
@@ -403,12 +559,20 @@
     "description": "Ambele componente DR-12 s-au închis prin epuizare. Vezi datele pe sector, grila AFIR și dovezile cu care verifici punctajul dosarului depus.",
     "quick": [
       [
-        "Verifică punctajul depus",
+        "Grila AFIR · p. 48",
+        "https://www.afir.ro/media/aqtlitop/ghidul-solicitantului-dr-12.pdf#page=48"
+      ],
+      [
+        "Punctaj",
         "#dr12-punctaj"
       ],
       [
-        "Nota AFIR pentru istoricul de la criteriul 6.2",
-        "https://www.afir.ro/media/nzghktz5/nota-clarificare-dr12_06112026.pdf"
+        "Contor AFIR",
+        "https://depunerepspac.afir.ro/Sesiune/Lista"
+      ],
+      [
+        "Acte",
+        "/intrebari/ce-documente-sunt-necesare-pentru-dr12"
       ]
     ],
     "shareImage": "https://atelierdeconsultanta.ro/assets/share/dr12-afir.jpg",
@@ -417,7 +581,31 @@
       "Consultanță pentru pregătirea dosarului de finanțare": "Pentru dezvoltarea exploatației, verificăm componenta sectorială, dimensiunea economică și documentele privind conducerea fermei. Pentru dosarele depuse, pregătim răspunsurile la clarificări pe baza cererii transmise.",
       "Consultanță și management în implementarea proiectului": "Corelăm utilajele și lucrările aprobate cu etapele investiției, cererile de plată și dovezile de punere în funcțiune.",
       "Consultanță în achiziții publice și proceduri pentru beneficiari privați": "Pentru utilajele agricole și lucrările prevăzute în buget, stabilim procedura de achiziție aplicabilă beneficiarului. Pentru beneficiarii privați pregătim cerințele, documentele de selecție și dosarul achiziției după regulile finanțatorului. Asistența în achiziții publice se aplică atunci când beneficiarul are această obligație.",
-      "Proiectare pentru sisteme de stocare a energiei": "Pentru alimentarea fermei, proiectăm stocarea după vârfurile de consum și producția disponibilă. Includerea costului în DR-12 depinde de ghidul și bugetul proiectului. FABER PUBLISHING întocmește ca proiectant general documentația din faza contractată, SF, PTh sau DDE."
+      "Răspuns la clarificări DR-12": "La primirea notificării, legăm fiecare întrebare de criteriul evaluat și de pagina din dosarul depus."
+    },
+    "decision": [
+      "Ce verifici după depunere",
+      "Identifică etapa din recipisă. În ghid, pragurile sunt 80 de puncte în prima etapă și 45 în următoarea. Închiderea anticipată poate împiedica trecerea la etapa a doua. Justifică fiecare punct printr-un document valabil la data cererii."
+    ],
+    "table": {
+      "caption": "Componentele DR-12 în 2026",
+      "columns": [
+        "Componentă",
+        "Închidere efectivă",
+        "Document de confruntat"
+      ],
+      "rows": [
+        [
+          "Alte sectoare",
+          "11 noiembrie",
+          "Recipisă și suprafețele declarate la APIA"
+        ],
+        [
+          "Sector zootehnic",
+          "24 noiembrie",
+          "Recipisă și extras din registrul exploatației"
+        ]
+      ]
     }
   },
   "/dr14": {
@@ -457,11 +645,10 @@
         "/calculator-soc"
       ],
       [
-        "Solicită verificarea calculului SO și a investiției",
-        "/contact"
+        "Cum verifică FABER dosarul",
+        "/metodologie-verificare-eligibilitate"
       ]
     ],
-    "example": "Exemplu ipotetic pentru o fermă vegetală cultivată exclusiv cu grâu comun. În anexa SOC 2020, C1110T are 777,94 euro/ha. Pentru 10 ha, calculul este 10 × 777,94 = 7.779,40 euro SO. FABER poate confrunta suprafața cu declarația APIA, efectivele cu registrul exploatației și componenta cu oferta, inclusiv montajul.",
     "action": [
       "Verifică dimensiunea fermei",
       "#dr14-calculator"
@@ -474,8 +661,26 @@
       "Consultanță pentru pregătirea dosarului de finanțare": "Calculăm dimensiunea economică pe baza culturilor și efectivelor declarate și verificăm investițiile propuse. Pentru dosarele depuse, pregătim explicațiile și documentele solicitate la evaluare.",
       "Consultanță și management în implementarea proiectului": "Urmărim achizițiile, recepția și cererile de plată ale fermei conform investiției aprobate.",
       "Consultanță în achiziții publice și proceduri pentru beneficiari privați": "Pentru utilajele, dotările și lucrările aprobate pentru ferma mică, stabilim procedura de achiziție aplicabilă beneficiarului. Pentru beneficiarii privați pregătim cerințele, documentele de selecție și dosarul achiziției după regulile finanțatorului. Asistența în achiziții publice se aplică atunci când beneficiarul are această obligație.",
-      "Proiectare pentru sisteme de stocare a energiei": "Pentru o fermă cu producție fotovoltaică, analizăm consumul sezonier și proiectăm la cerere stocarea. Bugetarea prin DR-14 presupune verificarea ghidului aplicabil. FABER PUBLISHING întocmește ca proiectant general documentația din faza contractată, SF, PTh sau DDE."
-    }
+      "Recalcularea SO la clarificări": "Refacem centralizatorul pe cultură și categorie de vârstă, pornind de la evidențele fermei."
+    },
+    "decision": [
+      "Calcul SO pentru o fermă mixtă",
+      "Exemplu cu coeficienții SOC 2020. La 8 ha de grâu comun și 4 bovine sub un an, calculul este 8 × 777,94 + 4 × 270,76 = 7.306,56 euro SO. Compară suprafața APIA și efectivele din registru la data cerută pentru componenta depusă. Pentru construcții verifică și actele imobilului."
+    ],
+    "quick": [
+      [
+        "Calcul SO",
+        "/calculator-soc#calculator"
+      ],
+      [
+        "Grile AFIR",
+        "https://www.afir.ro/domenii-de-interventie/detalii-si-anexe-dr-14/"
+      ],
+      [
+        "Dosar depus",
+        "#repere-solicitant"
+      ]
+    ]
   },
   "/pro-infra": {
     "question": "Ce date despre utilaj și consum sunt necesare înainte de pregătirea dosarului?",
@@ -494,11 +699,10 @@
         "/consultanta-fonduri-europene"
       ],
       [
-        "Trimite fișa utilajului și activitatea pentru care îl folosești",
-        "/contact"
+        "Cum verifică FABER dosarul",
+        "/metodologie-verificare-eligibilitate"
       ]
     ],
-    "example": "Pune la dispoziție facturile de energie, orele de funcționare, producția înregistrată și fișele tehnice. FABER poate pregăti baza de comparație pentru auditor și verifica momentul începerii investiției. Schema aprobată prin Ordinul MTI nr. 2.292/2025, modificată prin Ordinul nr. 101/2026, stabilește cadrul. Calendarul și documentele de depunere se verifică în ghidul procedurii lansate.",
     "heading": "PRO INFRA – utilaje pentru producția de materiale",
     "title": "PRO INFRA – producători eligibili, audit și stadiul schemei",
     "description": "Verifică legătura producției cu infrastructura de transport, consumul utilajului înlocuit și documentele cerute. Urmărește anunțul de lansare al MTI.",
@@ -508,8 +712,22 @@
       "Consultanță pentru pregătirea dosarului de finanțare": "Fundamentăm înlocuirea utilajului prin consumul și producția măsurate în aceeași perioadă. Corelăm caracteristicile echipamentelor și costurile cu documentația proiectului.",
       "Consultanță și management în implementarea proiectului": "Urmărim livrarea și punerea în funcțiune a utilajelor, documentele de recepție și indicatorii de consum asumați.",
       "Consultanță în achiziții publice și proceduri pentru beneficiari privați": "Pentru utilajele de producție și dotările incluse în proiectul de modernizare, stabilim regimul de achiziție al beneficiarului. Pentru achiziții publice pregătim cerințele, documentația de atribuire și răspunsurile la clarificări. Pentru achizițiile private urmărim procedura finanțatorului.",
-      "Proiectare pentru sisteme de stocare a energiei": "Pentru o unitate de producție cu variații mari de sarcină, analizăm și proiectăm separat stocarea staționară. Tema energetică se evaluează distinct de înlocuirea utilajului. FABER PUBLISHING întocmește ca proiectant general documentația din faza contractată, SF, PTh sau DDE."
-    }
+      "Fișă de consum comparabil": "Înaintea auditului energetic, pregătim ipotezele și centralizăm dovezile pentru fiecare echipament."
+    },
+    "decision": [
+      "Cum compari două utilaje",
+      "Exemplu pentru excavatorul U1, în același regim de lucru. La 1.200 ore/an, scăderea de la 15 la 11 litri/oră înseamnă 4.800 litri/an economisiți. Verifică seria în inventar, orele în jurnal și consumul în bonurile de alimentare. Pentru utilajul nou cere fișa tehnică."
+    ],
+    "quick": [
+      [
+        "Documentul sursă",
+        "https://legislatie.just.ro/Public/DetaliiDocument/306916"
+      ],
+      [
+        "Exemplu și acte",
+        "#repere-solicitant"
+      ]
+    ]
   },
   "/afir-autoconsum-agroalimentar": {
     "question": "Ce măsurători folosește proiectantul pentru a compara autoconsumul cu varianta cu stocare?",
@@ -532,11 +750,10 @@
         "/studiu-fezabilitate-fonduri-europene"
       ],
       [
-        "Solicită analiza consumului pentru studiul de fezabilitate",
-        "/contact"
+        "Cum verifică FABER dosarul",
+        "/metodologie-verificare-eligibilitate"
       ]
     ],
-    "example": "La o fermă cu irigații, verifică și lunile în care pompele stau oprite. Pentru dosarele depuse, raportul final AFIR din 3 noiembrie 2026 privește componenta solar peste 1 MW. Compară identificatorul proiectului cu notificarea individuală înainte de a pregăti actele de contractare sau o clarificare a indicatorilor din studiu.",
     "title": "Autoconsum agroalimentar AFIR – selecție și contractare",
     "description": "Ai depus pentru energie solară în agricultură sau procesare? Identifică raportul AFIR după putere și verifică documentele din notificarea de contractare.",
     "quick": [
@@ -552,7 +769,11 @@
       "Consultanță și management în implementarea proiectului": "Urmărim legătura dintre soluția aprobată, echipamentele livrate, recepție și indicatorii de autoconsum prevăzuți în contract.",
       "Consultanță în achiziții publice și proceduri pentru beneficiari privați": "Pentru instalația fotovoltaică, echipamentele auxiliare și lucrările de integrare, stabilim procedura de achiziție aplicabilă beneficiarului. Pentru beneficiarii privați pregătim cerințele, documentele de selecție și dosarul achiziției după regulile finanțatorului. Asistența în achiziții publice se aplică atunci când beneficiarul are această obligație.",
       "Proiectare pentru sisteme de stocare a energiei": "Comparăm producția din timpul zilei cu consumul de irigare, răcire sau procesare. Dimensionăm bateria pentru surplusul utilizabil și orele de consum ulterioare. FABER PUBLISHING întocmește ca proiectant general documentația din faza contractată, SF, PTh sau DDE."
-    }
+    },
+    "decision": [
+      "Ce compari la contractare",
+      "După raportul AFIR, verifică puterea din proiectul selectat și avizul de racordare. Dacă într-o oră ferma consumă 80 kWh și produce 105 kWh, poate folosi direct 80 kWh. Cei 25 kWh rămași se evidențiază separat în bilanț."
+    ]
   },
   "/apeluri-gal": {
     "question": "Cum aflu GAL-ul și intervenția aplicabilă localității proiectului?",
@@ -579,11 +800,10 @@
         "https://gal.afir.ro/"
       ],
       [
-        "Trimite comuna și activitatea pentru verificarea apelului local",
-        "/contact"
+        "Cum verifică FABER dosarul",
+        "/metodologie-verificare-eligibilitate"
       ]
     ],
-    "example": "De exemplu, Hărman apare în strategia GAL Ținutul Bârsei. Apelul local nr. 2 pentru investiții publice a avut termenul 26 noiembrie 2026. Pentru o solicitare nouă, FABER poate verifica intervenția disponibilă la data cererii și grila aplicabilă localității. Pregătește comuna, categoria solicitantului și descrierea investiției.",
     "action": [
       "Caută apelul în teritoriul meu",
       "#repere-solicitant"
@@ -596,8 +816,22 @@
       "Consultanță pentru pregătirea dosarului de finanțare": "Identificăm GAL-ul, intervenția activă și condițiile din ghidul local înainte de pregătirea dosarului. Corelăm cererea cu nevoia din teritoriu și criteriile de selecție.",
       "Consultanță și management în implementarea proiectului": "Urmărim activitățile, cheltuielile și documentele de plată prevăzute în contractul proiectului local.",
       "Consultanță în achiziții publice și proceduri pentru beneficiari privați": "Pentru investiția descrisă în fișa apelului local și în bugetul beneficiarului, stabilim regimul de achiziție al beneficiarului. Pentru achiziții publice pregătim cerințele, documentația de atribuire și răspunsurile la clarificări. Pentru achizițiile private urmărim procedura finanțatorului.",
-      "Proiectare pentru sisteme de stocare a energiei": "Pentru proiecte locale care includ o investiție energetică, pregătim documentația de stocare conform temei. Eligibilitatea se verifică pentru apelul concret al GAL-ului. FABER PUBLISHING întocmește ca proiectant general documentația din faza contractată, SF, PTh sau DDE."
-    }
+      "Fișă de încadrare locală": "Înaintea pregătirii proiectului, identificăm intervenția, teritoriul și documentele pentru grila GAL."
+    },
+    "decision": [
+      "Cum găsești teritoriul",
+      "Caută comuna și județul în lista teritoriilor GAL. Verifică la organizația locală fișa intervenției, beneficiarii, ora închiderii și ultima prelungire. Pentru o comună care lipsește din lista unei asociații, confirmă teritoriul în portalul AFIR înainte de a alege apelul."
+    ],
+    "quick": [
+      [
+        "Caută în portalul GAL",
+        "https://gal.afir.ro/"
+      ],
+      [
+        "Verifică localitatea",
+        "#alegere-gal"
+      ]
+    ]
   },
   "/autoconsum-public-fotovoltaice-institutii-publice": {
     "question": "Ce pregătește instituția pentru un SF de producție fotovoltaică și stocare integrată?",
@@ -624,16 +858,15 @@
         "/proiectare-fonduri-europene"
       ],
       [
-        "Solicită o ofertă pe baza amplasamentului și a consumului instituției",
-        "/contact"
+        "Cum verifică FABER dosarul",
+        "/metodologie-verificare-eligibilitate"
       ]
     ],
-    "example": "În studiul de fezabilitate, FABER poate compara pe intervale producția cu sarcina măsurată, apoi consumul direct cu energia livrată ulterior din baterie, după pierderi. Verifică dacă puterea centralei, capacitatea utilă și valoarea investiției din scenariul ales coincid cu indicatorii supuși aprobării instituției și cu bugetul cererii.",
     "title": "PC1 autoconsum public – panouri noi și stocare integrată",
     "description": "Fișa sesiunii pentru entități publice explică relația dintre panouri, baterie și consum. Compară cu stocarea pentru o centrală regenerabilă existentă.",
     "quick": [
       [
-        "Sistem nou",
+        "Centrală nouă",
         "#repere-solicitant"
       ],
       [
@@ -648,7 +881,11 @@
       "Consultanță și management în implementarea proiectului": "Corelăm execuția și recepția centralei și a bateriei cu obligațiile și indicatorii din contractul instituției.",
       "Consultanță în achiziții publice și proceduri pentru beneficiari privați": "Pentru centrala fotovoltaică, bateria integrată și lucrările de montaj, asistăm instituția la definirea loturilor, cerințelor tehnice și criteriilor de recepție. Pregătim documentația de atribuire și răspunsurile tehnice la clarificări în limitele mandatului primit.",
       "Proiectare pentru sisteme de stocare a energiei": "Proiectăm împreună câmpul fotovoltaic, bateria și regimul de funcționare la locul de consum. Soluția pornește de la sarcina instituției și producția estimată. FABER PUBLISHING întocmește ca proiectant general documentația din faza contractată, SF, PTh sau DDE."
-    }
+    },
+    "decision": [
+      "Clădire publică și centrală nouă",
+      "Pregătește actul asupra clădirii, identificatorul punctului de consum și facturile instituției pentru același loc. Dacă panourile funcționează deja și cumperi doar o baterie, consultă condițiile pentru stocare la o centrală existentă."
+    ]
   },
   "/diaspora-investeste-acasa": {
     "question": "Ce documente susțin planul firmei și ce decide finanțatorul?",
@@ -671,8 +908,8 @@
         "/plan-de-afaceri-fonduri-europene"
       ],
       [
-        "Solicită analiza planului de investiții pentru finanțator",
-        "/contact"
+        "Cum verifică FABER dosarul",
+        "/metodologie-verificare-eligibilitate"
       ]
     ],
     "example": "Pregătește actele firmei, dovada legăturii cu diaspora, ofertele și sursele contribuției proprii. FABER poate construi un plan de afaceri cu vânzări estimate, costuri și numerarul disponibil pentru rate. Cere băncii confirmarea eligibilității și a documentelor cerute înainte de a asuma plăți către furnizori.",
@@ -688,8 +925,22 @@
       "Consultanță pentru pregătirea dosarului de finanțare": "Pregătim planul de investiții, bugetul și documentația cerută de banca parteneră pentru analiza proiectului. Verificăm distinct condițiile garanției și ale componentei de grant.",
       "Consultanță și management în implementarea proiectului": "Organizăm documentele de utilizare a creditului și justificarea componentei de grant, după obligațiile contractate.",
       "Consultanță în achiziții publice și proceduri pentru beneficiari privați": "Pentru activele și lucrările incluse în planul de investiții prezentat băncii, stabilim procedura de achiziție aplicabilă beneficiarului. Pentru beneficiarii privați pregătim cerințele, documentele de selecție și dosarul achiziției după regulile finanțatorului. Asistența în achiziții publice se aplică atunci când beneficiarul are această obligație.",
-      "Proiectare pentru sisteme de stocare a energiei": "Proiectăm la cerere sisteme de stocare pentru investiția antreprenorului. Finanțarea bateriei se verifică în condițiile produsului bancar și ale grantului. FABER PUBLISHING întocmește ca proiectant general documentația din faza contractată, SF, PTh sau DDE."
-    }
+      "Proiecția ratelor": "Pregătim pentru discuția cu intermediarul un flux lunar cu investiția, încasările și serviciul datoriei."
+    },
+    "decision": [
+      "Ce duci la bancă",
+      "Dacă ai înființat deja firma, adaugă actele societății și dovada legăturii cu diaspora cerută de finanțator. Dacă investiția este în pregătire, estimează costurile și încasările lunare. Banca verifică documentele justificative și capacitatea de rambursare."
+    ],
+    "quick": [
+      [
+        "Documentul sursă",
+        "https://www.bidromania.eu/produse/garantii/diaspora-investeste-acasa"
+      ],
+      [
+        "Exemplu și acte",
+        "#repere-solicitant"
+      ]
+    ]
   },
   "/dr-12-afir-instalarea-tinerilor-fermieri": {
     "question": "Cum aleg între prima instalare și consolidarea exploatației?",
@@ -716,11 +967,10 @@
         "https://www.afir.ro/domenii-de-interventie/detalii-si-anexe-dr-12/"
       ],
       [
-        "Solicită încadrarea pe baza datei instalării și a istoricului fermei",
-        "/contact"
+        "Cum verifică FABER dosarul",
+        "/metodologie-verificare-eligibilitate"
       ]
     ],
-    "example": "Pregătește actul de preluare sau numire, documentele firmei și istoricul APIA ori al înregistrărilor zootehnice. FABER poate compara aceste date și investiția propusă cu ghidul intervenției. Pentru DR-12, fișa principală prezintă componentele sesiunii încheiate și documentele pentru cererile deja depuse.",
     "title": "DR-12 sau DR-30 – consolidarea fermei și prima instalare",
     "description": "Ești deja instalat ca șef al exploatației? Compară scopul DR-12 cu prima instalare prin DR-30 și identifică documentul care dovedește momentul instalării.",
     "quick": [
@@ -739,8 +989,12 @@
       "Consultanță pentru pregătirea dosarului de finanțare": "Analizăm data preluării conducerii exploatației și obiectul proiectului pentru a identifica intervenția potrivită. Elaborăm dosarul sau clarificările pe baza istoricului fermei.",
       "Consultanță și management în implementarea proiectului": "Urmărim realizarea etapelor și a indicatorilor din intervenția pe care ferma a contractat-o, conform documentației aprobate.",
       "Consultanță în achiziții publice și proceduri pentru beneficiari privați": "Pentru investițiile și dotările asumate prin intervenția contractată de fermier, stabilim procedura de achiziție aplicabilă beneficiarului. Pentru beneficiarii privați pregătim cerințele, documentele de selecție și dosarul achiziției după regulile finanțatorului. Asistența în achiziții publice se aplică atunci când beneficiarul are această obligație.",
-      "Proiectare pentru sisteme de stocare a energiei": "Proiectăm sisteme de stocare pentru consumul fermei în baza unei teme distincte. Încadrarea cheltuielii depinde de intervenția aleasă și de obiectul aprobat. FABER PUBLISHING întocmește ca proiectant general documentația din faza contractată, SF, PTh sau DDE."
-    }
+      "Cronologia instalării": "Înaintea alegerii intervenției, ordonăm actele societății, înregistrările agricole și schimbările de conducere."
+    },
+    "decision": [
+      "Două situații la preluarea fermei",
+      "Dacă preiei conducerea în martie 2026, notează data actului de numire și verifică regulile primei instalări DR-30. Dacă gestionezi ferma din 2023 și ai depus pe DR-12, folosește istoricul conducerii și recipisa pentru clarificări. Datele din exemple nu decid singure încadrarea."
+    ]
   },
   "/dr-14-afir-conditii-eligibilitate-greseli-frecvente": {
     "question": "Ce eroare de încadrare poate apărea când oferta include montaj?",
@@ -767,11 +1021,14 @@
         "https://www.afir.ro/info-la-zi/nota-clarificare-privind-incadrarea-pe-componente-dr-14/"
       ],
       [
-        "Trimite descrierea investiției pentru verificarea încadrării",
-        "/contact"
+        "Calculator SO/SOC pentru AFIR DR12 și DR14",
+        "/calculator-soc"
+      ],
+      [
+        "Cum verifică FABER dosarul",
+        "/metodologie-verificare-eligibilitate"
       ]
     ],
-    "example": "De exemplu, la o linie fixă de sortare, separă prețul echipamentelor, manopera de instalare și lucrările la fundație sau la rețele, dacă există. FABER poate confrunta încadrarea din cerere cu devizul. Pregătește oferta defalcată, fișa tehnică, planul de amplasare și anexa completată.",
     "title": "DR-14 – greșeli de încadrare SO și montajul utilajelor",
     "description": "Verifică dacă documentele fermei, coeficienții SO și ofertele de echipamente corespund componentei DR-14 analizate în sesiunea 2026.",
     "shareImage": "https://atelierdeconsultanta.ro/assets/share/dr-14-afir-conditii-eligibilitate-greseli-frecvente.jpg",
@@ -794,8 +1051,22 @@
       "Consultanță pentru pregătirea dosarului de finanțare": "Verificăm dacă dotările presupun montaj și dacă încadrarea sectorială este susținută de documente. Pregătim explicațiile pentru cererea sau clarificarea fermei.",
       "Consultanță și management în implementarea proiectului": "Verificăm dacă recepția, instalarea și punerea în funcțiune corespund soluției tehnice și costurilor aprobate.",
       "Consultanță în achiziții publice și proceduri pentru beneficiari privați": "Pentru utilajele cu montaj, instalarea și probele prevăzute în proiect, stabilim procedura de achiziție aplicabilă beneficiarului. Pentru beneficiarii privați pregătim cerințele, documentele de selecție și dosarul achiziției după regulile finanțatorului. Asistența în achiziții publice se aplică atunci când beneficiarul are această obligație.",
-      "Proiectare pentru sisteme de stocare a energiei": "Pentru dotări cu consum ridicat, analizăm separat necesitatea unei baterii și condițiile de montaj la fermă. Componenta se bugetează în apel numai dacă documentele acestuia o permit. FABER PUBLISHING întocmește ca proiectant general documentația din faza contractată, SF, PTh sau DDE."
-    }
+      "Verificarea ofertelor cu montaj": "Separăm echipamentul de lucrări și identificăm documentația tehnică aferentă fiecărei poziții."
+    },
+    "decision": [
+      "Două oferte pentru același utilaj",
+      "Prima ofertă include doar livrarea. A doua include fundația, racordurile și montajul. Cere deviz separat pentru lucrări și plan de amplasare înainte să declari o achiziție simplă. Corectează în calculul SO suprafețele trecute în metri pătrați la o poziție exprimată în hectare."
+    ],
+    "quick": [
+      [
+        "Documentul sursă",
+        "https://www.afir.ro/info-la-zi/prelungire-sesiune-depunere-proiecte-de-investitii-aferente-dr-14-si-dr-18/"
+      ],
+      [
+        "Exemplu și acte",
+        "#repere-solicitant"
+      ]
+    ]
   },
   "/dr18": {
     "question": "Cum se verifică sectorul și investiția unei exploatații horticole?",
@@ -822,12 +1093,16 @@
         "/consultanta-afir"
       ],
       [
-        "Solicită verificarea culturii, spațiului și echipamentelor",
-        "/contact"
+        "Programe AFIR și finanțări pentru agricultură",
+        "/afir"
+      ],
+      [
+        "Cum verifică FABER dosarul",
+        "/metodologie-verificare-eligibilitate"
       ]
     ],
     "example": "La o seră, pune alături planul cu suprafața cotată, lista dotărilor și devizul. La un solar, verifică în fișa foliei protecția UV și durata de viață cerută de ghid. FABER poate confrunta documentele tehnice și actele parcelei cu criteriul pentru spații protejate și cu suprafața din cerere.",
-    "title": "DR-18 AFIR – floricultură, plante aromatice și grila 2026",
+    "title": "DR-18 AFIR – ghid și punctaj pentru flori și plante aromatice",
     "description": "Verifică investițiile și punctajul din sesiunea DR-18 pentru flori, plante medicinale și aromatice. Consultă condițiile tehnice pentru spațiile protejate.",
     "shareImage": "https://atelierdeconsultanta.ro/assets/share/dr18.jpg",
     "shareAlt": "DR-18 AFIR – floricultură, plante aromatice și grila 2026",
@@ -845,8 +1120,12 @@
       "Consultanță pentru pregătirea dosarului de finanțare": "Verificăm cultura, suprafața, componenta sectorială și investiția propusă. Pentru documentațiile depuse pregătim răspunsuri pe baza actelor exploatației și a bugetului.",
       "Consultanță și management în implementarea proiectului": "Urmărim realizarea investiției în floricultură, plante medicinale sau aromatice și documentele necesare cererilor de plată.",
       "Consultanță în achiziții publice și proceduri pentru beneficiari privați": "Pentru echipamentele de cultură, condiționare și lucrările aprobate, stabilim procedura de achiziție aplicabilă beneficiarului. Pentru beneficiarii privați pregătim cerințele, documentele de selecție și dosarul achiziției după regulile finanțatorului. Asistența în achiziții publice se aplică atunci când beneficiarul are această obligație.",
-      "Proiectare pentru sisteme de stocare a energiei": "Pentru sere sau spații de condiționare proiectăm stocarea după consumul efectiv și producția disponibilă. Eligibilitatea cheltuielilor se verifică separat în documentele proiectului. FABER PUBLISHING întocmește ca proiectant general documentația din faza contractată, SF, PTh sau DDE."
-    }
+      "Fișa culturilor și a probelor": "Pentru dosarul depus, asociem culturile cu suprafețele, documentele de certificare și criteriile din grilă."
+    },
+    "decision": [
+      "Cum justifici criteriul ecologic",
+      "Pentru lavandă în câmp sau flori în seră, identifică specia și suprafața în nomenclator. Compară parcelele cu certificatul ecologic și verifică în anexa 10 dacă documentul acoperă întreaga suprafață declarată. O linie de procesare necesită o verificare distinctă."
+    ]
   },
   "/e-mobility": {
     "question": "Cum verific amplasamentul și racordarea unei stații pe rețeaua vizată?",
@@ -873,11 +1152,10 @@
         "/proiectare-fonduri-europene"
       ],
       [
-        "Trimite amplasamentul și puterea disponibilă",
-        "/contact"
+        "Cum verifică FABER dosarul",
+        "/metodologie-verificare-eligibilitate"
       ]
     ],
-    "example": "Exemplu ipotetic de traseu rutier. Trei segmente de 0,7 km, 1,2 km și 0,5 km însumează 2,4 km. FABER poate verifica planul cu coordonatele, traseul măsurat și bilanțul de putere. Operatorul de rețea stabilește condițiile de racordare. Folosește avizul tehnic și costul lucrărilor de racordare la revizuirea devizului.",
     "title": "e-Mobility RO – harta CNAIR și verificarea amplasamentului",
     "description": "Consultă harta CNAIR și condițiile amplasamentului pentru Submăsura 1. Sesiunea s-a încheiat la 27 noiembrie 2026. Vezi și alternativa e-MOVE pentru stații.",
     "shareImage": "https://atelierdeconsultanta.ro/assets/share/e-mobility.jpg",
@@ -886,8 +1164,22 @@
       "Consultanță pentru pregătirea dosarului de finanțare": "Pentru dosarele depuse verificăm sectorul rutier, accesul la amplasament, parcela și puterea aprobată pentru stația de reîncărcare. Pregătim documentele necesare clarificărilor.",
       "Consultanță și management în implementarea proiectului": "Urmărim execuția pe amplasamente și corespondența dintre caracteristicile stațiilor, documentele de recepție și contract.",
       "Consultanță în achiziții publice și proceduri pentru beneficiari privați": "Pentru stațiile de reîncărcare și lucrările de alimentare electrică, stabilim regimul de achiziție al beneficiarului. Pentru achiziții publice pregătim cerințele, documentația de atribuire și răspunsurile la clarificări. Pentru achizițiile private urmărim procedura finanțatorului.",
-      "Proiectare pentru sisteme de stocare a energiei": "Analizăm posibilitatea unei baterii pentru limitarea vârfurilor simultane de încărcare. Proiectarea și eligibilitatea componentei au la bază tema și documentele proiectului contractat. FABER PUBLISHING întocmește ca proiectant general documentația din faza contractată, SF, PTh sau DDE."
-    }
+      "Documentația amplasamentului rutier": "Înaintea proiectării, confruntăm planul de acces, limitele terenului și racordul propus."
+    },
+    "decision": [
+      "Stație lângă o ieșire de pe autostradă",
+      "Localizează pe hartă tronsonul și sensul de mers. Trasează accesul până la teren și verifică dreptul de folosință, puterea simultană și soluția de racordare. Pentru încărcare publică cu producție locală și stocare, compară Submăsura 3 e-MOVE."
+    ],
+    "quick": [
+      [
+        "Harta CNAIR",
+        "https://mtransporturi.maps.arcgis.com/apps/webappviewer/index.html?id=af599b237eb1476e8f20b6620b553d99"
+      ],
+      [
+        "Ghid MTI",
+        "https://legislatie.just.ro/Public/DetaliiDocumentAfis/314947"
+      ]
+    ]
   },
   "/femeia-antreprenor-2026": {
     "question": "Cum citesc ordinea finală și ce pot verifica după evaluare?",
@@ -910,8 +1202,12 @@
         "/consultanta-fonduri-europene"
       ],
       [
-        "Solicită analiza documentului de rezultat primit",
-        "/contact"
+        "Programe de finanțare pentru femei antreprenor",
+        "/fonduri-europene-femei-antreprenor"
+      ],
+      [
+        "Cum verifică FABER dosarul",
+        "/metodologie-verificare-eligibilitate"
       ]
     ],
     "example": "Dacă punctajul diferă de cel estimat, pregătește grila, justificările depuse și mesajul primit. FABER poate identifica criteriul care explică diferența și poate organiza actele cerute pentru etapa indicată în notificare.",
@@ -919,7 +1215,7 @@
       "Caută numărul RUE în MINIMIS",
       "https://minimis.imm.gov.ro/fa2024/ordine_evaluare"
     ],
-    "title": "Femeia Antreprenor 2024 – cum verifici rezultatul după RUE",
+    "title": "Femeia Antreprenor – rezultate RUE 2024 și ediția 2026",
     "description": "Caută numărul RUE în lista finală a ediției 2024. Vezi ce dovedește poziția în listă și unde se publică informații despre o ediție ulterioară.",
     "shareImage": "https://atelierdeconsultanta.ro/assets/share/femeia-antreprenor-2026.jpg",
     "shareAlt": "Femeia Antreprenor 2024 – cum verifici rezultatul după RUE",
@@ -927,8 +1223,22 @@
       "Consultanță pentru pregătirea dosarului de finanțare": "Pentru o cerere deja înregistrată verificăm identificatorul RUE, notificarea și documentația depusă. Pregătim anexele și răspunsurile solicitate în evaluare.",
       "Consultanță și management în implementarea proiectului": "Urmărim pentru proiectele contractate cheltuielile, achizițiile și documentele de decont conform acordului de finanțare.",
       "Consultanță în achiziții publice și proceduri pentru beneficiari privați": "Pentru dotările și serviciile incluse în acordul de finanțare, stabilim procedura de achiziție aplicabilă beneficiarului. Pentru beneficiarii privați pregătim cerințele, documentele de selecție și dosarul achiziției după regulile finanțatorului. Asistența în achiziții publice se aplică atunci când beneficiarul are această obligație.",
-      "Proiectare pentru sisteme de stocare a energiei": "Proiectăm la cerere stocarea pentru sediul sau punctul de lucru al firmei, ca investiție energetică distinctă de dosarul ediției 2024. FABER PUBLISHING întocmește ca proiectant general documentația din faza contractată, SF, PTh sau DDE."
-    }
+      "Verificarea notificării RUE": "După comunicarea rezultatului, identificăm actele cerute firmei și termenul înscris în notificare."
+    },
+    "decision": [
+      "Cum identifici rezultatul",
+      "Pentru ediția 2024, copiază numărul RUE de pe recipisă, caută-l în ordinea finală și verifică notificările firmei în platformă. Pentru o înscriere nouă, urmărește separat publicarea procedurii și a perioadei de înscriere."
+    ],
+    "quick": [
+      [
+        "Documentul sursă",
+        "https://minimis.imm.gov.ro/fa2024/ordine_evaluare"
+      ],
+      [
+        "Exemplu și acte",
+        "#repere-solicitant"
+      ]
+    ]
   },
   "/fondul-de-modernizare": {
     "question": "Ce fișă aleg pentru producție, autoconsum sau baterii?",
@@ -971,8 +1281,8 @@
         "/afir-autoconsum-agroalimentar"
       ],
       [
-        "Descrie beneficiarul și obiectul investiției",
-        "/contact"
+        "Cum verifică FABER dosarul",
+        "/metodologie-verificare-eligibilitate"
       ]
     ],
     "example": "Trimite tipul beneficiarului, locul de consum, puterea existentă și obiectul investiției. FABER poate identifica programul relevant și documentația tehnică necesară. Fiecare fișă de mai jos are propriul ghid și calendar, inclusiv pentru instituțiile care instalează simultan panouri și baterii.",
@@ -999,7 +1309,11 @@
       "Consultanță și management în implementarea proiectului": "Urmărim documentația tehnică și financiară și indicatorii specifici schemei din contractul beneficiarului.",
       "Consultanță în achiziții publice și proceduri pentru beneficiari privați": "Pentru instalațiile de producție, stocare sau autoconsum prevăzute de schema selectată, stabilim regimul de achiziție al beneficiarului. Pentru achiziții publice pregătim cerințele, documentația de atribuire și răspunsurile la clarificări. Pentru achizițiile private urmărim procedura finanțatorului.",
       "Proiectare pentru sisteme de stocare a energiei": "Proiectăm sisteme autonome de stocare, baterii integrate în centrale noi sau echipamente asociate unei centrale existente. Alegerea soluției ține de racord, consum și obiectul schemei. FABER PUBLISHING întocmește ca proiectant general documentația din faza contractată, SF, PTh sau DDE."
-    }
+    },
+    "decision": [
+      "Vânzare, consum sau baterie",
+      "Pentru vânzarea energiei produse verifică schema capacităților noi. Pentru o fabrică ce își alimentează linia tehnologică folosește curba de consum. Pentru o instituție cu panouri deja instalate pornește de la excedentul măsurat."
+    ]
   },
   "/fondul-de-modernizare-finantari-energie-fotovoltaice-autoconsum": {
     "question": "Ce conține analiza de autoconsum înainte de alegerea puterii instalate?",
@@ -1030,11 +1344,10 @@
         "/studiu-fezabilitate-fonduri-europene"
       ],
       [
-        "Trimite consumul și amplasamentul pentru oferta de SF",
-        "/contact"
+        "Cum verifică FABER dosarul",
+        "/metodologie-verificare-eligibilitate"
       ]
     ],
-    "example": "Exemplu ipotetic pentru ediția PFM/527, finalizată în MySMIS. Din 1.000 MWh produși într-un an, 700 MWh utilizați pentru consumul propriu înseamnă 70%. Pentru această ediție folosește definiția din Ordinul nr. 356/2024, § 1.3 și § 2.2. Pentru o instituție sau o fermă, verifică separat ghidul apelului aplicabil.",
     "title": "Autoconsum pentru firme – comparație PFM/320 și PFM/527",
     "description": "Compară edițiile pentru autoconsumul firmelor și metoda de verificare a pragului de 70%. Vezi ce indică facturile, consumul anual și producția estimată.",
     "shareImage": "https://atelierdeconsultanta.ro/assets/share/fondul-de-modernizare-finantari-energie-fotovoltaice-autoconsum.jpg",
@@ -1044,7 +1357,21 @@
       "Consultanță și management în implementarea proiectului": "Verificăm documentele de livrare și recepție, cererile de plată și indicatorii de producție sau autoconsum asumați.",
       "Consultanță în achiziții publice și proceduri pentru beneficiari privați": "Pentru producția fotovoltaică, măsurarea energiei și lucrările aferente, stabilim regimul de achiziție al beneficiarului. Pentru achiziții publice pregătim cerințele, documentația de atribuire și răspunsurile la clarificări. Pentru achizițiile private urmărim procedura finanțatorului.",
       "Proiectare pentru sisteme de stocare a energiei": "Dimensionăm bateria după surplusul fotovoltaic și perioadele cu consum din rețea. Comparăm variantele cu și fără stocare la același punct de consum. FABER PUBLISHING întocmește ca proiectant general documentația din faza contractată, SF, PTh sau DDE."
-    }
+    },
+    "decision": [
+      "Câtă energie rămâne în fabrică",
+      "Exemplu orar fără baterie. La orele 9, 12 și 16 consumul este 60, 70 și 40 kWh, iar producția 35, 90 și 25 kWh. Consumul simultan este 35 + 70 + 25 = 130 kWh. Excedentul de 20 kWh de la prânz se evidențiază separat. Compară rezultatul cu formula din apelul PFM/320 sau PFM/527 înscris pe recipisă."
+    ],
+    "quick": [
+      [
+        "Documentul sursă",
+        "https://resurse.mysmis2021.gov.ro/ords/repo_bo/r/mysmis-2021/finantari-programe-2021-2027"
+      ],
+      [
+        "Exemplu și acte",
+        "#repere-solicitant"
+      ]
+    ]
   },
   "/fondul-modernizare-energie-regenerabila-2026": {
     "question": "Ce diferențiază o capacitate de producere de un proiect de autoconsum?",
@@ -1067,11 +1394,10 @@
         "/proiectare-fonduri-europene"
       ],
       [
-        "Solicită verificarea temei și a racordării centralei",
-        "/contact"
+        "Cum verifică FABER dosarul",
+        "/metodologie-verificare-eligibilitate"
       ]
     ],
-    "example": "Verifică dacă planul de amplasament, schema monofilară, soluția de racordare și devizul se referă la aceeași configurație. FABER poate pregăti studiul de fezabilitate și tema pentru proiectul tehnic pe baza actelor imobilului și a documentelor operatorului de rețea. Apelul de producție figurează finalizat în MySMIS.",
     "heading": "PFM/322 – capacități noi de producere a energiei regenerabile",
     "action": [
       "Consultă fișa PFM/322 în MySMIS",
@@ -1086,7 +1412,21 @@
       "Consultanță și management în implementarea proiectului": "Urmărim execuția, racordarea și documentele care atestă realizarea capacității și a indicatorilor din contract.",
       "Consultanță în achiziții publice și proceduri pentru beneficiari privați": "Pentru capacitatea de producție și lucrările de racordare incluse în investiție, stabilim regimul de achiziție al beneficiarului. Pentru achiziții publice pregătim cerințele, documentația de atribuire și răspunsurile la clarificări. Pentru achizițiile private urmărim procedura finanțatorului.",
       "Proiectare pentru sisteme de stocare a energiei": "Proiectăm la cerere stocarea asociată centralei plecând de la profilul de producție și condițiile racordului. Verificăm distinct tratamentul bateriei în ghidul capacității de producție. FABER PUBLISHING întocmește ca proiectant general documentația din faza contractată, SF, PTh sau DDE."
-    }
+    },
+    "decision": [
+      "Ce putere poți livra în rețea",
+      "Într-o simulare cu 1.200 MWh produși și 60 MWh pentru consumul tehnologic și pierderi, rămân 1.140 MWh pentru livrare. Verifică separat puterea aprobată pentru evacuare în avizul tehnic de racordare și destinația energiei în studiul de fezabilitate."
+    ],
+    "quick": [
+      [
+        "Documentul sursă",
+        "https://resurse.mysmis2021.gov.ro/ords/repo_bo/r/mysmis-2021/finantari-programe-2021-2027"
+      ],
+      [
+        "Exemplu și acte",
+        "#repere-solicitant"
+      ]
+    ]
   },
   "/fondul-modernizare-pc1-stocare": {
     "question": "Cum se documentează separat puterea în MW, capacitatea în MWh și costurile eligibile?",
@@ -1109,11 +1449,10 @@
         "/studiu-fezabilitate-fonduri-europene"
       ],
       [
-        "Solicită analiza tehnico-economică a sistemului de stocare",
-        "/contact"
+        "Cum verifică FABER dosarul",
+        "/metodologie-verificare-eligibilitate"
       ]
     ],
-    "example": "Exemple ipotetice pentru apelul încheiat, conform ghidului aprobat prin Ordinul nr. 915/2026. La 100 MWh × 69.000 EUR/MWh rezultă 6,9 milioane EUR. Dacă numai 5 milioane EUR sunt eligibile, acea valoare limitează sprijinul. La 250 MWh rezultă 17,25 milioane EUR înainte de plafonul de 15 milioane EUR pe întreprindere. Verifică și ajutoarele cumulate în cadrul schemei.",
     "title": "PC1 stocare stand-alone – plafon pe MWh și pe beneficiar",
     "description": "Vezi cum se aplică plafoanele pe MWh și pe beneficiar în apelul încheiat la 15 noiembrie 2026, cu exemple pentru capacități de stocare independente.",
     "shareImage": "https://atelierdeconsultanta.ro/assets/share/fondul-modernizare-pc1-stocare.jpg",
@@ -1123,7 +1462,21 @@
       "Consultanță și management în implementarea proiectului": "Urmărim etapele de racordare, livrarea echipamentelor, probele și documentele care dovedesc capacitatea instalată.",
       "Consultanță în achiziții publice și proceduri pentru beneficiari privați": "Pentru sistemul de baterii, conversia de putere și racordarea instalației autonome, stabilim regimul de achiziție al beneficiarului. Pentru achiziții publice pregătim cerințele, documentația de atribuire și răspunsurile la clarificări. Pentru achizițiile private urmărim procedura finanțatorului.",
       "Proiectare pentru sisteme de stocare a energiei": "Proiectăm sisteme BESS autonome după regimul de încărcare și descărcare, capacitatea utilă și limitele racordului. Documentația acoperă configurația echipamentelor și interfețele de control. FABER PUBLISHING întocmește ca proiectant general documentația din faza contractată, SF, PTh sau DDE."
-    }
+    },
+    "decision": [
+      "Puterea și durata descărcării",
+      "Pentru o baterie autonomă de 2 MW și 4 MWh, durata teoretică la putere nominală este 4 ÷ 2 = 2 ore. La 69.000 EUR/MWh, calculul pur aritmetic este 276.000 EUR. Verifică separat pragurile apelului și energia utilizabilă după pierderi."
+    ],
+    "quick": [
+      [
+        "Documentul sursă",
+        "https://energie.gov.ro/lansare-apel-sprijinirea-investitiilor-in-dezvoltarea-instalatiilor-autonome-stand-alone-de-stocare-in-baterii-a-energiei-electrice-cu-finantare-din-fondul-pentru-modernizare-p/"
+      ],
+      [
+        "Exemplu și acte",
+        "#repere-solicitant"
+      ]
+    ]
   },
   "/fondul-modernizare-pc1-stocare-entitati-publice": {
     "question": "Ce trebuie să demonstreze instituția despre producția existentă și stocarea din spatele contorului?",
@@ -1150,11 +1503,10 @@
         "/proiectare-fonduri-europene"
       ],
       [
-        "Solicită o analiză a instalației și a consumului",
-        "/contact"
+        "Cum verifică FABER dosarul",
+        "/metodologie-verificare-eligibilitate"
       ]
     ],
-    "example": "Pentru proiectarea stocării, pune la dispoziție procesul-verbal de punere în funcțiune, schema monofilară, datele invertoarelor și curbele de sarcină. FABER poate verifica împreună cu proiectantul limitele racordului și compatibilitatea echipamentelor și poate compara puterea de încărcare cu energia utilă după pierderi. Pentru o centrală nouă cu baterie integrată, consultă apelul de autoconsum public.",
     "title": "PC1 stocare publică – baterii la centrale regenerabile existente",
     "description": "Vezi documentele pentru o baterie în spatele contorului la o entitate publică și diferența față de proiectele cu panouri noi și stocare integrată.",
     "quick": [
@@ -1174,7 +1526,11 @@
       "Consultanță și management în implementarea proiectului": "Urmărim montarea, recepția și documentele de punere în funcțiune ale sistemului de stocare, în raport cu indicatorii contractați.",
       "Consultanță în achiziții publice și proceduri pentru beneficiari privați": "Pentru bateriile, conversia de putere, montajul și integrarea în instalația publică, asistăm instituția la definirea loturilor, cerințelor tehnice și criteriilor de recepție. Pregătim documentația de atribuire și răspunsurile tehnice la clarificări în limitele mandatului primit.",
       "Proiectare pentru sisteme de stocare a energiei": "Proiectăm bateria în spatele contorului. Dimensionăm puterea și energia utilă după producția existentă și consum și stabilim interfețele cu instalația instituției. FABER PUBLISHING întocmește ca proiectant general documentația din faza contractată, SF, PTh sau DDE."
-    }
+    },
+    "decision": [
+      "Ce dovedește surplusul centralei",
+      "Alătură actului asupra terenului procesul-verbal de punere în funcțiune, schema electrică și datele contorului. La 150 kWh produși și 90 kWh consumați în același interval, excedentul este 60 kWh. Dimensionarea ia în calcul și puterea de încărcare și pierderile."
+    ]
   },
   "/fonduri-regionale": {
     "question": "Ce autoritate și ce apel verific pentru județul și activitatea firmei?",
@@ -1209,15 +1565,18 @@
         "/verificare-eligibilitate-fonduri-europene"
       ],
       [
-        "Trimite județul și investiția pentru încadrare",
-        "/contact"
-      ],
-      [
         "Instrumente financiare IMM · verifică localitatea și codul CAEN",
         "/instrumente-financiare-imm"
+      ],
+      [
+        "Modernizarea microîntreprinderilor din Nord-Est – Apelul 2",
+        "/investitii-modernizarea-microintreprinderilor-apel-2"
+      ],
+      [
+        "Cum verifică FABER dosarul",
+        "/metodologie-verificare-eligibilitate"
       ]
     ],
-    "example": "De exemplu, pentru un echipament de producție în Țara Făgărașului verifică intervenția Centru 1.4.3, PRC/1057, iar pentru o investiție digitală din Regiunea Centru verifică Acțiunea 2.2. Pentru ambele, FABER poate confrunta certificatul constatator și oferta cu regulile apelului ales.",
     "title": "Finanțări regionale pentru IMM – apeluri ADR după județ",
     "description": "Alege județul investiției și verifică apelul regional, localitatea eligibilă, calendarul și ghidul. Pentru intervențiile ITI verifică și teritoriul aprobat.",
     "topic": {
@@ -1240,11 +1599,11 @@
     },
     "quick": [
       [
-        "Selectează regiunea",
-        "#hub-filter-region"
+        "Caută județul",
+        "#rute-adr-pe-judet"
       ],
       [
-        "Cele două teritorii ITI Centru",
+        "Investiții ITI",
         "/competitivitate-imm-iti-centru"
       ]
     ],
@@ -1254,8 +1613,12 @@
       "Consultanță pentru pregătirea dosarului de finanțare": "Identificăm regiunea, apelul, beneficiarul și amplasamentul înainte de elaborarea cererii. Pregătim documentația după ghidul ADR aplicabil investiției.",
       "Consultanță și management în implementarea proiectului": "Construim calendarul de implementare și raportare pe baza contractului regional și urmărim indicatorii și documentele beneficiarului.",
       "Consultanță în achiziții publice și proceduri pentru beneficiari privați": "Pentru lucrările, echipamentele sau serviciile prevăzute în apelul regional selectat, stabilim regimul de achiziție al beneficiarului. Pentru achiziții publice pregătim cerințele, documentația de atribuire și răspunsurile la clarificări. Pentru achizițiile private urmărim procedura finanțatorului.",
-      "Proiectare pentru sisteme de stocare a energiei": "Proiectăm bateria pentru investiția identificată după verificarea temei. Condițiile de finanțare se stabilesc la nivelul apelului regional selectat. FABER PUBLISHING întocmește ca proiectant general documentația din faza contractată, SF, PTh sau DDE."
-    }
+      "Încadrare pe regiune": "Comparăm localitatea, tipul întreprinderii și investiția cu documentația apelurilor regionale."
+    },
+    "decision": [
+      "Două trasee în județul Brașov",
+      "O fabrică ce introduce un ERP poate verifica Acțiunea 2.2 Centru. Pentru echipamente productive într-o localitate ITI, verifică separat Acțiunea 1.4.3. Dacă ADR a publicat doar calendarul estimativ, așteaptă ghidul și codul de depunere înainte să fixezi o dată."
+    ]
   },
   "/gal-afir": {
     "question": "Cum se corelează proiectul cu intervenția din strategia GAL?",
@@ -1282,8 +1645,8 @@
         "https://gal.afir.ro/"
       ],
       [
-        "Solicită analiza fișei de intervenție și a proiectului",
-        "/contact"
+        "Cum verifică FABER dosarul",
+        "/metodologie-verificare-eligibilitate"
       ]
     ],
     "example": "De exemplu, pentru Hărman consultă strategia GAL Ținutul Bârsei. FABER poate întocmi o fișă în care fiecare criteriu local este legat de o activitate, un cost și un document justificativ. Verifică în lista AFIR de apeluri în derulare dacă intervenția primește cereri.",
@@ -1299,8 +1662,22 @@
       "Consultanță pentru pregătirea dosarului de finanțare": "Încadrăm investiția în strategia locală și în fișa intervenției. Pregătim documentația după ghidul GAL pentru localitatea și categoria solicitantului.",
       "Consultanță și management în implementarea proiectului": "Urmărim obiectivele locale, calendarul proiectului, achizițiile și documentele justificative solicitate prin contract.",
       "Consultanță în achiziții publice și proceduri pentru beneficiari privați": "Pentru bunurile, serviciile și lucrările prevăzute de intervenția locală, stabilim regimul de achiziție al beneficiarului. Pentru achiziții publice pregătim cerințele, documentația de atribuire și răspunsurile la clarificări. Pentru achizițiile private urmărim procedura finanțatorului.",
-      "Proiectare pentru sisteme de stocare a energiei": "Elaborăm proiectarea stocării pentru gospodărirea energiei la amplasament când tema o cere. Verificăm în fișa intervenției locale dacă investiția poate fi inclusă. FABER PUBLISHING întocmește ca proiectant general documentația din faza contractată, SF, PTh sau DDE."
-    }
+      "Fișa criteriilor LEADER": "Comparăm proiectul cu intervenția locală și pregătim lista probelor pentru fiecare criteriu de selecție."
+    },
+    "decision": [
+      "Același atelier în două comune",
+      "Exemplu pentru anul 2026. O strategie locală poate puncta locurile de muncă, alta poate limita sprijinul la anumite activități. Caută activitatea în fișa intervenției și dovada locurilor de muncă în grila GAL-ului care acoperă comuna."
+    ],
+    "quick": [
+      [
+        "Documentul sursă",
+        "https://tinutulbarsei.ro/wp-content/uploads/2025/07/SDL-2023-2027-GAL-Tinutul-Barsei-3.pdf"
+      ],
+      [
+        "Exemplu și acte",
+        "#repere-solicitant"
+      ]
+    ]
   },
   "/investitii-modernizarea-microintreprinderilor-apel-2": {
     "question": "Ce documente leagă echipamentele sau lucrările de activitatea finanțată?",
@@ -1323,17 +1700,16 @@
         "/consultanta-fonduri-europene"
       ],
       [
-        "Solicită verificarea investiției și a documentelor regionale",
-        "/contact"
+        "Cum verifică FABER dosarul",
+        "/metodologie-verificare-eligibilitate"
       ]
     ],
-    "example": "Dacă proiectul cuprinde lucrări, proiectantul poate corela planurile, listele de cantități și devizul cu spațiile în care se instalează echipamentele. Pentru o clarificare, FABER poate indica pagina din dosar care justifică fiecare sumă și criteriu de punctaj. Pregătește notificarea ADR, actul asupra imobilului și documentația depusă.",
     "heading": "Modernizarea microîntreprinderilor din Nord-Est – Apelul 2",
     "action": [
       "Verifică punctajul dosarului",
       "#simulator-punctaj-apel-2"
     ],
-    "title": "Modernizarea microîntreprinderilor Nord-Est – punctaj Apel 2",
+    "title": "Modernizarea microîntreprinderilor Nord-Est – grilă Apel 2",
     "description": "Refă simularea pentru sesiunea închisă la 28 octombrie 2026. Verifică întâi criteriile eliminatorii, apoi documentul care susține fiecare punct declarat.",
     "shareImage": "https://atelierdeconsultanta.ro/assets/share/investitii-modernizarea-microintreprinderilor-apel-2.jpg",
     "shareAlt": "Modernizarea microîntreprinderilor Nord-Est – punctaj Apel 2",
@@ -1341,8 +1717,22 @@
       "Consultanță pentru pregătirea dosarului de finanțare": "Verificăm pentru dosarele depuse activitatea CAEN, amplasamentul și utilizarea fiecărui echipament. Pregătim clarificările cu trimitere la planul de afaceri și oferta tehnică.",
       "Consultanță și management în implementarea proiectului": "Corelăm echipamentele achiziționate, recepțiile și rezultatele realizate cu investiția aprobată la punctul de lucru.",
       "Consultanță în achiziții publice și proceduri pentru beneficiari privați": "Pentru dotările și lucrările aferente punctului de lucru al microîntreprinderii, stabilim procedura de achiziție aplicabilă beneficiarului. Pentru beneficiarii privați pregătim cerințele, documentele de selecție și dosarul achiziției după regulile finanțatorului. Asistența în achiziții publice se aplică atunci când beneficiarul are această obligație.",
-      "Proiectare pentru sisteme de stocare a energiei": "Proiectăm stocarea pentru amplasamentul firmei dacă există o temă energetică. Includerea într-un proiect contractat depinde de bugetul și condițiile aprobate. FABER PUBLISHING întocmește ca proiectant general documentația din faza contractată, SF, PTh sau DDE."
-    }
+      "Reconstituirea punctajului": "După primirea evaluării, refacem calculul pe criterii și indicăm pagina justificativă din dosar."
+    },
+    "decision": [
+      "Exemplu de punctaj pentru contribuția proprie",
+      "La o contribuție eligibilă de 20%, formula 0,3 × 20 − 3 dă 3 puncte. Verifică procentul în bugetul depus și documentul care susține finanțarea. Pentru indicatorii financiari folosește rândul din bilanț și exercițiul cerut de grilă."
+    ],
+    "quick": [
+      [
+        "Documentul sursă",
+        "https://regionordest.ro/wp-content/uploads/2026/08/Ghid-microintreprinderi-27.08.2026.zip"
+      ],
+      [
+        "Exemplu și acte",
+        "#repere-solicitant"
+      ]
+    ]
   },
   "/pnrr": {
     "question": "Unde verific componenta PNRR și ce obligații îmi revin după contractare?",
@@ -1369,11 +1759,10 @@
         "/management-proiecte-fonduri-europene"
       ],
       [
-        "Trimite componenta și etapa proiectului contractat",
-        "/contact"
+        "Cum verifică FABER dosarul",
+        "/metodologie-verificare-eligibilitate"
       ]
     ],
-    "example": "La un proiect digital, contractele de furnizare, facturile, plățile și recepțiile trebuie să poată fi urmărite până la indicatorii asumați. FABER poate pregăti registrul dovezilor și verifica raportul înaintea transmiterii. Pentru condițiile specifice digitalizării IMM, deschide fișa distinctă a programului.",
     "action": [
       "Am un contract PNRR",
       "#repere-solicitant"
@@ -1386,8 +1775,22 @@
       "Consultanță pentru pregătirea dosarului de finanțare": "Identificăm componenta, investiția și apelul din documentele beneficiarului. Pregătim documentația pentru etapa disponibilă sau clarificările solicitate pentru un proiect depus.",
       "Consultanță și management în implementarea proiectului": "Organizăm termenele și dovezile fiecărui indicator conform contractului PNRR, instrucțiunilor coordonatorului și actelor adiționale.",
       "Consultanță în achiziții publice și proceduri pentru beneficiari privați": "Pentru bunurile, lucrările și serviciile aferente componentei din contractul PNRR, stabilim regimul de achiziție al beneficiarului. Pentru achiziții publice pregătim cerințele, documentația de atribuire și răspunsurile la clarificări. Pentru achizițiile private urmărim procedura finanțatorului.",
-      "Proiectare pentru sisteme de stocare a energiei": "Elaborăm proiectul sistemului de stocare când tema investiției include energie. Încadrarea se verifică în componenta și apelul PNRR concret. FABER PUBLISHING întocmește ca proiectant general documentația din faza contractată, SF, PTh sau DDE."
-    }
+      "Calendarul obligațiilor contractuale": "Extragem din contract și acte adiționale termenele, documentele de recepție și responsabilul pentru raportare."
+    },
+    "decision": [
+      "Ce termen treci în calendarul proiectului",
+      "Pentru o achiziție IT, notează componenta și investiția din contract, ultima modificare aprobată, termenul livrării, indicatorul și procesul-verbal de recepție. Data istorică a închiderii apelului are rol separat de obligațiile contractului."
+    ],
+    "quick": [
+      [
+        "Documentul sursă",
+        "https://mfe.gov.ro/pnrr-ordinul-nr-607-28-04-2026-pentru-modificarea-ghidului-solicitantului-digitalizarea-imm-urilor-grant-de-pana-la-100-000-euro-pe-intreprindere-care-sa-sprijine-imm-urile-in-adoptarea-tehnologii/"
+      ],
+      [
+        "Exemplu și acte",
+        "#repere-solicitant"
+      ]
+    ]
   },
   "/pocidif-21": {
     "question": "Cum demonstrez noutatea și legătura dintre activități, echipă și buget?",
@@ -1418,11 +1821,10 @@
         "/consultanta-fonduri-europene"
       ],
       [
-        "Solicită analiza justificărilor tehnice și a bugetului",
-        "/contact"
+        "Cum verifică FABER dosarul",
+        "/metodologie-verificare-eligibilitate"
       ]
     ],
-    "example": "De exemplu, la un modul pentru detectarea defectelor, compară performanța inițială și rezultatul pe același set de test. Pentru clarificări, FABER poate lega fiecare activitate de specialistul responsabil, orele bugetate, dovada testării și indicatorul din cerere.",
     "heading": "PoCIDIF 2.1 – inovare pentru IMM-uri TIC",
     "title": "PoCIDIF 2.1 – inovare TIC, documente și punctaj după depunere",
     "description": "Consultă condițiile și documentele sesiunii PoCIDIF 2.1 încheiate la 30 octombrie 2026. Verifică separat inovarea produsului, cheltuielile și grila.",
@@ -1460,8 +1862,12 @@
       "Consultanță pentru pregătirea dosarului de finanțare": "Pentru dosarul de inovare documentăm funcționalitatea nouă, dificultatea tehnică, activitățile de dezvoltare și cheltuielile aferente. Pregătim clarificări pentru cererile depuse.",
       "Consultanță și management în implementarea proiectului": "Corelăm etapele de dezvoltare, rezultatele tehnice și documentele justificative cu indicatorii proiectului TIC.",
       "Consultanță în achiziții publice și proceduri pentru beneficiari privați": "Pentru echipamentele și serviciile de cercetare sau dezvoltare incluse în proiect, stabilim procedura de achiziție aplicabilă beneficiarului. Pentru beneficiarii privați pregătim cerințele, documentele de selecție și dosarul achiziției după regulile finanțatorului. Asistența în achiziții publice se aplică atunci când beneficiarul are această obligație.",
-      "Proiectare pentru sisteme de stocare a energiei": "Prestăm separat proiectare pentru baterii staționare la amplasamentul beneficiarului. Proiectul energetic are temă și buget proprii, distincte de dezvoltarea produsului TIC. FABER PUBLISHING întocmește ca proiectant general documentația din faza contractată, SF, PTh sau DDE."
-    }
+      "Dosar de clarificare tehnică": "Legăm cerința evaluatorului de funcționalități, rezultate ale testării și capitolele tehnice deja depuse."
+    },
+    "decision": [
+      "Cum documentezi noutatea unui produs TIC",
+      "La o solicitare privind inovarea, descrie funcția existentă, ce ați dezvoltat și cum ați testat rezultatul. Exemplu ipotetic cu același lot de date, de la 18 la 11 minute pentru procesare. Atașează protocolul, versiunile și raportul testului."
+    ]
   },
   "/programul-tranzitie-justa": {
     "question": "Cum identific apelul corect pentru Hunedoara sau ITI Valea Jiului?",
@@ -1476,19 +1882,18 @@
         "https://commission.europa.eu/funding-and-tenders/find-funding/eu-funding-programmes/just-transition-fund_en"
       ],
       [
-        "Documente pentru investițiile din Programul Tranziție Justă",
-        "/programul-tranzitie-justa-intrebari-documente"
-      ],
-      [
         "MySMIS · starea apelurilor HD și HD-ITI Valea Jiului pentru microîntreprinderi",
         "https://resurse.mysmis2021.gov.ro/ords/repo_bo/r/mysmis-2021/finantari-programe-2021-2027"
       ],
       [
-        "Trimite localitatea și investiția pentru verificarea apelului",
-        "/contact"
+        "Cum verifică FABER dosarul",
+        "/metodologie-verificare-eligibilitate"
+      ],
+      [
+        "Acte pe județe",
+        "/programul-tranzitie-justa-intrebari-documente#documente-judete"
       ]
     ],
-    "example": "Pentru un dosar depus la Petroșani, compară adresa, codul de pe recipisă și teritoriul ITI. FABER poate verifica dreptul asupra imobilului, ofertele și bugetul în raport cu anexele folosite la depunere. Alte apeluri PTJ au propriul obiect și calendar.",
     "title": "Programul Tranziție Justă – apeluri și documente pe județ",
     "description": "Găsește apelul PTJ după județ, teritoriu și tipul întreprinderii. Confirmă codul și termenul în MySMIS sau la organismul intermediar.",
     "shareImage": "https://atelierdeconsultanta.ro/assets/share/programul-tranzitie-justa.jpg",
@@ -1530,20 +1935,24 @@
       "Consultanță pentru pregătirea dosarului de finanțare": "Verificăm județul, localitatea, activitatea și codul apelului înainte de pregătirea documentației. Pentru sesiuni încheiate, lucrăm pe dosarul depus și pe solicitările de clarificare.",
       "Consultanță și management în implementarea proiectului": "Urmărim investiția și indicatorii teritoriali sau de ocupare asumați în contract, împreună cu documentele de cheltuieli și recepție.",
       "Consultanță în achiziții publice și proceduri pentru beneficiari privați": "Pentru echipamentele, lucrările și serviciile din proiectul teritorial aprobat, stabilim regimul de achiziție al beneficiarului. Pentru achiziții publice pregătim cerințele, documentația de atribuire și răspunsurile la clarificări. Pentru achizițiile private urmărim procedura finanțatorului.",
-      "Proiectare pentru sisteme de stocare a energiei": "Proiectăm stocarea pentru investiții cu o componentă energetică documentată. Încadrarea costurilor se verifică în ghidul PTJ și în bugetul proiectului. FABER PUBLISHING întocmește ca proiectant general documentația din faza contractată, SF, PTh sau DDE."
-    }
+      "Încadrarea teritorială PTJ": "Comparăm adresa investiției, documentul asupra imobilului și anexa teritorială a apelului depus."
+    },
+    "decision": [
+      "Investiție în județul Hunedoara",
+      "Pentru un punct de lucru la Petroșani, caută localitatea în anexa ITI Valea Jiului și verifică pe recipisă codul PTJ/670. Pentru celelalte localități ale județului verifică delimitarea din PTJ/669. Ambele exemple privesc apeluri încheiate."
+    ]
   },
   "/blog-afir-fotovoltaice-ferme-2026": {
     "question": "Cum justific puterea fotovoltaică atunci când consumul fermei este sezonier?",
     "answer": "Centralizează consumul fermei pe luni și compară-l cu producția estimată în aceleași perioade. Dacă o instalație consumă mai ales în sezonul de irigare sau de răcire, evidențiază acel sezon și documentul de consum folosit în estimare.",
     "links": [
       [
-        "Raportul de selecție AFIR pentru solar peste 1 MW",
-        "https://www.afir.ro/info-la-zi/raport-final-de-selectie-schema-de-energie-solar-peste-1-mw/"
-      ],
-      [
         "AFIR Autoconsum Agroalimentar 2026 – energie solară pentru ferme și procesatori",
         "/afir-autoconsum-agroalimentar"
+      ],
+      [
+        "Raportul de selecție AFIR pentru solar peste 1 MW",
+        "https://www.afir.ro/info-la-zi/raport-final-de-selectie-schema-de-energie-solar-peste-1-mw/"
       ]
     ],
     "example": "În acest exemplu ipotetic, ferma consumă 232 MWh pe an, iar panourile produc 147 MWh. Compară curbele orare pentru a afla cât din producție se consumă în fermă.",
@@ -1621,7 +2030,11 @@
       ]
     },
     "shareImage": "https://atelierdeconsultanta.ro/assets/share/blog-afir-fotovoltaice-ferme-2026.jpg",
-    "shareAlt": "Fotovoltaice la fermă – exemplu de dimensionare pentru AFIR"
+    "shareAlt": "Fotovoltaice la fermă – exemplu de dimensionare pentru AFIR",
+    "decision": [
+      "Când apare vârful de consum?",
+      "În exemplul fermei, iulie și august însumează 60 MWh consumați și 40 MWh produși. Diferența lunară nu arată câtă energie se cumpără seara. La contractare confruntă seriile orare cu puterea din proiectul aprobat."
+    ]
   },
   "/cheltuieli-eligibile-digitalizare-imm": {
     "question": "Ce justificare însoțește un abonament software într-un buget de digitalizare?",
@@ -1630,18 +2043,34 @@
       [
         "Digitalizare IMM în Regiunea Centru – Acțiunea 2.2, Apelul 2",
         "/digitalizare-imm-regiunea-centru-apel-2"
+      ],
+      [
+        "PNRR Digitalizare IMM: cheltuieli eligibile",
+        "/pnrr-digitalizare-imm-cheltuieli-eligibile"
       ]
     ],
     "example": "Pentru 12 luni de abonament la o aplicație de gestiune, precizează perioada, numărul utilizatorilor și raportul de activitate care dovedește utilizarea. Verifică perioada eligibilă în contract înainte de a include lunile în buget.",
     "title": "Buget de digitalizare IMM – ce justifici pentru fiecare achiziție",
     "description": "Leagă fiecare cost IT de un proces al firmei, de ghidul apelului și de dovada livrării. Compară investiția regională cu proiectul PNRR contractat.",
     "shareImage": "https://atelierdeconsultanta.ro/assets/share/cheltuieli-eligibile-digitalizare-imm.jpg",
-    "shareAlt": "Buget de digitalizare IMM – ce justifici pentru fiecare achiziție"
+    "shareAlt": "Buget de digitalizare IMM – ce justifici pentru fiecare achiziție",
+    "decision": [
+      "Ce intră în bugetul unui ERP?",
+      "Exemplu fără TVA. Licențele costă 18.000 lei, configurarea 7.000 lei, migrarea datelor 5.000 lei. Pentru cei 30.000 lei, caută fiecare categorie în ghidul regional. Pentru un contract PNRR existent, pornește de la liniile aprobate și de la documentele de recepție."
+    ]
   },
   "/cheltuieli-eligibile-pocidif-21": {
     "question": "Cum justific o ofertă care grupează o licență și servicii de integrare în PoCIDIF?",
     "answer": "Separă în ofertă dreptul de utilizare a licenței de serviciile de configurare și integrare. Pentru fiecare poziție descrie activitatea și livrabilul, apoi verifică rubrica din ghid și bugetul aprobat. Solicită defalcare dacă oferta furnizorului ascunde aceste informații.",
     "links": [
+      [
+        "Documente și punctaj PoCIDIF 2.1 – dosar, indicatori și evaluare",
+        "/documente-punctaj-pocidif-21"
+      ],
+      [
+        "PoCIDIF 2.1 – inovare pentru IMM-uri TIC",
+        "/pocidif-21"
+      ],
       [
         "Ministerul Investițiilor și Proiectelor Europene",
         "https://mfe.gov.ro/ghiduri_pocidif/pocidif-ghidul-solicitantului-dezvoltarea-de-noi-servicii-aplicatii-produse-prin-inovare-si-adoptarea-de-tehnologii-avansate-2/"
@@ -1649,22 +2078,34 @@
       [
         "Ghidul aprobat și anexele Acțiunii 2.1",
         "https://mfe.gov.ro/wp-content/uploads/2026/06/3b7daf66f17fdaad63fef93466d155e3-1.zip"
-      ],
-      [
-        "PoCIDIF – Acțiunea 2.1 Dezvoltarea de noi servicii, aplicații și produse prin inovare și adoptarea de tehnologii avansate",
-        "/pocidif-21"
       ]
     ],
     "example": "Într-o ofertă ipotetică de 30.000 lei, licența poate reprezenta 20.000 lei, iar serviciul de integrare 10.000 lei. Pentru licență păstrează dovada dreptului de utilizare. Pentru integrare solicită un proces-verbal și un test de interoperabilitate.",
     "title": "Buget PoCIDIF 2.1 – costuri CDI, software, hardware și personal",
     "description": "Încadrează costurile pe activitatea CDI, verifică legătura cu produsul digital și leagă fiecare linie de deviz de o dovadă din dosar.",
     "shareImage": "https://atelierdeconsultanta.ro/assets/share/cheltuieli-eligibile-pocidif-21.jpg",
-    "shareAlt": "Buget PoCIDIF 2.1 – costuri CDI, software, hardware și personal"
+    "shareAlt": "Buget PoCIDIF 2.1 – costuri CDI, software, hardware și personal",
+    "decision": [
+      "Cum justifici o cheltuială de cercetare?",
+      "Pentru testarea unui algoritm, leagă activitatea de cercetare de protocolul de test. Dacă oferta acoperă 40 de ore la 200 lei, explică cei 8.000 lei prin volumul de teste, livrabil și raportul rezultat. Verifică dacă ghidul permite tipul de serviciu externalizat."
+    ]
   },
   "/cod-caen-start-up-nation-2026": {
     "question": "Unde verific dacă activitatea firmei este eligibilă și dacă primește punctaj suplimentar?",
     "answer": "Pornește de la ce va vinde sau produce firma. Verifică denumirea și versiunea codului CAEN în procedura aplicabilă, apoi autorizarea și criteriul de punctaj. Eligibilitatea activității și punctele acordate sunt două verificări separate.",
     "links": [
+      [
+        "ONRC · corespondența Rev. 2–Rev. 3",
+        "https://www.onrc.ro/documente/anunturi/Corespondenta-CAEN-Rev.2-CAEN-Rev.3.pdf"
+      ],
+      [
+        "Start-Up Nation, ediția 2024",
+        "/start-up-nation-2026"
+      ],
+      [
+        "Start Up Nation 2026: cheltuieli eligibile",
+        "/start-up-nation-2026-cheltuieli-eligibile"
+      ],
       [
         "ONRC – nomenclatorul CAEN Rev.3",
         "https://www.onrc.ro/documente/caen/Monitorul_Oficial_385_CAEN_Rev.3.pdf"
@@ -1676,10 +2117,6 @@
       [
         "Comunicatul MEDAT din 27 noiembrie",
         "https://economie.gov.ro/start-up-nation-inscrierile-la-cursurile-gratuite-de-formare-antreprenoriala-continua-pana-la-finalul-anului-peste-8-600-de-aplicanti-inscrisi-cu-succes/"
-      ],
-      [
-        "Start-Up Nation, ediția 2024",
-        "/start-up-nation-2026"
       ]
     ],
     "example": "O brutărie care produce pâine și un magazin care revinde pâine au activități diferite. Pornește de la activitatea finanțată și compară descrierea clasei CAEN, versiunea din procedură, certificatul constatator și anexa de punctaj.",
@@ -1706,12 +2143,24 @@
       ]
     },
     "shareImage": "https://atelierdeconsultanta.ro/assets/share/cod-caen-start-up-nation-2026.jpg",
-    "shareAlt": "Cod CAEN Start-Up Nation – verificarea activității și a punctajului"
+    "shareAlt": "Cod CAEN Start-Up Nation – verificarea activității și a punctajului",
+    "decision": [
+      "Cum alegi codul unei activități noi?",
+      "Descrie produsul vândut și procesul de fabricație. Pentru producția de mobilier, separă fabricarea pieselor de comerțul cu mobilier cumpărat. Verifică revizia CAEN indicată pe anexa ediției, apoi caută activitatea în grila de punctaj. Păstrează corespondența Rev. 2–Rev. 3 la dosar."
+    ]
   },
   "/documente-punctaj-pocidif-21": {
     "question": "Cum demonstrez punctajul declarat într-un dosar PoCIDIF 2.1?",
     "answer": "Pentru fiecare criteriu, notează punctajul solicitat, afirmația făcută în cerere și anexa care o susține. La indicatori folosește aceeași valoare și aceeași unitate în planul tehnic, buget și cererea de finanțare.",
     "links": [
+      [
+        "Eligibilitate PoCIDIF 2.1 – IMM TIC, coduri CAEN și parteneriate",
+        "/eligibilitate-pocidif-21"
+      ],
+      [
+        "Cheltuieli eligibile PoCIDIF 2.1 – hardware, software și servicii CDI",
+        "/cheltuieli-eligibile-pocidif-21"
+      ],
       [
         "Ministerul Investițiilor și Proiectelor Europene",
         "https://mfe.gov.ro/ghiduri_pocidif/pocidif-ghidul-solicitantului-dezvoltarea-de-noi-servicii-aplicatii-produse-prin-inovare-si-adoptarea-de-tehnologii-avansate-2/"
@@ -1744,12 +2193,28 @@
       ]
     },
     "shareImage": "https://atelierdeconsultanta.ro/assets/share/documente-punctaj-pocidif-21.jpg",
-    "shareAlt": "PoCIDIF 2.1 – dovezile pentru fiecare criteriu de punctaj"
+    "shareAlt": "PoCIDIF 2.1 – dovezile pentru fiecare criteriu de punctaj",
+    "decision": [
+      "Cum organizezi probele pentru punctaj?",
+      "Exemplu de index pentru dosarul TIC. La criteriul de inovare, indică pagina 8 din memoriu și testul din anexa tehnică. Pentru costul prototipului, indică pagina 14 din buget și poziția 2 din ofertă. Renumerotează trimiterile după exportul documentului final."
+    ]
   },
   "/dr12-vs-dr14": {
     "question": "Sunt suficiente aceleași valori SO pentru a alege între DR-12 și DR-14?",
     "answer": "Aceeași dimensiune SO poate apărea la ferme cu istoric și investiții diferite. Compară și momentul instalării, sectorul, componenta și condițiile specifice din cele două ghiduri înainte de a decide ce intervenție merită analizată.",
     "links": [
+      [
+        "Începe calculul SO",
+        "/calculator-soc#calculator"
+      ],
+      [
+        "Grila DR-12",
+        "/dr12-afir#dr12-punctaj"
+      ],
+      [
+        "DR-14 AFIR – investiții în ferme mici",
+        "/dr14"
+      ],
       [
         "AFIR – ghidul final DR-12, capitolele 2.1–2.6",
         "https://www.afir.ro/domenii-de-interventie/detalii-si-anexe-dr-12/"
@@ -1757,22 +2222,30 @@
       [
         "AFIR – ghidul final DR-14 pentru ferme mici",
         "https://www.afir.ro/api/file?url=%2Fmedia%2Fgk1nhmzi%2Fghidul-solicitantului-dr-14.pdf&filename=Ghidul%20Solicitantului%20DR%2014&filetype=pdf"
-      ],
-      [
-        "Calculator SO/SOC pentru AFIR DR12 și DR14",
-        "/calculator-soc"
       ]
     ],
     "example": "Două ferme ipotetice de câte 15.000 EUR SO pot avea istorii diferite. Prima are un șef de exploatație instalat recent, iar a doua funcționează de mai mulți ani sub aceeași conducere. Pentru fiecare compară actul instalării și sectorul cu pragul și componenta din ghid.",
     "title": "DR-12 sau DR-14 – alegerea după fermă, SO și instalare",
     "description": "Compară două exploatații cu aceeași dimensiune SO, dar cu istoric diferit de instalare. Vezi ce condiții trebuie confruntate cu ghidul fiecărei intervenții.",
     "shareImage": "https://atelierdeconsultanta.ro/assets/share/dr12-vs-dr14.jpg",
-    "shareAlt": "DR-12 sau DR-14 – alegerea după fermă, SO și instalare"
+    "shareAlt": "DR-12 sau DR-14 – alegerea după fermă, SO și instalare",
+    "decision": [
+      "Ce verifici după închiderea sesiunilor?",
+      "Dacă ai depus pentru consolidarea fermei, revino la componenta DR-12 de pe recipisă. Pentru o fermă mică verifică pragul DR-14 al sectorului și tipul de achiziție. Pentru ambele, refă calculul SO cu datele exploatației din perioada de referință."
+    ]
   },
   "/femeia-antreprenor-2026-conditii-idei-afaceri": {
     "question": "Cum arată un buget de exemplu verificat după procedura Femeia Antreprenor 2024?",
     "answer": "Pentru a analiza retrospectiv un buget din ediția 2024, identifică investiția, activitatea firmei, structura capitalului și dovada fiecărei cheltuieli. Marchează în exemplu ce provine din procedură și ce reprezintă o ipoteză comercială.",
     "links": [
+      [
+        "Femeia Antreprenor 2024 – rezultate și documente",
+        "/femeia-antreprenor-2026"
+      ],
+      [
+        "Programe de finanțare pentru femei antreprenor",
+        "/fonduri-europene-femei-antreprenor"
+      ],
       [
         "Ministerul Economiei – platforma oficială MINIMIS",
         "https://minimis.imm.gov.ro/fa2024/ordine_evaluare"
@@ -1780,41 +2253,57 @@
       [
         "Femeia Antreprenor",
         "https://economie.gov.ro/pe-data-de-30-iulie-se-da-startul-inscrierilor-in-cadrul-programului-femeia-antreprenor/"
-      ],
-      [
-        "Femeia Antreprenor 2024 – rezultate și documente",
-        "/femeia-antreprenor-2026"
       ]
     ],
     "example": "Exemplu ipotetic pentru ediția 2024. Un atelier estimează un utilaj la 80.000 lei și instalarea la 5.000 lei. Oferta justifică împărțirea costurilor, actele societății documentează acționariatul, iar procedura stabilește dacă pozițiile intră în buget.",
     "title": "Femeia Antreprenor – exemple de buget din ediția 2024",
     "description": "Analizează o idee de afaceri după regulile istorice ale ediției 2024. Verifică structura capitalului, investiția și dovezile necesare în exemplul propus.",
     "shareImage": "https://atelierdeconsultanta.ro/assets/share/femeia-antreprenor-2026-conditii-idei-afaceri.jpg",
-    "shareAlt": "Femeia Antreprenor – exemple de buget din ediția 2024"
+    "shareAlt": "Femeia Antreprenor – exemple de buget din ediția 2024",
+    "decision": [
+      "Cum folosești exemplele ediției 2024?",
+      "Bugetele ilustrează ediția 2024. Pentru un atelier, separă utilajele de amenajări și de capitalul de lucru. La o nouă procedură, recalculează costurile și contribuția înainte să alegi echipamentele. Rezultatul unei înscrieri anterioare se caută după RUE."
+    ]
   },
   "/intrebari/ce-cheltuieli-sunt-eligibile-la-digitalizare-imm": {
     "question": "Ce costuri pot apărea într-o ofertă ERP și cum le dovedesc?",
     "answer": "O ofertă ERP poate separa licența, implementarea și instruirea. Identifică pentru fiecare ce primește firma, perioada și dovada recepției, apoi verifică în ghidul apelului dacă poziția poate fi inclusă în buget.",
     "links": [
       [
-        "ghidul specific MIPE",
-        "https://mfe.gov.ro/ghidul-specific-conditii-de-accesare-a-fondurilor-europene-aferente-planului-national-de-redresare-si-rezilienta-in-cadrul-apelului-de-proiecte-digitalizarea-imm-urilor-grant-de-pana-la-100-000-e/"
-      ],
-      [
         "Cheltuieli pentru Digitalizare IMM: ce justifici înainte de buget",
         "/cheltuieli-eligibile-digitalizare-imm"
+      ],
+      [
+        "ERP, CRM și cloud în proiectele de digitalizare IMM",
+        "/digitalizare-imm-erp-crm-cloud"
+      ],
+      [
+        "ghidul specific MIPE",
+        "https://mfe.gov.ro/ghidul-specific-conditii-de-accesare-a-fondurilor-europene-aferente-planului-national-de-redresare-si-rezilienta-in-cadrul-apelului-de-proiecte-digitalizarea-imm-urilor-grant-de-pana-la-100-000-e/"
       ]
     ],
     "example": "Pentru licență, păstrează dreptul de utilizare. Pentru configurare, cere testul unui flux executat. Pentru instruire, păstrează agenda și dovada participării. Confruntă separat cele trei poziții cu ghidul apelului.",
     "title": "Se poate finanța un ERP pentru IMM? Costuri și dovezi",
     "description": "Verifică licența, implementarea și instruirea separat în ghidul apelului de digitalizare. Vezi ce livrabil justifică fiecare cost din exemplul ERP.",
     "shareImage": "https://atelierdeconsultanta.ro/assets/share/intrebari-ce-cheltuieli-sunt-eligibile-la-digitalizare-imm.jpg",
-    "shareAlt": "Se poate finanța un ERP pentru IMM? Costuri și dovezi"
+    "shareAlt": "Se poate finanța un ERP pentru IMM? Costuri și dovezi",
+    "decision": [
+      "Se poate include un ERP în proiect?",
+      "Da, dacă ghidul permite soluția pentru activitatea finanțată și poți demonstra utilizarea. Prezintă separat licențele, configurarea și migrarea datelor. Pentru alegerea între ERP și CRM, pornește de la procesul pe care îl schimbi."
+    ]
   },
   "/intrebari/ce-documente-sunt-necesare-pentru-dr12": {
     "question": "Ce documente diferă între componentele zootehnică și vegetală DR-12?",
     "answer": "Pentru componenta vegetală pregătește documentele suprafețelor și culturilor declarate. La zootehnie verifică și evidențele efectivelor cerute în ghid. Reconcilierea datelor din registre cu calculul SO precedă verificarea ofertelor și a bugetului.",
     "links": [
+      [
+        "Grila DR-12",
+        "/dr12-afir#dr12-punctaj"
+      ],
+      [
+        "Începe calculul SO",
+        "/calculator-soc#calculator"
+      ],
       [
         "Contorul oficial AFIR",
         "https://depunerepspac.afir.ro/Sesiune/Lista"
@@ -1822,10 +2311,6 @@
       [
         "ghidul final și anexele AFIR DR-12",
         "https://www.afir.ro/domenii-de-interventie/detalii-si-anexe-dr-12/"
-      ],
-      [
-        "DR 12 AFIR 2026: ghid final, eligibilitate și punctaj",
-        "/dr12-afir"
       ]
     ],
     "example": "Vegetal – evidența parcelelor și culturilor declarate. Zootehnie – documentele efectivelor din evidențele sanitar-veterinare aplicabile. Comune celor două componente sunt actele solicitantului și documentele investiției cerute de ghid.",
@@ -1853,38 +2338,58 @@
       ]
     },
     "shareImage": "https://atelierdeconsultanta.ro/assets/share/intrebari-ce-documente-sunt-necesare-pentru-dr12.jpg",
-    "shareAlt": "Documente DR-12 AFIR – lista pe componenta dosarului"
+    "shareAlt": "Documente DR-12 AFIR – lista pe componenta dosarului",
+    "decision": [
+      "Ce păstrez din dosarul DR-12?",
+      "Pentru cererea depusă păstrează recipisa, cererea semnată, calculul SO și anexele publicate de AFIR pentru sesiune. Pentru clarificări, pornește de la notificare. Indică documentul, pagina și criteriul la care răspunzi și respectă termenul din platformă."
+    ]
   },
   "/pnrr-digitalizare-imm-cheltuieli-eligibile": {
     "question": "Ce documente leagă o factură de software de cererea de transfer PNRR?",
     "answer": "Urmărește factura de software până la contract, recepție și dovada plății. Verifică eligibilitatea perioadei în care operațiunea a fost efectuată și păstrează dovada de utilizare pentru indicatorul asumat.",
     "links": [
       [
-        "Digitalizare IMM / PNRR",
-        "https://mfe.gov.ro/ghidul-specific-conditii-de-accesare-a-fondurilor-europene-aferente-planului-national-de-redresare-si-rezilienta-in-cadrul-apelului-de-proiecte-digitalizarea-imm-urilor-grant-de-pana-la-100-000-e/"
+        "Digitalizarea IMM-urilor prin PNRR",
+        "/digitalizare-imm"
       ],
       [
         "Digitalizare IMM PNRR: de la bugetul aprobat la dovezile implementării",
         "/digitalizare-imm-pnrr"
+      ],
+      [
+        "Digitalizare IMM / PNRR",
+        "https://mfe.gov.ro/ghidul-specific-conditii-de-accesare-a-fondurilor-europene-aferente-planului-national-de-redresare-si-rezilienta-in-cadrul-apelului-de-proiecte-digitalizarea-imm-urilor-grant-de-pana-la-100-000-e/"
       ]
     ],
     "example": "Exemplu ipotetic. Pentru o licență recepționată la 10 iunie și plătită în două tranșe la 12 și 26 iunie, asociază fiecărei plăți extrasul bancar, aceeași factură și poziția bugetară. Verifică datele în raport cu perioada stabilită prin contract.",
-    "title": "PNRR Digitalizare IMM – dovada cheltuielii la transfer",
+    "title": "Cheltuieli eligibile PNRR Digitalizare IMM – de la factură la transfer",
     "description": "Pentru un proiect contractat, verifică factura, recepția, plata și utilizarea activului. Corelează cererea finală cu termenul din contract și modificările aprobate.",
     "shareImage": "https://atelierdeconsultanta.ro/assets/share/pnrr-digitalizare-imm-cheltuieli-eligibile.jpg",
-    "shareAlt": "PNRR Digitalizare IMM – dovada cheltuielii la transfer"
+    "shareAlt": "PNRR Digitalizare IMM – dovada cheltuielii la transfer",
+    "decision": [
+      "Cum trece factura în cererea de transfer?",
+      "Identifică poziția din bugetul PNRR și contractul de achiziție. Verifică factura cu oferta, licențele activate și procesul-verbal de recepție. Atașează documentele de plată în etapa cerută de mecanismul de transfer din contract."
+    ]
   },
   "/programul-tranzitie-justa-intrebari-documente": {
     "question": "Ce acte trebuie să am la depunerea unui proiect PTJ cu lucrări?",
     "answer": "Pentru un proiect PTJ cu lucrări identifică dreptul asupra terenului, documentele tehnice și dovada cofinanțării pe care le cere apelul concret. Consultă coloana sau anexa aferentă etapei de depunere și pregătește separat documentele cerute la contractare.",
     "links": [
       [
-        "Ministerul Investițiilor și Proiectelor Europene – MySMIS2021",
-        "https://resurse.mysmis2021.gov.ro/ords/repo_bo/r/mysmis-2021/finantari-programe-2021-2027"
+        "Verificarea locației PTJ · PDF imprimabil, 47,1 KiB",
+        "/resurse/descarcari/documente-ptj.pdf"
       ],
       [
         "Programul Tranziție Justă: județe, apeluri și verificări",
         "/programul-tranzitie-justa"
+      ],
+      [
+        "Calculează contribuția",
+        "/cum-se-calculeaza-cofinantarea-fonduri-europene#calculator-cofinantare"
+      ],
+      [
+        "Ministerul Investițiilor și Proiectelor Europene – MySMIS2021",
+        "https://resurse.mysmis2021.gov.ro/ords/repo_bo/r/mysmis-2021/finantari-programe-2021-2027"
       ]
     ],
     "example": "Exemplu pentru microîntreprinderi în ITI Valea Jiului, PTJ/670. La depunere, confruntă amplasamentul și dreptul invocat cu ghidul specific. La contractare, actualizează documentele cu valabilitate limitată solicitate în notificare.",
@@ -1908,12 +2413,25 @@
       ]
     },
     "shareImage": "https://atelierdeconsultanta.ro/assets/share/programul-tranzitie-justa-intrebari-documente.jpg",
-    "shareAlt": "Documente PTJ – teritoriu, drept asupra terenului și cofinanțare"
+    "shareAlt": "Documente PTJ – teritoriu, drept asupra terenului și cofinanțare",
+    "decision": [
+      "Ce acte verifici pentru fiecare amplasament PTJ?",
+      "Pentru Gorj, Hunedoara, Dolj, Galați, Prahova sau Mureș, identifică mai întâi apelul teritorial. Confruntă adresa imobilului, durata dreptului de folosință și dovada cofinanțării cu anexele lui. Pentru Hunedoara verifică distinct delimitarea ITI Valea Jiului."
+    ],
+    "decisionAnchor": "documente-judete"
   },
   "/start-up-nation-2026-cheltuieli-eligibile": {
     "question": "Cum justific un echipament în bugetul firmei pentru Start-Up Nation?",
     "answer": "Descrie capacitatea echipamentului, operațiunea pe care o realizează și activitatea firmei care îl va folosi. Corelează prețul din ofertă, TVA-ul și contribuția firmei cu rubrica din procedura ediției aplicabile.",
     "links": [
+      [
+        "Start-Up Nation 2026: checklist de condiții",
+        "/start-up-nation-2026-conditii"
+      ],
+      [
+        "Start Up Nation 2026: plan de afaceri",
+        "/start-up-nation-2026-plan-de-afaceri"
+      ],
       [
         "Situația cursanților în MINIMIS",
         "https://minimis.imm.gov.ro/sn2024/transparenta_cursanti"
@@ -1921,10 +2439,6 @@
       [
         "Comunicatul MEDAT din 27 noiembrie",
         "https://economie.gov.ro/start-up-nation-inscrierile-la-cursurile-gratuite-de-formare-antreprenoriala-continua-pana-la-finalul-anului-peste-8-600-de-aplicanti-inscrisi-cu-succes/"
-      ],
-      [
-        "Start Up Nation 2026: plan de afaceri",
-        "/start-up-nation-2026-plan-de-afaceri"
       ]
     ],
     "example": "Exemplu ipotetic de buget. Două utilaje la 10.000 lei fără TVA fiecare înseamnă 20.000 lei fără TVA. Înscrie TVA separat conform ofertei. La o contribuție ipotetică de 20% din această bază, firma asigură 4.000 lei, plus eventualele costuri neeligibile.",
@@ -1950,12 +2464,28 @@
       ]
     },
     "shareImage": "https://atelierdeconsultanta.ro/assets/share/start-up-nation-2026-cheltuieli-eligibile.jpg",
-    "shareAlt": "Buget Start-Up Nation – cum justifici echipamentele și serviciile"
+    "shareAlt": "Buget Start-Up Nation – cum justifici echipamentele și serviciile",
+    "decision": [
+      "Cum descrii două poziții din plan?",
+      "Pentru un cuptor, justifică numărul de loturi pe zi și atașează fișa de capacitate. Pentru serviciul de instalare, identifică operațiunile din ofertă și documentul de recepție. Verifică separat categoria admisă de procedură pentru fiecare cost."
+    ]
   },
   "/start-up-nation-2026-conditii": {
     "question": "Pot înscrie firma în aceeași etapă în care mă înscriu la curs?",
     "answer": "Înscrierea la curs este destinată persoanei fizice și are propriile condiții. Cererea firmei se depune în etapa de finanțare prevăzută de procedură. Verifică în MINIMIS modulul și calendarul etapei în care te afli.",
     "links": [
+      [
+        "Start-Up Nation, ediția 2024",
+        "/start-up-nation-2026"
+      ],
+      [
+        "Cod CAEN Start Up Nation 2026: cum verifici activitatea eligibilă",
+        "/cod-caen-start-up-nation-2026"
+      ],
+      [
+        "Start Up Nation 2026: plan de afaceri",
+        "/start-up-nation-2026-plan-de-afaceri"
+      ],
       [
         "Situația cursanților în MINIMIS",
         "https://minimis.imm.gov.ro/sn2024/transparenta_cursanti"
@@ -1963,10 +2493,6 @@
       [
         "Firmă – bugetul proiectului",
         "/start-up-nation-2026-cheltuieli-eligibile"
-      ],
-      [
-        "Start-Up Nation, ediția 2024",
-        "/start-up-nation-2026"
       ]
     ],
     "example": "Cursantul verifică actele personale și încadrarea în grupul-țintă la înscriere. Firma verifică la etapa sa constituirea societății, activitatea CAEN și bugetul proiectului.",
@@ -1983,12 +2509,24 @@
       ]
     ],
     "shareImage": "https://atelierdeconsultanta.ro/assets/share/start-up-nation-2026-conditii.jpg",
-    "shareAlt": "Condiții Start-Up Nation – cursant, firmă și etape"
+    "shareAlt": "Condiții Start-Up Nation – cursant, firmă și etape",
+    "decision": [
+      "Ce urmează după curs?",
+      "Cursantul păstrează confirmarea înscrierii și certificatul de absolvire. Pentru firmă verifică actul constitutiv, calitatea absolventului și codul activității. Înainte de cerere, compară planul și bugetul cu procedura ediției."
+    ]
   },
   "/start-up-nation-2026-idei-afaceri": {
     "question": "Cum compar două idei de afaceri înainte de a scrie planul Start-Up Nation?",
     "answer": "Compară investiția inițială, costurile lunare, clienții probabili și marja pe vânzare. Calculează câte vânzări ar acoperi costurile și verifică apoi activitatea în anexa CAEN aplicabilă.",
     "links": [
+      [
+        "Start Up Nation 2026: cheltuieli eligibile",
+        "/start-up-nation-2026-cheltuieli-eligibile"
+      ],
+      [
+        "Start Up Nation 2026: plan de afaceri",
+        "/start-up-nation-2026-plan-de-afaceri"
+      ],
       [
         "Situația cursanților în MINIMIS",
         "https://minimis.imm.gov.ro/sn2024/transparenta_cursanti"
@@ -2002,8 +2540,7 @@
         "/cod-caen-start-up-nation-2026"
       ]
     ],
-    "example": "Exemplu ipotetic cu cheltuieli fixe lunare de 6.000 lei. Un atelier cu marjă de 120 lei pe comandă le acoperă în 50 de comenzi. Un serviciu cu marjă de 300 lei are nevoie de 20 de contracte. La 25 de vânzări, marjele totale sunt 3.000 și 7.500 lei.",
-    "title": "Idei Start-Up Nation – cum verifici piața, investiția și costurile",
+    "title": "Idei de afaceri Start-Up Nation – producție sau servicii?",
     "description": "Compară o activitate de producție cu una de servicii: clienți, echipamente, costuri recurente și dovezi ale cererii. Verifică separat codul CAEN.",
     "table": {
       "caption": "Câte vânzări acoperă costurile fixe lunare? Exemple ipotetice",
@@ -2029,12 +2566,24 @@
       ]
     },
     "shareImage": "https://atelierdeconsultanta.ro/assets/share/start-up-nation-2026-idei-afaceri.jpg",
-    "shareAlt": "Idei Start-Up Nation – cum verifici piața, investiția și costurile"
+    "shareAlt": "Idei Start-Up Nation – cum verifici piața, investiția și costurile",
+    "decision": [
+      "Producție sau servicii la același buget?",
+      "Exemplu cu 100.000 lei disponibili. Un atelier alocă 75.000 lei utilajelor și 25.000 lei amenajării. Un studio alocă 60.000 lei echipamentelor și 40.000 lei software-ului și instalării. Compară numărul de comenzi necesar pentru a acoperi costurile lunare. Eligibilitatea fiecărei poziții depinde de procedură."
+    ]
   },
   "/start-up-nation-2026-plan-de-afaceri": {
     "question": "Cum verific dacă firma poate susține locurile de muncă asumate?",
     "answer": "Însumează costurile lunare ale posturilor și ale activității. Compară-le cu marja și cu ritmul încasărilor. Testează și o lună cu încasări întârziate pentru a vedea necesarul de numerar.",
     "links": [
+      [
+        "Start Up Nation 2026: idei de afaceri",
+        "/start-up-nation-2026-idei-afaceri"
+      ],
+      [
+        "Start Up Nation 2026: cheltuieli eligibile",
+        "/start-up-nation-2026-cheltuieli-eligibile"
+      ],
       [
         "Situația cursanților în MINIMIS",
         "https://minimis.imm.gov.ro/sn2024/transparenta_cursanti"
@@ -2042,13 +2591,8 @@
       [
         "Comunicatul MEDAT din 27 noiembrie",
         "https://economie.gov.ro/start-up-nation-inscrierile-la-cursurile-gratuite-de-formare-antreprenoriala-continua-pana-la-finalul-anului-peste-8-600-de-aplicanti-inscrisi-cu-succes/"
-      ],
-      [
-        "Start Up Nation 2026: cheltuieli eligibile",
-        "/start-up-nation-2026-cheltuieli-eligibile"
       ]
     ],
-    "example": "Exemplu ipotetic pentru prima lună. Începi cu 10.000 lei, plătești salarii și alte costuri de 8.000 lei și aștepți încasări de 6.000 lei. Soldul final este 8.000 lei dacă încasezi la timp și 2.000 lei dacă factura se încasează luna următoare.",
     "title": "Plan de afaceri Start-Up Nation – exemplu de venituri și salarii",
     "description": "Construiește un exemplu cu vânzări, costuri salariale și necesar de numerar. Verifică dacă ipotezele din plan susțin investiția propusă.",
     "table": {
@@ -2078,12 +2622,32 @@
       ]
     },
     "shareImage": "https://atelierdeconsultanta.ro/assets/share/start-up-nation-2026-plan-de-afaceri.jpg",
-    "shareAlt": "Plan de afaceri Start-Up Nation – exemplu de venituri și salarii"
+    "shareAlt": "Plan de afaceri Start-Up Nation – exemplu de venituri și salarii",
+    "decision": [
+      "La câte comenzi acoperi costurile lunare?",
+      "Exemplu cu salarii și alte costuri fixe de 12.000 lei pe lună. La un tarif de 500 lei și 200 lei cost variabil pe comandă, rămân 300 lei pentru costurile fixe. Pragul este 40 de comenzi. La 45 de comenzi, veniturile sunt 22.500 lei și excedentul operațional simplificat este 1.500 lei."
+    ]
   },
   "/fonduri-europene": {
     "question": "Ce finanțări pot verifica acum pentru o firmă și unde văd termenul oficial?",
     "answer": "Alege întâi beneficiarul și locul investiției. Din lista rezultată deschide programul cu etapa „depunere”, verifică termenul în anunțul autorității și compară investiția cu activitățile eligibile.",
     "links": [
+      [
+        "Programe AFIR și finanțări pentru agricultură",
+        "/afir"
+      ],
+      [
+        "Programe pentru antreprenoriat și inițiative GAL",
+        "/fonduri-europene-imm"
+      ],
+      [
+        "PC1 Autoconsum 2026 pentru entități publice – producție solară și stocare integrată",
+        "/autoconsum-public-fotovoltaice-institutii-publice"
+      ],
+      [
+        "Calendar fonduri europene – termene și surse oficiale",
+        "/calendar-fonduri-europene"
+      ],
       [
         "Caut o finanțare pentru digitalizare în Centru",
         "/digitalizare-imm-regiunea-centru-apel-2"
@@ -2091,14 +2655,6 @@
       [
         "Caut finanțare verde sau digitală",
         "/sme-eco-tech"
-      ],
-      [
-        "Am depus deja la AFIR",
-        "/afir"
-      ],
-      [
-        "Calendar fonduri europene – termene și surse oficiale",
-        "/calendar-fonduri-europene"
       ],
       [
         "Granturi pentru IMM din cele două teritorii ITI",
@@ -2111,10 +2667,6 @@
       [
         "DTE2 – documentații tehnico-economice",
         "/dte2-nord-vest-documentatii-tehnico-economice"
-      ],
-      [
-        "Finanțări pentru procesare prin DR-23",
-        "/afir#procesare-dr23"
       ],
       [
         "DR-26 · irigații în fermă și calculul contribuției",
@@ -2138,24 +2690,44 @@
     "jump": "Caut o finanțare sau am depus deja",
     "quick": [
       [
-        "Caut o finanțare",
-        "#repere-solicitant"
+        "Caută în toate fișele",
+        "#alegere-program"
       ],
       [
-        "Am depus deja la AFIR",
-        "/afir"
+        "Calendar",
+        "/calendar-fonduri-europene"
       ]
     ],
     "shareImage": "https://atelierdeconsultanta.ro/assets/share/fonduri-europene.jpg",
-    "shareAlt": "Programe de finanțare pentru firme, ferme și instituții"
+    "shareAlt": "Programe de finanțare pentru firme, ferme și instituții",
+    "decision": [
+      "Ce alegi în funcție de beneficiar?",
+      "Pentru ferme, pornește de la dimensiunea economică și intervenția AFIR. Pentru firme, verifică regiunea și activitatea. Pentru instituții publice, identifică titularul investiției și drepturile asupra amplasamentului. Apoi compară etapa programului cu data la care poți pregăti dosarul."
+    ]
   },
   "/afir": {
     "question": "Unde pornesc dacă investiția mea este o unitate de procesare a produselor agricole?",
     "answer": "Pentru o unitate de procesare identifică materia primă și produsul final. La DR-23 contează natura produsului rezultat, raportarea la anexa I TFUE și componenta înființare sau modernizare. Consultă ghidul și raportul aferent sesiunii tale.",
     "links": [
       [
-        "Fermă – DR-14",
+        "AFIR · fonduri disponibile și închideri efective",
+        "https://depunerepspac.afir.ro/Sesiune/Lista"
+      ],
+      [
+        "Începe calculul SO",
+        "/calculator-soc#calculator"
+      ],
+      [
+        "Ce documente sunt necesare pentru DR-12?",
+        "/intrebari/ce-documente-sunt-necesare-pentru-dr12"
+      ],
+      [
+        "DR-14 AFIR – investiții în ferme mici",
         "/dr14"
+      ],
+      [
+        "DR-26 AFIR pentru sisteme locale de irigații",
+        "/dr26-afir-irigatii"
       ],
       [
         "AFIR – investiții în procesare prin DR-23",
@@ -2168,10 +2740,6 @@
       [
         "Fonduri europene pentru agricultură",
         "/fonduri-europene-agricultura"
-      ],
-      [
-        "DR-26 · irigații în fermă și calculul contribuției",
-        "/dr26-afir-irigatii"
       ]
     ],
     "title": "Programe AFIR – intervenții pentru ferme, procesare și GAL",
@@ -2209,31 +2777,59 @@
       ]
     ],
     "shareImage": "https://atelierdeconsultanta.ro/assets/share/afir.jpg",
-    "shareAlt": "Programe AFIR – intervenții pentru ferme, procesare și GAL"
+    "shareAlt": "Programe AFIR – intervenții pentru ferme, procesare și GAL",
+    "decision": [
+      "Cum verifici un dosar AFIR?",
+      "Pentru DR-12 și DR-14, sesiunile din 2026 sunt închise. Verifică recipisa, componenta, calculul SO și mesajele din cont. Pentru irigații, consultă separat documentele DR-26 propuse în decembrie și condițiile privind sursa de apă."
+    ]
   },
   "/consultanta-pnrr-digitalizare": {
     "question": "Ce trimit consultantului când vreau să schimb un echipament din proiectul PNRR?",
     "answer": "Pentru analiza înlocuirii unui echipament pregătește specificația aprobată, documentele ofertei noi și poziția bugetară. Consultantul le poate confrunta cu indicatorul asumat și cu procedura de modificare din contract.",
     "links": [
       [
-        "Digitalizare IMM",
-        "https://mfe.gov.ro/ghidul-specific-conditii-de-accesare-a-fondurilor-europene-aferente-planului-national-de-redresare-si-rezilienta-in-cadrul-apelului-de-proiecte-digitalizarea-imm-urilor-grant-de-pana-la-100-000-e/"
-      ],
-      [
         "Digitalizare IMM PNRR: de la bugetul aprobat la dovezile implementării",
         "/digitalizare-imm-pnrr"
+      ],
+      [
+        "PNRR Digitalizare IMM: cheltuieli eligibile",
+        "/pnrr-digitalizare-imm-cheltuieli-eligibile"
+      ],
+      [
+        "Trimite datele proiectului",
+        "/contact"
+      ],
+      [
+        "Digitalizare IMM",
+        "https://mfe.gov.ro/ghidul-specific-conditii-de-accesare-a-fondurilor-europene-aferente-planului-national-de-redresare-si-rezilienta-in-cadrul-apelului-de-proiecte-digitalizarea-imm-urilor-grant-de-pana-la-100-000-e/"
       ]
     ],
     "example": "Pregătește extrasul din contract, specificația echipamentului, oferta de înlocuire și indicatorul asumat. Cere ca oferta de consultanță să precizeze dacă include tabelul diferențelor tehnice și verificarea implicațiilor bugetare.",
     "title": "Consultanță PNRR Digitalizare – modificări, recepție și dovezi",
     "description": "Vezi ce verifică FABER într-un proiect PNRR contractat și ce documente pregătești pentru analiza unei modificări sau a recepției.",
     "shareImage": "https://atelierdeconsultanta.ro/assets/share/consultanta-pnrr-digitalizare.jpg",
-    "shareAlt": "Consultanță PNRR Digitalizare – modificări, recepție și dovezi"
+    "shareAlt": "Consultanță PNRR Digitalizare – modificări, recepție și dovezi",
+    "decision": [
+      "Ce problemă a apărut în implementare?",
+      "Pentru o modificare, comparăm oferta inițială cu cea nouă. La recepție verificăm licențele și funcțiile livrate. Pentru indicatori asociem fiecărei valori un raport de utilizare. O situație comparativă poate arăta, de exemplu, câte conturi au fost contractate și câte sunt active."
+    ]
   },
   "/consultanta-start-up-nation-2026": {
     "question": "Ce primesc în urma verificării unui plan Start-Up Nation?",
     "answer": "Pentru analiza firmei poți cere verificarea legăturii dintre activitatea CAEN, investiție și buget, împreună cu observații asupra ipotezelor financiare.",
     "links": [
+      [
+        "Start-Up Nation, ediția 2024",
+        "/start-up-nation-2026"
+      ],
+      [
+        "Cod CAEN Start Up Nation 2026: cum verifici activitatea eligibilă",
+        "/cod-caen-start-up-nation-2026"
+      ],
+      [
+        "Start Up Nation 2026: plan de afaceri",
+        "/start-up-nation-2026-plan-de-afaceri"
+      ],
       [
         "Cere analiza planului firmei",
         "/contact"
@@ -2249,10 +2845,6 @@
       [
         "Comunicatul MEDAT din 27 noiembrie",
         "https://economie.gov.ro/start-up-nation-inscrierile-la-cursurile-gratuite-de-formare-antreprenoriala-continua-pana-la-finalul-anului-peste-8-600-de-aplicanti-inscrisi-cu-succes/"
-      ],
-      [
-        "Start Up Nation 2026: plan de afaceri",
-        "/start-up-nation-2026-plan-de-afaceri"
       ]
     ],
     "example": "În solicitarea de ofertă poți cere trei livrabile distincte – verificarea încadrării CAEN, observații la buget și analiza necesarului de numerar. De exemplu, o activitate de comerț declarată poate fi în neconcordanță cu un utilaj destinat producției.",
@@ -2270,19 +2862,27 @@
       ]
     ],
     "shareImage": "https://atelierdeconsultanta.ro/assets/share/consultanta-start-up-nation-2026.jpg",
-    "shareAlt": "Consultanță Start-Up Nation – analiză CAEN, buget și plan"
+    "shareAlt": "Consultanță Start-Up Nation – analiză CAEN, buget și plan",
+    "decision": [
+      "Ce pregătește firma după absolvire?",
+      "Solicitantul aduce certificatul de absolvire, actele firmei, estimarea vânzărilor și ofertele. FABER verifică relația dintre activitatea CAEN, cheltuieli și proiecțiile planului. Pentru locurile la curs și înscriere, consultă pagina ediției."
+    ]
   },
   "/digitalizare-imm-erp-crm-cloud": {
     "question": "Cum evit să bugetez de două ori aceeași funcție în ERP și CRM?",
     "answer": "Pornește de la un flux real, de exemplu o comandă de la ofertare până la gestiune. Alocă funcția și responsabilitatea fiecărui sistem. Dacă două oferte includ aceeași funcție, delimitează livrabilele și integrarea înainte de bugetare.",
     "links": [
       [
-        "MIPE - ghid specific Digitalizarea IMM-urilor / PNRR",
-        "https://mfe.gov.ro/ghidul-specific-conditii-de-accesare-a-fondurilor-europene-aferente-planului-national-de-redresare-si-rezilienta-in-cadrul-apelului-de-proiecte-digitalizarea-imm-urilor-grant-de-pana-la-100-000-e/"
-      ],
-      [
         "Cheltuieli pentru Digitalizare IMM: ce justifici înainte de buget",
         "/cheltuieli-eligibile-digitalizare-imm"
+      ],
+      [
+        "Digitalizare IMM în Regiunea Centru – Acțiunea 2.2, Apelul 2",
+        "/digitalizare-imm-regiunea-centru-apel-2"
+      ],
+      [
+        "MIPE - ghid specific Digitalizarea IMM-urilor / PNRR",
+        "https://mfe.gov.ro/ghidul-specific-conditii-de-accesare-a-fondurilor-europene-aferente-planului-national-de-redresare-si-rezilienta-in-cadrul-apelului-de-proiecte-digitalizarea-imm-urilor-grant-de-pana-la-100-000-e/"
       ]
     ],
     "example": "Exemplu de comandă. CRM păstrează clientul și oferta. ERP rezervă cantitatea, actualizează stocul și transmite informația pentru facturare. Serviciul cloud poate găzdui aplicațiile. Identificatorul comun al comenzii permite testarea integrării.",
@@ -2294,12 +2894,24 @@
       "Verifică același identificator în ambele aplicații. Găzduirea în cloud privește infrastructura pe care rulează aplicațiile."
     ],
     "shareImage": "https://atelierdeconsultanta.ro/assets/share/digitalizare-imm-erp-crm-cloud.jpg",
-    "shareAlt": "ERP, CRM sau cloud – alegerea soluției pentru proiectul IMM"
+    "shareAlt": "ERP, CRM sau cloud – alegerea soluției pentru proiectul IMM",
+    "decision": [
+      "Ce alegi pentru aceeași comandă?",
+      "CRM urmărește oferta și discuțiile cu clientul. ERP rezervă stocul și emite factura. Găzduirea în cloud poate susține ambele aplicații. Pentru buget, măsoară timpul de la acceptarea comenzii până la facturare și identifică operațiile care îl reduc."
+    ]
   },
   "/digitalizare-imm-pnrr": {
     "question": "Cum dovedesc că soluția digitală recepționată este folosită efectiv?",
     "answer": "Leagă recepția soluției de un proces real și de indicatorul prevăzut în contract. În funcție de indicator, folosește un raport de utilizare, un exemplu de flux executat sau o dovadă privind utilizatorii, cu datele sensibile protejate.",
     "links": [
+      [
+        "PNRR Digitalizare IMM: cheltuieli eligibile",
+        "/pnrr-digitalizare-imm-cheltuieli-eligibile"
+      ],
+      [
+        "Digitalizarea IMM-urilor prin PNRR",
+        "/digitalizare-imm"
+      ],
       [
         "MIPE: ghidul apelului PNRR și modificările",
         "https://mfe.gov.ro/pnrr-ordinul-nr-607-28-04-2026-pentru-modificarea-ghidului-solicitantului-digitalizarea-imm-urilor-grant-de-pana-la-100-000-euro-pe-intreprindere-care-sa-sprijine-imm-urile-in-adoptarea-tehnologii/"
@@ -2307,22 +2919,30 @@
       [
         "Digitalizare IMM / PNRR",
         "https://mfe.gov.ro/ghidul-specific-conditii-de-accesare-a-fondurilor-europene-aferente-planului-national-de-redresare-si-rezilienta-in-cadrul-apelului-de-proiecte-digitalizarea-imm-urilor-grant-de-pana-la-100-000-e/"
-      ],
-      [
-        "Digitalizarea IMM-urilor prin PNRR",
-        "/digitalizare-imm"
       ]
     ],
     "example": "Pentru un indicator privind facturarea electronică, pornește de la o factură de test, păstrează confirmarea transmiterii și notează versiunea aplicației. Anonimizează datele clientului în copia folosită pentru demonstrație.",
     "title": "Recepție PNRR Digitalizare IMM – indicatori și dovezi de utilizare",
     "description": "Verifică recepția unei soluții IT, utilizatorii activi și dovada indicatorului asumat. Deschide separat ghidul cheltuielilor și al plăților.",
     "shareImage": "https://atelierdeconsultanta.ro/assets/share/digitalizare-imm-pnrr.jpg",
-    "shareAlt": "Recepție PNRR Digitalizare IMM – indicatori și dovezi de utilizare"
+    "shareAlt": "Recepție PNRR Digitalizare IMM – indicatori și dovezi de utilizare",
+    "decision": [
+      "Ce dovedește utilizarea unei licențe?",
+      "La recepția tehnică păstrează confirmarea activării, lista de utilizatori și raportul unei operațiuni efectuate în aplicație. În dosarul de transfer leagă aceste documente de factură, contract și poziția din bugetul aprobat."
+    ]
   },
   "/eligibilitate-pocidif-21": {
     "question": "Ce verific separat la solicitant și la partener într-un dosar PoCIDIF 2.1?",
     "answer": "Verifică pentru fiecare entitate categoria juridică și economică, activitatea și rolul în proiect. Confruntă contribuția tehnică și drepturile asupra rezultatului cu prevederile ghidului și cu acordul de parteneriat.",
     "links": [
+      [
+        "Documente și punctaj PoCIDIF 2.1 – dosar, indicatori și evaluare",
+        "/documente-punctaj-pocidif-21"
+      ],
+      [
+        "PoCIDIF 2.1 – inovare pentru IMM-uri TIC",
+        "/pocidif-21"
+      ],
       [
         "Ministerul Investițiilor și Proiectelor Europene",
         "https://mfe.gov.ro/ghiduri_pocidif/pocidif-ghidul-solicitantului-dezvoltarea-de-noi-servicii-aplicatii-produse-prin-inovare-si-adoptarea-de-tehnologii-avansate-2/"
@@ -2330,22 +2950,42 @@
       [
         "Ghidul aprobat și anexele Acțiunii 2.1",
         "https://mfe.gov.ro/wp-content/uploads/2026/06/3b7daf66f17fdaad63fef93466d155e3-1.zip"
-      ],
-      [
-        "Documente și punctaj PoCIDIF 2.1 – dosar, indicatori și evaluare",
-        "/documente-punctaj-pocidif-21"
       ]
     ],
     "example": "Exemplu ipotetic. Firma solicitantă descrie comercializarea produsului, iar organizația parteneră descrie testarea tehnică. Atribuie fiecăreia costurile, personalul și drepturile asupra rezultatelor prevăzute în acord.",
     "title": "Eligibilitate PoCIDIF 2.1 – firmă TIC, produs și parteneriat",
     "description": "Verifică separat întreprinderea, activitatea TIC și rolul fiecărui partener. Folosește ghidul aplicabil dosarului PoCIDIF depus.",
     "shareImage": "https://atelierdeconsultanta.ro/assets/share/eligibilitate-pocidif-21.jpg",
-    "shareAlt": "Eligibilitate PoCIDIF 2.1 – firmă TIC, produs și parteneriat"
+    "shareAlt": "Eligibilitate PoCIDIF 2.1 – firmă TIC, produs și parteneriat",
+    "decision": [
+      "Cine dezvoltă produsul TIC?",
+      "Dacă firma lucrează singură, documentează echipa, tehnologia existentă și noutatea testabilă. Pentru un parteneriat, verifică forma admisă de ghid, activitățile și drepturile fiecărei organizații asupra rezultatului. Justifică apoi punctajul prin probe tehnice."
+    ]
   },
   "/finantari-panouri-fotovoltaice": {
     "question": "Ce apel analizez dacă instituția mea are deja o centrală fotovoltaică?",
     "answer": "O instituție cu centrală fotovoltaică existentă care vrea să adauge o baterie poate începe cu ghidul PC1 Stocare pentru entități publice. Verifică istoricul sesiunii, configurația tehnică și legătura cu instalația existentă.",
     "links": [
+      [
+        "AFIR Autoconsum Agroalimentar 2026 – energie solară pentru ferme și procesatori",
+        "/afir-autoconsum-agroalimentar"
+      ],
+      [
+        "Fondul de Modernizare: proiecte de fotovoltaice și autoconsum",
+        "/fondul-de-modernizare-finantari-energie-fotovoltaice-autoconsum"
+      ],
+      [
+        "PFM/322 – capacități noi de producere a energiei regenerabile",
+        "/fondul-modernizare-energie-regenerabila-2026"
+      ],
+      [
+        "PC1 Autoconsum 2026 pentru entități publice – producție solară și stocare integrată",
+        "/autoconsum-public-fotovoltaice-institutii-publice"
+      ],
+      [
+        "PC1 Stocare 2026 pentru entități publice – baterii în spatele contorului",
+        "/fondul-modernizare-pc1-stocare-entitati-publice"
+      ],
       [
         "AFIR – autoconsum pentru beneficiari publici",
         "https://www.afir.ro/domenii-de-interventie/detalii-si-anexe-producere-energie-pentru-autoconsum-beneficiari-publici/"
@@ -2353,10 +2993,6 @@
       [
         "MySMIS – registrul apelurilor 2021–2027",
         "https://resurse.mysmis2021.gov.ro/ords/repo_bo/r/mysmis-2021/finantari-programe-2021-2027"
-      ],
-      [
-        "PC1 Stocare 2026 pentru entități publice – baterii în spatele contorului",
-        "/fondul-modernizare-pc1-stocare-entitati-publice"
       ]
     ],
     "example": "O școală care instalează prima centrală și o primărie care adaugă stocare la centrala existentă pornesc de la situații tehnice diferite. La analiza autoconsumului folosește același punct de măsurare în proiect și în datele de consum.",
@@ -2381,12 +3017,32 @@
       ]
     ],
     "shareImage": "https://atelierdeconsultanta.ro/assets/share/finantari-panouri-fotovoltaice.jpg",
-    "shareAlt": "Finanțări fotovoltaice – ferme, firme și instituții publice"
+    "shareAlt": "Finanțări fotovoltaice – ferme, firme și instituții publice",
+    "decision": [
+      "Ce tip de investiție fotovoltaică ai?",
+      "Pentru o fermă, dimensionează după consumul sezonier. Pentru o fabrică, separă consumul propriu de energia vândută. Pentru o instituție publică, alege între instalarea unei centrale noi și adăugarea unei baterii la centrala existentă."
+    ]
   },
   "/fonduri-europene-agricultura": {
     "question": "Ce ghid AFIR trebuie folosit pentru condițiile finale ale fermei?",
     "answer": "Pentru condițiile unei sesiuni DR-12 sau DR-14 folosește ghidul final, anexele și ultimele note AFIR aplicabile acelei sesiuni. Verifică separat în evidența AFIR dacă fondurile mai sunt disponibile.",
     "links": [
+      [
+        "Fonduri europene pentru CAEN 0111 - culturi de cereale",
+        "/fonduri-europene-caen/0111-culturi-cereale"
+      ],
+      [
+        "Fonduri pentru utilaje agricole",
+        "/fonduri-pentru-utilaje-agricole"
+      ],
+      [
+        "Programe AFIR și finanțări pentru agricultură",
+        "/afir"
+      ],
+      [
+        "PAP 2.2.1 pentru procesarea peștelui și a produselor de acvacultură",
+        "/pap-2-2-1-procesare-peste"
+      ],
       [
         "AFIR – ghidul final și anexele DR-12",
         "https://www.afir.ro/domenii-de-interventie/detalii-si-anexe-dr-12/"
@@ -2394,10 +3050,6 @@
       [
         "Arhiva AFIR – consultarea ghidului DR-12",
         "https://www.afir.ro/comunicate/consultare-publica-pentru-consolidarea-exploatatiilor-tinerilor-fermieri/"
-      ],
-      [
-        "Programe AFIR și finanțări pentru agricultură",
-        "/afir"
       ]
     ],
     "example": "Pentru o fermă mixtă, confruntă suprafețele și efectivele din documentele exploatației cu calculul SO. Păstrează separat ghidul final, grila sectorială și anunțul care documentează închiderea sesiunii.",
@@ -2435,15 +3087,27 @@
       ]
     ],
     "shareImage": "https://atelierdeconsultanta.ro/assets/share/fonduri-europene-agricultura.jpg",
-    "shareAlt": "Fonduri pentru agricultură – fermă, utilaje sau procesare"
+    "shareAlt": "Fonduri pentru agricultură – fermă, utilaje sau procesare",
+    "decision": [
+      "Ce activitate agricolă finanțezi?",
+      "Pentru cultura cerealelor verifică SO și terenul exploatat. Pentru un utilaj justifică suprafața deservită și capacitatea. Pentru procesare identifică materia primă și produsul finit. Verifică intervenția la AFIR, iar pentru produse pescărești consultă programul PAP."
+    ]
   },
   "/fonduri-europene-digitalizare": {
     "question": "Care este diferența dintre digitalizarea internă a unui IMM și finanțarea unui produs TIC?",
     "answer": "Digitalizarea internă schimbă un proces al firmei, de exemplu gestiunea comenzilor. Dezvoltarea unui produs TIC urmărește un produs sau serviciu inovator pentru piață. Alege ruta programului după obiectiv, regiune și condițiile apelului.",
     "links": [
       [
+        "Programe regionale și apeluri ADR",
+        "/fonduri-regionale"
+      ],
+      [
         "Digitalizare IMM în Regiunea Centru – Acțiunea 2.2, Apelul 2",
         "/digitalizare-imm-regiunea-centru-apel-2"
+      ],
+      [
+        "PNRR Digitalizare IMM: cheltuieli eligibile",
+        "/pnrr-digitalizare-imm-cheltuieli-eligibile"
       ],
       [
         "Produs TIC pentru piață – PoCIDIF 2.1",
@@ -2476,19 +3140,31 @@
       ]
     ],
     "shareImage": "https://atelierdeconsultanta.ro/assets/share/fonduri-europene-digitalizare.jpg",
-    "shareAlt": "Finanțări pentru digitalizare IMM – apeluri regionale și PNRR"
+    "shareAlt": "Finanțări pentru digitalizare IMM – apeluri regionale și PNRR",
+    "decision": [
+      "Este un proiect nou sau un contract în implementare?",
+      "Pentru o investiție nouă, identifică regiunea punctului de lucru și ghidul ADR. În Centru verifică Acțiunea 2.2. Pentru contractul PNRR verifică mai întâi bugetul aprobat, apoi licențele, facturile și recepția."
+    ]
   },
   "/fonduri-europene-femei-antreprenor": {
     "question": "Ce verific dacă ediția Femeia Antreprenor s-a închis, dar firma vrea să investească?",
     "answer": "Pentru o investiție nouă, verifică alternativele pentru profilul firmei, regiune și activitate. Pentru un dosar din ediția Femeia Antreprenor 2024, folosește numărul RUE și lista finală a acelei ediții.",
     "links": [
       [
-        "Femeia Antreprenor",
-        "https://economie.gov.ro/pe-data-de-30-iulie-se-da-startul-inscrierilor-in-cadrul-programului-femeia-antreprenor/"
+        "Programe pentru antreprenoriat și inițiative GAL",
+        "/fonduri-europene-imm"
+      ],
+      [
+        "Start-Up Nation, ediția 2024",
+        "/start-up-nation-2026"
       ],
       [
         "Femeia Antreprenor 2024 – rezultate și documente",
         "/femeia-antreprenor-2026"
+      ],
+      [
+        "Femeia Antreprenor",
+        "https://economie.gov.ro/pe-data-de-30-iulie-se-da-startul-inscrierilor-in-cadrul-programului-femeia-antreprenor/"
       ]
     ],
     "example": "Pentru un dosar din 2024, pregătește numărul RUE și consultă lista de evaluare. Pentru o investiție nouă, pornește de la regiune, vechimea firmei, CAEN și sursele de cofinanțare.",
@@ -2505,12 +3181,28 @@
       ]
     ],
     "shareImage": "https://atelierdeconsultanta.ro/assets/share/fonduri-europene-femei-antreprenor.jpg",
-    "shareAlt": "Finanțări pentru antreprenoare – rezultate și alternative pentru IMM"
+    "shareAlt": "Finanțări pentru antreprenoare – rezultate și alternative pentru IMM",
+    "decision": [
+      "Firma funcționează deja?",
+      "Dacă ai bilanț și activitate, compară apelurile regionale pentru IMM. Pentru debut, verifică etapele de formare și înființare din programul aplicabil. Pentru o cerere din ediția 2024 a programului Femeia Antreprenor, caută rezultatul după RUE."
+    ]
   },
   "/fonduri-europene-nord-est": {
     "question": "Ce alternative regionale are un IMM după închiderea apelului pentru microîntreprinderi?",
     "answer": "Pe lângă apelurile ADR, verifică Fondul de Participare Regional administrat de BID. Instrumentul combină împrumutul cu o componentă de reducere a principalului condiționată de finalizarea investiției. Consultă intermediarul și disponibilitatea produsului pentru firma ta.",
     "links": [
+      [
+        "Modernizarea microîntreprinderilor din Nord-Est – Apelul 2",
+        "/investitii-modernizarea-microintreprinderilor-apel-2"
+      ],
+      [
+        "Fondul de Participare Regional pentru competitivitatea IMM",
+        "/fondul-de-participare-regional-bid"
+      ],
+      [
+        "Instrumente financiare pentru investiții productive ale IMM-urilor",
+        "/instrumente-financiare-imm"
+      ],
       [
         "BID – Fondul de Participare Regional",
         "https://www.bidromania.eu/produse/credite/fondul-de-participare-regional"
@@ -2522,21 +3214,49 @@
       [
         "Programe regionale și apeluri ADR",
         "/fonduri-regionale"
-      ],
-      [
-        "Credit cu reducerea principalului prin FPR",
-        "/fondul-de-participare-regional-bid"
       ]
     ],
     "title": "Finanțări IMM Nord-Est – apeluri ADR și instrumente BID",
     "description": "Identifică finanțarea după județul și localitatea investiției. Compară apelurile ADR cu instrumentul regional de creditare și verifică statutul fiecăruia.",
     "shareImage": "https://atelierdeconsultanta.ro/assets/share/fonduri-europene-nord-est.jpg",
-    "shareAlt": "Finanțări IMM Nord-Est – apeluri ADR și instrumente BID"
+    "shareAlt": "Finanțări IMM Nord-Est – apeluri ADR și instrumente BID",
+    "decision": [
+      "Ce opțiuni are o firmă din Suceava?",
+      "Pentru grant, consultă ghidul ADR Nord-Est și stadiul apelului pentru microîntreprinderi. Pentru împrumut, verifică la BID intermediarul, rata și termenul de punere în funcțiune. Include rambursările în fluxul firmei chiar dacă schema prevede o reducere condiționată."
+    ]
   },
   "/fonduri-europene-imm": {
     "question": "Ce opțiuni verific pentru o microîntreprindere existentă care caută echipamente?",
     "answer": "Pentru echipamente pornește de la activitatea firmei, valoarea proiectului și regiune. SME Eco-Tech merită verificat pentru o investiție verde sau digitală cu o componentă bancară. Compară și apelul regional disponibil pentru amplasamentul proiectului.",
     "links": [
+      [
+        "Start-Up Nation, ediția 2024",
+        "/start-up-nation-2026"
+      ],
+      [
+        "Programe regionale și apeluri ADR",
+        "/fonduri-regionale"
+      ],
+      [
+        "Fonduri europene CAEN 5610: restaurante",
+        "/fonduri-europene-caen/5610-restaurante"
+      ],
+      [
+        "Fonduri europene pentru CAEN 4321 - instalații electrice",
+        "/fonduri-europene-caen/4321-instalatii-electrice"
+      ],
+      [
+        "Calculează contribuția",
+        "/cum-se-calculeaza-cofinantarea-fonduri-europene#calculator-cofinantare"
+      ],
+      [
+        "Competitivitatea IMM în teritoriile ITI din Regiunea Centru",
+        "/competitivitate-imm-iti-centru"
+      ],
+      [
+        "Instrumente financiare pentru investiții productive ale IMM-urilor",
+        "/instrumente-financiare-imm"
+      ],
       [
         "SME Eco-Tech 2026: ghid, cod CAEN, grant și credit",
         "/sme-eco-tech"
@@ -2556,10 +3276,6 @@
       [
         "PAP 2.2.1 · procesarea peștelui și capacitatea liniei",
         "/pap-2-2-1-procesare-peste"
-      ],
-      [
-        "Instrumente financiare IMM · verifică localitatea și codul CAEN",
-        "/instrumente-financiare-imm"
       ],
       [
         "HG 486/2026 · pragul pentru investiții industriale",
@@ -2592,7 +3308,11 @@
       ]
     },
     "shareImage": "https://atelierdeconsultanta.ro/assets/share/fonduri-europene-imm.jpg",
-    "shareAlt": "Programe pentru IMM și antreprenori – alege după etapa firmei"
+    "shareAlt": "Programe pentru IMM și antreprenori – alege după etapa firmei",
+    "decision": [
+      "Firmă nouă sau IMM cu istoric?",
+      "Pentru o firmă nouă verifică data înființării permisă de procedură. Pentru un IMM cu bilanț, pornește de la activitatea finanțată și regiunea punctului de lucru. Un restaurant și un instalator au nevoie de justificări diferite pentru echipamente."
+    ]
   },
   "/calculator-soc": {
     "question": "Cum se formează totalul SO pentru o fermă cu teren și animale?",
@@ -2616,12 +3336,50 @@
     "description": "Calculează dimensiunea economică pe culturi și efective. Verifică unitatea coeficientului, sursa AFIR și ipotezele înainte de a folosi rezultatul în dosar.",
     "jump": "Verifică exemplul mixt de calcul",
     "shareImage": "https://atelierdeconsultanta.ro/assets/share/calculator-soc.jpg",
-    "shareAlt": "Calculator SO AFIR – coeficienți SOC și rezultat pentru DR-12/14"
+    "shareAlt": "Calculator SO AFIR – coeficienți SOC și rezultat pentru DR-12/14",
+    "quick": [
+      [
+        "Începe calculul",
+        "#calculator"
+      ],
+      [
+        "Exemplu mixt",
+        "#repere-solicitant"
+      ]
+    ]
   },
   "/fonduri-europene-bucuresti": {
     "question": "Unde găsesc calendarul digitalizării avansate pentru un IMM din București-Ilfov?",
     "answer": "Consultă calendarul Autorității de Management București-Ilfov pentru acțiunea 1.7 și verifică separat publicarea ghidului final și a intervalului de depunere. Până la un anunț de lansare, o lună din calendar are caracter estimativ.",
     "links": [
+      [
+        "ADR București–Ilfov",
+        "https://www.adrbi.ro/"
+      ],
+      [
+        "Programe regionale și apeluri ADR",
+        "/fonduri-regionale"
+      ],
+      [
+        "Instrumente financiare pentru investiții productive ale IMM-urilor",
+        "/instrumente-financiare-imm"
+      ],
+      [
+        "Consultanță fonduri europene București",
+        "/consultanta-fonduri-europene-bucuresti"
+      ],
+      [
+        "ADR Centru · ITI",
+        "https://www.regiocentru.ro/actiuni/1-4-3-cresterea-competitivitatii-imm-din-cadrul-iti/"
+      ],
+      [
+        "Portalul AFIR",
+        "https://www.afir.ro/"
+      ],
+      [
+        "MySMIS · registrul apelurilor",
+        "https://resurse.mysmis2021.gov.ro/ords/repo_bo/r/mysmis-2021/finantari-programe-2021-2027"
+      ],
       [
         "ADR București–Ilfov – calendarul apelurilor",
         "https://regiobucuresti-ilfov.ro/calendar-apeluri"
@@ -2629,10 +3387,6 @@
       [
         "MIPE Digitalizare IMM",
         "https://mfe.gov.ro/ghidul-specific-conditii-de-accesare-a-fondurilor-europene-aferente-planului-national-de-redresare-si-rezilienta-in-cadrul-apelului-de-proiecte-digitalizarea-imm-urilor-grant-de-pana-la-100-000-e/"
-      ],
-      [
-        "Programe regionale și apeluri ADR",
-        "/fonduri-regionale"
       ],
       [
         "Credit cu reducerea principalului prin FPR",
@@ -2665,14 +3419,22 @@
       ]
     ],
     "shareImage": "https://atelierdeconsultanta.ro/assets/share/fonduri-europene-bucuresti.jpg",
-    "shareAlt": "Finanțări București-Ilfov – digitalizare IMM și investiții regionale"
+    "shareAlt": "Finanțări București-Ilfov – digitalizare IMM și investiții regionale",
+    "decision": [
+      "Investiția este în București sau în Ilfov?",
+      "Pentru București caută apelul în programul regional și verifică sectorul investiției. Pentru Ilfov verifică localitatea în anexa schemei. Instrumentul pentru investiții productive analizat aici include numai 28 de localități din Ilfov în această regiune."
+    ]
   },
   "/studiu-fezabilitate-fonduri-europene": {
     "question": "Pregătești documentația pentru un proiect DTE2 în Nord-Vest?",
     "answer": "Verifică întâi dacă fișa proiectului face parte din selecția parteneriatului ADR Nord-Vest. Compară apoi obiectul studiului cu livrabilele și anexele aferente fișei selectate.",
     "links": [
       [
-        "DTE2 – parteneriat, documente și termen",
+        "Proiectare pentru investiții finanțate din fonduri europene",
+        "/proiectare-fonduri-europene"
+      ],
+      [
+        "DTE2 Nord-Vest – pregătirea documentațiilor tehnico-economice",
         "/dte2-nord-vest-documentatii-tehnico-economice"
       ],
       [
@@ -2681,12 +3443,15 @@
       ]
     ],
     "shareImage": "https://atelierdeconsultanta.ro/assets/share/studiu-fezabilitate-fonduri-europene.jpg",
-    "shareAlt": "Pregătești documentația pentru un proiect DTE2 în Nord-Vest?"
+    "shareAlt": "Pregătești documentația pentru un proiect DTE2 în Nord-Vest?",
+    "decision": [
+      "Ce primești la finalul studiului de fezabilitate?",
+      "Pentru o hală, pregătește planul terenului, capacitatea liniei și necesarul de utilități. Compară două soluții de amplasare după racorduri, costuri și durată. Studiul prezintă alternativa recomandată, indicatorii și devizul general."
+    ]
   },
   "/dte2-nord-vest-documentatii-tehnico-economice": {
     "question": "Ce trebuie să coincidă în fișa selectată, tema de proiectare și deviz?",
     "answer": "În parteneriatul DTE2, pornește de la fișa selectată de ADR Nord-Vest. Verifică același obiect, amplasament și aceleași capacități în temă, pe planuri și în deviz. Diferențele de cantități sau de cost trebuie explicate înainte de aprobarea documentației.",
-    "example": "La o investiție nouă, studiul de fezabilitate (SF) compară soluțiile. Pentru intervenții la o construcție existentă verifică necesitatea DALI pe baza expertizei. Proiectul tehnic (PTh) dezvoltă soluția aprobată. În oferta FABER poți cere, pentru fazele din fișă, piese scrise și desenate, devize pe obiect și un tabel de corespondență cu indicatorii asumați.",
     "links": [
       [
         "ADR Nord-Vest · ghidul DTE2 actualizat prin Instrucțiunea nr. 81/2026",
@@ -2697,21 +3462,28 @@
         "/studiu-fezabilitate-fonduri-europene"
       ],
       [
-        "Solicită o ofertă pe baza fișei de proiect și a temei",
-        "/contact"
+        "Proiectare pentru investiții finanțate din fonduri europene",
+        "/proiectare-fonduri-europene"
+      ],
+      [
+        "Cum verifică FABER dosarul",
+        "/metodologie-verificare-eligibilitate"
       ]
     ],
     "services": {
       "Consultanță pentru pregătirea dosarului de finanțare": "Verificăm fișa selectată și corelăm tema, amplasamentul, capacitățile și devizul. Pregătim documentația aferentă etapei de pregătire a proiectului.",
       "Consultanță și management în implementarea proiectului": "Urmărim predarea și recepția studiilor, observațiile partenerilor și concordanța dintre documentația finală și fișa selectată.",
       "Consultanță în achiziții publice și proceduri pentru beneficiari privați": "Pentru studiile și serviciile de proiectare prevăzute în fișa selectată, stabilim regimul de achiziție al beneficiarului. Pentru achiziții publice pregătim cerințele, documentația de atribuire și răspunsurile la clarificări. Pentru achizițiile private urmărim procedura finanțatorului.",
-      "Proiectare pentru sisteme de stocare a energiei": "Dacă tema selectată include stocare, elaborăm documentația tehnică pentru componenta energetică. Contractarea studiului și execuția investiției sunt etape distincte. FABER PUBLISHING întocmește ca proiectant general documentația din faza contractată, SF, PTh sau DDE."
-    }
+      "Controlul versiunilor DTE2": "La predare, întocmim lista diferențelor dintre tema aprobată, planuri, indicatori și deviz."
+    },
+    "decision": [
+      "Diferențe între fișa selectată și deviz",
+      "Dacă fișa prevede 120 de locuri și tema de proiectare descrie 150, identifică soluția care a schimbat capacitatea. Verifică acceptarea modificării înainte de a actualiza indicatorii, devizul și documentația de predat."
+    ]
   },
   "/fondul-de-participare-regional-bid": {
     "question": "Cui solicit creditul și ce informații despre investiție pregătesc?",
     "answer": "Pentru o investiție IMM în Nord-Est, Sud-Est sau București-Ilfov, cere BID datele intermediarului selectat pentru regiune. Intermediarul primește dosarul, analizează bonitatea și decide acordarea împrumutului. Verifică la acesta când primește cereri.",
-    "example": "Pregătește situațiile financiare, ofertele pentru active, calendarul plăților și sursele proprii. FABER poate întocmi planul de investiții și prognoza ratelor. Modelează și situația în care plătești integral creditul. Reducerea principalului cu echivalentul a 40% din cheltuielile eligibile depinde de finalizarea la termen și de condițiile contractului.",
     "links": [
       [
         "BID · Fondul de Participare Regional, structura împrumutului și condițiile grantului",
@@ -2722,25 +3494,28 @@
         "/plan-de-afaceri-fonduri-europene"
       ],
       [
-        "Solicită analiza planului de afaceri pentru credit",
-        "/contact"
-      ],
-      [
         "Instrumente financiare IMM · verifică localitatea și codul CAEN",
         "/instrumente-financiare-imm"
+      ],
+      [
+        "Cum verifică FABER dosarul",
+        "/metodologie-verificare-eligibilitate"
       ]
     ],
     "services": {
       "Consultanță pentru pregătirea dosarului de finanțare": "Pregătim documentele investiției și proiecțiile solicitate de intermediarul financiar pentru regiunea IMM-ului. Oferta se adaptează condițiilor produsului de finanțare.",
       "Consultanță și management în implementarea proiectului": "Organizăm dovezile utilizării finanțării, documentele de achiziție și raportările solicitate prin contractul cu intermediarul.",
       "Consultanță în achiziții publice și proceduri pentru beneficiari privați": "Pentru activele și lucrările incluse în proiectul prezentat intermediarului, stabilim procedura de achiziție aplicabilă beneficiarului. Pentru beneficiarii privați pregătim cerințele, documentele de selecție și dosarul achiziției după regulile finanțatorului. Asistența în achiziții publice se aplică atunci când beneficiarul are această obligație.",
-      "Proiectare pentru sisteme de stocare a energiei": "Pentru o investiție energetică a IMM-ului, elaborăm proiectarea bateriei conform temei. Acceptarea investiției și a cheltuielilor depinde de condițiile intermediarului. FABER PUBLISHING întocmește ca proiectant general documentația din faza contractată, SF, PTh sau DDE."
-    }
+      "Comparația ofertelor bancare": "Înainte de contractare, separăm principalul, dobânda după subvenție, comisioanele și contribuția firmei."
+    },
+    "decision": [
+      "Ce costuri compari în oferta de credit",
+      "La un sold constant de 300.000 lei și o dobândă anuală ipotetică de 6%, dobânda pe trei luni este aproximativ 4.500 lei. Adaugă comisioanele din ofertă. Verifică dacă grația amână doar principalul și ce se întâmplă cu reducerea dacă întârzie punerea în funcțiune."
+    ]
   },
   "/competitivitate-imm-iti-centru": {
     "question": "Care dintre cele două coduri de apel corespunde localității și activității mele?",
     "answer": "Localitatea investiției stabilește apelul Centru 1.4.3. În ITI Microregiunea Țara Făgărașului folosește PRC/1057/PRC_P1/OP1, iar în ITI Moții, Țara de Piatră, PRC/1232/PRC_P1/OP1. Compară activitatea efectivă cu lista CAEN actualizată de ADR și cu explicațiile privind trecerea la Rev. 3.",
-    "example": "Cu certificatul constatator și actul care dovedește dreptul firmei asupra spațiului, FABER poate verifica punctul de lucru, dreptul admis pentru investiție și legătura fiecărui echipament cu activitatea. Dacă ghidul permite lucrări la acel imobil, proiectantul corelează planul spațiului și devizul cu fluxul de producție.",
     "links": [
       [
         "ADR Centru · ghidul 1.4.3, cele două apeluri și clarificările CAEN",
@@ -2751,21 +3526,45 @@
         "/consultanta-fonduri-europene"
       ],
       [
-        "Solicită verificarea localității și a activității firmei",
-        "/contact"
+        "Programe regionale și apeluri ADR",
+        "/fonduri-regionale"
+      ],
+      [
+        "Cum verifică FABER dosarul",
+        "/metodologie-verificare-eligibilitate"
       ]
     ],
     "services": {
       "Consultanță pentru pregătirea dosarului de finanțare": "Verificăm teritoriul ITI, codul apelului și activitatea CAEN a investiției. Corelăm planul de afaceri, echipamentele și bugetul cu amplasamentul.",
       "Consultanță și management în implementarea proiectului": "Urmărim realizarea investiției la punctul de lucru eligibil și pregătim dosarele de raportare pentru rezultatele contractate.",
       "Consultanță în achiziții publice și proceduri pentru beneficiari privați": "Pentru echipamentele și lucrările de la punctul de lucru din teritoriul ITI, stabilim procedura de achiziție aplicabilă beneficiarului. Pentru beneficiarii privați pregătim cerințele, documentele de selecție și dosarul achiziției după regulile finanțatorului. Asistența în achiziții publice se aplică atunci când beneficiarul are această obligație.",
-      "Proiectare pentru sisteme de stocare a energiei": "Pentru amplasamentul IMM-ului analizăm curba de sarcină înainte de proiectarea unei baterii. Încadrarea cheltuielii se verifică în ghidul apelului ITI aplicabil. FABER PUBLISHING întocmește ca proiectant general documentația din faza contractată, SF, PTh sau DDE."
+      "Dosarul amplasamentului ITI": "Înainte de depunere, confruntăm localitatea, punctul de lucru și dreptul de folosință cu anexa apelului ales."
+    },
+    "decision": [
+      "Sediul și locul investiției",
+      "O firmă cu sediul într-o localitate ITI montează utilajul într-o comună vecină. Caută exact comuna din actul spațiului în lista UAT aferentă codului PRC și verifică punctul de lucru în certificatul constatator. Termenul indicat de ADR Centru este 16 decembrie 2026, ora 12.00."
+    ],
+    "table": {
+      "caption": "Teritoriul investiției în regiunea Centru",
+      "columns": [
+        "Teritoriu ITI",
+        "Cod"
+      ],
+      "rows": [
+        [
+          "Microregiunea Țara Făgărașului",
+          "PRC/1057/PRC_P1/OP1"
+        ],
+        [
+          "Moții, Țara de Piatră",
+          "PRC/1232/PRC_P1/OP1"
+        ]
+      ]
     }
   },
   "/dr26-afir-irigatii": {
     "question": "Pot cere finanțare pentru o parcelă aflată lângă un canal de irigații?",
     "answer": "Cere ANIF să precizeze dacă infrastructura existentă deservește parcela. Ghidul vizează terenuri agricole pe care nu le deservesc sistemele ANIF, ale organizațiilor utilizatorilor de apă pentru irigații sau ale federațiilor lor. Verifică aceeași suprafață în adeverință și în studiul de fezabilitate.",
-    "example": "Dacă o fermă exploatează două parcele, iar infrastructura deservește doar una, cere delimitarea lor înainte să dimensionezi pompa și rețeaua pentru proiect.",
     "links": [
       [
         "AFIR · Dezbatere publică, ghidul DR-26 și anexele",
@@ -2778,6 +3577,14 @@
       [
         "Consultanță pentru proiecte agricole",
         "/consultanta-afir"
+      ],
+      [
+        "Calculator SO/SOC pentru AFIR DR12 și DR14",
+        "/calculator-soc"
+      ],
+      [
+        "Cum verifică FABER dosarul",
+        "/metodologie-verificare-eligibilitate"
       ]
     ],
     "services": {
@@ -2785,12 +3592,15 @@
       "Consultanță și management în implementarea proiectului": "Urmărim etapele de execuție, probele, autorizațiile și documentele pentru tranșele de plată.",
       "Consultanță în achiziții publice și proceduri pentru beneficiari privați": "Grupăm lucrările și echipamentele pe loturi și verificăm dacă ofertele acoperă aceleași debite, presiuni și suprafețe.",
       "Proiectare pentru sisteme de irigații": "Stabilim tema de proiectare pentru captare, pompare și distribuție pe baza necesarului de apă. Identificăm studiile și documentațiile tehnice necesare."
-    }
+    },
+    "decision": [
+      "De la sursă până la parcelă",
+      "Pentru două parcele alimentate din aceeași sursă, cere delimitarea suprafețelor deservite de infrastructura existentă. Marchează pe plan captarea, conducta și parcelele. În ghidul consultativ, documentele pentru o amenajare nouă diferă de cele pentru modernizarea instalației existente."
+    ]
   },
   "/instrumente-financiare-imm": {
     "question": "În ce situație pierde firma reducerea din împrumut?",
     "answer": "Dacă punerea în funcțiune depășește termenul contractual, deși are loc până la 30 septembrie 2029, articolul 12 prevede doar împrumutul cu dobândă subvenționată. Reducerea de 40% depinde de respectarea termenului contractual și a celorlalte condiții ale schemei.",
-    "example": "Cere furnizorului un calendar care include livrarea, instalarea, probele și punerea în funcțiune. Folosește data ultimei etape atunci când estimezi dacă poți respecta contractul.",
     "links": [
       [
         "BID · Fondul de Participare Regional și documentația schemei",
@@ -2803,6 +3613,10 @@
       [
         "Finanțări pentru IMM",
         "/fonduri-europene-imm"
+      ],
+      [
+        "Cum verifică FABER dosarul",
+        "/metodologie-verificare-eligibilitate"
       ]
     ],
     "services": {
@@ -2810,7 +3624,11 @@
       "Consultanță și management în implementarea proiectului": "Urmărim calendarul de punere în funcțiune și pregătim documentele care susțin reducerea de principal.",
       "Consultanță în achiziții publice și proceduri pentru beneficiari privați": "Comparăm termenele, costurile și condițiile de recepție ale ofertelor pentru echipamente.",
       "Proiectare pentru investiții productive": "Pentru extinderi sau construcții, corelăm soluția tehnică și utilitățile cu fluxul de producție și calendarul de creditare."
-    }
+    },
+    "decision": [
+      "Calendarul punerii în funcțiune",
+      "Dacă termenul contractual este 30 iunie și probele se încheie pe 5 iulie, verifică data acceptată contractual pentru punerea în funcțiune. Simplul fapt că utilajul a fost livrat pe 20 iunie nu dovedește respectarea termenului."
+    ]
   },
   "/pap-2-2-1-procesare-peste": {
     "question": "Poate o fermă piscicolă să pregătească un proiect de procesare?",
@@ -2832,6 +3650,10 @@
       [
         "Calendarul finanțărilor",
         "/calendar-fonduri-europene"
+      ],
+      [
+        "Cum verifică FABER dosarul",
+        "/metodologie-verificare-eligibilitate"
       ]
     ],
     "services": {
@@ -2839,12 +3661,15 @@
       "Consultanță și management în implementarea proiectului": "Corelăm lucrările, livrările, probele și recepțiile cu indicatorii și cererile de rambursare.",
       "Consultanță în achiziții publice și proceduri pentru beneficiari privați": "Pregătim specificații comparabile pentru echipamente pe baza capacității orare, consumurilor și condițiilor de instalare.",
       "Proiectare pentru unități de procesare": "Pregătim tema de proiectare pentru fluxurile unității, spațiile frigorifice și utilități în funcție de produsul finit și capacitatea de procesare."
-    }
+    },
+    "decision": [
+      "Cum demonstrezi fluxul de procesare",
+      "La 1.000 kg de pește și un randament ipotetic de 62%, rezultă 620 kg de produs finit. Explică destinația celorlalte 380 kg. Pentru fiecare etapă, leagă utilajul, capacitatea pe oră, spațiul și costul din deviz."
+    ]
   },
   "/hg-486-2026-industria-prelucratoare": {
     "question": "Cum justifici investiția într-un produs cu deficit comercial?",
     "answer": "Identifică produsul finit, tehnologia, codul CAEN și sectorul din anexa 1. Corelează capacitatea anuală cu estimarea vânzărilor. Pentru fiecare poziție din deviz arată ce operație de producție deservește și la care amplasament.",
-    "example": "Dacă extinzi o fabrică, descrie separat capacitatea existentă, capacitatea suplimentară și activele reutilizate. Prezintă date privind cererea, furnizorii locali și consumul pe unitate de produs înainte și după investiție.",
     "links": [
       [
         "Ministerul Finanțelor · anunțuri și perioada de înregistrare",
@@ -2865,6 +3690,14 @@
       [
         "Aplicația Big Project 486",
         "https://mfinante.gov.ro/aplicatia-big-project-486"
+      ],
+      [
+        "Studiu de fezabilitate pentru proiecte cu fonduri europene",
+        "/studiu-fezabilitate-fonduri-europene"
+      ],
+      [
+        "Cum verifică FABER dosarul",
+        "/metodologie-verificare-eligibilitate"
       ]
     ],
     "services": {
@@ -2872,6 +3705,10 @@
       "Consultanță și management în implementarea proiectului": "Urmărim calendarul investiției, activele recepționate și indicatorii asumați în acordul de finanțare.",
       "Consultanță în achiziții publice și proceduri pentru beneficiari privați": "Corelăm specificațiile tehnice, ofertele și comenzile cu bugetul și regulile privind demararea lucrărilor.",
       "Proiectare pentru capacități industriale": "Verificăm tema de proiectare și concordanța dintre deviz, lucrările pentru hală, utilități și integrarea liniei tehnologice."
-    }
+    },
+    "decision": [
+      "Ce costuri susțin pragul",
+      "Un deviz de 54 milioane lei fără TVA cu 6 milioane lei costuri neeligibile lasă 48 milioane lei eligibili. Diferența până la prag este 2 milioane lei. Verifică separat produsul, sectorul din anexa 1 și capacitatea suplimentară rezultată din investiție."
+    ]
   }
 }

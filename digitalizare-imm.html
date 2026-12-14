@@ -3,7 +3,22 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-P2ZNZV4TNW"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
+  // Respect an existing refusal before initialization and later changes.
+  function gtag(){
+    var command = arguments;
+    if (command[0] === 'consent' && command[2] && command[2].analytics_storage) {
+      window['ga-disable-' + faberMeasurement] = faberPrivacySignal || command[2].analytics_storage !== 'granted';
+    }
+    dataLayer.push(command);
+  }
+  var faberPrivacySignal = navigator.globalPrivacyControl === true || navigator.doNotTrack === '1';
+  var faberMeasurement = new URL(document.currentScript.previousElementSibling.src).searchParams.get('id');
+  var faberStoredDecision = window.dataLayer.slice().reverse().find(function (entry) {
+    return entry && entry[0] === 'consent' && entry[2] && entry[2].analytics_storage;
+  });
+  if (faberPrivacySignal || (faberStoredDecision && faberStoredDecision[2].analytics_storage !== 'granted')) {
+    window['ga-disable-' + faberMeasurement] = true;
+  }
   gtag('js', new Date());
 
   gtag('config', 'G-P2ZNZV4TNW');
@@ -89,7 +104,7 @@
           "@id": "https://atelierdeconsultanta.ro/digitalizare-imm#official-source"
         }
       ],
-      "dateModified": "2026-11-29",
+      "dateModified": "2026-12-14",
       "description": "Ai un proiect PNRR contractat? Urmărește traseul dintre achiziție, recepție și dovada indicatorului digital. Pentru investiții noi, verifică apelurile ADR.",
       "inLanguage": "ro-RO",
       "isPartOf": {
@@ -148,7 +163,7 @@
           "@id": "https://atelierdeconsultanta.ro/digitalizare-imm#official-source"
         }
       ],
-      "dateModified": "2026-11-29",
+      "dateModified": "2026-12-14",
       "description": "Ai un proiect PNRR contractat? Urmărește traseul dintre achiziție, recepție și dovada indicatorului digital. Pentru investiții noi, verifică apelurile ADR.",
       "headline": "Digitalizarea IMM-urilor prin PNRR",
       "inLanguage": "ro-RO",
@@ -252,7 +267,7 @@
   <script src="/assets/lead-attribution.js" defer></script>
   <script src="/assets/analytics-events.js" defer></script>
 </head>
-<body class="page-family-digital" data-program-id="digitalizare-imm" data-analytics-page-type="program" data-analytics-program-slug="digitalizare-imm" data-analytics-program-family="digitalizare" data-editorial-record="digitalizare-imm" data-governance-state="public" data-editorial-verified-at="2026-11-29" data-date-modified="2026-11-29" data-site-immersive="faber-20260901" data-publication-state="public" data-program-registry="config/seo-programs.json#programs" data-program-status="apel_inchis" data-status-label="Apel PNRR închis · documente pentru proiectele contractate" data-verified-at="2026-11-29" data-source-url="https://mfe.gov.ro/pnrr-ordinul-nr-607-28-04-2026-pentru-modificarea-ghidului-solicitantului-digitalizarea-imm-urilor-grant-de-pana-la-100-000-euro-pe-intreprindere-care-sa-sprijine-imm-urile-in-adoptarea-tehnologii/"><a class="skip-link global-skip-link" href="#main-content">Sari la conținut</a>
+<body class="page-family-digital" data-program-id="digitalizare-imm" data-analytics-page-type="program" data-analytics-program-slug="digitalizare-imm" data-analytics-program-family="digitalizare" data-editorial-record="digitalizare-imm" data-governance-state="public" data-editorial-verified-at="2026-11-29" data-date-modified="2026-12-14" data-site-immersive="faber-20260901" data-publication-state="public" data-program-registry="config/seo-programs.json#programs" data-program-status="apel_inchis" data-status-label="Apel PNRR închis · documente pentru proiectele contractate" data-verified-at="2026-11-29" data-source-url="https://mfe.gov.ro/pnrr-ordinul-nr-607-28-04-2026-pentru-modificarea-ghidului-solicitantului-digitalizarea-imm-urilor-grant-de-pana-la-100-000-euro-pe-intreprindere-care-sa-sprijine-imm-urile-in-adoptarea-tehnologii/"><a class="skip-link global-skip-link" href="#main-content">Sari la conținut</a>
 
   <!-- GLOBAL_HEADER_START --><link rel="stylesheet" href="/assets/global-header.css?v=20261110-1">
 <nav id="navbar" aria-label="Navigare principală" data-navigation-config="config/main-navigation.json">
@@ -457,7 +472,7 @@
   <!-- PROGRAM_HERO_START -->
   <main class="funding-main" id="main-content" tabindex="-1"><header class="hero hero--image hero--digital program-hero program-hero--immersive program-visual" data-design-family="digital" data-program-route="/digitalizare-imm" data-banner-id="slide-digitalizare-imm" data-banner-image="/assets/hero/hero-digital.webp" style="--hero-image:url('/assets/hero/hero-digital.webp')" data-program-visual="immersive-verification" data-program-family="digitalizare" data-active-step="1" data-immersive-card>
 <span class="eyebrow design-badge design-badge--digital">Apel închis – depunerea nu este deschisă</span>
-    <h1>Digitalizarea IMM-urilor prin PNRR</h1>
+    <h1>Digitalizarea IMM-urilor prin PNRR</h1><div class="funding-choices" data-funding-choices><a class="funding-jump" href="https://mfe.gov.ro/pnrr-ordinul-nr-607-28-04-2026-pentru-modificarea-ghidului-solicitantului-digitalizarea-imm-urilor-grant-de-pana-la-100-000-euro-pe-intreprindere-care-sa-sprijine-imm-urile-in-adoptarea-tehnologii/">Documentul sursă</a> <a class="funding-jump" href="#repere-solicitant">Exemplu și acte</a></div>
     <p>Apelul Digitalizarea IMM-urilor este închis, verificat la 22.07.2026. Depunerea nu este deschisă; vezi Ordinul MIPE nr. 607/28.04.2026.</p>
 
     <div class="hero-actions">
@@ -499,7 +514,7 @@
     </div>
   </div>
   <!-- PROGRAM_HERO_VISUAL_END -->
-</header><section class="funding-guidance" id="repere-solicitant" aria-labelledby="repere-solicitant-titlu"><h2 id="repere-solicitant-titlu">Ce documente leagă achiziția IT de indicatorii proiectului contractat?</h2><p>La un proiect PNRR de digitalizare contractat, pornește de la indicatorul și bugetul din contractul de finanțare și actele adiționale. Leagă fiecare achiziție de contractul cu furnizorul, poziția din factură, dovada plății, recepție și o probă datată a utilizării. Termenele de raportare se verifică în documentele proiectului.</p><p>Exemplu pentru un ERP de gestiune. La recepție, compară stocul înainte și după înregistrarea unei livrări. Păstrează raportul testului împreună cu procesul-verbal. FABER poate întocmi un centralizator al dovezilor pentru fiecare indicator și poate identifica lipsurile înaintea raportării.</p><ul><li><a href="https://mfe.gov.ro/pnrr-ordinul-nr-607-28-04-2026-pentru-modificarea-ghidului-solicitantului-digitalizarea-imm-urilor-grant-de-pana-la-100-000-euro-pe-intreprindere-care-sa-sprijine-imm-urile-in-adoptarea-tehnologii/">MIPE · Ordinul nr. 607/2026, modificarea cap. 5.1 privind implementarea</a></li><li><a href="/digitalizare-imm-pnrr">Digitalizare IMM PNRR: de la bugetul aprobat la dovezile implementării</a></li><li><a href="/consultanta-pnrr-digitalizare">Consultanță PNRR pentru implementarea digitalizării</a></li><li><a href="/contact">Solicită verificarea documentelor de implementare</a></li></ul><section id="servicii-faber" aria-labelledby="titlu-servicii-faber"><h3 id="titlu-servicii-faber">Servicii FABER pentru acest program</h3><details><summary>Consultanță pentru pregătirea dosarului de finanțare</summary><p>Pentru un dosar de digitalizare verificăm anexele, soluțiile informatice și indicatorii din cerere. Pentru proiectele contractate pregătim documentația cerută la clarificări sau modificări.</p></details><details><summary>Consultanță și management în implementarea proiectului</summary><p>Corelăm fiecare achiziție cu factura, plata, recepția și dovada utilizării efective a soluției digitale.</p></details><details><summary>Consultanță în achiziții publice și proceduri pentru beneficiari privați</summary><p>Pentru licențele, echipamentele IT și serviciile de implementare aprobate, stabilim procedura de achiziție aplicabilă beneficiarului. Pentru beneficiarii privați pregătim cerințele, documentele de selecție și dosarul achiziției după regulile finanțatorului. Asistența în achiziții publice se aplică atunci când beneficiarul are această obligație.</p></details><details><summary>Proiectare pentru sisteme de stocare a energiei</summary><p>Proiectăm baterii staționare pentru o investiție energetică separată a firmei. Dosarul de digitalizare și documentația energetică au obiecte distincte. FABER PUBLISHING întocmește ca proiectant general documentația din faza contractată, SF, PTh sau DDE.</p></details><ul><li><a href="/contact">Solicită o ofertă prin formular</a></li><li><a href="/contact" data-whatsapp-dialog-open aria-haspopup="dialog" aria-controls="eligibility-whatsapp-dialog">Discută pe WhatsApp</a></li></ul></section></section>
+</header><section class="funding-guidance" id="repere-solicitant" aria-labelledby="repere-solicitant-titlu"><h2 id="repere-solicitant-titlu">Ce documente leagă achiziția IT de indicatorii proiectului contractat?</h2><p>La un proiect PNRR de digitalizare contractat, pornește de la indicatorul și bugetul din contractul de finanțare și actele adiționale. Leagă fiecare achiziție de contractul cu furnizorul, poziția din factură, dovada plății, recepție și o probă datată a utilizării. Termenele de raportare se verifică în documentele proiectului.</p><div class="decision-guide"><h3>Recepția unui ERP</h3><p>Compară numărul de licențe din contract și din factură cu lista conturilor active. Pentru 12 licențe facturate și 10 utilizatori activi, explică diferența înaintea recepției. Atașează dovada activării, procesul-verbal și raportul pentru indicatorul asumat.</p></div><ul><li><a href="https://mfe.gov.ro/pnrr-ordinul-nr-607-28-04-2026-pentru-modificarea-ghidului-solicitantului-digitalizarea-imm-urilor-grant-de-pana-la-100-000-euro-pe-intreprindere-care-sa-sprijine-imm-urile-in-adoptarea-tehnologii/">MIPE · Ordinul nr. 607/2026, modificarea cap. 5.1 privind implementarea</a></li><li><a href="/digitalizare-imm-pnrr">Digitalizare IMM PNRR: de la bugetul aprobat la dovezile implementării</a></li><li><a href="/consultanta-pnrr-digitalizare">Consultanță PNRR pentru implementarea digitalizării</a></li><li><a href="/digitalizare-imm-regiunea-centru-apel-2">Digitalizare IMM în Regiunea Centru – Acțiunea 2.2, Apelul 2</a></li><li><a href="/metodologie-verificare-eligibilitate">Cum verifică FABER dosarul</a></li></ul><section id="servicii-faber" aria-labelledby="titlu-servicii-faber"><h3 id="titlu-servicii-faber">Servicii FABER pentru acest program</h3><details><summary>Consultanță pentru pregătirea dosarului de finanțare</summary><p>Pentru un dosar de digitalizare verificăm anexele, soluțiile informatice și indicatorii din cerere. Pentru proiectele contractate pregătim documentația cerută la clarificări sau modificări.</p></details><details><summary>Consultanță și management în implementarea proiectului</summary><p>Corelăm fiecare achiziție cu factura, plata, recepția și dovada utilizării efective a soluției digitale.</p></details><details><summary>Consultanță în achiziții publice și proceduri pentru beneficiari privați</summary><p>Pentru licențele, echipamentele IT și serviciile de implementare aprobate, stabilim procedura de achiziție aplicabilă beneficiarului. Pentru beneficiarii privați pregătim cerințele, documentele de selecție și dosarul achiziției după regulile finanțatorului. Asistența în achiziții publice se aplică atunci când beneficiarul are această obligație.</p></details><details><summary>Dosar de recepție</summary><p>La predarea soluției, centralizăm licențele, procesele-verbale și probele de utilizare pe fiecare indicator.</p></details><ul><li><a href="/contact" data-analytics-event="cta_click" data-analytics-cta-id="program_offer">Solicită o ofertă prin formular</a></li><li><a href="/contact" data-whatsapp-dialog-open aria-haspopup="dialog" aria-controls="eligibility-whatsapp-dialog">Discută pe WhatsApp</a></li></ul></section></section>
   <!-- PROGRAM_HERO_END -->
 <div class="container">
 <article class="panel">
@@ -768,10 +783,11 @@
     </details>
   </section>
 <!-- PROGRAM_CONTEXTUAL_LINKS_END -->
+</div>
 <!-- EDITORIAL_GOVERNANCE_START -->
 <section class="editorial-governance" aria-label="Autor, sursă și actualizări" data-editorial-record="digitalizare-imm" data-governance-state="public">
   <p class="editorial-governance__byline">Material de FABER – Atelier de Consultanță. <a href="/metodologie-verificare-eligibilitate#metodologie-editoriala">Cum verificăm informațiile</a>.</p>
-  <p>Pagina a fost actualizată la <time datetime="2026-11-29">2026-11-29</time>.</p>
+  <p>Pagina a fost actualizată la <time datetime="2026-12-14">2026-12-14</time>.</p>
   <dl class="editorial-governance__sources">
     <div><dt>Document consultat</dt> <dd><a href="https://mfe.gov.ro/pnrr-ordinul-nr-607-28-04-2026-pentru-modificarea-ghidului-solicitantului-digitalizarea-imm-urilor-grant-de-pana-la-100-000-euro-pe-intreprindere-care-sa-sprijine-imm-urile-in-adoptarea-tehnologii/" target="_blank" rel="noopener noreferrer" data-analytics-event="source_document_click" data-analytics-component="editorial_governance" data-analytics-cta-id="official_source">Ordinul MIPE nr. 607/28.04.2026; modifică Ghidul aprobat prin Ordinul nr. 3185/2022</a></dd></div>
     <div><dt>Sursă verificată la</dt> <dd><time datetime="2026-11-29">2026-11-29</time>.</dd></div>
@@ -779,15 +795,15 @@
   <details id="editorial-changelog-digitalizare-imm" class="editorial-governance__changelog">
     <summary>Istoricul modificărilor</summary>
     <ol>
+      <li><time datetime="2026-12-14">2026-12-14</time> · Exemplu de verificare pentru solicitant. Recepția unui ERP.</li>
       <li><time datetime="2026-11-29">2026-11-29</time> · Ordinul MIPE nr. 964/23.06.2026 a stabilit data de 31 iulie 2026 pentru implementare și ultima cerere de transfer, în condițiile ghidului.</li>
       <li><time datetime="2026-11-25">2026-11-25</time> · Recepția, costurile și dovada indicatorilor.</li>
       <li><time datetime="2026-11-04">2026-11-04</time> · Apel închis – depunerea nu este deschisă.</li>
-      <li><time datetime="2026-07-22">2026-07-22</time> · Statusul de apel închis și Ordinul MIPE nr. 607/28.04.2026 au fost validate; depunerea nu este deschisă.</li>
     </ol>
   </details>
 </section>
 <!-- EDITORIAL_GOVERNANCE_END -->
-</div></main>
+</main>
   <!-- PREFERRED_SOURCE_START -->
 <aside class="preferred-source-cta" aria-labelledby="preferred-source-title">
   <div class="preferred-source-cta__copy">

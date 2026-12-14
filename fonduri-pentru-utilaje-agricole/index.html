@@ -3,7 +3,22 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-P2ZNZV4TNW"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
+  // Respect an existing refusal before initialization and later changes.
+  function gtag(){
+    var command = arguments;
+    if (command[0] === 'consent' && command[2] && command[2].analytics_storage) {
+      window['ga-disable-' + faberMeasurement] = faberPrivacySignal || command[2].analytics_storage !== 'granted';
+    }
+    dataLayer.push(command);
+  }
+  var faberPrivacySignal = navigator.globalPrivacyControl === true || navigator.doNotTrack === '1';
+  var faberMeasurement = new URL(document.currentScript.previousElementSibling.src).searchParams.get('id');
+  var faberStoredDecision = window.dataLayer.slice().reverse().find(function (entry) {
+    return entry && entry[0] === 'consent' && entry[2] && entry[2].analytics_storage;
+  });
+  if (faberPrivacySignal || (faberStoredDecision && faberStoredDecision[2].analytics_storage !== 'granted')) {
+    window['ga-disable-' + faberMeasurement] = true;
+  }
   gtag('js', new Date());
 
   gtag('config', 'G-P2ZNZV4TNW');
@@ -412,7 +427,7 @@
       <span class="hero-summary__item"><strong>Risc</strong><em>cheltuieli începute înainte de momentul permis</em></span>
     </div>
   </header>
-  <main class="container" id="main-content" tabindex="-1">
+  <main class="container" id="main-content" tabindex="-1"><section class="decision-guide decision-guide--standalone" aria-labelledby="decizie-proiect"><h2 id="decizie-proiect">Ce capacitate de lucru îți trebuie?</h2><p>Exemplu pentru 120 ha și o fereastră de lucru de 6 zile a câte 8 ore. Ai nevoie de 2,5 ha/oră efectiv. La o ofertă de 150.000 lei, costul raportat la suprafață este 1.250 lei/ha. Compară cu fișa tehnică, lucrările anuale și regulile intervenției AFIR.</p><ul><li><a href="/afir">Programe AFIR și finanțări pentru agricultură</a></li><li><a href="/dr-14-afir-conditii-eligibilitate-greseli-frecvente">DR14 AFIR: condiții, eligibilitate și greșeli frecvente</a></li><li><a href="/fonduri-europene-caen/0111-culturi-cereale">Fonduri europene pentru CAEN 0111 - culturi de cereale</a></li></ul></section>
 <article class="panel">
 <section class="design-card-grid design-card-grid--afir" aria-label="Criterii pentru Fonduri pentru utilaje agricole">
         <h2 class="design-card-grid__title">Repere pentru verificare</h2>

@@ -3,7 +3,22 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-P2ZNZV4TNW"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
+  // Respect an existing refusal before initialization and later changes.
+  function gtag(){
+    var command = arguments;
+    if (command[0] === 'consent' && command[2] && command[2].analytics_storage) {
+      window['ga-disable-' + faberMeasurement] = faberPrivacySignal || command[2].analytics_storage !== 'granted';
+    }
+    dataLayer.push(command);
+  }
+  var faberPrivacySignal = navigator.globalPrivacyControl === true || navigator.doNotTrack === '1';
+  var faberMeasurement = new URL(document.currentScript.previousElementSibling.src).searchParams.get('id');
+  var faberStoredDecision = window.dataLayer.slice().reverse().find(function (entry) {
+    return entry && entry[0] === 'consent' && entry[2] && entry[2].analytics_storage;
+  });
+  if (faberPrivacySignal || (faberStoredDecision && faberStoredDecision[2].analytics_storage !== 'granted')) {
+    window['ga-disable-' + faberMeasurement] = true;
+  }
   gtag('js', new Date());
 
   gtag('config', 'G-P2ZNZV4TNW');
@@ -370,7 +385,7 @@
       <span class="hero-summary__item"><strong>Risc</strong><em>cheltuieli începute înainte de momentul permis</em></span>
     </div>
   </header>
-  <main class="container" id="main-content" tabindex="-1">
+  <main class="container" id="main-content" tabindex="-1"><section class="decision-guide decision-guide--standalone" aria-labelledby="decizie-proiect"><h2 id="decizie-proiect">Ai depus deja la AFIR?</h2><p>Pentru clarificări, pregătește notificarea, recipisa și calculul SO din dosar. Confruntăm suprafețele și efectivele cu registrele și explicăm diferențele pe fiecare poziție. Pentru o investiție viitoare, pornește de la datele actuale ale exploatației.</p><ul><li><a href="/intrebari/ce-documente-sunt-necesare-pentru-dr12">Ce documente sunt necesare pentru DR-12?</a></li><li><a href="/calculator-soc#calculator">Începe calculul SO</a></li><li><a href="/afir">Programe AFIR și finanțări pentru agricultură</a></li></ul></section>
     <article class="panel">
 <section class="design-card-grid design-card-grid--afir" aria-label="Criterii pentru Consultanță AFIR">
         <h2 class="design-card-grid__title">Repere pentru verificare</h2>

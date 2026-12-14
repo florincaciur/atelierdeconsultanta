@@ -3,7 +3,22 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-P2ZNZV4TNW"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
+  // Respect an existing refusal before initialization and later changes.
+  function gtag(){
+    var command = arguments;
+    if (command[0] === 'consent' && command[2] && command[2].analytics_storage) {
+      window['ga-disable-' + faberMeasurement] = faberPrivacySignal || command[2].analytics_storage !== 'granted';
+    }
+    dataLayer.push(command);
+  }
+  var faberPrivacySignal = navigator.globalPrivacyControl === true || navigator.doNotTrack === '1';
+  var faberMeasurement = new URL(document.currentScript.previousElementSibling.src).searchParams.get('id');
+  var faberStoredDecision = window.dataLayer.slice().reverse().find(function (entry) {
+    return entry && entry[0] === 'consent' && entry[2] && entry[2].analytics_storage;
+  });
+  if (faberPrivacySignal || (faberStoredDecision && faberStoredDecision[2].analytics_storage !== 'granted')) {
+    window['ga-disable-' + faberMeasurement] = true;
+  }
   gtag('js', new Date());
 
   gtag('config', 'G-P2ZNZV4TNW');
@@ -89,7 +104,7 @@
           "@id": "https://atelierdeconsultanta.ro/fondul-modernizare-energie-regenerabila-2026#official-source"
         }
       ],
-      "dateModified": "2026-11-29",
+      "dateModified": "2026-12-14",
       "description": "Fișa PFM/322 reunește tehnologiile, amplasamentul, racordarea și ghidul apelului finalizat pentru capacități noi de producere a energiei.",
       "inLanguage": "ro-RO",
       "isPartOf": {
@@ -148,7 +163,7 @@
           "@id": "https://atelierdeconsultanta.ro/fondul-modernizare-energie-regenerabila-2026#official-source"
         }
       ],
-      "dateModified": "2026-11-29",
+      "dateModified": "2026-12-14",
       "description": "Fișa PFM/322 reunește tehnologiile, amplasamentul, racordarea și ghidul apelului finalizat pentru capacități noi de producere a energiei.",
       "headline": "PFM/322 – capacități noi de producere a energiei regenerabile",
       "inLanguage": "ro-RO",
@@ -260,7 +275,7 @@
   <script src="/assets/lead-attribution.js" defer></script>
   <script src="/assets/analytics-events.js" defer></script>
 </head>
-<body class="page-family-energy" data-program-id="fondul-modernizare-regenerabile" data-analytics-page-type="program" data-analytics-program-slug="fondul-modernizare-regenerabile" data-analytics-program-family="energie" data-editorial-record="fondul-modernizare-energie-regenerabila-2026" data-governance-state="public" data-editorial-verified-at="2026-11-29" data-date-modified="2026-11-29" data-site-immersive="faber-20260901" data-publication-state="public" data-program-registry="config/seo-programs.json#programs" data-program-status="apel_inchis" data-status-label="Apeluri finalizate în MySMIS – depunerea nu este deschisă" data-verified-at="2026-11-29" data-source-url="https://resurse.mysmis2021.gov.ro/ords/repo_bo/r/mysmis-2021/finantari-programe-2021-2027">
+<body class="page-family-energy" data-program-id="fondul-modernizare-regenerabile" data-analytics-page-type="program" data-analytics-program-slug="fondul-modernizare-regenerabile" data-analytics-program-family="energie" data-editorial-record="fondul-modernizare-energie-regenerabila-2026" data-governance-state="public" data-editorial-verified-at="2026-11-29" data-date-modified="2026-12-14" data-site-immersive="faber-20260901" data-publication-state="public" data-program-registry="config/seo-programs.json#programs" data-program-status="apel_inchis" data-status-label="Apeluri finalizate în MySMIS – depunerea nu este deschisă" data-verified-at="2026-11-29" data-source-url="https://resurse.mysmis2021.gov.ro/ords/repo_bo/r/mysmis-2021/finantari-programe-2021-2027">
 <a class="skip-link global-skip-link" href="#main-content">Sari la conținut</a>
   <!-- GLOBAL_HEADER_START --><link rel="stylesheet" href="/assets/global-header.css?v=20261110-1">
 <nav id="navbar" aria-label="Navigare principală" data-navigation-config="config/main-navigation.json">
@@ -466,7 +481,7 @@
 <!-- PROGRAM_HERO_START -->
   <main class="funding-main" id="main-content" tabindex="-1"><header class="hero hero--image hero--energy program-hero program-hero--immersive program-visual" data-design-family="energy" data-program-route="/fondul-modernizare-energie-regenerabila-2026" data-banner-id="slide-fond-modernizare-regenerabila" data-banner-image="/assets/hero/hero-solar.webp" style="--hero-image:url('/assets/hero/hero-solar.webp')" data-program-visual="immersive-verification" data-program-family="energie" data-active-step="1" data-immersive-card>
 <span class="eyebrow design-badge design-badge--energy">Energie regenerabilă</span>
-    <h1>PFM/322 – capacități noi de producere a energiei regenerabile</h1>
+    <h1>PFM/322 – capacități noi de producere a energiei regenerabile</h1><div class="funding-choices" data-funding-choices><a class="funding-jump" href="https://resurse.mysmis2021.gov.ro/ords/repo_bo/r/mysmis-2021/finantari-programe-2021-2027">Documentul sursă</a> <a class="funding-jump" href="#repere-solicitant">Exemplu și acte</a></div>
     <p>Pagina pentru capacități noi de producere a energiei regenerabile: amplasament, avize, buget și depunere.</p>
     <div class="hero-actions">
       <a class="btn btn-primary" href="https://resurse.mysmis2021.gov.ro/ords/repo_bo/r/mysmis-2021/finantari-programe-2021-2027">Consultă fișa PFM/322 în MySMIS</a>
@@ -507,7 +522,7 @@
     </div>
   </div>
   <!-- PROGRAM_HERO_VISUAL_END -->
-</header><section class="funding-guidance" id="repere-solicitant" aria-labelledby="repere-solicitant-titlu"><h2 id="repere-solicitant-titlu">Ce diferențiază o capacitate de producere de un proiect de autoconsum?</h2><p>La PFM/322, investiția urmărește capacitatea nouă de producere a energiei regenerabile. În tema de proiectare precizează destinația energiei, tehnologia, puterea instalată, energia anuală estimată și punctul de racordare. Pentru autoconsum trebuie analizată și suprapunerea producției cu sarcina beneficiarului la locul de consum.</p><p>Verifică dacă planul de amplasament, schema monofilară, soluția de racordare și devizul se referă la aceeași configurație. FABER poate pregăti studiul de fezabilitate și tema pentru proiectul tehnic pe baza actelor imobilului și a documentelor operatorului de rețea. Apelul de producție figurează finalizat în MySMIS.</p><ul><li><a href="https://resurse.mysmis2021.gov.ro/ords/repo_bo/r/mysmis-2021/finantari-programe-2021-2027">MySMIS · stadiul apelului pentru capacități noi de producere</a></li><li><a href="https://legislatie.just.ro/Public/DetaliiDocumentAfis/282265">OME 354/2024, ghidul de producție</a></li><li><a href="/fondul-de-modernizare-finantari-energie-fotovoltaice-autoconsum">Fondul de Modernizare: proiecte de fotovoltaice și autoconsum</a></li><li><a href="/proiectare-fonduri-europene">Proiectare și documentații pentru centrale regenerabile</a></li><li><a href="/contact">Solicită verificarea temei și a racordării centralei</a></li></ul><section id="servicii-faber" aria-labelledby="titlu-servicii-faber"><h3 id="titlu-servicii-faber">Servicii FABER pentru acest program</h3><details><summary>Consultanță pentru pregătirea dosarului de finanțare</summary><p>Pregătim documentele privind tehnologia, puterea nou instalată, producția estimată, amplasamentul și racordarea capacității de producție.</p></details><details><summary>Consultanță și management în implementarea proiectului</summary><p>Urmărim execuția, racordarea și documentele care atestă realizarea capacității și a indicatorilor din contract.</p></details><details><summary>Consultanță în achiziții publice și proceduri pentru beneficiari privați</summary><p>Pentru capacitatea de producție și lucrările de racordare incluse în investiție, stabilim regimul de achiziție al beneficiarului. Pentru achiziții publice pregătim cerințele, documentația de atribuire și răspunsurile la clarificări. Pentru achizițiile private urmărim procedura finanțatorului.</p></details><details><summary>Proiectare pentru sisteme de stocare a energiei</summary><p>Proiectăm la cerere stocarea asociată centralei plecând de la profilul de producție și condițiile racordului. Verificăm distinct tratamentul bateriei în ghidul capacității de producție. FABER PUBLISHING întocmește ca proiectant general documentația din faza contractată, SF, PTh sau DDE.</p></details><ul><li><a href="/contact">Solicită o ofertă prin formular</a></li><li><a href="/contact" data-whatsapp-dialog-open aria-haspopup="dialog" aria-controls="eligibility-whatsapp-dialog">Discută pe WhatsApp</a></li></ul></section></section>
+</header><section class="funding-guidance" id="repere-solicitant" aria-labelledby="repere-solicitant-titlu"><h2 id="repere-solicitant-titlu">Ce diferențiază o capacitate de producere de un proiect de autoconsum?</h2><p>La PFM/322, investiția urmărește capacitatea nouă de producere a energiei regenerabile. În tema de proiectare precizează destinația energiei, tehnologia, puterea instalată, energia anuală estimată și punctul de racordare. Pentru autoconsum trebuie analizată și suprapunerea producției cu sarcina beneficiarului la locul de consum.</p><div class="decision-guide"><h3>Ce putere poți livra în rețea</h3><p>Într-o simulare cu 1.200 MWh produși și 60 MWh pentru consumul tehnologic și pierderi, rămân 1.140 MWh pentru livrare. Verifică separat puterea aprobată pentru evacuare în avizul tehnic de racordare și destinația energiei în studiul de fezabilitate.</p></div><ul><li><a href="https://resurse.mysmis2021.gov.ro/ords/repo_bo/r/mysmis-2021/finantari-programe-2021-2027">MySMIS · stadiul apelului pentru capacități noi de producere</a></li><li><a href="https://legislatie.just.ro/Public/DetaliiDocumentAfis/282265">OME 354/2024, ghidul de producție</a></li><li><a href="/fondul-de-modernizare-finantari-energie-fotovoltaice-autoconsum">Fondul de Modernizare: proiecte de fotovoltaice și autoconsum</a></li><li><a href="/proiectare-fonduri-europene">Proiectare și documentații pentru centrale regenerabile</a></li><li><a href="/metodologie-verificare-eligibilitate">Cum verifică FABER dosarul</a></li></ul><section id="servicii-faber" aria-labelledby="titlu-servicii-faber"><h3 id="titlu-servicii-faber">Servicii FABER pentru acest program</h3><details><summary>Consultanță pentru pregătirea dosarului de finanțare</summary><p>Pregătim documentele privind tehnologia, puterea nou instalată, producția estimată, amplasamentul și racordarea capacității de producție.</p></details><details><summary>Consultanță și management în implementarea proiectului</summary><p>Urmărim execuția, racordarea și documentele care atestă realizarea capacității și a indicatorilor din contract.</p></details><details><summary>Consultanță în achiziții publice și proceduri pentru beneficiari privați</summary><p>Pentru capacitatea de producție și lucrările de racordare incluse în investiție, stabilim regimul de achiziție al beneficiarului. Pentru achiziții publice pregătim cerințele, documentația de atribuire și răspunsurile la clarificări. Pentru achizițiile private urmărim procedura finanțatorului.</p></details><details><summary>Proiectare pentru sisteme de stocare a energiei</summary><p>Proiectăm la cerere stocarea asociată centralei plecând de la profilul de producție și condițiile racordului. Verificăm distinct tratamentul bateriei în ghidul capacității de producție. FABER PUBLISHING întocmește ca proiectant general documentația din faza contractată, SF, PTh sau DDE.</p></details><ul><li><a href="/contact" data-analytics-event="cta_click" data-analytics-cta-id="program_offer">Solicită o ofertă prin formular</a></li><li><a href="/contact" data-whatsapp-dialog-open aria-haspopup="dialog" aria-controls="eligibility-whatsapp-dialog">Discută pe WhatsApp</a></li></ul></section></section>
   <!-- PROGRAM_HERO_END -->
 <div class="container">
 <article class="panel">
@@ -744,10 +759,11 @@
     </details>
   </section>
 <!-- PROGRAM_CONTEXTUAL_LINKS_END -->
+</div>
 <!-- EDITORIAL_GOVERNANCE_START -->
 <section class="editorial-governance" aria-label="Autor, sursă și actualizări" data-editorial-record="fondul-modernizare-energie-regenerabila-2026" data-governance-state="public">
   <p class="editorial-governance__byline">Material de FABER – Atelier de Consultanță. <a href="/metodologie-verificare-eligibilitate#metodologie-editoriala">Cum verificăm informațiile</a>.</p>
-  <p>Pagina a fost actualizată la <time datetime="2026-11-29">2026-11-29</time>.</p>
+  <p>Pagina a fost actualizată la <time datetime="2026-12-14">2026-12-14</time>.</p>
   <dl class="editorial-governance__sources">
     <div><dt>Document consultat</dt> <dd><a href="https://resurse.mysmis2021.gov.ro/ords/repo_bo/r/mysmis-2021/finantari-programe-2021-2027" target="_blank" rel="noopener noreferrer" data-analytics-event="source_document_click" data-analytics-component="editorial_governance" data-analytics-cta-id="official_source">MySMIS2021: apelurile pentru noi capacități din surse regenerabile sunt marcate FINALIZAT</a></dd></div>
     <div><dt>Sursă verificată la</dt> <dd><time datetime="2026-11-29">2026-11-29</time>.</dd></div>
@@ -755,6 +771,7 @@
   <details id="editorial-changelog-fondul-modernizare-energie-regenerabila-2026" class="editorial-governance__changelog">
     <summary>Istoricul modificărilor</summary>
     <ol>
+      <li><time datetime="2026-12-14">2026-12-14</time> · Exemplu de verificare pentru solicitant. Ce putere poți livra în rețea.</li>
       <li><time datetime="2026-11-29">2026-11-29</time> · Vezi tehnologiile finanțate și cerințele de racordare ale apelului PFM/322 pentru producerea energiei. MySMIS afișează apelul finalizat.</li>
       <li><time datetime="2026-11-25">2026-11-25</time> · Codul PFM/322 și ghidul de producție.</li>
       <li><time datetime="2026-08-18">2026-08-18</time> · Statutul și sursa oficială pentru Fondul pentru Modernizare – energie regenerabilă au fost actualizate din registrul factual unic.</li>
@@ -762,7 +779,7 @@
   </details>
 </section>
 <!-- EDITORIAL_GOVERNANCE_END -->
-</div></main>
+</main>
   <!-- PREFERRED_SOURCE_START -->
 <aside class="preferred-source-cta" aria-labelledby="preferred-source-title">
   <div class="preferred-source-cta__copy">

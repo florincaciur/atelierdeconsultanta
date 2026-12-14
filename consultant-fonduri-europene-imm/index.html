@@ -3,7 +3,22 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-P2ZNZV4TNW"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
+  // Respect an existing refusal before initialization and later changes.
+  function gtag(){
+    var command = arguments;
+    if (command[0] === 'consent' && command[2] && command[2].analytics_storage) {
+      window['ga-disable-' + faberMeasurement] = faberPrivacySignal || command[2].analytics_storage !== 'granted';
+    }
+    dataLayer.push(command);
+  }
+  var faberPrivacySignal = navigator.globalPrivacyControl === true || navigator.doNotTrack === '1';
+  var faberMeasurement = new URL(document.currentScript.previousElementSibling.src).searchParams.get('id');
+  var faberStoredDecision = window.dataLayer.slice().reverse().find(function (entry) {
+    return entry && entry[0] === 'consent' && entry[2] && entry[2].analytics_storage;
+  });
+  if (faberPrivacySignal || (faberStoredDecision && faberStoredDecision[2].analytics_storage !== 'granted')) {
+    window['ga-disable-' + faberMeasurement] = true;
+  }
   gtag('js', new Date());
 
   gtag('config', 'G-P2ZNZV4TNW');
@@ -368,7 +383,7 @@
       <span class="hero-summary__item"><strong>Risc</strong><em>cheltuieli începute înainte de momentul permis</em></span>
     </div>
   </header>
-  <main class="container" id="main-content" tabindex="-1">
+  <main class="container" id="main-content" tabindex="-1"><section class="decision-guide decision-guide--standalone" aria-labelledby="decizie-proiect"><h2 id="decizie-proiect">Cum pregătești analiza unui IMM?</h2><p>Pentru un atelier care cumpără un utilaj, verifică dimensiunea firmei împreună cu întreprinderile legate, codul CAEN și punctul de lucru. Pregătește bilanțul, actul spațiului, oferta și contribuția disponibilă. Indică în solicitare costul total și termenul investiției.</p><ul><li><a href="/fonduri-europene-imm">Programe pentru antreprenoriat și inițiative GAL</a></li><li><a href="/acte-necesare-fonduri-europene-nerambursabile">Acte necesare pentru fonduri europene nerambursabile</a></li><li><a href="/cum-se-calculeaza-cofinantarea-fonduri-europene#calculator-cofinantare">Calculează contribuția</a></li><li><a href="/contact">Trimite datele proiectului</a></li></ul></section>
     <article class="panel">
 <section class="design-card-grid design-card-grid--service" aria-label="Criterii pentru Consultant fonduri europene IMM">
         <h2 class="design-card-grid__title">Repere pentru verificare</h2>

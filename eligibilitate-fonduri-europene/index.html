@@ -3,7 +3,22 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-P2ZNZV4TNW"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
+  // Respect an existing refusal before initialization and later changes.
+  function gtag(){
+    var command = arguments;
+    if (command[0] === 'consent' && command[2] && command[2].analytics_storage) {
+      window['ga-disable-' + faberMeasurement] = faberPrivacySignal || command[2].analytics_storage !== 'granted';
+    }
+    dataLayer.push(command);
+  }
+  var faberPrivacySignal = navigator.globalPrivacyControl === true || navigator.doNotTrack === '1';
+  var faberMeasurement = new URL(document.currentScript.previousElementSibling.src).searchParams.get('id');
+  var faberStoredDecision = window.dataLayer.slice().reverse().find(function (entry) {
+    return entry && entry[0] === 'consent' && entry[2] && entry[2].analytics_storage;
+  });
+  if (faberPrivacySignal || (faberStoredDecision && faberStoredDecision[2].analytics_storage !== 'granted')) {
+    window['ga-disable-' + faberMeasurement] = true;
+  }
   gtag('js', new Date());
 
   gtag('config', 'G-P2ZNZV4TNW');
@@ -347,7 +362,7 @@
       <span class="hero-summary__item"><strong>Risc</strong><em>cheltuieli fără legătura cu investiția</em></span>
     </div>
   </header>
-  <main class="container" id="main-content" tabindex="-1">
+  <main class="container" id="main-content" tabindex="-1"><section class="decision-guide decision-guide--standalone" aria-labelledby="decizie-proiect"><h2 id="decizie-proiect">Cum îți verifici singur proiectul?</h2><p>Pentru fiecare dintre cele șase verificări, notează documentul, articolul din ghid și ce mai lipsește. Dacă activitatea sau localitatea rămâne neclară, verifică anexa la emitent înainte să ceri oferte pentru echipamente.</p><ol><li>Solicitant și istoric</li><li>Activitate autorizată</li><li>Amplasament și drept de folosință</li><li>Investiție și indicatori</li><li>Buget și lichidități</li><li>Calendar și documente</li></ol><ul><li><a href="/resurse/descarcari/autoevaluare-proiect.pdf">Autoevaluarea proiectului · PDF imprimabil, 45,6 KiB</a></li><li><a href="/surse-oficiale-fonduri-europene">Surse oficiale pentru fonduri europene | FABER</a></li><li><a href="/verificare-eligibilitate-fonduri-europene">Verificare inițială a eligibilității proiectului</a></li><li><a href="https://www.regiocentru.ro/actiuni/1-4-3-cresterea-competitivitatii-imm-din-cadrul-iti/">ADR Centru · ITI</a></li><li><a href="https://www.afir.ro/">Portalul AFIR</a></li><li><a href="https://resurse.mysmis2021.gov.ro/ords/repo_bo/r/mysmis-2021/finantari-programe-2021-2027">MySMIS · registrul apelurilor</a></li></ul></section>
     <article class="panel"><div class="editorial-cluster" data-cluster="eligibilitate" data-intent-id="learn_eligibility_criteria">
       <section class="editorial-cluster__answer" aria-label="Răspuns direct">
         <p class="intro" data-direct-answer="" data-aeo-primary-answer="" data-aeo-direct-answer="">Eligibilitatea se verifică simultan pentru solicitant, activitate, locație, investiție, buget, calendar și documente. Îndeplinirea condițiilor generale nu garantează punctajul sau finanțarea. Folosește checklistul pentru a identifica lipsurile, apoi compară situația concretă cu documentul oficial al programului. Dacă ai nevoie de un verdict documentat, ghidul conduce separat către serviciul de verificare inițială.</p>

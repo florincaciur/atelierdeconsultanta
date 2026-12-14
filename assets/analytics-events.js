@@ -242,7 +242,7 @@
   // Only an explicit analytics grant can enable additional Google events.
   // Read the latest decision for each interaction, including withdrawal.
   function analyticsDecision() {
-    if (navigator.globalPrivacyControl || navigator.doNotTrack === "1") return "denied";
+    if (navigator.globalPrivacyControl || navigator.doNotTrack === "1" || window["ga-disable-G-P2ZNZV4TNW"]) return "denied";
     var queue = window.dataLayer || [];
     for (var i = queue.length - 1; i >= 0; i--) {
       var entry = queue[i];
@@ -375,10 +375,10 @@
     var link = event.target && event.target.closest ? event.target.closest("main a[href]") : null;
     if (link && !target) {
       var path = link.pathname || "";
-      var resource = link.hasAttribute("download") || /\.(?:csv|xlsx?|docx?|zip)$/i.test(path);
+      var resource = link.hasAttribute("download") || /\.(?:pdf|csv|xlsx?|docx?|zip)$/i.test(path);
       var external = link.hostname && link.hostname !== window.location.hostname;
       if (resource || external || link.closest("#repere-solicitant, [data-funding-choices], .decision-guide, .funding-jump, #servicii-faber")) {
-        var type = resource ? "resource_download" : external ? "source_document_click" : "next_step_click";
+        var type = external ? "source_document_click" : resource ? "resource_download" : "next_step_click";
         if (/^https?:$/.test(link.protocol)) track(type, {
           cta_id: link.getAttribute("data-analytics-cta-id") || (link.closest("#servicii-faber") ? "service_" : "guide_") +
             (external ? link.hostname + "_" + path.split("/").filter(Boolean).pop() : link.hash || path)

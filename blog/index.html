@@ -3,7 +3,22 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-P2ZNZV4TNW"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
+  // Respect an existing refusal before initialization and later changes.
+  function gtag(){
+    var command = arguments;
+    if (command[0] === 'consent' && command[2] && command[2].analytics_storage) {
+      window['ga-disable-' + faberMeasurement] = faberPrivacySignal || command[2].analytics_storage !== 'granted';
+    }
+    dataLayer.push(command);
+  }
+  var faberPrivacySignal = navigator.globalPrivacyControl === true || navigator.doNotTrack === '1';
+  var faberMeasurement = new URL(document.currentScript.previousElementSibling.src).searchParams.get('id');
+  var faberStoredDecision = window.dataLayer.slice().reverse().find(function (entry) {
+    return entry && entry[0] === 'consent' && entry[2] && entry[2].analytics_storage;
+  });
+  if (faberPrivacySignal || (faberStoredDecision && faberStoredDecision[2].analytics_storage !== 'granted')) {
+    window['ga-disable-' + faberMeasurement] = true;
+  }
   gtag('js', new Date());
 
   gtag('config', 'G-P2ZNZV4TNW');
@@ -739,7 +754,7 @@
     <div class="hub-hero">
       <div class="hub-badge">Resurse gratuite</div>
       <h1>Blog despre fonduri europene, finanțări nerambursabile și programe pentru beneficiari reali</h1>
-      <p>Ghiduri scrise prudent despre programe, documente, eligibilitate, cofinanțare și riscuri, cu verificarea regulilor în ghidul activ.</p>
+      <p>Ghiduri scrise prudent despre programe, documente, eligibilitate, cofinanțare și riscuri, cu verificarea regulilor în ghidul activ.</p><section class="decision-guide decision-guide--standalone" aria-labelledby="decizie-proiect"><h2 id="decizie-proiect">Trei schimbări de urmărit în decembrie</h2><p>La 4 decembrie a apărut versiunea 3 a ghidului PAP pentru procesare. Pentru irigații, consultă proiectul DR-26 din 10 decembrie înainte să dimensionezi rețeaua. Pentru investițiile ITI Centru, verifică localitatea înainte de termenul din 16 decembrie, ora 12.00.</p><ul><li><a href="/pap-2-2-1-procesare-peste">PAP 2.2.1 pentru procesarea peștelui și a produselor de acvacultură</a></li><li><a href="/dr26-afir-irigatii">DR-26 AFIR pentru sisteme locale de irigații</a></li><li><a href="/competitivitate-imm-iti-centru">Competitivitatea IMM în teritoriile ITI din Regiunea Centru</a></li></ul></section>
       <div class="hero-actions">
         <a href="/verificare-eligibilitate-fonduri-europene" class="btn-primary">Verifică situația ta concretă</a>
         <a href="/consultanta-fonduri-europene" class="btn-secondary">Vezi serviciul de consultanță</a>
