@@ -55,3 +55,25 @@ body.opportunity-page { margin: 0; background: #f7f8f6; color: #172f40; }
 .opportunity-page .program-factual-status__facts dd {line-height:1.55;margin:0}
 .opportunity-page .program-factual-status__document {display:block;margin-top:.3rem}
 .opportunity-page .program-factual-status__source {font-size:.94rem}
+
+.opportunity-intro .funding-choices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .35rem .65rem;
+  margin-block: .8rem .35rem;
+}
+.opportunity-intro .funding-choices .funding-jump {
+  min-height: 44px;
+  padding: .5rem .85rem;
+  box-sizing: border-box;
+  color: #fff;
+  border: 1px solid #87a7ae;
+  border-radius: .4rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+.opportunity-intro .funding-choices .funding-jump:is(:hover, :focus-visible) {
+  background: #e6f4f2;
+  color: #173847;
+}
+.opportunity-page main [id] { scroll-margin-block-start: 6rem; }

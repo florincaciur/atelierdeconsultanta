@@ -7,8 +7,14 @@ function escapeText(value) {
   return String(value).replace(/&/gu, "&amp;").replace(/</gu, "&lt;").replace(/>/gu, "&gt;").replace(/"/gu, "&quot;");
 }
 
+function intentAttributes(id) {
+  if (!id) return "";
+  if (!/^[a-z][a-z0-9_]{1,63}$/u.test(id)) throw new Error("Identificator de navigare invalid");
+  return ' data-funding-intent="' + id + '" data-analytics-cta-id="' + id + '"';
+}
+
 function formatLinks(items) {
-  return "<ul>" + items.map(([label, href]) => '<li><a href="' + escapeText(href) + '">' + escapeText(label) + '</a></li>').join("") + "</ul>";
+  return "<ul>" + items.map(([label, href, id]) => '<li><a href="' + escapeText(href) + '"' + intentAttributes(id) + '>' + escapeText(label) + '</a></li>').join("") + "</ul>";
 }
 
 function formatGuidance(entry, route) {
@@ -75,7 +81,7 @@ function syncGuidance(html, route) {
   if (entry.quick) {
     const loc = heading[0].sourceCodeLocation;
     const previous = $('[data-funding-choices]').first()[0] || hero.find('[data-guidance-link]').first()[0];
-    const htmlLinks = entry.quick.map(([label, href]) => '<a class="funding-jump" href="' + escapeText(href) + '">' + escapeText(label) + '</a>').join(' ');
+    const htmlLinks = entry.quick.map(([label, href, id]) => '<a class="funding-jump" href="' + escapeText(href) + '"' + intentAttributes(id) + '>' + escapeText(label) + '</a>').join(' ');
     replace(previous ? previous.sourceCodeLocation.startOffset : loc.endOffset, previous ? previous.sourceCodeLocation.endOffset : loc.endOffset,
       '<div class="funding-choices" data-funding-choices>' + htmlLinks + '</div>');
   } else if (hero.length && !entry.action && !hero.find("[data-guidance-link]").length) {

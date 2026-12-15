@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-15T22:34:21.604Z",
+  "generatedAt": "2026-12-15T23:02:03.933Z",
   "summary": {
     "htmlFilesChecked": 200,
     "indexablePagesChecked": 114,
     "filesWithIssues": 0,
     "organizationVariants": 1,
-    "stableTopLevelIdsChecked": 661,
+    "stableTopLevelIdsChecked": 665,
     "types": {
       "Organization": 148,
       "ProfessionalService": 114,
@@ -17,7 +17,7 @@
       "ListItem": 362,
       "Article": 33,
       "FinancialIncentive": 34,
-      "CreativeWork": 90,
+      "CreativeWork": 94,
       "FAQPage": 72,
       "Question": 467,
       "Answer": 467,
@@ -411,7 +411,7 @@
       "file": "e-drive/index.html",
       "route": "/e-drive",
       "blocks": 1,
-      "topLevelIds": 6,
+      "topLevelIds": 8,
       "types": {
         "Organization": 2,
         "ProfessionalService": 1,
@@ -420,7 +420,7 @@
         "WebSite": 1,
         "WebPage": 1,
         "WebPageElement": 2,
-        "CreativeWork": 3,
+        "CreativeWork": 5,
         "BreadcrumbList": 1,
         "ListItem": 4,
         "FinancialIncentive": 1,
@@ -462,7 +462,7 @@
       "file": "e-move/index.html",
       "route": "/e-move",
       "blocks": 1,
-      "topLevelIds": 9,
+      "topLevelIds": 11,
       "types": {
         "Organization": 2,
         "ProfessionalService": 1,
@@ -473,7 +473,7 @@
         "BreadcrumbList": 1,
         "ListItem": 4,
         "Article": 1,
-        "CreativeWork": 3,
+        "CreativeWork": 5,
         "FinancialIncentive": 1,
         "FAQPage": 1,
         "Question": 10,

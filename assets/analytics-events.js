@@ -372,22 +372,43 @@
     elements.forEach(function (element) { observer.observe(element); });
   }
 
+  // Matching the published destination also covers repeated links in tables and FAQs.
+  // Keep the last choice on this page only. Never read or store form values here.
+  var lastFundingStep = "";
+  function fundingIntent(link) {
+    if (!link) return "";
+    var id = link.getAttribute("data-funding-intent");
+    if (id) return id;
+    var links = document.querySelectorAll("main a[data-funding-intent]");
+    for (var i = 0; i < links.length; i++) {
+      if (links[i].href === link.href) return links[i].getAttribute("data-funding-intent");
+    }
+    return "";
+  }
+
   document.addEventListener("click", function (event) {
     var target = event.target && event.target.closest ? event.target.closest("[data-analytics-event]") : null;
+    var link = event.target && event.target.closest ? event.target.closest("main a[href]") : null;
+    var intent = fundingIntent(link);
+    if (intent && analyticsDecision() === "granted") lastFundingStep = intent;
     if (target) {
       var names = (target.getAttribute("data-analytics-event") || "").trim().split(/\s+/);
-      names.forEach(function (name) { if (name) track(name, payloadFromElement(target)); });
+      var payload = payloadFromElement(target);
+      if (payload.cta_id === "program_offer" && lastFundingStep && analyticsDecision() === "granted") {
+        payload.step = lastFundingStep;
+      }
+      if (intent && names.indexOf("source_document_click") !== -1) payload.cta_id = intent;
+      names.forEach(function (name) { if (name) track(name, payload); });
     }
 
-    var link = event.target && event.target.closest ? event.target.closest("main a[href]") : null;
     if (link && !target) {
       var path = link.pathname || "";
       var resource = link.hasAttribute("download") || /\.(?:pdf|csv|xlsx?|docx?|zip)$/i.test(path);
       var external = link.hostname && link.hostname !== window.location.hostname;
-      if (resource || external || link.closest("#repere-solicitant, [data-funding-choices], .decision-guide, .funding-jump, #servicii-faber")) {
+      if (intent || resource || external || link.closest("#repere-solicitant, [data-funding-choices], .decision-guide, .funding-jump, #servicii-faber")) {
         var type = external ? "source_document_click" : resource ? "resource_download" : "next_step_click";
         if (/^https?:$/.test(link.protocol)) track(type, {
-          cta_id: link.getAttribute("data-analytics-cta-id") || (link.closest("#servicii-faber") ? "service_" : "guide_") +
+          cta_id: intent || link.getAttribute("data-analytics-cta-id") || (link.closest("#servicii-faber") ? "service_" : "guide_") +
             (external ? link.hostname + "_" + path.split("/").filter(Boolean).pop() : link.hash || path)
         });
       }

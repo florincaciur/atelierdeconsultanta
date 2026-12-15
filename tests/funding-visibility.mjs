@@ -12,6 +12,7 @@ const contact = read('/contact');
 const overview = read('/');
 const fields = ['title', 'description', 'h1', 'image', 'question', 'action'];
 const seen = Object.fromEntries(fields.map(key => [key, new Set()]));
+const intentIds = new Set();
 for (const route of routes) {
   const $ = read(route);
   const title = $('head > title').text().trim();
@@ -21,6 +22,23 @@ for (const route of routes) {
   const question = $('#repere-solicitant :is(h2,h3)').first().text().trim();
   const link = $('main a[data-analytics-cta-id="program_offer"]');
   const action = link.text().trim();
+  const jumps = $('main [data-funding-choices] a');
+  assert(jumps.length >= 2 && jumps.length === jumps.filter('[data-funding-intent]').length, route + ' choices');
+  const destinations = new Set();
+  for (const node of $('main a[data-funding-intent]').toArray()) {
+    const id = $(node).attr('data-funding-intent');
+    assert.match(id, /^[a-z][a-z0-9_]{1,63}$/);
+    assert.equal(id, $(node).attr('data-analytics-cta-id'));
+    assert(!intentIds.has(id), route + ' duplicate identifier ' + id);
+    intentIds.add(id);
+    const url = new URL($(node).attr('href'), 'https://atelierdeconsultanta.ro' + route);
+    assert.equal(url.protocol, 'https:');
+    assert(!destinations.has(url.href), route + ' duplicate choice ' + url.href);
+    destinations.add(url.href);
+    if (url.hostname !== 'atelierdeconsultanta.ro') continue;
+    const dest = url.pathname === route ? $ : read(url.pathname);
+    if (url.hash) assert.equal(dest('[id="' + decodeURIComponent(url.hash.slice(1)) + '"]').length, 1, route + ' ' + url.href);
+  }
   for (const [key,value] of Object.entries({title, description, h1, image, question, action})) {
     assert(value && !seen[key].has(value), route + ' missing or duplicate ' + key);
     seen[key].add(value);
