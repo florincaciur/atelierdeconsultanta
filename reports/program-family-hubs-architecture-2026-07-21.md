@@ -11,7 +11,7 @@ Sursa programelor: `config/seo-programs.json`
 
 Convenția este **păstrarea rutelor canonice existente**. Familia este o proprietate controlată din registru, nu un segment nou impus în URL. Nu se creează rute și nu se implementează redirecturi în P1.03. O schimbare viitoare de rută rămâne blocată până la o mapare source → target și aprobare SEO bazată inclusiv pe date GSC și backlink-uri.
 
-Ruta canonică `/fonduri-europene` este catalogul public. Echivalentul repo pentru `catalogEnabled=true` este `discovery.listed=true`; selecția unică `catalogPrograms()` produce în prezent **26** intrări publice, fără redirect targets. Reuniunea cardurilor celor cinci familii trebuie să fie identică acestei selecții.
+Ruta canonică `/fonduri-europene` este catalogul public. Echivalentul repo pentru `catalogEnabled=true` este `discovery.listed=true`; selecția unică `catalogPrograms()` produce în prezent **33** intrări publice, fără redirect targets. Reuniunea cardurilor celor cinci familii trebuie să fie identică acestei selecții.
 
 | Familie | Rută canonică păstrată | Decizie | Redirect | Motiv |
 |---|---|---|---|---|
@@ -94,6 +94,13 @@ Statusul folosește exclusiv taxonomia registrului: `apel_deschis`, `ghid_aproba
 | Fondul pentru Modernizare | `/fondul-de-modernizare` | Energie — `/finantari-panouri-fotovoltaice` | `public` | Da |
 | Digitalizare IMM Regiunea Centru – Apel 2 | `/digitalizare-imm-regiunea-centru-apel-2` | Digitalizare & inovare — `/fonduri-europene-digitalizare` | `public` | Da |
 | SME Eco-Tech | `/sme-eco-tech` | Antreprenoriat & GAL — `/fonduri-europene-imm` | `public` | Da |
+| DR-26 Irigații | `/dr26-afir-irigatii` | AFIR & agricultură — `/afir` | `public` | Da |
+| Instrumente IMM | `/instrumente-financiare-imm` | Regional / ADR — `/fonduri-regionale` | `public` | Da |
+| PAP 2.2.1 Pește | `/pap-2-2-1-procesare-peste` | Antreprenoriat & GAL — `/fonduri-europene-imm` | `public` | Da |
+| HG 486 Industrie | `/hg-486-2026-industria-prelucratoare` | Antreprenoriat & GAL — `/fonduri-europene-imm` | `public` | Da |
+| Centru 1.4.3 ITI | `/competitivitate-imm-iti-centru` | Regional / ADR — `/fonduri-regionale` | `public` | Da |
+| DTE2 Nord-Vest | `/dte2-nord-vest-documentatii-tehnico-economice` | Regional / ADR — `/fonduri-regionale` | `public` | Da |
+| Fondul regional BID | `/fondul-de-participare-regional-bid` | Regional / ADR — `/fonduri-regionale` | `public` | Da |
 
 Înregistrări excluse din cardurile publice până la validare: .
 

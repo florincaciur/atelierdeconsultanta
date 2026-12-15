@@ -86,7 +86,7 @@
     "sync:on-page-seo": "node tools/sync-on-page-seo.js",
     "check:on-page-seo": "node tools/sync-on-page-seo.js --check",
     "audit:on-page-seo": "node tools/on-page-seo-audit.js --report",
-    "test:on-page-seo": "node tools/sync-on-page-seo.js --check && node tests/on-page-seo-contract.mjs",
+    "test:on-page-seo": "node tools/sync-on-page-seo.js --check && node tests/on-page-seo-contract.mjs && node tests/funding-visibility.mjs",
     "verify:answer-readiness": "node scripts/verify-answer-readiness.js",
     "sync:answer-first-surfaces": "node tools/sync-answer-first-surfaces.js",
     "test:answer-first": "node tools/sync-answer-first-surfaces.js --check && node scripts/verify-answer-readiness.js",

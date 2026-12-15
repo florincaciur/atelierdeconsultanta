@@ -129,27 +129,27 @@
   },
   "diaspora-investeste-acasa": {
     "id": "garantie-credit-si-grant",
-    "title": "Cum se leagă garanția BID, creditul și grantul?",
-    "intro": "Mecanismul trece printr-o bancă parteneră. Firma trebuie să îndeplinească atât condițiile programului, cât și normele de creditare ale băncii.",
+    "title": "Cât rămâne de rambursat pentru un credit de 100.000 €?",
+    "intro": "Exemplu în echivalent euro, cu o investiție de 120.000 € și un aport propriu de 20.000 €. Calculul presupune că firma respectă toate condițiile și că plafonul de minimis permite grantul.",
     "example": true,
     "references": [
       [
-        "BID: garanția, creditul, grantul și lista băncilor după operaționalizare",
-        "https://www.bidromania.eu/produse/garantii/diaspora-investeste-acasa"
+        "BID · ghidul și exemplul de calcul",
+        "https://www.bidromania.eu/sites/default/files/2026-12/GHID%20PROGRAM%20DIASPORA%2011.12.2026.pdf"
       ]
     ],
     "rows": [
       [
         "Creditul",
-        "Pentru un credit de investiții ipotetic de 100.000 EUR, banca decide aprobarea și condițiile împrumutului. Contribuția proprie a firmei se verifică separat, în funcție de proiect."
+        "Firma solicită echivalentul în lei a 100.000 €. Banca verifică bugetul și veniturile disponibile pentru rate. Durata creditului poate ajunge la zece ani, cu cel puțin șase luni de grație pentru principal."
       ],
       [
-        "Garanția",
-        "La o acoperire de 80%, garanția pentru bancă ar fi de până la 80.000 EUR. Firma rămâne obligată să ramburseze creditul potrivit contractului."
+        "Garanția BID",
+        "La cota maximă de 80%, garanția acoperă un risc al băncii de până la 80.000 €. Firma datorează în continuare suma împrumutată."
       ],
       [
-        "Grantul și depunerea",
-        "Pentru același credit, 60% × 100.000 EUR = 60.000 EUR grant maxim teoretic, sub limita de 200.000 EUR. BID prezintă programul în curs de operaționalizare și prevede publicarea listei băncilor partenere la finalul acestei etape."
+        "Soldul după grant",
+        "60% × 100.000 € = 60.000 €. Dacă soldul înainte de aplicarea grantului este încă 100.000 €, rămân de rambursat 40.000 € din principal. Dobânzile și comisioanele se calculează separat."
       ]
     ]
   }

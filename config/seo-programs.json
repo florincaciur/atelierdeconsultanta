@@ -1,6 +1,6 @@
 {
   "site": "https://atelierdeconsultanta.ro",
-  "updatedAt": "2026-11-10",
+  "updatedAt": "2026-12-16",
   "lastReviewed": "2026-11-10",
   "defaults": {
     "author": "FABER - Atelier de Consultanță",
@@ -298,8 +298,8 @@
         "image": "/assets/hero/hero-agriculture.webp",
         "beneficiary": null,
         "pageTitle": "DR 12 AFIR 2026: ghid final, eligibilitate și punctaj",
-        "carouselOrder": 15,
-        "heroOrder": 15,
+        "carouselOrder": 19,
+        "heroOrder": 19,
         "navigationOrder": 5,
         "calendar": {
           "phase": "implementation",
@@ -482,8 +482,8 @@
           "beneficiary": "Fermieri organizați juridic, cu ferme mici eligibile",
           "counties": "Național"
         },
-        "carouselOrder": 16,
-        "heroOrder": 16,
+        "carouselOrder": 20,
+        "heroOrder": 20,
         "navigationOrder": 6
       },
       "discovery": {
@@ -642,8 +642,8 @@
           "beneficiary": "Fermieri, cooperative și organizații de producători eligibile",
           "counties": "Național"
         },
-        "carouselOrder": 13,
-        "heroOrder": 13,
+        "carouselOrder": 17,
+        "heroOrder": 17,
         "navigationOrder": 12
       },
       "discovery": {
@@ -1085,8 +1085,8 @@
           "beneficiary": "Microîntreprinderi eligibile potrivit ghidului Apelului 2",
           "counties": "Bacău, Botoșani, Iași, Neamț, Suceava, Vaslui"
         },
-        "carouselOrder": 8,
-        "heroOrder": 8,
+        "carouselOrder": 12,
+        "heroOrder": 12,
         "navigationOrder": 2
       },
       "discovery": {
@@ -1393,8 +1393,8 @@
         "icon": "ph-sun",
         "image": "/assets/hero/hero-solar.webp",
         "beneficiary": "întreprinderi agricole, procesatori și OUAI/FOUAI",
-        "carouselOrder": 14,
-        "heroOrder": 14,
+        "carouselOrder": 18,
+        "heroOrder": 18,
         "navigationOrder": 16,
         "calendar": {
           "phase": "implementation",
@@ -1539,8 +1539,8 @@
         "image": "/assets/hero/hero-solar.webp",
         "beneficiary": "entități și instituții publice eligibile",
         "pageTitle": "PC1 Autoconsum 2026 – panouri fotovoltaice cu stocare pentru entități publice",
-        "carouselOrder": 9,
-        "heroOrder": 9,
+        "carouselOrder": 13,
+        "heroOrder": 13,
         "navigationOrder": 3,
         "calendar": {
           "phase": "implementation",
@@ -1682,8 +1682,8 @@
         "icon": "ph-battery-charging",
         "image": "/assets/hero/hero-solar.webp",
         "beneficiary": "entități publice cu instalații regenerabile existente",
-        "carouselOrder": 11,
-        "heroOrder": 11,
+        "carouselOrder": 15,
+        "heroOrder": 15,
         "navigationOrder": 9,
         "calendar": {
           "phase": "implementation",
@@ -1803,9 +1803,9 @@
         "icon": "ph-factory",
         "image": "/assets/hero/hero-solar.webp",
         "beneficiary": null,
-        "carouselOrder": 4,
+        "carouselOrder": 8,
         "navigationOrder": 10,
-        "heroOrder": 4,
+        "heroOrder": 8,
         "calendar": {
           "phase": "preparation",
           "beneficiary": "Întreprinderi eligibile pentru producția destinată infrastructurii de transport",
@@ -2174,8 +2174,8 @@
         "icon": "ph-battery-charging",
         "image": "/assets/hero/hero-solar.webp",
         "beneficiary": "Microîntreprinderi, IMM-uri și întreprinderi mari eligibile",
-        "carouselOrder": 5,
-        "heroOrder": 5,
+        "carouselOrder": 9,
+        "heroOrder": 9,
         "navigationOrder": 13,
         "calendar": {
           "phase": "submission",
@@ -2336,8 +2336,8 @@
         "icon": "ph-duotone ph-circuitry",
         "image": "/assets/hero/hero-digital.webp",
         "beneficiary": null,
-        "carouselOrder": 12,
-        "heroOrder": 12,
+        "carouselOrder": 16,
+        "heroOrder": 16,
         "navigationOrder": 11,
         "calendar": {
           "phase": "implementation",
@@ -2460,13 +2460,13 @@
       "status": "ghid_aprobat_nedeschis",
       "canonicalStatus": "APPROVED_SCHEME",
       "statusScope": "program",
-      "statusRationale": "Program aprobat, în curs de operaționalizare la BID; lista băncilor partenere urmează să fie publicată.",
-      "statusLabel": "Program aprobat – în curs de operaționalizare la BID",
+      "statusRationale": "BID selectează băncile partenere. Termenul de 31 martie 2027 se aplică instituțiilor de credit. Pentru firma ta, verifică banca participantă și data de la care primește cereri.",
+      "statusLabel": "Ghid publicat · preselecția băncilor",
       "publicationState": "public",
-      "verifiedAt": "2026-11-29",
+      "verifiedAt": "2026-12-16",
       "sourceName": "Banca de Investiții și Dezvoltare (BID)",
       "sourceUrl": "https://www.bidromania.eu/produse/garantii/diaspora-investeste-acasa",
-      "sourceVersion": "Condițiile programului și stadiul operaționalizării publicate de BID, verificate la 06.09.2026",
+      "sourceVersion": "Ghidul BID din 11 decembrie 2026 și anunțul de preselecție a băncilor partenere",
       "sourceType": "official",
       "applicationStart": null,
       "applicationEnd": null,
@@ -2492,21 +2492,21 @@
         "ownContribution": "10% pentru proiecte de până la 400.000 EUR; 5% dacă cel puțin un asociat majoritar eligibil are sub 35 de ani; 15% pentru proiecte de peste 400.000 EUR."
       },
       "pageUrl": "/diaspora-investeste-acasa",
-      "lastMeaningfulUpdate": "2026-12-14",
+      "lastMeaningfulUpdate": "2026-12-16",
       "evergreenValue": true,
       "archivedNoindexDecision": null,
       "indexable": true,
-      "cardSummary": "Program aprobat pentru firme ale românilor din diaspora: credit cu garanție BID și grant de până la 200.000 EUR. Operaționalizarea este în curs.",
-      "metaTitle": "Diaspora Investește Acasă – condiții, credit și bănci BID",
-      "metaDescription": "Vezi cum se combină creditul, garanția BID și grantul, cum se stabilește contribuția proprie și unde apar băncile prin care se poate solicita finanțarea.",
-      "editorialDisclaimer": "Program aprobat, în curs de operaționalizare. Depunerea la băncile partenere se confirmă după publicarea documentelor operaționale și a listei acestora.",
+      "cardSummary": "Credit în lei, grant de până la 200.000 € și garanție BID. Vezi cum se calculează contribuția proprie și cum dovedești reședința.",
+      "metaTitle": "Diaspora Investește Acasă – ghid BID, grant și contribuție",
+      "metaDescription": "Credit de 5.000–500.000 € în echivalent lei și grant de până la 200.000 €. Vezi condițiile pentru firmă, aportul de 5%, 10% sau 15% și stadiul băncilor.",
+      "editorialDisclaimer": "BID selectează băncile partenere. Termenul de 31 martie 2027 se aplică instituțiilor de credit. Pentru firma ta, verifică banca participantă și data de la care primește cereri.",
       "eligibleApplicants": [
-        "Microîntreprinderi și IMM-uri înființate de mai puțin de trei ani, cu majoritatea capitalului deținută de cetățeni români care îndeplinesc condiția de domiciliu/reședință în străinătate."
+        "IMM-uri din România în care cetățenii români eligibili din diaspora dețin majoritatea capitalului social. La semnarea contractului de finanțare, firma înregistrată în România trebuie să aibă mai puțin de trei ani de la înființare."
       ],
       "keyConditions": [
         "Domiciliu sau reședință în străinătate pentru minimum 12 luni din ultimele 18 luni anterioare cererii de credit.",
         "Minimum nouă luni de experiență, pregătire sau studii relevante, inclusiv în management, pentru asociații majoritari și/sau administratori.",
-        "Investiția și participația eligibilă se păstrează minimum trei ani, cu excepțiile prevăzute de program.",
+        "Finalizează investiția în cel mult trei ani de la semnarea contractului și cel târziu la 31 decembrie 2032. Menține activele finanțate minimum trei ani după finalizare.",
         "Grantul reduce soldul creditului după realizarea investiției și verificarea condițiilor; nu este un avans independent."
       ],
       "officialGuideKeys": [
@@ -2517,17 +2517,27 @@
           "programPage": [
             {
               "ref": "program",
-              "label": "Comunicarea oficială «Investește Acasă»"
+              "label": "BID – Diaspora Investește Acasă și preselecția băncilor"
             }
           ],
-          "guide": [],
-          "annexes": [],
+          "guide": [
+            {
+              "ref": "guide:diaspora-bid-ghid-20261211",
+              "label": "Ghidul BID din 11 decembrie 2026"
+            }
+          ],
+          "annexes": [
+            {
+              "ref": "guide:diaspora-bid-excluderi",
+              "label": "Lista activităților excluse de la finanțare"
+            }
+          ],
           "schemeOrder": [],
           "sessionAnnouncement": [],
           "corrigenda": [],
           "clarifications": []
         },
-        "notes": "Program aprobat, în curs de operaționalizare la BID; lista băncilor partenere urmează să fie publicată."
+        "notes": "BID selectează băncile partenere. Termenul de 31 martie 2027 se aplică instituțiilor de credit. Pentru firma ta, verifică banca participantă și data de la care primește cereri."
       },
       "presentation": {
         "carousel": true,
@@ -2543,7 +2553,7 @@
           "phase": "preparation",
           "beneficiary": "IMM-uri nou-înființate de români din diaspora eligibili",
           "counties": "Investiții în România",
-          "note": "BID anunță operaționalizarea programului. Cererile vor fi primite prin instituțiile de credit partenere."
+          "note": "BID selectează băncile partenere. Termenul de 31 martie 2027 se aplică instituțiilor de credit. Pentru firma ta, verifică banca participantă și data de la care primește cereri."
         }
       },
       "discovery": {
@@ -2560,7 +2570,8 @@
         ],
         "listed": true
       },
-      "quickAnswer": "Diaspora Investește Acasă este un program aprobat, în curs de operaționalizare prin BID și băncile partenere. Sprijinul combină un credit de investiții cu un grant de maximum 60% din credit, fără a depăși 200.000 EUR. Firma trebuie să aibă mai puțin de trei ani la depunere și să îndeplinească cerințele privind asociații din diaspora. Contribuția proprie este 10% pentru proiecte de până la 400.000 EUR, respectiv 5% în cazul special pentru tineri, și 15% peste 400.000 EUR. Lista băncilor partenere este încă în pregătire."
+      "quickAnswer": "Prin Diaspora Investește Acasă, firma solicită creditul la o bancă parteneră. Garanția BID acoperă cel mult 80% din credit. După finalizarea investiției și verificarea condițiilor, grantul poate reduce soldul cu până la 60% din valoarea creditului, în limita a 200.000 € și a plafonului de minimis disponibil.",
+      "officialSourceUpdatedAt": "2026-12-11"
     },
     {
       "id": "e-drive",
@@ -2683,8 +2694,8 @@
         "icon": "ph-bus",
         "image": "/assets/hero/hero-solar.webp",
         "beneficiary": "IMM-uri și operatori de transport rutier de persoane",
-        "carouselOrder": 3,
-        "heroOrder": 3,
+        "carouselOrder": 7,
+        "heroOrder": 7,
         "navigationOrder": 4,
         "calendar": {
           "phase": "preparation",
@@ -2832,8 +2843,8 @@
         "icon": "ph-charging-station",
         "image": "/assets/hero/hero-solar.webp",
         "beneficiary": "întreprinderi care dezvoltă infrastructură publică de reîncărcare",
-        "carouselOrder": 6,
-        "heroOrder": 6,
+        "carouselOrder": 10,
+        "heroOrder": 10,
         "navigationOrder": 14,
         "calendar": {
           "phase": "implementation",
@@ -2970,8 +2981,8 @@
         "icon": "ph-battery-high",
         "image": "/assets/hero/hero-solar.webp",
         "beneficiary": "întreprinderi care dezvoltă capacități de stocare stand-alone",
-        "carouselOrder": 10,
-        "heroOrder": 10,
+        "carouselOrder": 14,
+        "heroOrder": 14,
         "navigationOrder": 8,
         "calendar": {
           "phase": "implementation",
@@ -3441,8 +3452,8 @@
         "carousel": true,
         "hero": true,
         "order": 20,
-        "carouselOrder": 7,
-        "heroOrder": 7,
+        "carouselOrder": 11,
+        "heroOrder": 11,
         "navigationOrder": 1,
         "icon": "ph-leaf",
         "image": "/assets/hero/hero-business.webp",
@@ -3471,6 +3482,680 @@
       },
       "eligibleApplicantSummary": "Microîntreprinderi, întreprinderi mici și mijlocii cu capital integral privat și activitate eligibilă în România.",
       "applicationEndAt": "2026-12-30T20:00:00+02:00"
+    },
+    {
+      "id": "dr26-afir-irigatii",
+      "slug": "dr26-afir-irigatii",
+      "name": "DR-26 AFIR – sisteme locale de irigații",
+      "shortName": "DR-26 Irigații",
+      "family": "afir",
+      "status": "consultare_publica",
+      "canonicalStatus": "CONSULTATIVE_GUIDE",
+      "statusScope": "program",
+      "statusRationale": "Verifică sursa de apă, suprafața irigată și cerințele privind consumul. Sesiunea de depunere necesită un anunț separat.",
+      "statusLabel": "Ghid consultativ AFIR",
+      "publicationState": "public",
+      "verifiedAt": "2026-12-14",
+      "sourceName": "AFIR",
+      "sourceUrl": "https://www.afir.ro/comunicare/utile/dezbatere-publica/",
+      "sourceVersion": "Ghidul solicitantului DR-26, varianta consultativă V01 din 10.12.2026, secțiunile 2.1–2.6 și lista documentelor",
+      "sourceType": "official",
+      "applicationStart": null,
+      "applicationEnd": null,
+      "grantSummary": {
+        "minimum": null,
+        "maximum": {
+          "amount": 500000,
+          "currency": "EUR",
+          "unit": "proiect, conform ghidului consultativ"
+        },
+        "budget": null
+      },
+      "cofinancingSummary": {
+        "intensity": [
+          {
+            "rate": 65,
+            "scope": "din cheltuielile eligibile, conform ghidului consultativ"
+          }
+        ],
+        "ownContribution": "Minimum 35% din cheltuielile eligibile, diferența peste plafon și costurile neeligibile."
+      },
+      "pageUrl": "/dr26-afir-irigatii",
+      "lastMeaningfulUpdate": "2026-12-14",
+      "evergreenValue": true,
+      "archivedNoindexDecision": null,
+      "indexable": true,
+      "cardSummary": "Ghidul consultativ propune 65% din cheltuielile eligibile, până la 500.000 € pe proiect. Calculează aportul fermei.",
+      "metaTitle": "DR-26 AFIR – irigații în fermă și calculul sprijinului",
+      "metaDescription": "Ce propune ghidul DR-26 din decembrie 2026 pentru sisteme locale de irigații. Calculează sprijinul și verifică actele ANIF și ANAR pentru parcela ta.",
+      "editorialDisclaimer": "Verifică sursa de apă, suprafața irigată și cerințele privind consumul. Sesiunea de depunere necesită un anunț separat.",
+      "eligibleApplicants": [
+        "Fermieri care investesc în sisteme locale de irigații"
+      ],
+      "keyConditions": [
+        "Verifică sursa de apă, suprafața irigată și cerințele privind consumul. Sesiunea de depunere necesită un anunț separat."
+      ],
+      "officialGuideKeys": [
+        "dr26-afir-irigatii"
+      ],
+      "officialSources": {
+        "roles": {
+          "programPage": [
+            {
+              "ref": "program",
+              "label": "AFIR · DR-26 Irigații"
+            }
+          ],
+          "guide": [
+            {
+              "ref": "program",
+              "label": "Ghidul solicitantului DR-26, varianta consultativă V01 din 10.12.2026, secțiunile 2.1–2.6 și lista documentelor"
+            }
+          ],
+          "annexes": [],
+          "schemeOrder": [],
+          "sessionAnnouncement": [],
+          "corrigenda": [],
+          "clarifications": []
+        },
+        "notes": "Verifică sursa de apă, suprafața irigată și cerințele privind consumul. Sesiunea de depunere necesită un anunț separat."
+      },
+      "presentation": {
+        "carousel": true,
+        "hero": true,
+        "order": 29,
+        "icon": "ph-drop",
+        "image": "/assets/share/dr26-afir-irigatii.jpg",
+        "beneficiary": "Fermieri care investesc în sisteme locale de irigații",
+        "calendar": {
+          "phase": "preparation",
+          "beneficiary": "Fermieri care investesc în sisteme locale de irigații",
+          "counties": "România",
+          "note": "Verifică sursa de apă, suprafața irigată și cerințele privind consumul. Sesiunea de depunere necesită un anunț separat."
+        },
+        "heroOrder": 4,
+        "carouselOrder": 4
+      },
+      "discovery": {
+        "parentHub": "/afir",
+        "applicantTypes": [
+          "fermieri_agroalimentar"
+        ],
+        "regions": [
+          "national"
+        ],
+        "investmentTypes": [
+          "agricultura"
+        ],
+        "listed": true
+      },
+      "quickAnswer": "Ghidul consultativ propune 65% din cheltuielile eligibile, până la 500.000 € pe proiect. Calculează aportul fermei. Verifică sursa de apă, suprafața irigată și cerințele privind consumul. Sesiunea de depunere necesită un anunț separat."
+    },
+    {
+      "id": "instrumente-financiare-imm",
+      "slug": "instrumente-financiare-imm",
+      "name": "Instrumente financiare pentru investiții productive ale IMM-urilor",
+      "shortName": "Instrumente IMM",
+      "family": "regional",
+      "status": "ghid_aprobat_nedeschis",
+      "canonicalStatus": "APPROVED_SCHEME",
+      "statusScope": "program",
+      "statusRationale": "Reducerea principalului depinde de realizarea investiției în condițiile schemei. Confirmă disponibilitatea finanțării la intermediar.",
+      "statusLabel": "Schemă aprobată",
+      "publicationState": "public",
+      "verifiedAt": "2026-12-14",
+      "sourceName": "Banca de Investiții și Dezvoltare",
+      "sourceUrl": "https://www.bidromania.eu/produse/credite/fondul-de-participare-regional",
+      "sourceVersion": "Schema Investiții productive pentru IMM-uri finanțate prin Instrumente Financiare din 18.02.2026, art. 12, 18 și anexa 1",
+      "sourceType": "official",
+      "applicationStart": null,
+      "applicationEnd": null,
+      "grantSummary": null,
+      "cofinancingSummary": {
+        "intensity": [],
+        "ownContribution": "Minimum 25% din costurile eligibile, din surse fără sprijin public."
+      },
+      "pageUrl": "/instrumente-financiare-imm",
+      "lastMeaningfulUpdate": "2026-12-14",
+      "evergreenValue": true,
+      "archivedNoindexDecision": null,
+      "indexable": true,
+      "cardSummary": "Verifică localitatea, codul CAEN și contribuția proprie pentru împrumutul cu dobândă subvenționată.",
+      "metaTitle": "Instrumente financiare IMM – coduri CAEN și contribuție",
+      "metaDescription": "Caută codul CAEN în anexa schemei pentru IMM, verifică localitățile din Ilfov și compară contribuția proprie cu reducerea de 40% din împrumut.",
+      "editorialDisclaimer": "Reducerea principalului depinde de realizarea investiției în condițiile schemei. Confirmă disponibilitatea finanțării la intermediar.",
+      "eligibleApplicants": [
+        "IMM-uri care fac investiții productive"
+      ],
+      "keyConditions": [
+        "Reducerea principalului depinde de realizarea investiției în condițiile schemei. Confirmă disponibilitatea finanțării la intermediar."
+      ],
+      "officialGuideKeys": [
+        "instrumente-financiare-imm"
+      ],
+      "officialSources": {
+        "roles": {
+          "programPage": [
+            {
+              "ref": "program",
+              "label": "Banca de Investiții și Dezvoltare · Instrumente IMM"
+            }
+          ],
+          "guide": [],
+          "annexes": [],
+          "schemeOrder": [],
+          "sessionAnnouncement": [],
+          "corrigenda": [],
+          "clarifications": []
+        },
+        "notes": "Reducerea principalului depinde de realizarea investiției în condițiile schemei. Confirmă disponibilitatea finanțării la intermediar."
+      },
+      "presentation": {
+        "carousel": true,
+        "hero": true,
+        "order": 30,
+        "icon": "ph-bank",
+        "image": "/assets/share/instrumente-financiare-imm.jpg",
+        "beneficiary": "IMM-uri care fac investiții productive",
+        "calendar": {
+          "phase": "preparation",
+          "beneficiary": "IMM-uri care fac investiții productive",
+          "counties": "Nord-Est, Sud-Est și localitățile eligibile din Ilfov",
+          "note": "Reducerea principalului depinde de realizarea investiției în condițiile schemei. Confirmă disponibilitatea finanțării la intermediar."
+        },
+        "heroOrder": 5,
+        "carouselOrder": 5
+      },
+      "discovery": {
+        "parentHub": "/fonduri-regionale",
+        "applicantTypes": [
+          "imm_micro"
+        ],
+        "regions": [
+          "regional"
+        ],
+        "investmentTypes": [
+          "investitii_productive"
+        ],
+        "listed": true
+      },
+      "quickAnswer": "Verifică localitatea, codul CAEN și contribuția proprie pentru împrumutul cu dobândă subvenționată. Reducerea principalului depinde de realizarea investiției în condițiile schemei. Confirmă disponibilitatea finanțării la intermediar."
+    },
+    {
+      "id": "pap-2-2-1-procesare-peste",
+      "slug": "pap-2-2-1-procesare-peste",
+      "name": "PAP 2.2.1 – procesarea produselor pescărești și de acvacultură",
+      "shortName": "PAP 2.2.1 Pește",
+      "family": "pescuit",
+      "status": "calendar_estimativ",
+      "canonicalStatus": "CONSULTATIVE_GUIDE",
+      "statusScope": "program",
+      "statusRationale": "La 14 decembrie 2026 s-a încheiat perioada pentru observații la ghid. Calendarul cererilor de finanțare se anunță separat.",
+      "statusLabel": "Consultare încheiată",
+      "publicationState": "public",
+      "verifiedAt": "2026-12-14",
+      "sourceName": "DGP AM POPAM",
+      "sourceUrl": "https://ampeste.ro/informari/1835-dgp-am-popam-anunta-publicarea-varianta-consultativa-versiunea-3-a-ghidului-pentru-actiunea-2-2-1-prelucrarea-procesarea-produselor-pescaresti-si-de-acvacultura.html",
+      "sourceVersion": "Anunțul din 4 decembrie 2026 privind versiunea consultativă 3 a ghidului pentru Acțiunea 2.2.1",
+      "sourceType": "official",
+      "applicationStart": null,
+      "applicationEnd": null,
+      "grantSummary": null,
+      "cofinancingSummary": null,
+      "pageUrl": "/pap-2-2-1-procesare-peste",
+      "lastMeaningfulUpdate": "2026-12-14",
+      "evergreenValue": true,
+      "archivedNoindexDecision": null,
+      "indexable": true,
+      "cardSummary": "Pregătești o linie de procesare a peștelui? Estimează cantitatea anuală și verifică cerințele din versiunea 3 a ghidului.",
+      "metaTitle": "PAP 2.2.1 – finanțare pentru procesarea peștelui",
+      "metaDescription": "Ce pregătește un IMM pentru o unitate de procesare a peștelui prin PAP 2.2.1. Verifică etapa ghidului, capacitatea liniei, costurile și avizele.",
+      "editorialDisclaimer": "La 14 decembrie 2026 s-a încheiat perioada pentru observații la ghid. Calendarul cererilor de finanțare se anunță separat.",
+      "eligibleApplicants": [
+        "Întreprinderi din sectorul procesării produselor pescărești și de acvacultură"
+      ],
+      "keyConditions": [
+        "La 14 decembrie 2026 s-a încheiat perioada pentru observații la ghid. Calendarul cererilor de finanțare se anunță separat."
+      ],
+      "officialGuideKeys": [
+        "pap-2-2-1-procesare-peste"
+      ],
+      "officialSources": {
+        "roles": {
+          "programPage": [
+            {
+              "ref": "program",
+              "label": "DGP AM POPAM · PAP 2.2.1 Pește"
+            }
+          ],
+          "guide": [
+            {
+              "ref": "program",
+              "label": "Anunțul din 4 decembrie 2026 privind versiunea consultativă 3 a ghidului pentru Acțiunea 2.2.1"
+            }
+          ],
+          "annexes": [],
+          "schemeOrder": [],
+          "sessionAnnouncement": [],
+          "corrigenda": [],
+          "clarifications": []
+        },
+        "notes": "La 14 decembrie 2026 s-a încheiat perioada pentru observații la ghid. Calendarul cererilor de finanțare se anunță separat."
+      },
+      "presentation": {
+        "carousel": true,
+        "hero": true,
+        "order": 31,
+        "icon": "ph-fish",
+        "image": "/assets/share/pap-2-2-1-procesare-peste.jpg",
+        "beneficiary": "Întreprinderi din sectorul procesării produselor pescărești și de acvacultură",
+        "calendar": {
+          "phase": "preparation",
+          "beneficiary": "Întreprinderi din sectorul procesării produselor pescărești și de acvacultură",
+          "counties": "România",
+          "note": "La 14 decembrie 2026 s-a încheiat perioada pentru observații la ghid. Calendarul cererilor de finanțare se anunță separat."
+        },
+        "heroOrder": 6,
+        "carouselOrder": 6
+      },
+      "discovery": {
+        "parentHub": "/fonduri-europene-imm",
+        "applicantTypes": [
+          "imm_micro"
+        ],
+        "regions": [
+          "national"
+        ],
+        "investmentTypes": [
+          "investitii_productive"
+        ],
+        "listed": true
+      },
+      "quickAnswer": "Pregătești o linie de procesare a peștelui? Estimează cantitatea anuală și verifică cerințele din versiunea 3 a ghidului. La 14 decembrie 2026 s-a încheiat perioada pentru observații la ghid. Calendarul cererilor de finanțare se anunță separat.",
+      "consultationEnd": "2026-12-14"
+    },
+    {
+      "id": "hg-486-2026-industria-prelucratoare",
+      "slug": "hg-486-2026-industria-prelucratoare",
+      "name": "HG 486/2026 – industria prelucrătoare",
+      "shortName": "HG 486 Industrie",
+      "family": "industrie",
+      "status": "apel_deschis",
+      "canonicalStatus": "OPEN",
+      "statusScope": "session",
+      "statusRationale": "Prima sesiune se încheie pe 21 decembrie 2026. Cererea se transmite până la ora 17.00, iar documentele justificative până la ora 18.00, inclusiv.",
+      "statusLabel": "Depunere până la 21 decembrie 2026",
+      "publicationState": "public",
+      "verifiedAt": "2026-12-14",
+      "sourceName": "Ministerul Finanțelor",
+      "sourceUrl": "https://mfinante.gov.ro/domenii/ajutor-de-stat/anunturi-ajutor-de-stat",
+      "sourceVersion": "HG nr. 486/2026, articolele 7, 11, 15–17 și anexele 1, 3 și 4, cu modificarea din HG nr. 992/2026",
+      "sourceType": "official",
+      "applicationStart": "2026-10-15",
+      "applicationEnd": "2026-12-21",
+      "grantSummary": {
+        "minimum": null,
+        "maximum": null,
+        "budget": {
+          "amount": 759000000,
+          "currency": "RON"
+        }
+      },
+      "cofinancingSummary": null,
+      "pageUrl": "/hg-486-2026-industria-prelucratoare",
+      "lastMeaningfulUpdate": "2026-12-14",
+      "evergreenValue": true,
+      "archivedNoindexDecision": null,
+      "indexable": true,
+      "cardSummary": "Investiții cu minimum 50 milioane lei în costuri eligibile, fără TVA. Verifică produsul din anexa 1 și termenul din Big Project 486.",
+      "metaTitle": "HG 486/2026 – ajutor de stat în industria prelucrătoare",
+      "metaDescription": "Verifică pragul de 50 milioane lei fără TVA, sectoarele și regulile pentru grant sau credit fiscal la investiții în produse cu deficit comercial.",
+      "editorialDisclaimer": "Prima sesiune se încheie pe 21 decembrie 2026. Cererea se transmite până la ora 17.00, iar documentele justificative până la ora 18.00, inclusiv.",
+      "eligibleApplicants": [
+        "Întreprinderi care fabrică produse cu deficit comercial semnificativ"
+      ],
+      "keyConditions": [
+        "Prima sesiune se încheie pe 21 decembrie 2026. Cererea se transmite până la ora 17.00, iar documentele justificative până la ora 18.00, inclusiv."
+      ],
+      "officialGuideKeys": [
+        "hg-486-2026-industria-prelucratoare"
+      ],
+      "officialSources": {
+        "roles": {
+          "programPage": [
+            {
+              "ref": "program",
+              "label": "Ministerul Finanțelor · HG 486 Industrie"
+            }
+          ],
+          "guide": [],
+          "annexes": [],
+          "schemeOrder": [],
+          "sessionAnnouncement": [
+            {
+              "ref": "program",
+              "label": "Ministerul Finanțelor – prelungirea primei sesiuni HG 486/2026"
+            }
+          ],
+          "corrigenda": [],
+          "clarifications": []
+        },
+        "notes": "Prima sesiune se încheie pe 21 decembrie 2026. Cererea se transmite până la ora 17.00, iar documentele justificative până la ora 18.00, inclusiv."
+      },
+      "presentation": {
+        "carousel": true,
+        "hero": true,
+        "order": 32,
+        "icon": "ph-factory",
+        "image": "/assets/share/hg-486-2026-industria-prelucratoare.jpg",
+        "beneficiary": "Întreprinderi care fabrică produse cu deficit comercial semnificativ",
+        "calendar": {
+          "phase": "submission",
+          "beneficiary": "Întreprinderi care fabrică produse cu deficit comercial semnificativ",
+          "counties": "România, conform hărții ajutorului regional",
+          "note": "Prima sesiune se încheie pe 21 decembrie 2026. Cererea se transmite până la ora 17.00, iar documentele justificative până la ora 18.00, inclusiv."
+        },
+        "heroOrder": 3,
+        "carouselOrder": 3
+      },
+      "discovery": {
+        "parentHub": "/fonduri-europene-imm",
+        "applicantTypes": [
+          "nespecificat"
+        ],
+        "regions": [
+          "national"
+        ],
+        "investmentTypes": [
+          "investitii_productive"
+        ],
+        "listed": true
+      },
+      "quickAnswer": "Investiții cu minimum 50 milioane lei în costuri eligibile, fără TVA. Verifică produsul din anexa 1 și termenul din Big Project 486. Prima sesiune se încheie pe 21 decembrie 2026. Cererea se transmite până la ora 17.00, iar documentele justificative până la ora 18.00, inclusiv.",
+      "applicationEndAt": "2026-12-21T17:00:00+02:00"
+    },
+    {
+      "id": "competitivitate-imm-iti-centru",
+      "slug": "competitivitate-imm-iti-centru",
+      "name": "Competitivitatea IMM în teritoriile ITI din Regiunea Centru",
+      "shortName": "Centru 1.4.3 ITI",
+      "family": "regional",
+      "status": "apel_deschis",
+      "canonicalStatus": "OPEN",
+      "statusScope": "session",
+      "statusRationale": "Intervalul publicat de ADR Centru este 16 noiembrie – 16 decembrie 2026, ora 12.00. Verifică fișa apelului ales în MySMIS.",
+      "statusLabel": "Termen în ghid · 16 decembrie 2026, ora 12.00",
+      "publicationState": "public",
+      "verifiedAt": "2026-12-02",
+      "sourceName": "ADR Centru",
+      "sourceUrl": "https://www.regiocentru.ro/actiuni/1-4-3-cresterea-competitivitatii-imm-din-cadrul-iti/",
+      "sourceVersion": "Intervenția 1.4.3, ghidul cu Corrigendum nr. 1 și clarificarea privind teritoriul ITI",
+      "sourceType": "official",
+      "applicationStart": "2026-11-16",
+      "applicationEnd": "2026-12-16",
+      "grantSummary": {
+        "minimum": {
+          "amount": 25000,
+          "currency": "EUR"
+        },
+        "maximum": {
+          "amount": 200000,
+          "currency": "EUR"
+        },
+        "budget": null
+      },
+      "cofinancingSummary": null,
+      "pageUrl": "/competitivitate-imm-iti-centru",
+      "lastMeaningfulUpdate": "2026-12-14",
+      "evergreenValue": true,
+      "archivedNoindexDecision": null,
+      "indexable": true,
+      "cardSummary": "Granturi de 25.000–200.000 € pentru investiții productive. Verifică unitatea administrativ-teritorială și codul apelului.",
+      "metaTitle": "Centru 1.4.3 – granturi IMM în cele două teritorii ITI",
+      "metaDescription": "Alege între PRC/1057 și PRC/1232 după localitatea investiției. Verifică grantul, anexa CAEN și termenul ADR Centru din 16 decembrie 2026, ora 12.00.",
+      "editorialDisclaimer": "Intervalul publicat de ADR Centru este 16 noiembrie – 16 decembrie 2026, ora 12.00. Verifică fișa apelului ales în MySMIS.",
+      "eligibleApplicants": [
+        "IMM-uri care investesc într-un teritoriu ITI eligibil"
+      ],
+      "keyConditions": [
+        "Intervalul publicat de ADR Centru este 16 noiembrie – 16 decembrie 2026, ora 12.00. Verifică fișa apelului ales în MySMIS."
+      ],
+      "officialGuideKeys": [
+        "competitivitate-imm-iti-centru"
+      ],
+      "officialSources": {
+        "roles": {
+          "programPage": [
+            {
+              "ref": "program",
+              "label": "ADR Centru · Centru 1.4.3 ITI"
+            }
+          ],
+          "guide": [],
+          "annexes": [],
+          "schemeOrder": [],
+          "sessionAnnouncement": [
+            {
+              "ref": "program",
+              "label": "Intervenția 1.4.3, ghidul cu Corrigendum nr. 1 și clarificarea privind teritoriul ITI"
+            }
+          ],
+          "corrigenda": [],
+          "clarifications": []
+        },
+        "notes": "Intervalul publicat de ADR Centru este 16 noiembrie – 16 decembrie 2026, ora 12.00. Verifică fișa apelului ales în MySMIS."
+      },
+      "presentation": {
+        "carousel": false,
+        "hero": false,
+        "order": 33,
+        "icon": "ph-buildings",
+        "image": "/assets/share/competitivitate-imm-iti-centru.jpg",
+        "beneficiary": "IMM-uri care investesc într-un teritoriu ITI eligibil",
+        "calendar": {
+          "phase": "submission",
+          "beneficiary": "IMM-uri care investesc într-un teritoriu ITI eligibil",
+          "counties": "Țara Făgărașului și Moții, Țara de Piatră",
+          "note": "Intervalul publicat de ADR Centru este 16 noiembrie – 16 decembrie 2026, ora 12.00. Verifică fișa apelului ales în MySMIS."
+        }
+      },
+      "discovery": {
+        "parentHub": "/fonduri-regionale",
+        "applicantTypes": [
+          "imm_micro"
+        ],
+        "regions": [
+          "regional"
+        ],
+        "investmentTypes": [
+          "investitii_productive"
+        ],
+        "listed": true
+      },
+      "quickAnswer": "Localitatea investiției stabilește apelul Centru 1.4.3. În ITI Microregiunea Țara Făgărașului folosește PRC/1057/PRC_P1/OP1, iar în ITI Moții, Țara de Piatră, PRC/1232/PRC_P1/OP1. Compară activitatea efectivă cu lista CAEN actualizată de ADR și cu explicațiile privind trecerea la Rev. 3.",
+      "applicationStartAt": "2026-11-16T12:00:00+02:00",
+      "applicationEndAt": "2026-12-16T12:00:00+02:00"
+    },
+    {
+      "id": "dte2-nord-vest-documentatii-tehnico-economice",
+      "slug": "dte2-nord-vest-documentatii-tehnico-economice",
+      "name": "DTE2 Nord-Vest – pregătirea documentațiilor tehnico-economice",
+      "shortName": "DTE2 Nord-Vest",
+      "family": "regional",
+      "status": "apel_deschis",
+      "canonicalStatus": "OPEN",
+      "statusScope": "session",
+      "statusRationale": "Instrucțiunea nr. 81 stabilește termenul de 29 ianuarie 2027, ora 10.00. ADR Nord-Vest este liderul parteneriatului.",
+      "statusLabel": "Depunere până la 29 ianuarie 2027",
+      "publicationState": "public",
+      "verifiedAt": "2026-12-02",
+      "sourceName": "ADR Nord-Vest",
+      "sourceUrl": "https://regionordvest.ro/dte2-sprijin-pentru-pregatirea-documentatiilor-tehnico-economice-pentru-proiecte-care-vizeaza-urmatoarea-perioada-de-programare/",
+      "sourceVersion": "Ghidul DTE2 actualizat prin Instrucțiunea 81 din 28 octombrie 2026",
+      "sourceType": "official",
+      "applicationStart": "2026-08-31",
+      "applicationEnd": "2027-01-29",
+      "grantSummary": null,
+      "cofinancingSummary": null,
+      "pageUrl": "/dte2-nord-vest-documentatii-tehnico-economice",
+      "lastMeaningfulUpdate": "2026-12-14",
+      "evergreenValue": true,
+      "archivedNoindexDecision": null,
+      "indexable": true,
+      "cardSummary": "Verifică fișa selectată, tema de proiectare și devizul pentru documentațiile tehnico-economice.",
+      "metaTitle": "DTE2 Nord-Vest – documentații tehnico-economice și termen",
+      "metaDescription": "Cine pregătește documentațiile DTE2 în parteneriat cu ADR Nord-Vest, unde se găsesc anexele și ce termen stabilește Instrucțiunea 81.",
+      "editorialDisclaimer": "Instrucțiunea nr. 81 stabilește termenul de 29 ianuarie 2027, ora 10.00. ADR Nord-Vest este liderul parteneriatului.",
+      "eligibleApplicants": [
+        "Partenerii selectați în proiectul coordonat de ADR Nord-Vest"
+      ],
+      "keyConditions": [
+        "Instrucțiunea nr. 81 stabilește termenul de 29 ianuarie 2027, ora 10.00. ADR Nord-Vest este liderul parteneriatului."
+      ],
+      "officialGuideKeys": [
+        "dte2-nord-vest-documentatii-tehnico-economice"
+      ],
+      "officialSources": {
+        "roles": {
+          "programPage": [
+            {
+              "ref": "program",
+              "label": "ADR Nord-Vest · DTE2 Nord-Vest"
+            }
+          ],
+          "guide": [],
+          "annexes": [],
+          "schemeOrder": [],
+          "sessionAnnouncement": [
+            {
+              "ref": "program",
+              "label": "Ghidul DTE2 actualizat prin Instrucțiunea 81 din 28 octombrie 2026"
+            }
+          ],
+          "corrigenda": [],
+          "clarifications": []
+        },
+        "notes": "Instrucțiunea nr. 81 stabilește termenul de 29 ianuarie 2027, ora 10.00. ADR Nord-Vest este liderul parteneriatului."
+      },
+      "presentation": {
+        "carousel": false,
+        "hero": false,
+        "order": 34,
+        "icon": "ph-buildings",
+        "image": "/assets/share/dte2-nord-vest-documentatii-tehnico-economice.jpg",
+        "beneficiary": "Partenerii selectați în proiectul coordonat de ADR Nord-Vest",
+        "calendar": {
+          "phase": "submission",
+          "beneficiary": "Partenerii selectați în proiectul coordonat de ADR Nord-Vest",
+          "counties": "Regiunea Nord-Vest",
+          "note": "Instrucțiunea nr. 81 stabilește termenul de 29 ianuarie 2027, ora 10.00. ADR Nord-Vest este liderul parteneriatului."
+        }
+      },
+      "discovery": {
+        "parentHub": "/fonduri-regionale",
+        "applicantTypes": [
+          "nespecificat"
+        ],
+        "regions": [
+          "regional"
+        ],
+        "investmentTypes": [
+          "infrastructura"
+        ],
+        "listed": true
+      },
+      "quickAnswer": "În parteneriatul DTE2, pornește de la fișa selectată de ADR Nord-Vest. Verifică același obiect, amplasament și aceleași capacități în temă, pe planuri și în deviz. Diferențele de cantități sau de cost trebuie explicate înainte de aprobarea documentației.",
+      "applicationStartAt": "2026-08-31T10:00:00+03:00",
+      "applicationEndAt": "2027-01-29T10:00:00+02:00",
+      "officialSourceUpdatedAt": "2026-10-28"
+    },
+    {
+      "id": "fondul-de-participare-regional-bid",
+      "slug": "fondul-de-participare-regional-bid",
+      "name": "Fondul de Participare Regional pentru competitivitatea IMM",
+      "shortName": "Fondul regional BID",
+      "family": "regional",
+      "status": "ghid_aprobat_nedeschis",
+      "canonicalStatus": "APPROVED_SCHEME",
+      "statusScope": "program",
+      "statusRationale": "Solicită intermediarului financiar calendarul și oferta pentru regiunea investiției. Verifică separat codul CAEN și localitatea din schema aplicabilă.",
+      "statusLabel": "Finanțare prin intermediari",
+      "publicationState": "public",
+      "verifiedAt": "2026-12-02",
+      "sourceName": "Banca de Investiții și Dezvoltare",
+      "sourceUrl": "https://www.bidromania.eu/produse/credite/fondul-de-participare-regional",
+      "sourceVersion": "Fișa Fondului de Participare Regional pentru competitivitatea IMM",
+      "sourceType": "official",
+      "applicationStart": null,
+      "applicationEnd": null,
+      "grantSummary": null,
+      "cofinancingSummary": null,
+      "pageUrl": "/fondul-de-participare-regional-bid",
+      "lastMeaningfulUpdate": "2026-12-14",
+      "evergreenValue": true,
+      "archivedNoindexDecision": null,
+      "indexable": true,
+      "cardSummary": "Află cum alegi intermediarul, cum se calculează dobânda și când se poate reduce principalul creditului.",
+      "metaTitle": "Fondul de Participare Regional BID – credit pentru IMM",
+      "metaDescription": "Cum funcționează împrumutul regional pentru IMM din Nord-Est, Sud-Est și București-Ilfov, cine îl acordă și când se aplică reducerea principalului.",
+      "editorialDisclaimer": "Solicită intermediarului financiar calendarul și oferta pentru regiunea investiției. Verifică separat codul CAEN și localitatea din schema aplicabilă.",
+      "eligibleApplicants": [
+        "IMM-uri care solicită credite pentru investiții productive"
+      ],
+      "keyConditions": [
+        "Solicită intermediarului financiar calendarul și oferta pentru regiunea investiției. Verifică separat codul CAEN și localitatea din schema aplicabilă."
+      ],
+      "officialGuideKeys": [
+        "fondul-de-participare-regional-bid"
+      ],
+      "officialSources": {
+        "roles": {
+          "programPage": [
+            {
+              "ref": "program",
+              "label": "Banca de Investiții și Dezvoltare · Fondul regional BID"
+            }
+          ],
+          "guide": [],
+          "annexes": [],
+          "schemeOrder": [],
+          "sessionAnnouncement": [],
+          "corrigenda": [],
+          "clarifications": []
+        },
+        "notes": "Solicită intermediarului financiar calendarul și oferta pentru regiunea investiției. Verifică separat codul CAEN și localitatea din schema aplicabilă."
+      },
+      "presentation": {
+        "carousel": false,
+        "hero": false,
+        "order": 35,
+        "icon": "ph-buildings",
+        "image": "/assets/share/fondul-de-participare-regional-bid.jpg",
+        "beneficiary": "IMM-uri care solicită credite pentru investiții productive",
+        "calendar": {
+          "phase": "preparation",
+          "beneficiary": "IMM-uri care solicită credite pentru investiții productive",
+          "counties": "Nord-Est, Sud-Est și București-Ilfov, conform schemei aplicabile",
+          "note": "Solicită intermediarului financiar calendarul și oferta pentru regiunea investiției. Verifică separat codul CAEN și localitatea din schema aplicabilă."
+        }
+      },
+      "discovery": {
+        "parentHub": "/fonduri-regionale",
+        "applicantTypes": [
+          "imm_micro"
+        ],
+        "regions": [
+          "regional"
+        ],
+        "investmentTypes": [
+          "investitii_productive"
+        ],
+        "listed": true
+      },
+      "quickAnswer": "Pentru o investiție IMM în Nord-Est, Sud-Est sau București-Ilfov, cere BID datele intermediarului selectat pentru regiune. Intermediarul primește dosarul, analizează bonitatea și decide acordarea împrumutului. Verifică la acesta când primește cereri.",
+      "relatedProgramIds": [
+        "instrumente-financiare-imm"
+      ]
     }
   ],
   "factualChanges": [

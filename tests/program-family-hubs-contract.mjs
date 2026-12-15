@@ -78,7 +78,8 @@ for (const hub of hubConfig.hubs) {
   assert.equal($("h1").length, 1, `${hub.route}: exactly one H1 is required`);
   assert.equal($("h1").first().text().trim(), hub.h1, `${hub.route}: H1 must come from hub config`);
   assert.equal($("header.hero > p").first().text().trim(), hub.intro, `${hub.route}: introduction must come from hub config`);
-  assert.equal($("main[data-program-family-hub]").attr("data-program-family-hub"), hub.id, `${hub.route}: family ID invalid`);
+  assert.equal($("main[data-program-family-hub], main [data-program-family-hub]").length, 1, hub.route);
+  assert.equal($("main[data-program-family-hub], main [data-program-family-hub]").attr("data-program-family-hub"), hub.id, `${hub.route}: family ID invalid`);
   assert.ok(wordCount(hub.intro) >= 50 && wordCount(hub.intro) <= 80, `${hub.route}: introduction must contain 50–80 words`);
   assert.ok(wordCount($("main").text()) >= 400, `${hub.route}: family page is thin`);
   assert.ok(hub.faqs.length >= 5 && hub.faqs.length <= 8, `${hub.route}: FAQ count must be 5–8`);

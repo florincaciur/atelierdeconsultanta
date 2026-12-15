@@ -480,7 +480,7 @@ function syncProgramHtml(source, program) {
     output = output.replace(/<main\b[^>]*\bprogram-validation-hold\b[^>]*>[\s\S]*?<\/main>/i, restoredPublicMain(program).replace(/\r?\n/g, eol));
   }
   const archivedRobots = archivedRobotsDecision(program);
-  const robots = program.indexable === false ? "noindex, follow" : (archivedRobots || "index, follow");
+  const robots = program.indexable === false ? "noindex, follow" : (archivedRobots || "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1");
   output = replaceMeta(output, /<meta\b[^>]*\bname=["']robots["'][^>]*>/i, robots);
   if (!/<script\b[^>]*type=["']application\/ld\+json["']/i.test(output) && /<\/head>/i.test(output)) {
     output = output.replace(/<\/head>/i, '  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[]}</script>\n</head>');
@@ -488,7 +488,8 @@ function syncProgramHtml(source, program) {
   if (/<!-- PROGRAM_HERO_START -->[\s\S]*?<h1\b/iu.test(output)) {
     output = output.replace(/(<article\b[^>]*>[\s\S]*?)<h1(\b[^>]*)>([\s\S]*?)<\/h1>/iu, "$1<h2$2>$3</h2>");
   }
-  const factualMode = templateMode ? "template-header" : "default";
+  const opportunity = /<body\b[^>]*\bopportunity-page\b/i.test(output);
+  const factualMode = templateMode ? "template-header" : opportunity ? "opportunity" : "default";
   const block = preserveFactualBooleanAttributeStyle(
     renderProgramFactualStatus(program, { mode: factualMode }).replace(/\r?\n/g, eol),
     existingFactualBlock
@@ -506,6 +507,10 @@ function syncProgramHtml(source, program) {
     if (/<main\b[^>]*>/i.test(output)) return output.replace(/<main\b[^>]*>/i, (tag) => `${tag}${eol}${block}`);
   }
   if (marked.test(output)) return output.replace(marked, block);
+  // Pe fișele cu sumar și calculator, păstrăm introducerea și navigarea înaintea fișei de statut.
+  if (opportunity && /<section[^>]*id="repere-solicitant"/.test(output)) {
+    return output.replace(/<section[^>]*id="repere-solicitant"/, (start) => block + eol + start);
+  }
   if (/<article\b[^>]*>/i.test(output)) return output.replace(/<article\b[^>]*>/i, (tag) => `${tag}${eol}${block}`);
   if (/<main\b[^>]*>/i.test(output)) return output.replace(/<main\b[^>]*>/i, (tag) => `${tag}${eol}${block}`);
   return output;

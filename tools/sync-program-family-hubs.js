@@ -260,6 +260,26 @@ function synchronizeHtml(html, hub, programs, filters) {
   let next = html.replace(heroPattern, (_, opening) => `${opening}${renderHero(hub, heroVisual)}\n${heroVisual ? "" : "  "}</header>`);
   const hubRecord = loadProgramConfig().programs.find((program) => program.pageUrl === hub.route && program.discovery?.listed === false) || null;
   let main = renderMain(hub, programs, filters, hubRecord);
+  // Pe hub-urile cu ghid și hero în interiorul <main>, actualizăm introducerea, filtrele și lista fără a elimina secțiunile editoriale.
+  if (/<main\b[^>]*>[\s\S]*?<header\b[^>]*\bhero\b/i.test(html)) {
+    const cheerio = require("cheerio");
+    const existing = cheerio.load(html, { sourceCodeLocationInfo: true });
+    const updated = cheerio.load(main, { sourceCodeLocationInfo: true });
+    let result = html;
+    const edits = [".program-family-filter-panel", ".program-family-results"].map(selector => {
+      const current = existing(selector)[0]?.sourceCodeLocation;
+      const fresh = updated(selector)[0]?.sourceCodeLocation;
+      if (!current || !fresh) throw new Error(hub.route + " – secțiune absentă " + selector);
+      return { ...current, value: main.slice(fresh.startOffset, fresh.endOffset) };
+    });
+    const intro = existing("main header.hero > p[data-aeo-primary-answer]")[0]?.sourceCodeLocation;
+    if (!intro?.endTag) throw new Error(hub.route + " – introducere absentă");
+    edits.push({startOffset: intro.startTag.endOffset, endOffset: intro.endTag.startOffset, value: esc(hub.intro)});
+    for (const edit of edits.sort((a,b) => b.startOffset - a.startOffset)) {
+      result = result.slice(0, edit.startOffset) + edit.value + result.slice(edit.endOffset);
+    }
+    return result;
+  }
   if (preservedProgramVisual) {
     main = main.replace(/(<main\b[^>]*>)\n {2}/iu, `$1\n${preservedProgramVisual}\n\n`);
   }

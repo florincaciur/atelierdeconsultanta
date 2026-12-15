@@ -8,6 +8,22 @@ const battery = (x, y) => `<g transform="translate(${x} ${y})"><path class="pv-b
 const panels = '<g class="pv-panels"><path d="m100 127 127-33 75 64-127 33Z"/><path d="m142 116 75 63m-32-75 75 64m-139-20 128-33m-107 51 129-33M148 184v31m110-50v38"/><path class="pv-glint" d="m162 113 13-3 75 64-13 3Z"/></g>';
 const wheels = (x1, x2, y=202) => `<g class="pv-wheels"><circle cx="${x1}" cy="${y}" r="18"/><circle cx="${x2}" cy="${y}" r="18"/><circle cx="${x1}" cy="${y}" r="7"/><circle cx="${x2}" cy="${y}" r="7"/></g>`;
 const scenes = {
+  "dr26-afir-irigatii": sun +
+    '<path class="pv-field-bed" d="m52 203 136-46 182 34-141 51Z"/><path class="pv-crops" d="m94 207 115-41m-74 51 115-43m-70 51 114-43m-67 51 107-44"/>' +
+    '<path class="pv-building" d="M75 186V85h10v101zm0-101 127-30 135 30v10H75zm225 12-17 99h10l13-63 15 63h10l-23-99Z"/><path d="m97 82 48 10 54-34 46 34 58-13M134 95v20m94-20v20"/>' +
+    '<g class="pv-wheels"><circle cx="287" cy="197" r="13"/><circle cx="327" cy="197" r="13"/><circle cx="287" cy="197" r="4"/><circle cx="327" cy="197" r="4"/></g>' +
+    '<path class="pv-flow" style="stroke:#95e6ff" d="M87 176Q98 95 134 115q35-19 47 61m0 0q14-80 47-61 36-19 49 61m-143-61v76m94-76v76"/><path class="pv-accent" d="M124 111h20v7h-20zm94 0h20v7h-20Z"/>',
+  "instrumente-financiare-imm":
+    '<path class="pv-building" d="M68 196h178v18H68zm14-86h149v86H82z"/><path class="pv-glass" d="M64 109l91-53 93 53Zm33 12h14v63H97zm53 0h14v63h-14zm53 0h14v63h-14z"/><circle class="pv-charge" cx="156" cy="87" r="10"/>' +
+    '<g class="pv-float"><rect class="pv-building" x="238" y="46" width="102" height="128" rx="9"/><path d="M258 73h56m-56 18h37m-37 18h49"/><path class="pv-flow" d="m268 133 12 13 32-32"/></g>' +
+    '<g class="pv-accent"><circle cx="289" cy="188" r="39"/><path style="stroke:#fff;fill:none" d="M300 167c-32-14-36 56 1 43m-36-26h31m-31 10h27"/></g>',
+  "pap-2-2-1-procesare-peste":
+    '<path class="pv-building" d="M79 195v23h16v-23m232 0v23h16v-23"/><rect class="pv-building" x="55" y="157" width="315" height="40" rx="20"/><path class="pv-flow" d="M84 178h258"/><circle class="pv-accent" cx="76" cy="177" r="10"/><circle class="pv-accent" cx="349" cy="177" r="10"/>' +
+    '<g class="pv-drive"><path class="pv-glass" d="M124 109q85-87 181 0-96 87-181 0L71 146l12-37-12-37Z"/><path class="pv-building" d="M161 81l25-33 42 17m-46 47 35 6-37 20Z"/><circle cx="269" cy="103" r="5" style="fill:#123454"/><path d="M252 80q-29 28-1 59" style="stroke:#244a6b;fill:none"/></g>' +
+    '<path class="pv-pulse" d="M335 45v72m-31-54 62 36m-62 0 62-36m-47 4 16 15 16-15m-32 31 16-15 16 15"/>',
+  "hg-486-2026-industria-prelucratoare":
+    '<path class="pv-building" d="M78 142 89 48h29l8 66 64-35v46l75-46v46l75-46v132H78Z"/><path class="pv-accent" d="M88 55h31v13H87Z"/><path class="pv-glass" d="M98 146h31v23H98zm48 0h31v23h-31zm141 0h31v23h-31z"/>' +
+    '<g class="pv-rise"><path class="pv-accent" d="M208 119h27l3 15 12 5 13-9 19 19-9 13 5 12 15 3v26l-15 3-5 12 9 13-19 19-13-9-12 5-3 15h-27l-3-15-12-5-13 9-19-19 9-13-5-12-15-3v-26l15-3 5-12-9-13 19-19 13 9 12-5Z" transform="translate(48 34) scale(.8)"/><circle class="pv-building" cx="225" cy="186" r="25"/><circle class="pv-glass" cx="225" cy="186" r="11"/></g><path class="pv-flow" d="M85 199h66m140 0h45"/>',
   "sme-eco-tech": '<g class="pv-rise"><rect class="pv-building" x="85" y="112" width="145" height="94" rx="12"/><rect class="pv-glass" x="101" y="126" width="113" height="53" rx="5"/><path class="pv-charge" d="m116 163 22-16 19 7 37-19v29Z"/><path class="pv-accent" d="M139 206h39v13h31v9H108v-9h31Z"/></g><g class="pv-grow"><path class="pv-building" d="M261 207h63l-12 25h-39Z"/><path class="pv-accent" d="M292 207v-85c-1-25 19-42 50-47 1 34-18 52-50 53-18-4-37-11-46-39 24-3 46 8 46 32Z"/></g><path class="pv-flow" d="M231 177h43m-28-37h27"/><circle class="pv-pulse pv-charge" cx="255" cy="164" r="8"/>',
   "autoconsum-institutii-publice": sun + '<g transform="translate(-22 12) scale(.72)">' + panels + '</g><g class="pv-building"><path d="M246 114h98v99h-98Zm-9 0 57-38 59 38Z"/><path class="pv-glass" d="M260 131h15v27h-15Zm31 0h15v27h-15Zm30 0h12v27h-12Z"/><path d="M281 177h29v36"/></g><g transform="translate(160 132) scale(.65)">' + battery(0,0) + '</g><path class="pv-flow" d="M131 184v44h163v-12"/>',
   "fondul-modernizare-pc1-stocare-entitati-publice": '<g class="pv-building"><path d="M73 107h118v102H73Zm-10 0 69-42 70 42Z"/><path class="pv-glass" d="M89 125h19v32H89Zm37 0h19v32h-19Zm38 0h14v32h-14Z"/><path d="M121 178h27v31"/></g>' + battery(230,88) + battery(299,105) + '<g class="pv-pulse"><rect class="pv-glass" x="183" y="154" width="33" height="41" rx="5"/><path d="M191 168h17m-12 14h7"/></g><path class="pv-flow" d="M138 219h61v-24m17-19h14m34 43h70"/>',
@@ -49,6 +65,11 @@ function sceneArtwork(program = {}) {
 }
 
 const sceneDescriptions = {
+  "dr26-afir-irigatii": "Un sistem mobil de irigații deasupra rândurilor cultivate.",
+  "instrumente-financiare-imm": "O bancă, un contract de credit și o monedă.",
+  "pap-2-2-1-procesare-peste": "Un pește pe o linie de procesare la rece.",
+  "hg-486-2026-industria-prelucratoare": "O hală de producție și o roată dințată.",
+  "diaspora-investeste-acasa": "O casă și traseul de întoarcere în România.",
   "sme-eco-tech": "Un ecran cu un grafic și o plantă în ghiveci.",
   "autoconsum-institutii-publice": "Panouri fotovoltaice și o baterie lângă o clădire publică.",
   "fondul-modernizare-pc1-stocare-entitati-publice": "Două baterii lângă o clădire și tabloul ei electric.",

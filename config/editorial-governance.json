@@ -2527,14 +2527,20 @@
       "reviewerRole": "Revizuire editorială și conformitate",
       "attributionType": "organization",
       "personalNameConsent": false,
-      "verifiedAt": "2026-11-29",
+      "verifiedAt": "2026-12-16",
       "officialSourceName": "Banca de Investiții și Dezvoltare (BID)",
       "officialSourceUrl": "https://www.bidromania.eu/produse/garantii/diaspora-investeste-acasa",
-      "sourceVersion": "Condițiile programului și stadiul operaționalizării publicate de BID, verificate la 06.09.2026",
-      "nextReviewAt": "2026-12-29",
-      "lastMeaningfulUpdate": "2026-12-14",
+      "sourceVersion": "Ghidul BID din 11 decembrie 2026 și anunțul de preselecție a băncilor partenere",
+      "nextReviewAt": "2026-12-23",
+      "lastMeaningfulUpdate": "2026-12-16",
       "statusSnapshot": "ghid_aprobat_nedeschis",
       "changelog": [
+        {
+          "date": "2026-12-16",
+          "summary": "Ghidul BID, vechimea firmei la semnarea contractului, calculul grantului și termenul pentru băncile partenere.",
+          "reviewer": "Echipa editorială FABER",
+          "meaningful": true
+        },
         {
           "date": "2026-12-14",
           "summary": "Exemplu de verificare pentru solicitant. Ce duci la bancă.",
@@ -2609,7 +2615,7 @@
         }
       ],
       "datePublished": "DE_VALIDAT_UMAN",
-      "officialSourceUpdatedAt": "DE_VALIDAT_UMAN"
+      "officialSourceUpdatedAt": "2026-12-11"
     },
     {
       "id": "e-drive",
@@ -3203,7 +3209,7 @@
       "id": "competitivitate-imm-iti-centru",
       "route": "/competitivitate-imm-iti-centru",
       "contentType": "program",
-      "programId": null,
+      "programId": "competitivitate-imm-iti-centru",
       "governanceState": "public",
       "author": "FABER – Atelier de Consultanță",
       "authorRole": "Autor organizațional",
@@ -3219,7 +3225,7 @@
       "sourceVersion": "Intervenția 1.4.3, ghidul cu Corrigendum nr. 1 și clarificarea privind teritoriul ITI",
       "nextReviewAt": "2026-12-16",
       "lastMeaningfulUpdate": "2026-12-14",
-      "statusSnapshot": "Documentație publicată",
+      "statusSnapshot": "apel_deschis",
       "changelog": [
         {
           "date": "2026-12-14",
@@ -3239,7 +3245,7 @@
       "id": "fondul-de-participare-regional-bid",
       "route": "/fondul-de-participare-regional-bid",
       "contentType": "program",
-      "programId": null,
+      "programId": "fondul-de-participare-regional-bid",
       "governanceState": "public",
       "author": "FABER – Atelier de Consultanță",
       "authorRole": "Autor organizațional",
@@ -3255,7 +3261,7 @@
       "sourceVersion": "Fișa Fondului de Participare Regional pentru competitivitatea IMM",
       "nextReviewAt": "2026-12-16",
       "lastMeaningfulUpdate": "2026-12-14",
-      "statusSnapshot": "Documentație publicată",
+      "statusSnapshot": "ghid_aprobat_nedeschis",
       "changelog": [
         {
           "date": "2026-12-14",
@@ -3275,7 +3281,7 @@
       "id": "dte2-nord-vest-documentatii-tehnico-economice",
       "route": "/dte2-nord-vest-documentatii-tehnico-economice",
       "contentType": "program",
-      "programId": null,
+      "programId": "dte2-nord-vest-documentatii-tehnico-economice",
       "governanceState": "public",
       "author": "FABER – Atelier de Consultanță",
       "authorRole": "Autor organizațional",
@@ -3291,7 +3297,7 @@
       "sourceVersion": "Ghidul DTE2 actualizat prin Instrucțiunea 81 din 28 octombrie 2026",
       "nextReviewAt": "2026-12-30",
       "lastMeaningfulUpdate": "2026-12-14",
-      "statusSnapshot": "Documentație publicată",
+      "statusSnapshot": "apel_deschis",
       "changelog": [
         {
           "date": "2026-12-14",
@@ -3311,7 +3317,7 @@
       "id": "dr26-afir-irigatii",
       "route": "/dr26-afir-irigatii",
       "contentType": "program",
-      "programId": null,
+      "programId": "dr26-afir-irigatii",
       "governanceState": "public",
       "author": "FABER – Atelier de Consultanță",
       "authorRole": "Autor organizațional",
@@ -3327,7 +3333,7 @@
       "sourceVersion": "Ghidul solicitantului DR-26, varianta consultativă V01 din 10.12.2026, secțiunile 2.1–2.6 și lista documentelor",
       "nextReviewAt": "2026-12-18",
       "lastMeaningfulUpdate": "2026-12-14",
-      "statusSnapshot": "Ghid în consultare",
+      "statusSnapshot": "consultare_publica",
       "changelog": [
         {
           "date": "2026-12-14",
@@ -3341,7 +3347,7 @@
       "id": "instrumente-financiare-imm",
       "route": "/instrumente-financiare-imm",
       "contentType": "program",
-      "programId": null,
+      "programId": "instrumente-financiare-imm",
       "governanceState": "public",
       "author": "FABER – Atelier de Consultanță",
       "authorRole": "Autor organizațional",
@@ -3357,7 +3363,7 @@
       "sourceVersion": "Schema Investiții productive pentru IMM-uri finanțate prin Instrumente Financiare din 18.02.2026, art. 12, 18 și anexa 1",
       "nextReviewAt": "2026-12-21",
       "lastMeaningfulUpdate": "2026-12-14",
-      "statusSnapshot": "Schemă aprobată",
+      "statusSnapshot": "ghid_aprobat_nedeschis",
       "changelog": [
         {
           "date": "2026-12-14",
@@ -3371,7 +3377,7 @@
       "id": "pap-2-2-1-procesare-peste",
       "route": "/pap-2-2-1-procesare-peste",
       "contentType": "program",
-      "programId": null,
+      "programId": "pap-2-2-1-procesare-peste",
       "governanceState": "public",
       "author": "FABER – Atelier de Consultanță",
       "authorRole": "Autor organizațional",
@@ -3387,7 +3393,7 @@
       "sourceVersion": "Anunțul din 4 decembrie 2026 privind versiunea consultativă 3 a ghidului pentru Acțiunea 2.2.1",
       "nextReviewAt": "2026-12-15",
       "lastMeaningfulUpdate": "2026-12-14",
-      "statusSnapshot": "Ghid consultativ · versiunea 3",
+      "statusSnapshot": "calendar_estimativ",
       "changelog": [
         {
           "date": "2026-12-14",
@@ -3401,7 +3407,7 @@
       "id": "hg-486-2026-industria-prelucratoare",
       "route": "/hg-486-2026-industria-prelucratoare",
       "contentType": "program",
-      "programId": null,
+      "programId": "hg-486-2026-industria-prelucratoare",
       "governanceState": "public",
       "author": "FABER – Atelier de Consultanță",
       "authorRole": "Autor organizațional",
@@ -3417,7 +3423,7 @@
       "sourceVersion": "HG nr. 486/2026, articolele 7, 11, 15–17 și anexele 1, 3 și 4, cu modificarea din HG nr. 992/2026",
       "nextReviewAt": "2026-12-21",
       "lastMeaningfulUpdate": "2026-12-14",
-      "statusSnapshot": "Prima sesiune · termen prelungit",
+      "statusSnapshot": "apel_deschis",
       "changelog": [
         {
           "date": "2026-12-14",

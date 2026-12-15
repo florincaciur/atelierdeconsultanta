@@ -95,6 +95,8 @@ const OFFICIAL_HOST_SUFFIXES = Object.freeze([
   "mt.ro",
   "regionordest.ro",
   "regiocentru.ro",
+  "regionordvest.ro",
+  "ampeste.ro",
   "legislatie.just.ro",
   "fonduri-ue.ro",
   "commission.europa.eu"

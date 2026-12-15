@@ -74,7 +74,7 @@ ${items.slice(index, index + pageSize).join("\n")}
               <strong data-hero-program-title>${escapeHtml(first.shortName)}</strong>
               <a href="${escapeHtml(first.pageUrl)}" data-hero-program-link>Vezi condițiile</a>
             </div>
-            <p class="hero-program-instruction">Survolează o măsură sau selectează cu o atingere.</p>
+            <p class="hero-program-instruction">Alege un program pentru a vedea stadiul și condițiile.</p>
             <div id="hero-program-pages">${groups.join("\n            ")}</div>
             <div class="hero-program-pager" data-hero-program-pager role="group" aria-label="Navigare între grupurile de programe" hidden>
               <button type="button" data-hero-program-prev aria-label="Grupul anterior de programe" aria-controls="hero-program-pages" aria-disabled="true"><span aria-hidden="true">←</span></button>

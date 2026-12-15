@@ -268,8 +268,11 @@
     var select = form.elements.program_slug;
     if (!select) return;
     var params = new URLSearchParams(window.location.search);
-    if (!params.toString() && window.location.hash.length > 1) {
-      params = new URLSearchParams(window.location.hash.slice(1).replace(/^\?/, ""));
+    if (window.location.hash.length > 1) {
+      var context = new URLSearchParams(window.location.hash.slice(1).replace(/^\?/, ""));
+      ["program_slug", "program", "programSlug", "source_page", "so_result"].forEach(function (name) {
+        if (!params.has(name) && context.has(name)) params.set(name, context.get(name));
+      });
     }
     var requested = params.get("program_slug") || params.get("program") || params.get("programSlug") || "";
     var requestedSource = params.get("source_page") || "";
@@ -395,7 +398,7 @@
   setHidden("form_started_at", String(Date.now()));
   setHidden("page_url", window.location.pathname);
   prefillProgram();
-  document.addEventListener("faber:attribution-ready", syncAttribution, { once: true });
+  document.addEventListener("faber:attribution-ready", syncAttribution);
   document.addEventListener("faber:analytics-ready", syncAttribution, { once: true });
   syncAttribution();
   showOnly(stepOne, false);

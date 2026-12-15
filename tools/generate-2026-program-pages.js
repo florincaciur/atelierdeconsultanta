@@ -451,11 +451,12 @@ const PAGE_CONTENT = {
   },
   "diaspora-investeste-acasa": {
     "eyebrow": "Antreprenoriat · investiții în România",
-    "lead": "Programul aprobat combină un credit pentru investiții, garanția BID și un grant. Verifică vechimea firmei, legătura cu diaspora și contribuția înainte de discuția cu banca.",
+    "answerHeading": "Cum se aplică grantul după investiție?",
+    "lead": "Ai locuit în străinătate și vrei să investești în România? Ghidul BID din 11 decembrie 2026 prevede un credit de investiții în lei, echivalent cu 5.000–500.000 €, și un grant care poate reduce soldul creditului cu până la 200.000 €.",
     "metrics": [
       [
-        "100 mil. €",
-        "buget 2026–2029"
+        "5.000–500.000 €",
+        "credit în echivalent lei"
       ],
       [
         "max. 200.000 €",
@@ -470,14 +471,14 @@ const PAGE_CONTENT = {
         "contribuție după profil și buget"
       ]
     ],
-    "answer": "Diaspora Investește Acasă este un program aprobat, în curs de operaționalizare prin BID și băncile partenere. Sprijinul combină un credit de investiții cu un grant de maximum 60% din credit, fără a depăși 200.000 EUR. Firma trebuie să aibă mai puțin de trei ani la depunere și să îndeplinească cerințele privind asociații din diaspora. Contribuția proprie este 10% pentru proiecte de până la 400.000 EUR, respectiv 5% în cazul special pentru tineri, și 15% peste 400.000 EUR. Lista băncilor partenere este încă în pregătire.",
+    "answer": "Prin Diaspora Investește Acasă, firma solicită creditul la o bancă parteneră. Garanția BID acoperă cel mult 80% din credit. După finalizarea investiției și verificarea condițiilor, grantul poate reduce soldul cu până la 60% din valoarea creditului, în limita a 200.000 € și a plafonului de minimis disponibil.",
     "fit": [
-      "Firma are mai puțin de trei ani la data cererii și investește în România.",
+      "La semnarea contractului de finanțare, firma înregistrată în România trebuie să aibă mai puțin de trei ani de la înființare.",
       "Asociații eligibili dețin majoritatea capitalului și dovedesc cel puțin 12 luni de domiciliu/reședință în străinătate din ultimele 18 luni.",
       "Asociații majoritari și/sau administratorii au minimum nouă luni de experiență sau pregătire relevantă, inclusiv în management."
     ],
     "caution": [
-      "BID indică operaționalizarea în curs; lista băncilor partenere urmează să fie publicată.",
+      "BID selectează băncile partenere. Termenul de 31 martie 2027 se aplică instituțiilor de credit. Pentru firma ta, verifică banca participantă și data de la care primește cereri.",
       "Grantul se folosește pentru reducerea soldului creditului după investiție și verificarea condițiilor.",
       "Acordarea creditului depinde de analiza băncii; eligibilitatea programului nu garantează creditarea."
     ],
@@ -498,7 +499,7 @@ const PAGE_CONTENT = {
     "documents": [
       [
         "Identitate și legătura cu diaspora",
-        "Acte de identitate, documente privind domiciliul sau reședința în străinătate și structura viitoarei societăți."
+        "Acte de identitate, documente care acoperă lunile de reședință în străinătate, registrul asociaților și dovezi ale experienței sau ale studiilor."
       ],
       [
         "Planul de investiții",
@@ -517,18 +518,22 @@ const PAGE_CONTENT = {
       "Documentează vechimea firmei, asociații din diaspora și experiența profesională.",
       "Construiește bugetul și verifică pragul contribuției proprii.",
       "Verifică publicarea listei băncilor partenere pe pagina BID.",
-      "Depune cererea de credit la banca parteneră după operaționalizarea programului."
+      "Cere băncii analiza creditului înainte de a angaja cheltuieli și confirmă condițiile de acordare a grantului."
     ],
     "extraSources": [
       [
-        "BID — criteriile aprobate și mecanismul programului",
-        "https://www.bidromania.eu/centru-media/comunicate-de-presa/investitiile-romanilor-din-diaspora-intra-linie-dreapta-guvernul"
+        "Ghidul solicitantului și modelul de plan de afaceri (PDF)",
+        "https://www.bidromania.eu/sites/default/files/2026-12/GHID%20PROGRAM%20DIASPORA%2011.12.2026.pdf"
+      ],
+      [
+        "Activități excluse de BID (PDF)",
+        "https://www.bidromania.eu/sites/default/files/2026-08/List%C4%83%20activit%C4%83%C8%9Bi%20excluse.pdf"
       ]
     ],
     "faqs": [
       [
-        "Este deschisă depunerea?",
-        "La verificarea din 3 noiembrie 2026, BID indică programul în curs de operaționalizare. Cererile de credit vor fi primite de băncile partenere după publicarea listei și a documentelor operaționale."
+        "Pot depune cererea până la 31 martie 2027?",
+        "Această dată este termenul băncilor pentru a participa la preselecția BID. La 16 decembrie 2026, BID anunță selecția intermediarilor. Solicită băncii participante confirmarea deschiderii finanțării pentru firme."
       ],
       [
         "Grantul poate ajunge la 200.000 euro?",
@@ -540,7 +545,7 @@ const PAGE_CONTENT = {
       ],
       [
         "Pot avea deja o firmă?",
-        "Da, dacă firma are mai puțin de trei ani la data depunerii și îndeplinește cumulativ celelalte condiții."
+        "Da. La semnarea contractului de finanțare, firma înregistrată în România trebuie să aibă mai puțin de trei ani de la înființare. Asociații eligibili din diaspora trebuie să dețină majoritatea capitalului."
       ],
       [
         "Este necesar un credit?",
@@ -548,7 +553,7 @@ const PAGE_CONTENT = {
       ],
       [
         "Cât timp păstrez investiția?",
-        "Minimum trei ani de la finalizare. Se aplică și cerințe privind menținerea participației eligibile a asociaților din diaspora."
+        "Finalizează investiția în cel mult trei ani de la semnarea contractului și cel târziu la 31 decembrie 2032. Menține activele finanțate minimum trei ani după finalizare. Asociații din diaspora păstrează majoritatea timp de trei ani după finalizare, cu excepțiile din ghid pentru intrarea unor investitori."
       ]
     ],
     "comparison": {

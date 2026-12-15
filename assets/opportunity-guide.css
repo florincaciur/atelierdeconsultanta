@@ -48,3 +48,10 @@ body.opportunity-page { margin: 0; background: #f7f8f6; color: #172f40; }
 }
 
 .opportunity-page .opportunity-intro .fund-jump, .opportunity-intro a.fund-jump {color:#ffd494!important;font-weight:700;display:inline-flex;align-items:center;min-height:44px;text-decoration:underline;text-underline-offset:.2em}
+
+.opportunity-page .program-factual-status {background:#f2f7f6;border-block:1px solid #d5e4e0}
+.opportunity-page .program-factual-status__facts {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:1.3rem 2rem;margin:1.4rem 0}
+.opportunity-page .program-factual-status__facts dt {font-weight:700;color:#194e52;margin-bottom:.3rem}
+.opportunity-page .program-factual-status__facts dd {line-height:1.55;margin:0}
+.opportunity-page .program-factual-status__document {display:block;margin-top:.3rem}
+.opportunity-page .program-factual-status__source {font-size:.94rem}

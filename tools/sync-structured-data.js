@@ -35,6 +35,7 @@ const {
   graphNodes,
   hasType,
   loadPageHints,
+  sitemapRoutes,
   typesOf,
   visibleFaqItems
 } = require("./structured-data-utils");
@@ -45,6 +46,8 @@ const ROOT = path.resolve(__dirname, "..");
 const CHECK_ONLY = process.argv.includes("--check");
 const CONTENT_TYPES = new Set(["Article", "BlogPosting", "NewsArticle", "Service", "GovernmentService", "WebApplication"]);
 const PROGRAMS = loadProgramConfig().programs;
+const { isOfficialUrl } = require("./generate-status-governance-docs");
+const fundingRoutes = new Set(sitemapRoutes(ROOT, "sitemap-programs.xml"));
 const EDITORIAL = loadEditorialGovernance().byRoute;
 
 function isBrandedOrganization(node) {
@@ -169,7 +172,19 @@ function synchronizedGraph(html, route, hints) {
     ? normalizedNodes.find((node) => hasType(node, "Article") || hasType(node, "BlogPosting") || hasType(node, "NewsArticle"))
     : firstContentNode(normalizedNodes);
   const factualProgram = programForRoute(route, PROGRAMS);
-  const citations = citationGraph(canonical, hints?.citation, factualProgram);
+  const sources = [...(hints?.citation || [])];
+  if (fundingRoutes.has(route)) {
+    // Cite only official documents also linked in the visible applicant guidance.
+    const seen = new Set(sources.map(source => source.url));
+    $("#repere-solicitant a[href^='https://']").each((_, link) => {
+      const url = $(link).attr("href");
+      const name = cleanText($(link).text());
+      if (!name || !isOfficialUrl(url) || seen.has(url)) return;
+      seen.add(url);
+      sources.push({ "@type": "CreativeWork", name, url });
+    });
+  }
+  const citations = citationGraph(canonical, sources, factualProgram);
 
   const pageNode = webPageSchema({
     url: canonical,
@@ -179,6 +194,12 @@ function synchronizedGraph(html, route, hints) {
     dateModified: dates.dateModified,
     citation: citations.references
   });
+  if (fundingRoutes.has(route)) {
+    const image = $("meta[property='og:image']").attr("content");
+    if (image?.startsWith(SITE + "/assets/share/")) {
+      pageNode.primaryImageOfPage = { "@type": "ImageObject", url: image, caption: cleanText($("meta[property='og:image:alt']").attr("content") || title) };
+    }
+  }
   const measureSections = $("main section.edrive-measure[id]");
   if (measureSections.length) {
     pageNode.hasPart = measureSections.toArray().map(section => {

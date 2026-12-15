@@ -79,7 +79,7 @@ async function main(){
      if(!all){
       for(let i=0;i<heroProgramCount;i++){
        const link=page.locator('#hero [data-hero-program-item]').nth(i);
-       if(i===8) await page.locator('[data-hero-program-next]').press('Enter');
+       if(i>0 && i%8===0) await page.locator('[data-hero-program-next]').press('Enter');
        await link.focus();
        assert.equal(await link.getAttribute('aria-current'),'true',`${viewport.width}px: programul ${i+1} trebuie selectat la focus`);
       }

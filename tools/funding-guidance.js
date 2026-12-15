@@ -11,7 +11,8 @@ function formatLinks(items) {
   return "<ul>" + items.map(([label, href]) => '<li><a href="' + escapeText(href) + '">' + escapeText(label) + '</a></li>').join("") + "</ul>";
 }
 
-function formatGuidance(entry) {
+function formatGuidance(entry, route) {
+  const target = entry.contactProgram ? "/contact#program_slug=" + encodeURIComponent(entry.contactProgram) + "&amp;source_page=" + encodeURIComponent(route) : entry.offerLabel ? "/contact#source_page=" + encodeURIComponent(route) : "/contact";
   const decision = entry.decision ? '<div class="decision-guide"' + (entry.decisionAnchor ? ' id="' + escapeText(entry.decisionAnchor) + '"' : '') + '><h3>' + escapeText(entry.decision[0]) +
     '</h3><p>' + escapeText(entry.decision[1]) + '</p></div>' : '';
   const table = entry.table;
@@ -28,7 +29,7 @@ function formatGuidance(entry) {
   const services = entry.services ? '<section id="servicii-faber" aria-labelledby="titlu-servicii-faber"><h3 id="titlu-servicii-faber">Servicii FABER pentru acest program</h3>' +
     Object.entries(entry.services).map(([name, description]) =>
       '<details><summary>' + escapeText(name) + '</summary><p>' + escapeText(description) + '</p></details>').join('') +
-    '<ul><li><a href="/contact" data-analytics-event="cta_click" data-analytics-cta-id="program_offer">Solicită o ofertă prin formular</a></li>' +
+    '<ul><li><a href="' + target + '" data-analytics-event="cta_click" data-analytics-cta-id="program_offer">' + escapeText(entry.offerLabel || "Solicită o ofertă prin formular") + '</a></li>' +
     '<li><a href="/contact" data-whatsapp-dialog-open aria-haspopup="dialog" aria-controls="eligibility-whatsapp-dialog">Discută pe WhatsApp</a></li></ul></section>' : '';
   return '<section class="funding-guidance" id="repere-solicitant" aria-labelledby="repere-solicitant-titlu"><h2 id="repere-solicitant-titlu">' +
     escapeText(entry.question) + '</h2><p>' + escapeText(entry.answer) + '</p>' + decision +
@@ -56,7 +57,7 @@ function syncGuidance(html, route) {
   const position = existing || hero[0] || heading[0];
   if (!position?.sourceCodeLocation?.endTag) throw new Error("Titlu sau secțiune absentă pe " + route);
   const end = position.sourceCodeLocation.endOffset;
-  replace(existing ? position.sourceCodeLocation.startOffset : end, end, formatGuidance(entry));
+  replace(existing ? position.sourceCodeLocation.startOffset : end, end, formatGuidance(entry, route));
   if (entry.heading && heading.text().trim() !== entry.heading) {
     const location = heading[0].sourceCodeLocation;
     replace(location.startTag.endOffset, location.endTag.startOffset, escapeText(entry.heading));

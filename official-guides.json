@@ -233,7 +233,7 @@
     "institution": "Ministerul Transporturilor și Infrastructurii",
     "documentType": "ordin de lansare și calendar de depunere",
     "url": "https://fonduri.mt.ro/documente-si-publicatii/finantari-fm/scheme-de-ajutor-de-stat/schema-de-ajutor-de-stat-5/apeluri-de-proiecte",
-    "accessedAt": "2026-11-29",
+    "accessedAt": "2026-12-14",
     "note": "Lansarea apelului Submăsurii 3 a fost aprobată prin OMTI nr. 1.218/2026. Ghidul final este aprobat prin OMTI nr. 1.207/2026.",
     "programIds": [
       "e-move-ro"
@@ -442,14 +442,14 @@
     "programIds": [
       "diaspora-investeste-acasa"
     ],
-    "name": "Condițiile programului și stadiul operaționalizării publicate de BID, verificate la 06.09.2026",
-    "title": "Condițiile programului și stadiul operaționalizării publicate de BID, verificate la 06.09.2026",
+    "name": "Ghidul BID din 11 decembrie 2026 și anunțul de preselecție a băncilor partenere",
+    "title": "Ghidul BID din 11 decembrie 2026 și anunțul de preselecție a băncilor partenere",
     "institution": "Banca de Investiții și Dezvoltare (BID)",
     "url": "https://www.bidromania.eu/produse/garantii/diaspora-investeste-acasa",
-    "accessedAt": "2026-11-29",
+    "accessedAt": "2026-12-16",
     "programStatus": "ghid_aprobat_nedeschis",
-    "statusLabel": "Program aprobat – în curs de operaționalizare la BID",
-    "verifiedAt": "2026-11-29",
+    "statusLabel": "Ghid publicat · preselecția băncilor",
+    "verifiedAt": "2026-12-16",
     "isPrimaryFor": "diaspora-investeste-acasa",
     "sourceOfTruth": "config/seo-programs.json#programs"
   },
@@ -623,7 +623,7 @@
     "institution": "ADR Centru",
     "documentType": "ghid final PDF",
     "url": "https://www.regiocentru.ro/actiuni/2-2-intreprinderi-digitale-pentru-o-economie-avansata-apel-2/",
-    "accessedAt": "2026-11-29",
+    "accessedAt": "2026-12-14",
     "note": "Anexele și actualizările sunt publicate de ADR Centru pe pagina apelului.",
     "programIds": [
       "digitalizare-imm-regiunea-centru-apel-2"
@@ -667,5 +667,134 @@
     "isPrimaryFor": "sme-eco-tech",
     "sourceOfTruth": "config/seo-programs.json#programs",
     "syncFromProgramRegistry": false
+  },
+  "diaspora-bid-ghid-20261211": {
+    "name": "Ghidul BID din 11 decembrie 2026",
+    "title": "Ghidul BID din 11 decembrie 2026",
+    "url": "https://www.bidromania.eu/sites/default/files/2026-12/GHID%20PROGRAM%20DIASPORA%2011.12.2026.pdf",
+    "institution": "Banca de Investiții și Dezvoltare (BID)",
+    "verifiedAt": "2026-12-16",
+    "accessedAt": "2026-12-16",
+    "syncFromProgramRegistry": false,
+    "programIds": [
+      "diaspora-investeste-acasa"
+    ]
+  },
+  "diaspora-bid-excluderi": {
+    "name": "Lista activităților excluse",
+    "title": "Lista activităților excluse",
+    "url": "https://www.bidromania.eu/sites/default/files/2026-08/List%C4%83%20activit%C4%83%C8%9Bi%20excluse.pdf",
+    "institution": "Banca de Investiții și Dezvoltare (BID)",
+    "verifiedAt": "2026-12-16",
+    "accessedAt": "2026-12-16",
+    "syncFromProgramRegistry": false,
+    "programIds": [
+      "diaspora-investeste-acasa"
+    ]
+  },
+  "dr26-afir-irigatii": {
+    "programIds": [
+      "dr26-afir-irigatii"
+    ],
+    "name": "Ghidul solicitantului DR-26, varianta consultativă V01 din 10.12.2026, secțiunile 2.1–2.6 și lista documentelor",
+    "title": "Ghidul solicitantului DR-26, varianta consultativă V01 din 10.12.2026, secțiunile 2.1–2.6 și lista documentelor",
+    "institution": "AFIR",
+    "url": "https://www.afir.ro/comunicare/utile/dezbatere-publica/",
+    "accessedAt": "2026-12-14",
+    "verifiedAt": "2026-12-14",
+    "programStatus": "consultare_publica",
+    "statusLabel": "Ghid consultativ AFIR",
+    "isPrimaryFor": "dr26-afir-irigatii",
+    "sourceOfTruth": "config/seo-programs.json#programs"
+  },
+  "instrumente-financiare-imm": {
+    "programIds": [
+      "instrumente-financiare-imm"
+    ],
+    "name": "Schema Investiții productive pentru IMM-uri finanțate prin Instrumente Financiare din 18.02.2026, art. 12, 18 și anexa 1",
+    "title": "Schema Investiții productive pentru IMM-uri finanțate prin Instrumente Financiare din 18.02.2026, art. 12, 18 și anexa 1",
+    "institution": "Banca de Investiții și Dezvoltare",
+    "url": "https://www.bidromania.eu/produse/credite/fondul-de-participare-regional",
+    "accessedAt": "2026-12-14",
+    "verifiedAt": "2026-12-14",
+    "programStatus": "ghid_aprobat_nedeschis",
+    "statusLabel": "Schemă aprobată",
+    "isPrimaryFor": "instrumente-financiare-imm",
+    "sourceOfTruth": "config/seo-programs.json#programs"
+  },
+  "pap-2-2-1-procesare-peste": {
+    "programIds": [
+      "pap-2-2-1-procesare-peste"
+    ],
+    "name": "Anunțul din 4 decembrie 2026 privind versiunea consultativă 3 a ghidului pentru Acțiunea 2.2.1",
+    "title": "Anunțul din 4 decembrie 2026 privind versiunea consultativă 3 a ghidului pentru Acțiunea 2.2.1",
+    "institution": "DGP AM POPAM",
+    "url": "https://ampeste.ro/informari/1835-dgp-am-popam-anunta-publicarea-varianta-consultativa-versiunea-3-a-ghidului-pentru-actiunea-2-2-1-prelucrarea-procesarea-produselor-pescaresti-si-de-acvacultura.html",
+    "accessedAt": "2026-12-14",
+    "verifiedAt": "2026-12-14",
+    "programStatus": "calendar_estimativ",
+    "statusLabel": "Consultare încheiată",
+    "isPrimaryFor": "pap-2-2-1-procesare-peste",
+    "sourceOfTruth": "config/seo-programs.json#programs"
+  },
+  "hg-486-2026-industria-prelucratoare": {
+    "programIds": [
+      "hg-486-2026-industria-prelucratoare"
+    ],
+    "name": "HG nr. 486/2026, articolele 7, 11, 15–17 și anexele 1, 3 și 4, cu modificarea din HG nr. 992/2026",
+    "title": "HG nr. 486/2026, articolele 7, 11, 15–17 și anexele 1, 3 și 4, cu modificarea din HG nr. 992/2026",
+    "institution": "Ministerul Finanțelor",
+    "url": "https://mfinante.gov.ro/domenii/ajutor-de-stat/anunturi-ajutor-de-stat",
+    "accessedAt": "2026-12-14",
+    "verifiedAt": "2026-12-14",
+    "programStatus": "apel_deschis",
+    "statusLabel": "Depunere până la 21 decembrie 2026",
+    "isPrimaryFor": "hg-486-2026-industria-prelucratoare",
+    "sourceOfTruth": "config/seo-programs.json#programs"
+  },
+  "competitivitate-imm-iti-centru": {
+    "programIds": [
+      "competitivitate-imm-iti-centru"
+    ],
+    "name": "Intervenția 1.4.3, ghidul cu Corrigendum nr. 1 și clarificarea privind teritoriul ITI",
+    "title": "Intervenția 1.4.3, ghidul cu Corrigendum nr. 1 și clarificarea privind teritoriul ITI",
+    "institution": "ADR Centru",
+    "url": "https://www.regiocentru.ro/actiuni/1-4-3-cresterea-competitivitatii-imm-din-cadrul-iti/",
+    "accessedAt": "2026-12-02",
+    "verifiedAt": "2026-12-02",
+    "programStatus": "apel_deschis",
+    "statusLabel": "Termen în ghid · 16 decembrie 2026, ora 12.00",
+    "isPrimaryFor": "competitivitate-imm-iti-centru",
+    "sourceOfTruth": "config/seo-programs.json#programs"
+  },
+  "dte2-nord-vest-documentatii-tehnico-economice": {
+    "programIds": [
+      "dte2-nord-vest-documentatii-tehnico-economice"
+    ],
+    "name": "Ghidul DTE2 actualizat prin Instrucțiunea 81 din 28 octombrie 2026",
+    "title": "Ghidul DTE2 actualizat prin Instrucțiunea 81 din 28 octombrie 2026",
+    "institution": "ADR Nord-Vest",
+    "url": "https://regionordvest.ro/dte2-sprijin-pentru-pregatirea-documentatiilor-tehnico-economice-pentru-proiecte-care-vizeaza-urmatoarea-perioada-de-programare/",
+    "accessedAt": "2026-12-02",
+    "verifiedAt": "2026-12-02",
+    "programStatus": "apel_deschis",
+    "statusLabel": "Depunere până la 29 ianuarie 2027",
+    "isPrimaryFor": "dte2-nord-vest-documentatii-tehnico-economice",
+    "sourceOfTruth": "config/seo-programs.json#programs"
+  },
+  "fondul-de-participare-regional-bid": {
+    "programIds": [
+      "fondul-de-participare-regional-bid"
+    ],
+    "name": "Fișa Fondului de Participare Regional pentru competitivitatea IMM",
+    "title": "Fișa Fondului de Participare Regional pentru competitivitatea IMM",
+    "institution": "Banca de Investiții și Dezvoltare",
+    "url": "https://www.bidromania.eu/produse/credite/fondul-de-participare-regional",
+    "accessedAt": "2026-12-02",
+    "verifiedAt": "2026-12-02",
+    "programStatus": "ghid_aprobat_nedeschis",
+    "statusLabel": "Finanțare prin intermediari",
+    "isPrimaryFor": "fondul-de-participare-regional-bid",
+    "sourceOfTruth": "config/seo-programs.json#programs"
   }
 }

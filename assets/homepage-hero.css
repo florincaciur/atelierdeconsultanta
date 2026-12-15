@@ -230,6 +230,31 @@
   cursor: default;
 }
 
+#hero.im-hero .hero-program-pager {
+  color: #d7e2ef;
+  font-weight: 600;
+}
+
+#hero.im-hero .hero-program-pager button {
+  background: #244666;
+  color: #fff;
+  border-color: #9eb4ca;
+}
+
+#hero.im-hero .hero-program-pager button[aria-disabled="true"] {
+  opacity: 1;
+  background: transparent;
+  color: #a7bbcf;
+  border-color: #6886a2;
+}
+
+#hero.im-hero .hero-program-pager button[aria-disabled="false"]:is(:hover, :focus-visible) {
+  color: #102a46;
+  background: #ffcb8a;
+  border-color: #ffcb8a;
+  outline-color: #ffcb8a;
+}
+
 .hero-program-pager button:focus-visible {
   outline: 2px solid currentColor;
   outline-offset: 2px;

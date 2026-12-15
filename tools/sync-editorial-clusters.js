@@ -229,6 +229,15 @@ function syncPage(page) {
   const robots = $("meta[name='robots']").first().attr("content") || "";
   if (/noindex/i.test(robots)) throw new Error(`${page.route}: pagina marcată pentru randare este noindex`);
 
+  // Catalogul partajează pagina cu secțiuni editoriale, metadate și navigare gestionate separat.
+  if (page.route === "/fonduri-europene" && $("#repere-solicitant").length && $(".funding-overview").length) {
+    const document = cheerio.load(before, { sourceCodeLocationInfo: true });
+    const { startOffset, endOffset } = document(".funding-overview")[0].sourceCodeLocation;
+    const cards = renderFundingOverview(page);
+    const after = before.slice(0, startOffset) + (before.includes("\r\n") ? cards.replace(/\n/g, "\r\n") : cards) + before.slice(endOffset);
+    if (!CHECK_ONLY && before !== after) fs.writeFileSync(file, after, "utf8");
+    return { file: page.file, changed: before !== after };
+  }
   $("title").first().text(page.title);
   setMeta($, "meta[name='description']", page.description, { name: "description" });
   const socialTitle = page.ogTitle || page.title;

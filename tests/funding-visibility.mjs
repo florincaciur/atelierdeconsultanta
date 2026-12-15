@@ -1,0 +1,50 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import { createRequire } from 'node:module';
+import path from 'node:path';
+const require = createRequire(import.meta.url);
+const {load} = require('cheerio');
+const {sitemapRoutes, fileForRoute} = require('../tools/structured-data-utils');
+const root = path.resolve(import.meta.dirname, '..');
+const routes = sitemapRoutes(root, 'sitemap-programs.xml');
+const read = route => load(fs.readFileSync(fileForRoute(root, route), 'utf8'));
+const contact = read('/contact');
+const overview = read('/');
+const fields = ['title', 'description', 'h1', 'image', 'question', 'action'];
+const seen = Object.fromEntries(fields.map(key => [key, new Set()]));
+for (const route of routes) {
+  const $ = read(route);
+  const title = $('head > title').text().trim();
+  const description = $('meta[name=description]').attr('content');
+  const h1 = $('h1').text().trim();
+  const image = $('meta[property="og:image"]').attr('content');
+  const question = $('#repere-solicitant :is(h2,h3)').first().text().trim();
+  const link = $('main a[data-analytics-cta-id="program_offer"]');
+  const action = link.text().trim();
+  for (const [key,value] of Object.entries({title, description, h1, image, question, action})) {
+    assert(value && !seen[key].has(value), route + ' missing or duplicate ' + key);
+    seen[key].add(value);
+  }
+  assert.equal($('h1').length, 1, route);
+  assert(fs.existsSync(path.join(root, new URL(image).pathname)), route);
+  const graph = JSON.parse($('script[type="application/ld+json"]').first().html())['@graph'];
+  const web = graph.find(node => node['@type'] === 'WebPage');
+  assert.equal(web.primaryImageOfPage.url, image, route);
+  assert(web.citation?.length, route + ' source');
+  const sources = new Set($('main a[href]').map((_,a) => $(a).attr('href')).get());
+  for (const ref of web.citation) {
+    const node = graph.find(n => n['@id'] === ref['@id']) || graph.find(n => n.subjectOf?.['@id'] === ref['@id'])?.subjectOf;
+    assert(node?.url && sources.has(node.url), route + ' invisible citation ' + ref['@id']);
+  }
+  assert.equal(link.length, 1, route);
+  const target = new URL(link.attr('href'), web.url);
+  assert.equal(target.pathname, '/contact');
+  const params = new URLSearchParams(target.hash.slice(1));
+  assert.equal(params.get('source_page'), route);
+  if (route !== '/fonduri-regionale') {
+    const id = params.get('program_slug');
+    assert(id, route);
+    for (const doc of [contact, overview]) assert.equal(doc('#contact-program option[value="' + id + '"]').length, 1, route);
+  }
+}
+console.log('PASS ' + routes.length + ' funding routes: distinct metadata, questions, source links, social cards and contact targets.');

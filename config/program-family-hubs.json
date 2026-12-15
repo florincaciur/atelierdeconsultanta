@@ -40,7 +40,7 @@
       "route": "/afir",
       "label": "AFIR & agricultură",
       "h1": "Programe AFIR și finanțări pentru agricultură",
-      "intro": "Acest hub este destinat fermierilor, cooperativelor și întreprinderilor agroalimentare care caută o intervenție potrivită investiției lor. Compară direct programele după tipul solicitantului, aria vizată, investiție și stadiul oficial al apelului. Cardurile afișează numai informații susținute de registrul verificat; pentru încadrarea finală trebuie confruntate documentele exploatației, ghidul și anexele programului ales.",
+      "intro": "Pentru o investiție agricolă, pornește de la dimensiunea fermei, sectorul de producție și lucrările pe care vrei să le faci. DR-26 privește sistemele locale de irigații. Pentru o fermă mică sau o exploatație preluată de un tânăr fermier, verifică separat condițiile DR-14 și DR-12. Consultă stadiul fiecărei sesiuni înainte de a cere oferte.",
       "howToChoose": [
         "Pornește de la forma solicitantului și documentele exploatației, nu de la valoarea finanțării.",
         "Compară investiția cu obiectivele intervenției și cu dimensiunea economică documentabilă.",
@@ -88,7 +88,7 @@
       "route": "/fonduri-regionale",
       "label": "Regional / ADR",
       "h1": "Programe regionale și apeluri ADR",
-      "intro": "Hub-ul se adresează companiilor și organizațiilor care pregătesc investiții legate de o anumită regiune de dezvoltare. Filtrele separă apelurile după solicitant, regiune, investiție și stadiul verificat. Nu există un calendar sau un set unic de condiții pentru toate ADR-urile, de aceea fiecare card conduce la pagina programului, unde trebuie confirmate ghidul, localizarea și documentele aplicabile.",
+      "intro": "Alege județul în care vei realiza investiția, apoi verifică localitatea și activitatea eligibilă. În Regiunea Centru, codul apelului pentru IMM depinde de teritoriul ITI. Pentru un credit regional, verifică intermediarul, contribuția proprie și condițiile de reducere a împrumutului. Dacă ai un proiect în Nord-Vest, verifică separat documentațiile tehnico-economice finanțate prin DTE2.",
       "howToChoose": [
         "Identifică regiunea și locul de implementare înainte de a compara apelurile.",
         "Verifică dimensiunea întreprinderii, codul CAEN și dreptul asupra spațiului propus.",
@@ -140,7 +140,7 @@
       "route": "/fonduri-europene-digitalizare",
       "label": "Digitalizare & inovare",
       "h1": "Programe pentru digitalizare și inovare",
-      "intro": "Acest hub ajută IMM-urile și organizațiile care analizează investiții în software, echipamente digitale, securitate, cercetare sau inovare. Programele pot fi filtrate după solicitant, acoperire, tipul investiției și statusul documentat. O listă de achiziții nu dovedește singură transformarea digitală: pagina programului trebuie folosită pentru a verifica obiectivele, activitatea eligibilă, indicatorii și versiunea oficială a sursei.",
+      "intro": "Ce vrei să schimbi în activitatea firmei prin digitalizare? Dacă introduci un sistem ERP, descrie procesele, utilizatorii și datele pe care le vei transfera. Dacă dezvolți un produs TIC, explică elementul de noutate și cum îl vei testa. Verifică apoi regiunea, codul CAEN, cheltuielile eligibile și indicatorii ceruți prin ghid.",
       "howToChoose": [
         "Definește problema operațională și rezultatul măsurabil înainte de lista de echipamente sau licențe.",
         "Verifică activitatea eligibilă, dimensiunea întreprinderii și legătura investiției cu fluxurile existente.",
@@ -192,7 +192,7 @@
       "route": "/finantari-panouri-fotovoltaice",
       "label": "Energie",
       "h1": "Finanțări pentru energie și eficiență energetică",
-      "intro": "Hub-ul este pentru companii, ferme și instituții care evaluează investiții în autoconsum, producție regenerabilă, eficiență energetică sau mobilitate cu emisii reduse. Filtrele folosesc clasificarea și statusul din registrul verificat. Înainte de selectarea programului trebuie corelate consumul, amplasamentul, soluția tehnică, avizele, racordarea și capacitatea financiară; o ofertă comercială nu înlocuiește condițiile apelului oficial.",
+      "intro": "Pornește de la facturile de energie, profilul de consum și amplasamentul investiției. Pentru panouri fotovoltaice, compară producția estimată cu energia utilizată la locul de consum. Pentru o baterie, verifică dacă apelul cere o centrală existentă. Dacă investiția include stații de încărcare, caută condițiile privind accesul public, puterea și racordarea la rețea.",
       "howToChoose": [
         "Separă autoconsumul de producția pentru vânzare și documentează profilul real de consum.",
         "Verifică amplasamentul, drepturile, racordarea și avizele înainte de dimensionarea finală.",
@@ -255,7 +255,7 @@
       "route": "/fonduri-europene-imm",
       "label": "Antreprenoriat & GAL",
       "h1": "Programe pentru antreprenoriat și inițiative GAL",
-      "intro": "Acest hub este pentru antreprenori, microîntreprinderi și inițiative locale care compară programe de pornire, dezvoltare sau finanțare prin GAL. Filtrele arată numai programele publicabile și permit separarea solicitantului, teritoriului, investiției și statusului. Alegerea nu se face după denumirea programului: trebuie verificate vechimea firmei, activitatea, localizarea, strategia GAL, contribuția proprie și documentul oficial curent.",
+      "intro": "Alegi finanțarea în funcție de activitatea firmei, vechime și locul investiției. Pentru o firmă înființată de români din diaspora, verifică întâi condițiile BID. Pentru o linie de procesare a peștelui, consultă ghidul PAP 2.2.1. Pentru produse industriale cu deficit comercial, verifică anexa la HG 486/2026 și pragul minim al investiției.",
       "howToChoose": [
         "Stabilește dacă proiectul pornește o activitate, dezvoltă o firmă existentă sau răspunde unei strategii GAL.",
         "Verifică localizarea, vechimea solicitantului, activitatea și condițiile de menținere.",

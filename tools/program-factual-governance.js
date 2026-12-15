@@ -638,8 +638,8 @@ function renderProgramFactualStatus(program, options = {}) {
   <p data-aeo-primary-answer="" data-aeo-direct-answer="" data-answer-field="status"><strong>Statut:</strong> ${escapeHtml(statusStatement(program))} ${escapeHtml(program.editorialDisclaimer || "")}</p>
   <dl class="program-factual-status__facts" aria-label="Cine poate aplica, finanțare, contribuție, termen și data verificării">
     <div data-answer-field="applicant"><dt>Cine poate aplica</dt><dd>${escapeHtml(applicantSummaryText(program))}${eligibilitySource}</dd></div>
-    <div data-answer-field="grant"><dt>Valoarea finanțării</dt><dd${program.grantSummary ? " data-program-grant=\"\"" : ""}>${escapeHtml(grant)}</dd></div>
-    <div data-answer-field="contribution"><dt>Intensitatea ajutorului și contribuția proprie</dt><dd${program.cofinancingSummary ? " data-program-contribution=\"\"" : ""}>${escapeHtml(contribution)}${fundingSource}</dd></div>
+    ${options.mode === "opportunity" && !summaryHasValues(program.grantSummary) ? "" : `<div data-answer-field="grant"><dt>Valoarea finanțării</dt><dd${program.grantSummary ? " data-program-grant=\"\"" : ""}>${escapeHtml(grant)}</dd></div>`}
+    ${options.mode === "opportunity" && !summaryHasValues(program.cofinancingSummary) ? "" : `<div data-answer-field="contribution"><dt>Intensitatea ajutorului și contribuția proprie</dt><dd${program.cofinancingSummary ? " data-program-contribution=\"\"" : ""}>${escapeHtml(contribution)}${fundingSource}</dd></div>`}
     <div data-answer-field="deadline"><dt${program.presentation?.calendar?.components?.length ? ` id="${escapeHtml(program.id)}-termene"` : ""}>Depunere</dt><dd>${applicationMarkup}${deadlineSource}</dd></div>
     <div data-answer-field="verifiedAt"><dt>Sursă verificată la</dt><dd><time datetime="${escapeHtml(program.verifiedAt)}">${escapeHtml(formatDateRo(program.verifiedAt))}</time></dd></div>
   </dl>

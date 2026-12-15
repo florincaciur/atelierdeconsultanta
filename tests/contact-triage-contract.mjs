@@ -279,7 +279,14 @@ async function verifyBrowserFlow() {
     assert.equal(await page.inputValue("#contact-program"), "dr12-afir", "program fragment must prefill registry option");
     assert.equal(await page.inputValue('[name="source_page"]'), "/dr12-afir");
     assert.equal(await page.inputValue('[name="calculator_so_result"]'), "12345");
+    assert.equal(await page.inputValue('[name="utm_source"]'), "", "no source before permission");
+    await page.click('#masurare-faber [data-choice="granted"]');
     assert.equal(await page.inputValue('[name="utm_source"]'), "chatgpt.com", "raw ChatGPT UTM must be retained for CRM");
+    await page.click('.faber-cookie-control');
+    await page.click('#masurare-faber [data-choice="denied"]');
+    assert.equal(await page.inputValue('[name="utm_source"]'), "", "remove attribution on withdrawal");
+    await page.click('.faber-cookie-control');
+    await page.click('#masurare-faber [data-choice="granted"]');
     assert.equal(await page.inputValue('[name="source_channel"]'), "chatgpt", "analytics channel must be normalized");
     assert.equal(await page.inputValue('[name="program_family"]'), "afir-agricultura");
     await page.reload({ waitUntil: "domcontentloaded" });
@@ -346,6 +353,7 @@ async function verifyBrowserFlow() {
     const centruCtaIds = new Set();
     for (const selector of [".program-hero__actions .program-button--primary", ".program-final-cta .program-button--primary"]) {
       await centru.goto(baseUrl + CENTRU_ROUTE + "?utm_source=chatgpt.com&utm_medium=referral", { waitUntil: "load" });
+      if (await centru.locator("#masurare-faber").isVisible()) await centru.click('#masurare-faber [data-choice="granted"]');
       await centru.locator(selector).click();
       await centru.waitForURL(url => url.pathname === "/contact");
       await centru.waitForFunction(() => document.querySelector("#contact-triage-form")?.classList.contains("contact-triage--enhanced"));

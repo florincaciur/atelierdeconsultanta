@@ -54,7 +54,7 @@ function main() {
    // Analytics and long-form generators may decorate the HTML with attributes.
    // Validate the content and destinations without rejecting those enrichments.
    const $=cheerio.load(before);
-   const inMainArticle=$('main > article.panel > .search-quality').length===1;
+   const inMainArticle=$('main > article.panel > .search-quality, main > .container > article.panel > .search-quality').length===1;
    if(!inMainArticle||semantic(current)!==semantic(content)||!before.includes('/assets/search-quality.css'))changed++;
    continue;
   }
@@ -65,7 +65,7 @@ function main() {
   // AEO answers contain nested <article> elements. Resolve the outer content
   // article structurally, otherwise a later AEO sync removes the service block.
   const $=cheerio.load(after,{sourceCodeLocationInfo:true});
-  const end=$('main > article.panel').first().get(0)?.sourceCodeLocation?.endTag?.startOffset;
+  const end=$('main > article.panel, main > .container > article.panel').first().get(0)?.sourceCodeLocation?.endTag?.startOffset;
   if(!Number.isInteger(end))throw new Error(`${route}: main article missing`);
   after=after.slice(0,end).trimEnd()+block+after.slice(end);
   if(!after.includes('/assets/search-quality.css'))after=after.replace('</head>','  <link rel="stylesheet" href="/assets/search-quality.css?v=20261105">\n</head>');

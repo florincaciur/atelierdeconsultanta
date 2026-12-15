@@ -61,7 +61,9 @@
         "Cod MySMIS",
         "#repere-solicitant"
       ]
-    ]
+    ],
+    "contactProgram": "e-move-ro",
+    "offerLabel": "Verifică amplasamentul stațiilor pentru Submăsura 3"
   },
   "/digitalizare-imm-regiunea-centru-apel-2": {
     "question": "Cum verific versiunea ghidului, eligibilitatea firmei și bugetul digital?",
@@ -124,7 +126,9 @@
     "decision": [
       "Licență ERP în bugetul PRC/1059",
       "În exemplul unei firme de distribuție, urmărește aceeași activitate CAEN în cerere și în fluxul de comenzi. Evidențiază separat licențele, configurarea și instruirea. Păstrează raportul cu durata procesării înainte și după instalare și verifică indicatorul în ghidul versiunea 2 și în Corrigendum 1."
-    ]
+    ],
+    "contactProgram": "digitalizare-imm-regiunea-centru-apel-2",
+    "offerLabel": "Verifică eligibilitatea proiectului de digitalizare în Centru"
   },
   "/sme-eco-tech": {
     "question": "Cum verific aportul finanțat prin credit și investiția eligibilă înainte de solicitare?",
@@ -187,7 +191,9 @@
     "decision": [
       "Bugetul prezentat băncii",
       "Exemplu cu 668.100 lei eligibili, 267.240 lei grant și 400.860 lei credit. Dacă firma plătește separat TVA de 140.301 lei, calculată ipotetic la 21%, necesarul brut ajunge la 808.401 lei. Verifică regimul TVA, codul CAEN și economia de energie estimată în kWh/an față de consumul documentat."
-    ]
+    ],
+    "contactProgram": "sme-eco-tech",
+    "offerLabel": "Cere calculul grantului și al creditului SME Eco-Tech"
   },
   "/start-up-nation-2026": {
     "question": "Ce etapă se aplică persoanei înscrise la curs și ce etapă firmei?",
@@ -253,7 +259,9 @@
     "decision": [
       "Cursant sau firmă înființată",
       "Pentru curs, verifică înscrierea și confirmarea locului în platformă. După absolvire, compară datele din certificat, actele societății și activitatea CAEN din proiect. Păstrează separat calendarul cererii de finanțare pentru firmă."
-    ]
+    ],
+    "contactProgram": "start-up-nation",
+    "offerLabel": "Verifică etapa în care se află firma ta"
   },
   "/e-drive": {
     "question": "Ce măsură verific pentru flota mea și ce documente pregătesc?",
@@ -337,7 +345,9 @@
           "Documentele operatorului și oferta pe vehicul"
         ]
       ]
-    }
+    },
+    "contactProgram": "e-drive",
+    "offerLabel": "Verifică măsura e-DRIVE potrivită flotei tale"
   },
   "/calendar-fonduri-europene": {
     "question": "Ce termene urmează pentru proiecte, cursuri și consultări?",
@@ -511,7 +521,9 @@
         "Exemplu și acte",
         "#repere-solicitant"
       ]
-    ]
+    ],
+    "contactProgram": "digitalizare-imm",
+    "offerLabel": "Solicită verificarea dosarului de digitalizare"
   },
   "/dr12-afir": {
     "question": "Cum verific încadrarea pe componentă și ce documente justifică investiția după închiderea sesiunii?",
@@ -606,7 +618,9 @@
           "Recipisă și extras din registrul exploatației"
         ]
       ]
-    }
+    },
+    "contactProgram": "dr12-afir",
+    "offerLabel": "Cere verificarea punctajului DR-12"
   },
   "/dr14": {
     "question": "Cum verific dimensiunea economică și documentele pentru o fermă mică?",
@@ -680,7 +694,9 @@
         "Dosar depus",
         "#repere-solicitant"
       ]
-    ]
+    ],
+    "contactProgram": "dr14-afir",
+    "offerLabel": "Cere verificarea dimensiunii economice a fermei"
   },
   "/pro-infra": {
     "question": "Ce date despre utilaj și consum sunt necesare înainte de pregătirea dosarului?",
@@ -727,7 +743,9 @@
         "Exemplu și acte",
         "#repere-solicitant"
       ]
-    ]
+    ],
+    "contactProgram": "pro-infra",
+    "offerLabel": "Discută investiția industrială și auditul energetic"
   },
   "/afir-autoconsum-agroalimentar": {
     "question": "Ce măsurători folosește proiectantul pentru a compara autoconsumul cu varianta cu stocare?",
@@ -773,7 +791,9 @@
     "decision": [
       "Ce compari la contractare",
       "După raportul AFIR, verifică puterea din proiectul selectat și avizul de racordare. Dacă într-o oră ferma consumă 80 kWh și produce 105 kWh, poate folosi direct 80 kWh. Cei 25 kWh rămași se evidențiază separat în bilanț."
-    ]
+    ],
+    "contactProgram": "afir-energie-autoconsum",
+    "offerLabel": "Solicită analiza consumului fermei"
   },
   "/apeluri-gal": {
     "question": "Cum aflu GAL-ul și intervenția aplicabilă localității proiectului?",
@@ -831,7 +851,9 @@
         "Verifică localitatea",
         "#alegere-gal"
       ]
-    ]
+    ],
+    "contactProgram": "apeluri-gal",
+    "offerLabel": "Identifică intervenția GAL pentru comuna ta"
   },
   "/autoconsum-public-fotovoltaice-institutii-publice": {
     "question": "Ce pregătește instituția pentru un SF de producție fotovoltaică și stocare integrată?",
@@ -885,19 +907,25 @@
     "decision": [
       "Clădire publică și centrală nouă",
       "Pregătește actul asupra clădirii, identificatorul punctului de consum și facturile instituției pentru același loc. Dacă panourile funcționează deja și cumperi doar o baterie, consultă condițiile pentru stocare la o centrală existentă."
-    ]
+    ],
+    "contactProgram": "autoconsum-institutii-publice",
+    "offerLabel": "Cere analiza consumului instituției"
   },
   "/diaspora-investeste-acasa": {
-    "question": "Ce documente susțin planul firmei și ce decide finanțatorul?",
-    "answer": "Pentru Diaspora Investește Acasă, verifică la BID dacă a fost publicată lista băncilor partenere. Banca analizează capacitatea de rambursare și decide acordarea creditului de investiții. Garanția acoperă o parte a riscului de credit. Grantul este componenta nerambursabilă administrată prin BID, în condițiile programului.",
+    "question": "Când pot solicita finanțarea la bancă?",
+    "answer": "BID selectează băncile partenere. Termenul de 31 martie 2027 se aplică instituțiilor de credit. Pentru firma ta, verifică banca participantă și data de la care primește cereri.",
     "links": [
+      [
+        "Ghidul solicitantului și modelul de plan de afaceri (PDF)",
+        "https://www.bidromania.eu/sites/default/files/2026-12/GHID%20PROGRAM%20DIASPORA%2011.12.2026.pdf"
+      ],
+      [
+        "Activități excluse de BID (PDF)",
+        "https://www.bidromania.eu/sites/default/files/2026-08/List%C4%83%20activit%C4%83%C8%9Bi%20excluse.pdf"
+      ],
       [
         "BID · criterii, grant, garanție și preselecția băncilor",
         "https://www.bidromania.eu/produse/garantii/diaspora-investeste-acasa"
-      ],
-      [
-        "BID — criteriile aprobate și mecanismul programului",
-        "https://www.bidromania.eu/centru-media/comunicate-de-presa/investitiile-romanilor-din-diaspora-intra-linie-dreapta-guvernul"
       ],
       [
         "Programe pentru antreprenoriat și inițiative GAL",
@@ -912,15 +940,15 @@
         "/metodologie-verificare-eligibilitate"
       ]
     ],
-    "example": "Pregătește actele firmei, dovada legăturii cu diaspora, ofertele și sursele contribuției proprii. FABER poate construi un plan de afaceri cu vânzări estimate, costuri și numerarul disponibil pentru rate. Cere băncii confirmarea eligibilității și a documentelor cerute înainte de a asuma plăți către furnizori.",
+    "example": "Dacă ai revenit în țară acum patru luni după doi ani de reședință continuă în străinătate, în fereastra de 18 luni intră 14 luni în străinătate. Recalculează la data cererii. Separat, documentează cele minimum nouă luni de experiență, studii sau pregătire relevantă.",
     "action": [
       "Verifică băncile participante la BID",
       "https://www.bidromania.eu/produse/garantii/diaspora-investeste-acasa"
     ],
-    "title": "Diaspora Investește Acasă – condiții, credit și bănci BID",
-    "description": "Vezi cum se combină creditul, garanția BID și grantul, cum se stabilește contribuția proprie și unde apar băncile prin care se poate solicita finanțarea.",
+    "title": "Diaspora Investește Acasă – ghid BID, grant și contribuție",
+    "description": "Credit de 5.000–500.000 € în echivalent lei și grant de până la 200.000 €. Vezi condițiile pentru firmă, aportul de 5%, 10% sau 15% și stadiul băncilor.",
     "shareImage": "https://atelierdeconsultanta.ro/assets/share/diaspora-investeste-acasa.jpg",
-    "shareAlt": "Diaspora Investește Acasă – condiții, credit și bănci BID",
+    "shareAlt": "Diaspora Investește Acasă – ghid BID, grant și contribuție",
     "services": {
       "Consultanță pentru pregătirea dosarului de finanțare": "Pregătim planul de investiții, bugetul și documentația cerută de banca parteneră pentru analiza proiectului. Verificăm distinct condițiile garanției și ale componentei de grant.",
       "Consultanță și management în implementarea proiectului": "Organizăm documentele de utilizare a creditului și justificarea componentei de grant, după obligațiile contractate.",
@@ -928,19 +956,21 @@
       "Proiecția ratelor": "Pregătim pentru discuția cu intermediarul un flux lunar cu investiția, încasările și serviciul datoriei."
     },
     "decision": [
-      "Ce duci la bancă",
-      "Dacă ai înființat deja firma, adaugă actele societății și dovada legăturii cu diaspora cerută de finanțator. Dacă investiția este în pregătire, estimează costurile și încasările lunare. Banca verifică documentele justificative și capacitatea de rambursare."
+      "Cum dovedești perioada petrecută în străinătate?",
+      "Raportează-te la ultimele 18 luni înainte de cererea de credit. Pentru cel puțin 12 luni trebuie să poți dovedi domiciliul sau reședința în străinătate. Adună documentele care acoperă perioadele respective și verifică dacă apar intervale fără dovadă."
     ],
     "quick": [
       [
-        "Documentul sursă",
-        "https://www.bidromania.eu/produse/garantii/diaspora-investeste-acasa"
+        "Ghidul BID (PDF)",
+        "https://www.bidromania.eu/sites/default/files/2026-12/GHID%20PROGRAM%20DIASPORA%2011.12.2026.pdf"
       ],
       [
-        "Exemplu și acte",
-        "#repere-solicitant"
+        "Exemplu de calcul",
+        "#garantie-credit-si-grant"
       ]
-    ]
+    ],
+    "contactProgram": "diaspora-investeste-acasa",
+    "offerLabel": "Cere un plan de investiții pentru creditul BID"
   },
   "/dr-12-afir-instalarea-tinerilor-fermieri": {
     "question": "Cum aleg între prima instalare și consolidarea exploatației?",
@@ -994,7 +1024,9 @@
     "decision": [
       "Două situații la preluarea fermei",
       "Dacă preiei conducerea în martie 2026, notează data actului de numire și verifică regulile primei instalări DR-30. Dacă gestionezi ferma din 2023 și ai depus pe DR-12, folosește istoricul conducerii și recipisa pentru clarificări. Datele din exemple nu decid singure încadrarea."
-    ]
+    ],
+    "contactProgram": "dr12-afir",
+    "offerLabel": "Discută etapa de dezvoltare a fermei"
   },
   "/dr-14-afir-conditii-eligibilitate-greseli-frecvente": {
     "question": "Ce eroare de încadrare poate apărea când oferta include montaj?",
@@ -1066,7 +1098,9 @@
         "Exemplu și acte",
         "#repere-solicitant"
       ]
-    ]
+    ],
+    "contactProgram": "dr14-afir",
+    "offerLabel": "Verifică încadrarea utilajelor în proiectul DR-14"
   },
   "/dr18": {
     "question": "Cum se verifică sectorul și investiția unei exploatații horticole?",
@@ -1125,7 +1159,9 @@
     "decision": [
       "Cum justifici criteriul ecologic",
       "Pentru lavandă în câmp sau flori în seră, identifică specia și suprafața în nomenclator. Compară parcelele cu certificatul ecologic și verifică în anexa 10 dacă documentul acoperă întreaga suprafață declarată. O linie de procesare necesită o verificare distinctă."
-    ]
+    ],
+    "contactProgram": "dr18-afir",
+    "offerLabel": "Cere analiza investiției horticole"
   },
   "/e-mobility": {
     "question": "Cum verific amplasamentul și racordarea unei stații pe rețeaua vizată?",
@@ -1179,7 +1215,9 @@
         "Ghid MTI",
         "https://legislatie.just.ro/Public/DetaliiDocumentAfis/314947"
       ]
-    ]
+    ],
+    "contactProgram": "e-mobility-ro",
+    "offerLabel": "Cere analiza amplasamentului de pe rețeaua CNAIR"
   },
   "/femeia-antreprenor-2026": {
     "question": "Cum citesc ordinea finală și ce pot verifica după evaluare?",
@@ -1238,7 +1276,9 @@
         "Exemplu și acte",
         "#repere-solicitant"
       ]
-    ]
+    ],
+    "contactProgram": "femeia-antreprenor",
+    "offerLabel": "Discută rezultatul evaluării proiectului"
   },
   "/fondul-de-modernizare": {
     "question": "Ce fișă aleg pentru producție, autoconsum sau baterii?",
@@ -1313,7 +1353,9 @@
     "decision": [
       "Vânzare, consum sau baterie",
       "Pentru vânzarea energiei produse verifică schema capacităților noi. Pentru o fabrică ce își alimentează linia tehnologică folosește curba de consum. Pentru o instituție cu panouri deja instalate pornește de la excedentul măsurat."
-    ]
+    ],
+    "contactProgram": "fondul-de-modernizare",
+    "offerLabel": "Identifică apelul potrivit investiției în energie"
   },
   "/fondul-de-modernizare-finantari-energie-fotovoltaice-autoconsum": {
     "question": "Ce conține analiza de autoconsum înainte de alegerea puterii instalate?",
@@ -1371,7 +1413,9 @@
         "Exemplu și acte",
         "#repere-solicitant"
       ]
-    ]
+    ],
+    "contactProgram": "fondul-modernizare-autoconsum",
+    "offerLabel": "Cere o comparație pentru investiția în autoconsum"
   },
   "/fondul-modernizare-energie-regenerabila-2026": {
     "question": "Ce diferențiază o capacitate de producere de un proiect de autoconsum?",
@@ -1426,7 +1470,9 @@
         "Exemplu și acte",
         "#repere-solicitant"
       ]
-    ]
+    ],
+    "contactProgram": "fondul-modernizare-regenerabile",
+    "offerLabel": "Solicită analiza capacității noi de producție"
   },
   "/fondul-modernizare-pc1-stocare": {
     "question": "Cum se documentează separat puterea în MW, capacitatea în MWh și costurile eligibile?",
@@ -1476,7 +1522,9 @@
         "Exemplu și acte",
         "#repere-solicitant"
       ]
-    ]
+    ],
+    "contactProgram": "fondul-modernizare-pc1-stocare",
+    "offerLabel": "Verifică bugetul pentru stocare independentă"
   },
   "/fondul-modernizare-pc1-stocare-entitati-publice": {
     "question": "Ce trebuie să demonstreze instituția despre producția existentă și stocarea din spatele contorului?",
@@ -1530,7 +1578,9 @@
     "decision": [
       "Ce dovedește surplusul centralei",
       "Alătură actului asupra terenului procesul-verbal de punere în funcțiune, schema electrică și datele contorului. La 150 kWh produși și 90 kWh consumați în același interval, excedentul este 60 kWh. Dimensionarea ia în calcul și puterea de încărcare și pierderile."
-    ]
+    ],
+    "contactProgram": "fondul-modernizare-pc1-stocare-entitati-publice",
+    "offerLabel": "Discută integrarea bateriei în centrala instituției"
   },
   "/fonduri-regionale": {
     "question": "Ce autoritate și ce apel verific pentru județul și activitatea firmei?",
@@ -1618,7 +1668,8 @@
     "decision": [
       "Două trasee în județul Brașov",
       "O fabrică ce introduce un ERP poate verifica Acțiunea 2.2 Centru. Pentru echipamente productive într-o localitate ITI, verifică separat Acțiunea 1.4.3. Dacă ADR a publicat doar calendarul estimativ, așteaptă ghidul și codul de depunere înainte să fixezi o dată."
-    ]
+    ],
+    "offerLabel": "Identifică apelurile disponibile în județul investiției"
   },
   "/gal-afir": {
     "question": "Cum se corelează proiectul cu intervenția din strategia GAL?",
@@ -1677,7 +1728,9 @@
         "Exemplu și acte",
         "#repere-solicitant"
       ]
-    ]
+    ],
+    "contactProgram": "gal-afir-leader",
+    "offerLabel": "Verifică proiectul în raport cu strategia GAL"
   },
   "/investitii-modernizarea-microintreprinderilor-apel-2": {
     "question": "Ce documente leagă echipamentele sau lucrările de activitatea finanțată?",
@@ -1732,7 +1785,9 @@
         "Exemplu și acte",
         "#repere-solicitant"
       ]
-    ]
+    ],
+    "contactProgram": "modernizare-microintreprinderi-ne-2",
+    "offerLabel": "Cere verificarea grilei pentru microîntreprinderi"
   },
   "/pnrr": {
     "question": "Unde verific componenta PNRR și ce obligații îmi revin după contractare?",
@@ -1790,7 +1845,9 @@
         "Exemplu și acte",
         "#repere-solicitant"
       ]
-    ]
+    ],
+    "contactProgram": "pnrr",
+    "offerLabel": "Solicită verificarea obligațiilor din contractul PNRR"
   },
   "/pocidif-21": {
     "question": "Cum demonstrez noutatea și legătura dintre activități, echipă și buget?",
@@ -1867,7 +1924,9 @@
     "decision": [
       "Cum documentezi noutatea unui produs TIC",
       "La o solicitare privind inovarea, descrie funcția existentă, ce ați dezvoltat și cum ați testat rezultatul. Exemplu ipotetic cu același lot de date, de la 18 la 11 minute pentru procesare. Atașează protocolul, versiunile și raportul testului."
-    ]
+    ],
+    "contactProgram": "pocidif-21",
+    "offerLabel": "Cere analiza documentelor și a punctajului PoCIDIF"
   },
   "/programul-tranzitie-justa": {
     "question": "Cum identific apelul corect pentru Hunedoara sau ITI Valea Jiului?",
@@ -1940,7 +1999,9 @@
     "decision": [
       "Investiție în județul Hunedoara",
       "Pentru un punct de lucru la Petroșani, caută localitatea în anexa ITI Valea Jiului și verifică pe recipisă codul PTJ/670. Pentru celelalte localități ale județului verifică delimitarea din PTJ/669. Ambele exemple privesc apeluri încheiate."
-    ]
+    ],
+    "contactProgram": "programul-tranzitie-justa",
+    "offerLabel": "Verifică județul și investiția propusă prin PTJ"
   },
   "/blog-afir-fotovoltaice-ferme-2026": {
     "question": "Cum justific puterea fotovoltaică atunci când consumul fermei este sezonier?",
@@ -3479,7 +3540,11 @@
     "decision": [
       "Diferențe între fișa selectată și deviz",
       "Dacă fișa prevede 120 de locuri și tema de proiectare descrie 150, identifică soluția care a schimbat capacitatea. Verifică acceptarea modificării înainte de a actualiza indicatorii, devizul și documentația de predat."
-    ]
+    ],
+    "shareImage": "https://atelierdeconsultanta.ro/assets/share/dte2-nord-vest-documentatii-tehnico-economice.jpg",
+    "shareAlt": "DTE2 Nord-Vest – pregătirea documentațiilor tehnico-economice — FABER",
+    "contactProgram": "dte2-nord-vest-documentatii-tehnico-economice",
+    "offerLabel": "Solicită o ofertă pentru documentația tehnico-economică"
   },
   "/fondul-de-participare-regional-bid": {
     "question": "Cui solicit creditul și ce informații despre investiție pregătesc?",
@@ -3511,7 +3576,11 @@
     "decision": [
       "Ce costuri compari în oferta de credit",
       "La un sold constant de 300.000 lei și o dobândă anuală ipotetică de 6%, dobânda pe trei luni este aproximativ 4.500 lei. Adaugă comisioanele din ofertă. Verifică dacă grația amână doar principalul și ce se întâmplă cu reducerea dacă întârzie punerea în funcțiune."
-    ]
+    ],
+    "shareImage": "https://atelierdeconsultanta.ro/assets/share/fondul-de-participare-regional-bid.jpg",
+    "shareAlt": "Fondul de Participare Regional pentru competitivitatea IMM — FABER",
+    "contactProgram": "fondul-de-participare-regional-bid",
+    "offerLabel": "Cere o proiecție de rambursare pentru creditul regional"
   },
   "/competitivitate-imm-iti-centru": {
     "question": "Care dintre cele două coduri de apel corespunde localității și activității mele?",
@@ -3560,7 +3629,11 @@
           "PRC/1232/PRC_P1/OP1"
         ]
       ]
-    }
+    },
+    "shareImage": "https://atelierdeconsultanta.ro/assets/share/competitivitate-imm-iti-centru.jpg",
+    "shareAlt": "Competitivitatea IMM în teritoriile ITI din Regiunea Centru — FABER",
+    "contactProgram": "competitivitate-imm-iti-centru",
+    "offerLabel": "Verifică localitatea și investiția pentru ITI Centru"
   },
   "/dr26-afir-irigatii": {
     "question": "Pot cere finanțare pentru o parcelă aflată lângă un canal de irigații?",
@@ -3596,7 +3669,11 @@
     "decision": [
       "De la sursă până la parcelă",
       "Pentru două parcele alimentate din aceeași sursă, cere delimitarea suprafețelor deservite de infrastructura existentă. Marchează pe plan captarea, conducta și parcelele. În ghidul consultativ, documentele pentru o amenajare nouă diferă de cele pentru modernizarea instalației existente."
-    ]
+    ],
+    "shareImage": "https://atelierdeconsultanta.ro/assets/share/dr26-afir-irigatii.jpg",
+    "shareAlt": "DR-26 AFIR pentru sisteme locale de irigații — FABER",
+    "contactProgram": "dr26-afir-irigatii",
+    "offerLabel": "Verifică suprafața irigată și sursa de apă"
   },
   "/instrumente-financiare-imm": {
     "question": "În ce situație pierde firma reducerea din împrumut?",
@@ -3628,7 +3705,11 @@
     "decision": [
       "Calendarul punerii în funcțiune",
       "Dacă termenul contractual este 30 iunie și probele se încheie pe 5 iulie, verifică data acceptată contractual pentru punerea în funcțiune. Simplul fapt că utilajul a fost livrat pe 20 iunie nu dovedește respectarea termenului."
-    ]
+    ],
+    "shareImage": "https://atelierdeconsultanta.ro/assets/share/instrumente-financiare-imm.jpg",
+    "shareAlt": "Instrumente financiare pentru investiții productive ale IMM-urilor — FABER",
+    "contactProgram": "instrumente-financiare-imm",
+    "offerLabel": "Verifică activitatea CAEN și contribuția firmei"
   },
   "/pap-2-2-1-procesare-peste": {
     "question": "Poate o fermă piscicolă să pregătească un proiect de procesare?",
@@ -3665,7 +3746,11 @@
     "decision": [
       "Cum demonstrezi fluxul de procesare",
       "La 1.000 kg de pește și un randament ipotetic de 62%, rezultă 620 kg de produs finit. Explică destinația celorlalte 380 kg. Pentru fiecare etapă, leagă utilajul, capacitatea pe oră, spațiul și costul din deviz."
-    ]
+    ],
+    "shareImage": "https://atelierdeconsultanta.ro/assets/share/pap-2-2-1-procesare-peste.jpg",
+    "shareAlt": "PAP 2.2.1 pentru procesarea peștelui și a produselor de acvacultură — FABER",
+    "contactProgram": "pap-2-2-1-procesare-peste",
+    "offerLabel": "Discută capacitatea și avizele liniei de procesare"
   },
   "/hg-486-2026-industria-prelucratoare": {
     "question": "Cum justifici investiția într-un produs cu deficit comercial?",
@@ -3709,6 +3794,10 @@
     "decision": [
       "Ce costuri susțin pragul",
       "Un deviz de 54 milioane lei fără TVA cu 6 milioane lei costuri neeligibile lasă 48 milioane lei eligibili. Diferența până la prag este 2 milioane lei. Verifică separat produsul, sectorul din anexa 1 și capacitatea suplimentară rezultată din investiție."
-    ]
+    ],
+    "shareImage": "https://atelierdeconsultanta.ro/assets/share/hg-486-2026-industria-prelucratoare.jpg",
+    "shareAlt": "HG 486/2026 pentru produse cu deficit comercial din industria prelucrătoare — FABER",
+    "contactProgram": "hg-486-2026-industria-prelucratoare",
+    "offerLabel": "Verifică produsul și costurile eligibile pentru HG 486"
   }
 }

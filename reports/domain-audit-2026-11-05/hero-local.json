@@ -1,5 +1,5 @@
 {
-  "base": "http://127.0.0.1:57174",
+  "base": "http://127.0.0.1:49977",
   "checks": 11,
   "rows": [
     {
@@ -49,7 +49,7 @@
         "width": 242,
         "height": 200
       },
-      "programs": 16,
+      "programs": 20,
       "clipped": [
         {
           "tag": "BUTTON",
@@ -96,29 +96,29 @@
       },
       "hero": {
         "top": 0,
-        "bottom": 1796.1875,
+        "bottom": 1821.375,
         "left": 0,
         "right": 360,
         "width": 360,
-        "height": 1796.1875
+        "height": 1821.375
       },
       "panel": {
-        "top": 722.609375,
-        "bottom": 1657.1875,
+        "top": 747.796875,
+        "bottom": 1682.375,
         "left": 24,
         "right": 336,
         "width": 312,
         "height": 934.578125
       },
       "scene": {
-        "top": 775.609375,
-        "bottom": 975.609375,
+        "top": 800.796875,
+        "bottom": 1000.796875,
         "left": 39,
         "right": 321,
         "width": 282,
         "height": 200
       },
-      "programs": 16,
+      "programs": 20,
       "clipped": [
         {
           "tag": "BUTTON",
@@ -165,29 +165,29 @@
       },
       "hero": {
         "top": 0,
-        "bottom": 1625.734375,
+        "bottom": 1645.328125,
         "left": 0,
         "right": 390,
         "width": 390,
-        "height": 1625.734375
+        "height": 1645.328125
       },
       "panel": {
-        "top": 736.171875,
-        "bottom": 1486.734375,
+        "top": 761.359375,
+        "bottom": 1506.328125,
         "left": 24,
         "right": 366,
         "width": 342,
-        "height": 750.5625
+        "height": 744.96875
       },
       "scene": {
-        "top": 793.171875,
-        "bottom": 993.171875,
+        "top": 818.359375,
+        "bottom": 1018.359375,
         "left": 43,
         "right": 347,
         "width": 304,
         "height": 200
       },
-      "programs": 16,
+      "programs": 20,
       "clipped": [
         {
           "tag": "BUTTON",
@@ -228,29 +228,29 @@
       },
       "hero": {
         "top": 0,
-        "bottom": 1558.09375,
+        "bottom": 1583.28125,
         "left": 0,
         "right": 600,
         "width": 600,
-        "height": 1558.09375
+        "height": 1583.28125
       },
       "panel": {
-        "top": 717.109375,
-        "bottom": 1419.09375,
+        "top": 742.296875,
+        "bottom": 1444.28125,
         "left": 24,
         "right": 576,
         "width": 552,
         "height": 701.984375
       },
       "scene": {
-        "top": 774.109375,
-        "bottom": 974.109375,
+        "top": 799.296875,
+        "bottom": 999.296875,
         "left": 43,
         "right": 557,
         "width": 514,
         "height": 200
       },
-      "programs": 16,
+      "programs": 20,
       "clipped": []
     },
     {
@@ -278,29 +278,29 @@
       },
       "hero": {
         "top": 0,
-        "bottom": 1501.671875,
+        "bottom": 1526.859375,
         "left": 0,
         "right": 768,
         "width": 768,
-        "height": 1501.671875
+        "height": 1526.859375
       },
       "panel": {
-        "top": 618.6875,
-        "bottom": 1353.671875,
+        "top": 643.875,
+        "bottom": 1378.859375,
         "left": 42.234375,
         "right": 725.765625,
         "width": 683.53125,
         "height": 734.984375
       },
       "scene": {
-        "top": 679.6875,
-        "bottom": 904.6875,
+        "top": 704.875,
+        "bottom": 929.875,
         "left": 65.234375,
         "right": 702.765625,
         "width": 637.53125,
         "height": 225
       },
-      "programs": 16,
+      "programs": 20,
       "clipped": [
         {
           "tag": "BUTTON",
@@ -341,29 +341,29 @@
       },
       "hero": {
         "top": 0,
-        "bottom": 1524.203125,
+        "bottom": 1549.390625,
         "left": 0,
         "right": 999,
         "width": 999,
-        "height": 1524.203125
+        "height": 1549.390625
       },
       "panel": {
-        "top": 641.21875,
-        "bottom": 1376.203125,
+        "top": 666.40625,
+        "bottom": 1401.390625,
         "left": 149.5,
         "right": 849.5,
         "width": 700,
         "height": 734.984375
       },
       "scene": {
-        "top": 702.21875,
-        "bottom": 927.21875,
+        "top": 727.40625,
+        "bottom": 952.40625,
         "left": 172.5,
         "right": 826.5,
         "width": 654,
         "height": 225
       },
-      "programs": 16,
+      "programs": 20,
       "clipped": []
     },
     {
@@ -413,7 +413,7 @@
         "width": 395.71875,
         "height": 142
       },
-      "programs": 16,
+      "programs": 20,
       "clipped": []
     },
     {
@@ -463,7 +463,7 @@
         "width": 543.265625,
         "height": 142
       },
-      "programs": 16,
+      "programs": 20,
       "clipped": []
     },
     {
@@ -513,7 +513,7 @@
         "width": 575.1875,
         "height": 142
       },
-      "programs": 16,
+      "programs": 20,
       "clipped": []
     },
     {
@@ -563,7 +563,7 @@
         "width": 632.4375,
         "height": 142
       },
-      "programs": 16,
+      "programs": 20,
       "clipped": []
     },
     {
@@ -592,11 +592,11 @@
       },
       "hero": {
         "top": 0,
-        "bottom": 931.5,
+        "bottom": 952.03125,
         "left": 0,
         "right": 1440,
         "width": 1440,
-        "height": 931.5
+        "height": 952.03125
       },
       "panel": {
         "top": 118,
@@ -614,7 +614,7 @@
         "width": 575.1875,
         "height": 142
       },
-      "programs": 16,
+      "programs": 20,
       "clipped": []
     }
   ]

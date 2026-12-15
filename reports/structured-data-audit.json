@@ -1,26 +1,26 @@
 {
-  "generatedAt": "2026-11-29T08:51:12.848Z",
+  "generatedAt": "2026-12-15T22:34:21.604Z",
   "summary": {
-    "htmlFilesChecked": 193,
-    "indexablePagesChecked": 107,
+    "htmlFilesChecked": 200,
+    "indexablePagesChecked": 114,
     "filesWithIssues": 0,
     "organizationVariants": 1,
-    "stableTopLevelIdsChecked": 576,
+    "stableTopLevelIdsChecked": 661,
     "types": {
-      "Organization": 134,
-      "ProfessionalService": 107,
-      "PostalAddress": 107,
-      "ImageObject": 107,
-      "WebSite": 107,
-      "WebPage": 107,
-      "BreadcrumbList": 106,
-      "ListItem": 336,
+      "Organization": 148,
+      "ProfessionalService": 114,
+      "PostalAddress": 114,
+      "ImageObject": 150,
+      "WebSite": 114,
+      "WebPage": 114,
+      "BreadcrumbList": 113,
+      "ListItem": 362,
       "Article": 33,
-      "FinancialIncentive": 27,
-      "CreativeWork": 33,
+      "FinancialIncentive": 34,
+      "CreativeWork": 90,
       "FAQPage": 72,
-      "Question": 464,
-      "Answer": 464,
+      "Question": 467,
+      "Answer": 467,
       "WebPageElement": 2,
       "Service": 12,
       "AdministrativeArea": 12,
@@ -38,7 +38,7 @@
         "Organization": 2,
         "ProfessionalService": 1,
         "PostalAddress": 1,
-        "ImageObject": 1,
+        "ImageObject": 2,
         "WebSite": 1,
         "WebPage": 1,
         "BreadcrumbList": 1,
@@ -51,8 +51,8 @@
         "Answer": 5
       },
       "modified": [
-        "2026-11-29",
-        "2026-11-29"
+        "2026-12-14",
+        "2026-12-14"
       ],
       "issues": []
     },
@@ -60,26 +60,26 @@
       "file": "dr12-afir/index.html",
       "route": "/dr12-afir",
       "blocks": 1,
-      "topLevelIds": 7,
+      "topLevelIds": 10,
       "types": {
         "Organization": 2,
         "ProfessionalService": 1,
         "PostalAddress": 1,
-        "ImageObject": 1,
+        "ImageObject": 2,
         "WebSite": 1,
         "WebPage": 1,
         "BreadcrumbList": 1,
         "ListItem": 4,
         "Article": 1,
+        "CreativeWork": 4,
         "FinancialIncentive": 1,
-        "CreativeWork": 1,
         "FAQPage": 1,
         "Question": 10,
         "Answer": 10
       },
       "modified": [
-        "2026-11-29",
-        "2026-11-29"
+        "2026-12-14",
+        "2026-12-14"
       ],
       "issues": []
     },
@@ -87,26 +87,26 @@
       "file": "dr14.html",
       "route": "/dr14",
       "blocks": 1,
-      "topLevelIds": 7,
+      "topLevelIds": 9,
       "types": {
         "Organization": 2,
         "ProfessionalService": 1,
         "PostalAddress": 1,
-        "ImageObject": 1,
+        "ImageObject": 2,
         "WebSite": 1,
         "WebPage": 1,
         "BreadcrumbList": 1,
         "ListItem": 4,
         "Article": 1,
+        "CreativeWork": 3,
         "FinancialIncentive": 1,
-        "CreativeWork": 1,
         "FAQPage": 1,
         "Question": 10,
         "Answer": 10
       },
       "modified": [
-        "2026-11-29",
-        "2026-11-29"
+        "2026-12-14",
+        "2026-12-14"
       ],
       "issues": []
     },
@@ -119,7 +119,7 @@
         "Organization": 2,
         "ProfessionalService": 1,
         "PostalAddress": 1,
-        "ImageObject": 1,
+        "ImageObject": 2,
         "WebSite": 1,
         "WebPage": 1,
         "BreadcrumbList": 1,
@@ -132,8 +132,8 @@
         "Answer": 8
       },
       "modified": [
-        "2026-11-29",
-        "2026-11-29"
+        "2026-12-14",
+        "2026-12-14"
       ],
       "issues": []
     },
@@ -141,26 +141,26 @@
       "file": "afir-autoconsum-agroalimentar.html",
       "route": "/afir-autoconsum-agroalimentar",
       "blocks": 1,
-      "topLevelIds": 7,
+      "topLevelIds": 9,
       "types": {
         "Organization": 2,
         "ProfessionalService": 1,
         "PostalAddress": 1,
-        "ImageObject": 1,
+        "ImageObject": 2,
         "WebSite": 1,
         "WebPage": 1,
         "BreadcrumbList": 1,
         "ListItem": 4,
         "Article": 1,
+        "CreativeWork": 3,
         "FinancialIncentive": 1,
-        "CreativeWork": 1,
         "FAQPage": 1,
         "Question": 8,
         "Answer": 8
       },
       "modified": [
-        "2026-11-29",
-        "2026-11-29"
+        "2026-12-14",
+        "2026-12-14"
       ],
       "issues": []
     },
@@ -168,26 +168,26 @@
       "file": "apeluri-gal/index.html",
       "route": "/apeluri-gal",
       "blocks": 1,
-      "topLevelIds": 7,
+      "topLevelIds": 8,
       "types": {
         "Organization": 2,
         "ProfessionalService": 1,
         "PostalAddress": 1,
-        "ImageObject": 1,
+        "ImageObject": 2,
         "WebSite": 1,
         "WebPage": 1,
         "BreadcrumbList": 1,
         "ListItem": 4,
         "Article": 1,
+        "CreativeWork": 2,
         "FinancialIncentive": 1,
-        "CreativeWork": 1,
         "FAQPage": 1,
         "Question": 4,
         "Answer": 4
       },
       "modified": [
-        "2026-11-29",
-        "2026-11-29"
+        "2026-12-14",
+        "2026-12-14"
       ],
       "issues": []
     },
@@ -195,26 +195,48 @@
       "file": "autoconsum-public-fotovoltaice-institutii-publice/index.html",
       "route": "/autoconsum-public-fotovoltaice-institutii-publice",
       "blocks": 1,
-      "topLevelIds": 7,
+      "topLevelIds": 9,
       "types": {
         "Organization": 2,
         "ProfessionalService": 1,
         "PostalAddress": 1,
-        "ImageObject": 1,
+        "ImageObject": 2,
         "WebSite": 1,
         "WebPage": 1,
         "BreadcrumbList": 1,
         "ListItem": 4,
         "Article": 1,
+        "CreativeWork": 3,
         "FinancialIncentive": 1,
-        "CreativeWork": 1,
         "FAQPage": 1,
         "Question": 8,
         "Answer": 8
       },
       "modified": [
-        "2026-11-29",
-        "2026-11-29"
+        "2026-12-14",
+        "2026-12-14"
+      ],
+      "issues": []
+    },
+    {
+      "file": "competitivitate-imm-iti-centru/index.html",
+      "route": "/competitivitate-imm-iti-centru",
+      "blocks": 1,
+      "topLevelIds": 5,
+      "types": {
+        "Organization": 2,
+        "ProfessionalService": 1,
+        "PostalAddress": 1,
+        "ImageObject": 2,
+        "WebSite": 1,
+        "WebPage": 1,
+        "BreadcrumbList": 1,
+        "ListItem": 4,
+        "FinancialIncentive": 1,
+        "CreativeWork": 1
+      },
+      "modified": [
+        "2026-12-14"
       ],
       "issues": []
     },
@@ -222,24 +244,24 @@
       "file": "diaspora-investeste-acasa/index.html",
       "route": "/diaspora-investeste-acasa",
       "blocks": 1,
-      "topLevelIds": 6,
+      "topLevelIds": 8,
       "types": {
         "Organization": 2,
         "ProfessionalService": 1,
         "PostalAddress": 1,
-        "ImageObject": 1,
+        "ImageObject": 2,
         "WebSite": 1,
         "WebPage": 1,
         "BreadcrumbList": 1,
         "ListItem": 4,
+        "CreativeWork": 3,
         "FinancialIncentive": 1,
-        "CreativeWork": 1,
         "FAQPage": 1,
         "Question": 6,
         "Answer": 6
       },
       "modified": [
-        "2026-11-29"
+        "2026-12-16"
       ],
       "issues": []
     },
@@ -247,24 +269,24 @@
       "file": "digitalizare-imm-regiunea-centru-apel-2/index.html",
       "route": "/digitalizare-imm-regiunea-centru-apel-2",
       "blocks": 1,
-      "topLevelIds": 6,
+      "topLevelIds": 9,
       "types": {
         "Organization": 2,
         "ProfessionalService": 1,
         "PostalAddress": 1,
-        "ImageObject": 1,
+        "ImageObject": 2,
         "WebSite": 1,
         "WebPage": 1,
         "BreadcrumbList": 1,
         "ListItem": 4,
+        "CreativeWork": 4,
         "FinancialIncentive": 1,
-        "CreativeWork": 1,
         "FAQPage": 1,
         "Question": 7,
         "Answer": 7
       },
       "modified": [
-        "2026-11-29"
+        "2026-12-14"
       ],
       "issues": []
     },
@@ -272,17 +294,18 @@
       "file": "dr-12-afir-instalarea-tinerilor-fermieri.html",
       "route": "/dr-12-afir-instalarea-tinerilor-fermieri",
       "blocks": 1,
-      "topLevelIds": 6,
+      "topLevelIds": 9,
       "types": {
         "Organization": 1,
         "ProfessionalService": 1,
         "PostalAddress": 1,
-        "ImageObject": 1,
+        "ImageObject": 2,
         "WebSite": 1,
         "WebPage": 1,
         "BreadcrumbList": 1,
         "ListItem": 3,
         "Article": 1,
+        "CreativeWork": 3,
         "FAQPage": 1,
         "Question": 3,
         "Answer": 3
@@ -294,17 +317,18 @@
       "file": "dr-14-afir-conditii-eligibilitate-greseli-frecvente.html",
       "route": "/dr-14-afir-conditii-eligibilitate-greseli-frecvente",
       "blocks": 1,
-      "topLevelIds": 6,
+      "topLevelIds": 9,
       "types": {
         "Organization": 1,
         "ProfessionalService": 1,
         "PostalAddress": 1,
-        "ImageObject": 1,
+        "ImageObject": 2,
         "WebSite": 1,
         "WebPage": 1,
         "BreadcrumbList": 1,
         "ListItem": 3,
         "Article": 1,
+        "CreativeWork": 3,
         "FAQPage": 1,
         "Question": 3,
         "Answer": 3
@@ -316,26 +340,70 @@
       "file": "dr18/index.html",
       "route": "/dr18",
       "blocks": 1,
-      "topLevelIds": 7,
+      "topLevelIds": 8,
       "types": {
         "Organization": 2,
         "ProfessionalService": 1,
         "PostalAddress": 1,
-        "ImageObject": 1,
+        "ImageObject": 2,
         "WebSite": 1,
         "WebPage": 1,
         "BreadcrumbList": 1,
         "ListItem": 4,
         "Article": 1,
+        "CreativeWork": 2,
         "FinancialIncentive": 1,
-        "CreativeWork": 1,
         "FAQPage": 1,
         "Question": 10,
         "Answer": 10
       },
       "modified": [
-        "2026-11-29",
-        "2026-11-29"
+        "2026-12-14",
+        "2026-12-14"
+      ],
+      "issues": []
+    },
+    {
+      "file": "dr26-afir-irigatii/index.html",
+      "route": "/dr26-afir-irigatii",
+      "blocks": 1,
+      "topLevelIds": 5,
+      "types": {
+        "Organization": 2,
+        "ProfessionalService": 1,
+        "PostalAddress": 1,
+        "ImageObject": 2,
+        "WebSite": 1,
+        "WebPage": 1,
+        "BreadcrumbList": 1,
+        "ListItem": 4,
+        "FinancialIncentive": 1,
+        "CreativeWork": 1
+      },
+      "modified": [
+        "2026-12-14"
+      ],
+      "issues": []
+    },
+    {
+      "file": "dte2-nord-vest-documentatii-tehnico-economice/index.html",
+      "route": "/dte2-nord-vest-documentatii-tehnico-economice",
+      "blocks": 1,
+      "topLevelIds": 5,
+      "types": {
+        "Organization": 2,
+        "ProfessionalService": 1,
+        "PostalAddress": 1,
+        "ImageObject": 2,
+        "WebSite": 1,
+        "WebPage": 1,
+        "BreadcrumbList": 1,
+        "ListItem": 4,
+        "FinancialIncentive": 1,
+        "CreativeWork": 1
+      },
+      "modified": [
+        "2026-12-14"
       ],
       "issues": []
     },
@@ -348,7 +416,7 @@
         "Organization": 2,
         "ProfessionalService": 1,
         "PostalAddress": 1,
-        "ImageObject": 1,
+        "ImageObject": 2,
         "WebSite": 1,
         "WebPage": 1,
         "WebPageElement": 2,
@@ -361,7 +429,7 @@
         "Answer": 14
       },
       "modified": [
-        "2026-11-29"
+        "2026-12-14"
       ],
       "issues": []
     },
@@ -369,24 +437,24 @@
       "file": "e-mobility/index.html",
       "route": "/e-mobility",
       "blocks": 1,
-      "topLevelIds": 6,
+      "topLevelIds": 7,
       "types": {
         "Organization": 2,
         "ProfessionalService": 1,
         "PostalAddress": 1,
-        "ImageObject": 1,
+        "ImageObject": 2,
         "WebSite": 1,
         "WebPage": 1,
         "BreadcrumbList": 1,
         "ListItem": 4,
+        "CreativeWork": 2,
         "FinancialIncentive": 1,
-        "CreativeWork": 1,
         "FAQPage": 1,
         "Question": 6,
         "Answer": 6
       },
       "modified": [
-        "2026-11-29"
+        "2026-12-14"
       ],
       "issues": []
     },
@@ -394,26 +462,26 @@
       "file": "e-move/index.html",
       "route": "/e-move",
       "blocks": 1,
-      "topLevelIds": 7,
+      "topLevelIds": 9,
       "types": {
         "Organization": 2,
         "ProfessionalService": 1,
         "PostalAddress": 1,
-        "ImageObject": 1,
+        "ImageObject": 2,
         "WebSite": 1,
         "WebPage": 1,
         "BreadcrumbList": 1,
         "ListItem": 4,
         "Article": 1,
+        "CreativeWork": 3,
         "FinancialIncentive": 1,
-        "CreativeWork": 1,
         "FAQPage": 1,
         "Question": 10,
         "Answer": 10
       },
       "modified": [
-        "2026-11-29",
-        "2026-11-29"
+        "2026-12-14",
+        "2026-12-14"
       ],
       "issues": []
     },
@@ -421,26 +489,26 @@
       "file": "femeia-antreprenor-2026.html",
       "route": "/femeia-antreprenor-2026",
       "blocks": 1,
-      "topLevelIds": 7,
+      "topLevelIds": 8,
       "types": {
         "Organization": 2,
         "ProfessionalService": 1,
         "PostalAddress": 1,
-        "ImageObject": 1,
+        "ImageObject": 2,
         "WebSite": 1,
         "WebPage": 1,
         "BreadcrumbList": 1,
         "ListItem": 4,
         "Article": 1,
+        "CreativeWork": 2,
         "FinancialIncentive": 1,
-        "CreativeWork": 1,
         "FAQPage": 1,
         "Question": 9,
         "Answer": 9
       },
       "modified": [
-        "2026-11-29",
-        "2026-11-29"
+        "2026-12-14",
+        "2026-12-14"
       ],
       "issues": []
     },
@@ -448,24 +516,24 @@
       "file": "fondul-de-modernizare/index.html",
       "route": "/fondul-de-modernizare",
       "blocks": 1,
-      "topLevelIds": 6,
+      "topLevelIds": 7,
       "types": {
         "Organization": 2,
         "ProfessionalService": 1,
         "PostalAddress": 1,
-        "ImageObject": 1,
+        "ImageObject": 2,
         "WebSite": 1,
         "WebPage": 1,
         "BreadcrumbList": 1,
         "ListItem": 4,
+        "CreativeWork": 2,
         "FinancialIncentive": 1,
-        "CreativeWork": 1,
         "FAQPage": 1,
         "Question": 7,
         "Answer": 7
       },
       "modified": [
-        "2026-11-29"
+        "2026-12-14"
       ],
       "issues": []
     },
@@ -473,26 +541,48 @@
       "file": "fondul-de-modernizare-finantari-energie-fotovoltaice-autoconsum/index.html",
       "route": "/fondul-de-modernizare-finantari-energie-fotovoltaice-autoconsum",
       "blocks": 1,
-      "topLevelIds": 7,
+      "topLevelIds": 8,
       "types": {
         "Organization": 2,
         "ProfessionalService": 1,
         "PostalAddress": 1,
-        "ImageObject": 1,
+        "ImageObject": 2,
         "WebSite": 1,
         "WebPage": 1,
         "BreadcrumbList": 1,
         "ListItem": 4,
         "Article": 1,
+        "CreativeWork": 2,
         "FinancialIncentive": 1,
-        "CreativeWork": 1,
         "FAQPage": 1,
         "Question": 4,
         "Answer": 4
       },
       "modified": [
-        "2026-11-29",
-        "2026-11-29"
+        "2026-12-14",
+        "2026-12-14"
+      ],
+      "issues": []
+    },
+    {
+      "file": "fondul-de-participare-regional-bid/index.html",
+      "route": "/fondul-de-participare-regional-bid",
+      "blocks": 1,
+      "topLevelIds": 5,
+      "types": {
+        "Organization": 2,
+        "ProfessionalService": 1,
+        "PostalAddress": 1,
+        "ImageObject": 2,
+        "WebSite": 1,
+        "WebPage": 1,
+        "BreadcrumbList": 1,
+        "ListItem": 4,
+        "FinancialIncentive": 1,
+        "CreativeWork": 1
+      },
+      "modified": [
+        "2026-12-14"
       ],
       "issues": []
     },
@@ -500,26 +590,26 @@
       "file": "fondul-modernizare-energie-regenerabila-2026.html",
       "route": "/fondul-modernizare-energie-regenerabila-2026",
       "blocks": 1,
-      "topLevelIds": 7,
+      "topLevelIds": 8,
       "types": {
         "Organization": 2,
         "ProfessionalService": 1,
         "PostalAddress": 1,
-        "ImageObject": 1,
+        "ImageObject": 2,
         "WebSite": 1,
         "WebPage": 1,
         "BreadcrumbList": 1,
         "ListItem": 4,
         "Article": 1,
+        "CreativeWork": 2,
         "FinancialIncentive": 1,
-        "CreativeWork": 1,
         "FAQPage": 1,
         "Question": 6,
         "Answer": 6
       },
       "modified": [
-        "2026-11-29",
-        "2026-11-29"
+        "2026-12-14",
+        "2026-12-14"
       ],
       "issues": []
     },
@@ -527,24 +617,24 @@
       "file": "fondul-modernizare-pc1-stocare/index.html",
       "route": "/fondul-modernizare-pc1-stocare",
       "blocks": 1,
-      "topLevelIds": 6,
+      "topLevelIds": 7,
       "types": {
         "Organization": 2,
         "ProfessionalService": 1,
         "PostalAddress": 1,
-        "ImageObject": 1,
+        "ImageObject": 2,
         "WebSite": 1,
         "WebPage": 1,
         "BreadcrumbList": 1,
         "ListItem": 4,
+        "CreativeWork": 2,
         "FinancialIncentive": 1,
-        "CreativeWork": 1,
         "FAQPage": 1,
         "Question": 6,
         "Answer": 6
       },
       "modified": [
-        "2026-11-29"
+        "2026-12-14"
       ],
       "issues": []
     },
@@ -552,24 +642,24 @@
       "file": "fondul-modernizare-pc1-stocare-entitati-publice/index.html",
       "route": "/fondul-modernizare-pc1-stocare-entitati-publice",
       "blocks": 1,
-      "topLevelIds": 6,
+      "topLevelIds": 8,
       "types": {
         "Organization": 2,
         "ProfessionalService": 1,
         "PostalAddress": 1,
-        "ImageObject": 1,
+        "ImageObject": 2,
         "WebSite": 1,
         "WebPage": 1,
         "BreadcrumbList": 1,
         "ListItem": 4,
+        "CreativeWork": 3,
         "FinancialIncentive": 1,
-        "CreativeWork": 1,
         "FAQPage": 1,
         "Question": 9,
         "Answer": 9
       },
       "modified": [
-        "2026-11-29"
+        "2026-12-14"
       ],
       "issues": []
     },
@@ -577,24 +667,24 @@
       "file": "fonduri-regionale/index.html",
       "route": "/fonduri-regionale",
       "blocks": 1,
-      "topLevelIds": 6,
+      "topLevelIds": 9,
       "types": {
         "Organization": 2,
         "ProfessionalService": 1,
         "PostalAddress": 1,
-        "ImageObject": 1,
+        "ImageObject": 2,
         "WebSite": 1,
         "WebPage": 1,
         "BreadcrumbList": 1,
         "ListItem": 3,
+        "CreativeWork": 4,
         "FinancialIncentive": 1,
-        "CreativeWork": 1,
         "FAQPage": 1,
         "Question": 5,
         "Answer": 5
       },
       "modified": [
-        "2026-11-29"
+        "2026-12-14"
       ],
       "issues": []
     },
@@ -607,7 +697,7 @@
         "Organization": 2,
         "ProfessionalService": 1,
         "PostalAddress": 1,
-        "ImageObject": 1,
+        "ImageObject": 2,
         "WebSite": 1,
         "WebPage": 1,
         "BreadcrumbList": 1,
@@ -620,8 +710,52 @@
         "Answer": 9
       },
       "modified": [
-        "2026-11-29",
-        "2026-11-29"
+        "2026-12-14",
+        "2026-12-14"
+      ],
+      "issues": []
+    },
+    {
+      "file": "hg-486-2026-industria-prelucratoare/index.html",
+      "route": "/hg-486-2026-industria-prelucratoare",
+      "blocks": 1,
+      "topLevelIds": 8,
+      "types": {
+        "Organization": 2,
+        "ProfessionalService": 1,
+        "PostalAddress": 1,
+        "ImageObject": 2,
+        "WebSite": 1,
+        "WebPage": 1,
+        "BreadcrumbList": 1,
+        "ListItem": 3,
+        "CreativeWork": 4,
+        "FinancialIncentive": 1
+      },
+      "modified": [
+        "2026-12-14"
+      ],
+      "issues": []
+    },
+    {
+      "file": "instrumente-financiare-imm/index.html",
+      "route": "/instrumente-financiare-imm",
+      "blocks": 1,
+      "topLevelIds": 5,
+      "types": {
+        "Organization": 2,
+        "ProfessionalService": 1,
+        "PostalAddress": 1,
+        "ImageObject": 2,
+        "WebSite": 1,
+        "WebPage": 1,
+        "BreadcrumbList": 1,
+        "ListItem": 4,
+        "FinancialIncentive": 1,
+        "CreativeWork": 1
+      },
+      "modified": [
+        "2026-12-14"
       ],
       "issues": []
     },
@@ -629,26 +763,48 @@
       "file": "investitii-modernizarea-microintreprinderilor-apel-2/index.html",
       "route": "/investitii-modernizarea-microintreprinderilor-apel-2",
       "blocks": 1,
-      "topLevelIds": 7,
+      "topLevelIds": 8,
       "types": {
         "Organization": 2,
         "ProfessionalService": 1,
         "PostalAddress": 1,
-        "ImageObject": 1,
+        "ImageObject": 2,
         "WebSite": 1,
         "WebPage": 1,
         "BreadcrumbList": 1,
         "ListItem": 4,
         "Article": 1,
+        "CreativeWork": 2,
         "FinancialIncentive": 1,
-        "CreativeWork": 1,
         "FAQPage": 1,
         "Question": 8,
         "Answer": 8
       },
       "modified": [
-        "2026-11-29",
-        "2026-11-29"
+        "2026-12-14",
+        "2026-12-14"
+      ],
+      "issues": []
+    },
+    {
+      "file": "pap-2-2-1-procesare-peste/index.html",
+      "route": "/pap-2-2-1-procesare-peste",
+      "blocks": 1,
+      "topLevelIds": 6,
+      "types": {
+        "Organization": 2,
+        "ProfessionalService": 1,
+        "PostalAddress": 1,
+        "ImageObject": 2,
+        "WebSite": 1,
+        "WebPage": 1,
+        "BreadcrumbList": 1,
+        "ListItem": 3,
+        "CreativeWork": 2,
+        "FinancialIncentive": 1
+      },
+      "modified": [
+        "2026-12-14"
       ],
       "issues": []
     },
@@ -656,24 +812,24 @@
       "file": "pnrr/index.html",
       "route": "/pnrr",
       "blocks": 1,
-      "topLevelIds": 6,
+      "topLevelIds": 8,
       "types": {
         "Organization": 2,
         "ProfessionalService": 1,
         "PostalAddress": 1,
-        "ImageObject": 1,
+        "ImageObject": 2,
         "WebSite": 1,
         "WebPage": 1,
         "BreadcrumbList": 1,
         "ListItem": 4,
+        "CreativeWork": 3,
         "FinancialIncentive": 1,
-        "CreativeWork": 1,
         "FAQPage": 1,
         "Question": 7,
         "Answer": 7
       },
       "modified": [
-        "2026-11-29"
+        "2026-12-14"
       ],
       "issues": []
     },
@@ -681,26 +837,26 @@
       "file": "pocidif-21/index.html",
       "route": "/pocidif-21",
       "blocks": 1,
-      "topLevelIds": 7,
+      "topLevelIds": 10,
       "types": {
         "Organization": 2,
         "ProfessionalService": 1,
         "PostalAddress": 1,
-        "ImageObject": 1,
+        "ImageObject": 2,
         "WebSite": 1,
         "WebPage": 1,
         "BreadcrumbList": 1,
         "ListItem": 4,
         "Article": 1,
+        "CreativeWork": 4,
         "FinancialIncentive": 1,
-        "CreativeWork": 1,
         "FAQPage": 1,
         "Question": 11,
         "Answer": 11
       },
       "modified": [
-        "2026-11-29",
-        "2026-11-29"
+        "2026-12-14",
+        "2026-12-14"
       ],
       "issues": []
     },
@@ -708,24 +864,24 @@
       "file": "programul-tranzitie-justa/index.html",
       "route": "/programul-tranzitie-justa",
       "blocks": 1,
-      "topLevelIds": 6,
+      "topLevelIds": 7,
       "types": {
         "Organization": 2,
         "ProfessionalService": 1,
         "PostalAddress": 1,
-        "ImageObject": 1,
+        "ImageObject": 2,
         "WebSite": 1,
         "WebPage": 1,
         "BreadcrumbList": 1,
         "ListItem": 4,
+        "CreativeWork": 2,
         "FinancialIncentive": 1,
-        "CreativeWork": 1,
         "FAQPage": 1,
         "Question": 7,
         "Answer": 7
       },
       "modified": [
-        "2026-11-29"
+        "2026-12-14"
       ],
       "issues": []
     },
@@ -733,24 +889,24 @@
       "file": "sme-eco-tech/index.html",
       "route": "/sme-eco-tech",
       "blocks": 1,
-      "topLevelIds": 6,
+      "topLevelIds": 9,
       "types": {
         "Organization": 2,
         "ProfessionalService": 1,
         "PostalAddress": 1,
-        "ImageObject": 1,
+        "ImageObject": 2,
         "WebSite": 1,
         "WebPage": 1,
         "BreadcrumbList": 1,
         "ListItem": 4,
+        "CreativeWork": 4,
         "FinancialIncentive": 1,
-        "CreativeWork": 1,
         "FAQPage": 1,
         "Question": 6,
         "Answer": 6
       },
       "modified": [
-        "2026-11-29"
+        "2026-12-14"
       ],
       "issues": []
     },
@@ -758,26 +914,26 @@
       "file": "start-up-nation-2026.html",
       "route": "/start-up-nation-2026",
       "blocks": 1,
-      "topLevelIds": 7,
+      "topLevelIds": 8,
       "types": {
         "Organization": 2,
         "ProfessionalService": 1,
         "PostalAddress": 1,
-        "ImageObject": 1,
+        "ImageObject": 2,
         "WebSite": 1,
         "WebPage": 1,
         "BreadcrumbList": 1,
         "ListItem": 4,
         "Article": 1,
+        "CreativeWork": 2,
         "FinancialIncentive": 1,
-        "CreativeWork": 1,
         "FAQPage": 1,
         "Question": 8,
         "Answer": 8
       },
       "modified": [
-        "2026-11-29",
-        "2026-11-29"
+        "2026-12-14",
+        "2026-12-14"
       ],
       "issues": []
     },
@@ -861,8 +1017,8 @@
         "BreadcrumbList": 1,
         "ListItem": 3,
         "FAQPage": 1,
-        "Question": 4,
-        "Answer": 4
+        "Question": 5,
+        "Answer": 5
       },
       "modified": [],
       "issues": []
@@ -906,7 +1062,7 @@
         "CreativeWork": 1
       },
       "modified": [
-        "2026-11-26"
+        "2026-12-14"
       ],
       "issues": []
     },
@@ -1067,8 +1223,8 @@
         "BreadcrumbList": 1,
         "ListItem": 3,
         "FAQPage": 1,
-        "Question": 7,
-        "Answer": 7
+        "Question": 8,
+        "Answer": 8
       },
       "modified": [],
       "issues": []
@@ -2230,8 +2386,8 @@
         "BreadcrumbList": 1,
         "ListItem": 2,
         "FAQPage": 1,
-        "Question": 4,
-        "Answer": 4
+        "Question": 5,
+        "Answer": 5
       },
       "modified": [],
       "issues": []

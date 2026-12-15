@@ -7,7 +7,7 @@ import { chromium } from 'playwright';
 import AxeBuilder from '@axe-core/playwright';
 const require=createRequire(import.meta.url), ROOT=path.resolve(import.meta.dirname,'..');
 const {fileForRoute}=require('../tools/structured-data-utils');
-const expected=['digitalizare-imm-regiunea-centru-apel-2','diaspora-investeste-acasa','e-drive','pro-infra','e-move-ro','e-mobility-ro','sme-eco-tech','modernizare-microintreprinderi-ne-2','autoconsum-institutii-publice','fondul-modernizare-pc1-stocare','fondul-modernizare-pc1-stocare-entitati-publice','pocidif-21','dr18-afir','afir-energie-autoconsum','dr12-afir','dr14-afir'];
+const expected=['digitalizare-imm-regiunea-centru-apel-2','diaspora-investeste-acasa','hg-486-2026-industria-prelucratoare','dr26-afir-irigatii','instrumente-financiare-imm','pap-2-2-1-procesare-peste','e-drive','pro-infra','e-move-ro','e-mobility-ro','sme-eco-tech','modernizare-microintreprinderi-ne-2','autoconsum-institutii-publice','fondul-modernizare-pc1-stocare','fondul-modernizare-pc1-stocare-entitati-publice','pocidif-21','dr18-afir','afir-energie-autoconsum','dr12-afir','dr14-afir'];
 const programs=require('../config/seo-programs.json').programs;
 const mime={'.html':'text/html','.js':'application/javascript','.css':'text/css','.svg':'image/svg+xml','.json':'application/json','.webp':'image/webp','.woff2':'font/woff2'};
 const server=http.createServer((req,res)=>{const u=new URL(req.url,'http://localhost').pathname;const f=path.extname(u)?path.join(ROOT,u):fileForRoute(ROOT,u);if(!f.startsWith(ROOT)||!fs.existsSync(f)){res.writeHead(404).end();return;}res.setHeader('Content-Type',mime[path.extname(f)]||'application/octet-stream');fs.createReadStream(f).pipe(res);});
@@ -28,8 +28,12 @@ try {
   const prev=page.locator('[data-hero-program-prev]'), next=page.locator('[data-hero-program-next]');
   assert.equal(await prev.getAttribute('aria-disabled'),'true');
   await next.press('Enter');
-  assert.deepEqual(await visibleIds(),expected.slice(8),`${width}px: second group only`);
+  assert.deepEqual(await visibleIds(),expected.slice(8,16),`${width}px: second group only`);
+  await next.press('Enter');
+  assert.deepEqual(await visibleIds(),expected.slice(16),'third group only');
   assert.equal(await next.getAttribute('aria-disabled'),'true');
+  await prev.click();
+  assert.deepEqual(await visibleIds(),expected.slice(8,16));
   await prev.click();
   assert.deepEqual(await visibleIds(),expected.slice(0,8));
   for(const [i,id]of expected.entries()){
@@ -52,7 +56,7 @@ try {
   // Keep the pointer outside the preview during keyboard-only selection.
   await page.mouse.move(0,0);
   for(const [index,id] of expected.entries()){
-   if(index===8) await next.press('Enter');
+   if(index>0 && index%8===0) await next.press('Enter');
    const link=page.locator(`#hero [data-hero-program-item][data-program-id="${id}"]`);
    await link.focus();
    if(id==='dr12-afir' || id==='dr14-afir') {

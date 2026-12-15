@@ -124,7 +124,7 @@ const centruBanner = banners.find((banner) => banner.programId === centru.id);
 const withoutContextualLinks = html => html.replace(/ <span data-editorial-context="[^"]+">[^]*?<\/span>/gu, "");
 assert.equal(withoutContextualLinks(syncCalendar(calendarHtml, programs)), withoutContextualLinks(calendarHtml), "Calendarul trebuie generat din registru");
 const calendarPrograms = programs.filter(program => isPublicProgram(program) && program.indexable !== false && !program.discovery?.redirectTarget);
-assert.equal(calendarPrograms.length, 27, "Revizuirea trebuie să acopere cele 27 de înregistrări publice");
+assert.equal(calendarPrograms.length, 34, "Revizuirea trebuie să acopere cele 34 de înregistrări publice");
 assert.deepEqual(new Set(calendar('[data-calendar-program]').map((_, row) => calendar(row).attr('data-calendar-program')).get()), new Set(calendarPrograms.map(program => program.id)), "Calendarul trebuie să acopere întregul registru public");
 for (const program of calendarPrograms) {
   const row = calendar(`[data-calendar-program="${program.id}"]`);
@@ -139,7 +139,14 @@ assert.equal(dr12Calendar.find('time[datetime="2026-11-11T00:00:00+02:00"]').len
 assert.equal(dr12Calendar.find('time[datetime="2026-11-24T00:41:18+02:00"]').length, 1);
 assert.equal(calendar('[data-calendar-program="e-drive"] time[datetime="2026-11-18"]').length, 1, "Consultarea e-DRIVE trebuie afișată separat de depunere");
 const verification = JSON.parse(fs.readFileSync(path.join(ROOT, 'reports/funding-review-2026-11-10/official-sources.json'), 'utf8'));
-assert.deepEqual(new Set(verification.records.map(record => record.id)), new Set(calendarPrograms.map(program => program.id)), "Fiecare program public trebuie să aibă fișă de verificare");
+const additional = JSON.parse(fs.readFileSync(path.join(ROOT, 'reports/funding-review-2026-12-16/official-sources.json'), 'utf8'));
+assert.deepEqual(new Set([...verification.records, ...additional.records].map(record => record.id)), new Set(calendarPrograms.map(program => program.id)), "Fiecare program public trebuie să aibă fișă de verificare");
+for (const record of additional.records) {
+  const program = calendarPrograms.find(p => p.id === record.id);
+  assert(program && record.source.url === program.sourceUrl && record.source.version === program.sourceVersion, record.id);
+  assert(record.evidence.length && record.evidenceSummary && record.checkedAt === program.verifiedAt, record.id);
+  for (const field of ["applicationStart","applicationEnd"]) assert.equal(record[field], program[field], record.id);
+}
 for (const record of verification.records) {
   assert.equal(record.checkedAt, '2026-11-10');
   assert(record.source.url && record.source.version && record.evidenceSummary && record.evidence.length);
