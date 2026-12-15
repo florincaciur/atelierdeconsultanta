@@ -168,9 +168,18 @@ async function checkAccessibility(browser) {
       await page.keyboard.press("Escape");
       assert.equal(await menu.getAttribute("aria-expanded"), "false");
       if (route === "/") {
-        await page.locator("[data-hero-program-next]").focus();
-        await page.keyboard.press("Enter");
-        assert.equal(await page.locator("[data-hero-program-page-count]").textContent(), "Grupul 2 din 2");
+        const groups = page.locator("[data-hero-program-page]");
+        assert.equal(await groups.count(), 3);
+        for (const [index, size] of [8, 8, 4].entries()) {
+          if (index > 0) {
+            await page.locator("[data-hero-program-next]").focus();
+            await page.keyboard.press("Enter");
+          }
+          assert.equal(await page.locator("[data-hero-program-page-count]").textContent(), "Grupul " + (index + 1) + " din 3");
+          assert.equal(await page.locator("[data-hero-program-item]:visible").count(), size);
+          assert(await groups.nth(index).isVisible());
+        }
+        assert.equal(await page.locator("[data-hero-program-next]").getAttribute("aria-disabled"), "true");
       }
       await page.addScriptTag({ path: require.resolve("axe-core/axe.min.js") });
       const data = await page.evaluate(async () => {
