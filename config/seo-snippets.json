@@ -165,10 +165,10 @@
         "e-MOVE RO Submăsura 3 – ghid, punctaj și depunere",
         "e-MOVE RO"
       ],
-      "title": "e-MOVE RO – ghid Submăsura 3, cod MySMIS și termen",
-      "description": "MTI a stabilit depunerea pentru Submăsura 3 între 2 decembrie 2026 și 15 ianuarie 2027. Consultă codul MySMIS, condițiile de racordare și grila.",
-      "ogTitle": "e-MOVE RO – ghid Submăsura 3, cod MySMIS și termen",
-      "ogDescription": "MTI a stabilit depunerea pentru Submăsura 3 între 2 decembrie 2026 și 15 ianuarie 2027. Consultă codul MySMIS, condițiile de racordare și grila.",
+      "title": "e-MOVE RO – ghid Submăsura 3 și termen 15 ianuarie 2027",
+      "description": "Ghid e-MOVE RO pentru stații publice de încărcare. Vezi codul MySMIS, grila de punctaj, actele de racordare și termenul de 15 ianuarie 2027, ora 23.59.",
+      "ogTitle": "e-MOVE RO – ghid Submăsura 3 și termen 15 ianuarie 2027",
+      "ogDescription": "Ghid e-MOVE RO pentru stații publice de încărcare. Vezi codul MySMIS, grila de punctaj, actele de racordare și termenul de 15 ianuarie 2027, ora 23.59.",
       "sourceOfTruth": [
         "config/seo-programs.json#programs",
         "https://fonduri.mt.ro/documente-si-publicatii/finantari-fm/scheme-de-ajutor-de-stat/schema-de-ajutor-de-stat-5/apeluri-de-proiecte"
@@ -441,10 +441,10 @@
         "DR-12 AFIR 2026 – ghid, criterii și calculator de punctaj",
         "DR12 AFIR"
       ],
-      "title": "DR-12 AFIR 2026 – ghid, punctaj și pași după închidere",
-      "description": "Ambele componente DR-12 s-au închis prin epuizare. Vezi datele pe sector, grila AFIR și dovezile cu care verifici punctajul dosarului depus.",
-      "ogTitle": "DR-12 AFIR 2026 – ghid, punctaj și pași după închidere",
-      "ogDescription": "Ambele componente DR-12 s-au închis prin epuizare. Vezi datele pe sector, grila AFIR și dovezile cu care verifici punctajul dosarului depus.",
+      "title": "DR-12 AFIR 2026 – sesiune închisă, ghid și punctaj",
+      "description": "Vezi când s-au epuizat fondurile DR-12 pentru zootehnie și alte sectoare. Verifică grila de punctaj, eligibilitatea fermei și actele dosarului depus.",
+      "ogTitle": "DR-12 AFIR 2026 – sesiune închisă, ghid și punctaj",
+      "ogDescription": "Vezi când s-au epuizat fondurile DR-12 pentru zootehnie și alte sectoare. Verifică grila de punctaj, eligibilitatea fermei și actele dosarului depus.",
       "sourceOfTruth": [
         "config/seo-programs.json#programs",
         "https://www.afir.ro/domenii-de-interventie/detalii-si-anexe-dr-12/"
@@ -464,10 +464,10 @@
         "DR-14 AFIR 2026 – eligibilitate, SO și punctaj",
         "DR14 AFIR"
       ],
-      "title": "DR-14 AFIR – sesiune închisă, calcul SO și grile de punctaj",
-      "description": "Verifică dimensiunea fermei, componenta DR-14 și documentele de montaj folosind ghidul și grila sesiunii 2026. Consultă separat data închiderii fiecărei componente.",
-      "ogTitle": "DR-14 AFIR – sesiune închisă, calcul SO și grile de punctaj",
-      "ogDescription": "Verifică dimensiunea fermei, componenta DR-14 și documentele de montaj folosind ghidul și grila sesiunii 2026. Consultă separat data închiderii fiecărei componente.",
+      "title": "DR-14 AFIR 2026 – ghid, calcul SO și punctaj după închidere",
+      "description": "Sesiunea DR-14 este închisă. Consultă ghidul AFIR pentru ferme mici, calculează dimensiunea economică în SO și verifică grila pentru componenta depusă.",
+      "ogTitle": "DR-14 AFIR 2026 – ghid, calcul SO și punctaj după închidere",
+      "ogDescription": "Sesiunea DR-14 este închisă. Consultă ghidul AFIR pentru ferme mici, calculează dimensiunea economică în SO și verifică grila pentru componenta depusă.",
       "sourceOfTruth": [
         "config/seo-programs.json#programs",
         "https://depunerepspac.afir.ro/Sesiune/Lista"
@@ -671,10 +671,10 @@
         "Apeluri GAL active – caută sesiunea locală în AFIR",
         "Apeluri GAL"
       ],
-      "title": "Apeluri GAL după comună – calendar local și ghid AFIR",
-      "description": "Identifică GAL-ul după comuna investiției, apoi verifică intervenția, termenul și anexele publicate de grup. Vezi un exemplu din Ținutul Bârsei.",
-      "ogTitle": "Apeluri GAL după comună – calendar local și ghid AFIR",
-      "ogDescription": "Identifică GAL-ul după comuna investiției, apoi verifică intervenția, termenul și anexele publicate de grup. Vezi un exemplu din Ținutul Bârsei.",
+      "title": "Apeluri GAL pe județe – caută după comună și verifică termenul",
+      "description": "Găsește grupul de acțiune locală din comuna ta. Consultă listele celor 246 de GAL-uri, calendarul depunerii, ghidul și prelungirile în portalul AFIR.",
+      "ogTitle": "Apeluri GAL pe județe – caută după comună și verifică termenul",
+      "ogDescription": "Găsește grupul de acțiune locală din comuna ta. Consultă listele celor 246 de GAL-uri, calendarul depunerii, ghidul și prelungirile în portalul AFIR.",
       "sourceOfTruth": [
         "config/seo-programs.json#programs",
         "https://gal.afir.ro/"
@@ -694,9 +694,9 @@
         "GAL AFIR și DR-36 LEADER – ghidul proiectelor locale",
         "GAL-AFIR / LEADER"
       ],
-      "title": "DR-36 LEADER – cine stabilește condițiile unui proiect GAL",
+      "title": "DR-36 LEADER – eligibilitate, strategie și ghid local GAL",
       "description": "Urmărește relația dintre ghidul AFIR DR-36, strategia locală și anexele apelului GAL. Verifică separat documentele beneficiarului public și privat.",
-      "ogTitle": "DR-36 LEADER – cine stabilește condițiile unui proiect GAL",
+      "ogTitle": "DR-36 LEADER – eligibilitate, strategie și ghid local GAL",
       "ogDescription": "Urmărește relația dintre ghidul AFIR DR-36, strategia locală și anexele apelului GAL. Verifică separat documentele beneficiarului public și privat.",
       "sourceOfTruth": [
         "config/seo-programs.json#programs",
@@ -786,10 +786,10 @@
         "e-DRIVE – vehicule eligibile și proiectele de ghid",
         "e-DRIVE"
       ],
-      "title": "e-DRIVE 2026 – proiecte de ghid, Măsurile 1 și 2 și calendar",
-      "description": "Compară proiectele de ghid e-DRIVE pentru flote IMM și transport de pasageri. Vezi condițiile propuse și unde va publica MTI ghidul final.",
-      "ogTitle": "e-DRIVE 2026 – proiecte de ghid, Măsurile 1 și 2 și calendar",
-      "ogDescription": "Compară proiectele de ghid e-DRIVE pentru flote IMM și transport de pasageri. Vezi condițiile propuse și unde va publica MTI ghidul final.",
+      "title": "e-DRIVE 2026 – proiecte de ghid pentru IMM și transport de pasageri",
+      "description": "Ghidul e-DRIVE 2026 pentru flote IMM și transport de pasageri. Descarcă proiectele M1 și M2 și verifică la MTI ghidul final și calendarul depunerii.",
+      "ogTitle": "e-DRIVE 2026 – proiecte de ghid pentru IMM și transport de pasageri",
+      "ogDescription": "Ghidul e-DRIVE 2026 pentru flote IMM și transport de pasageri. Descarcă proiectele M1 și M2 și verifică la MTI ghidul final și calendarul depunerii.",
       "sourceOfTruth": [
         "config/seo-programs.json#programs",
         "https://fonduri.mt.ro/transparenta/consultare-publica/fondul-pentru-modernizare/fm-mti-demareaza-procesul-de-consultare-publica-pentru-ghidurile-solicitantului-aferente-masurilor-1-si-2-ale-schemei-e-drive"
@@ -924,10 +924,10 @@
         "SME Eco-Tech 2026 – coduri CAEN, grant și credit",
         "SME Eco-Tech"
       ],
-      "title": "SME Eco-Tech 2026 – ghid, cod CAEN, grant și credit",
-      "description": "Verifică eligibilitatea microîntreprinderii după eliminarea pragului de cifră de afaceri, condițiile pentru codul CAEN și termenul înscrierii la SME Eco-Tech.",
-      "ogTitle": "SME Eco-Tech 2026 – ghid, cod CAEN, grant și credit",
-      "ogDescription": "Verifică eligibilitatea microîntreprinderii după eliminarea pragului de cifră de afaceri, condițiile pentru codul CAEN și termenul înscrierii la SME Eco-Tech.",
+      "title": "SME Eco-Tech 2026 – ghid, termen și grant de 267.240 lei",
+      "description": "Verifică procedura SME Eco-Tech 2026, codul CAEN, aportul prin credit și plafonul grantului de 267.240 lei. Termen anunțat pentru înscriere, 30 decembrie.",
+      "ogTitle": "SME Eco-Tech 2026 – ghid, termen și grant de 267.240 lei",
+      "ogDescription": "Verifică procedura SME Eco-Tech 2026, codul CAEN, aportul prin credit și plafonul grantului de 267.240 lei. Termen anunțat pentru înscriere, 30 decembrie.",
       "sourceOfTruth": [
         "config/seo-programs.json#programs",
         "https://economie.gov.ro/termenul-de-inscriere-in-cadrul-programului-sme-eco-tech-se-prelungeste-pana-la-30-decembrie-2026/"

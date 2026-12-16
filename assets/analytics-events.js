@@ -122,11 +122,18 @@
   }
 
   document.addEventListener("faber:measurement", function (event) {
-    if (!event.detail.allowed) return;
-    if (window.__faberClarityLoaded) {
-      clarityQueue()("consentv2", { ad_Storage: "denied", analytics_Storage: "granted" });
-      clarityQueue()("start");
-    } else loadClarity();
+    if (!event.detail.allowed) {
+      lastFundingStep = "";
+      if (ctaObserver) ctaObserver.disconnect();
+      return;
+    }
+    observeCtas();
+    try {
+      if (window.__faberClarityLoaded) {
+        clarityQueue()("consentv2", { ad_Storage: "denied", analytics_Storage: "granted" });
+        clarityQueue()("start");
+      } else loadClarity();
+    } catch (_) {}
   });
   if (document.readyState === "complete") scheduleClarity();
   else window.addEventListener("load", scheduleClarity, { once: true });
@@ -172,6 +179,11 @@
   var attribution = window.FaberAttribution && typeof window.FaberAttribution.getCrmAttribution === "function"
     ? window.FaberAttribution.getCrmAttribution()
     : { source_channel: "direct" };
+
+  // The initial snapshot predates the visitor's choice on a first visit.
+  document.addEventListener("faber:attribution-ready", function () {
+    attribution = window.FaberAttribution.getCrmAttribution();
+  });
 
   function bodyProgramContext() {
     var body = document.body;
@@ -271,7 +283,9 @@
       var clarity = clarityQueue();
       Object.keys(fields).forEach(function (key) { clarity("set", TAG_PREFIX + key, fields[key]); });
       clarity("event", name);
-      if (consent === "granted" && typeof window.gtag === "function") {
+    } catch (_) {}
+    try {
+      if (typeof window.gtag === "function") {
         // Avoid collisions with automatic GA4 form events.
         window.gtag("event", "faber_" + name, Object.assign({ send_to: "G-P2ZNZV4TNW" }, fields));
       }
@@ -357,10 +371,14 @@
     }), "form_submit:" + formId + ":" + cleanToken(leadCorrelationId || "confirmed", 100));
   }
 
+  var ctaObserver;
   function observeCtas() {
+    if (ctaObserver) ctaObserver.disconnect();
+    if (window.FaberMeasurement && !window.FaberMeasurement.allowed()) return;
     var elements = Array.prototype.slice.call(document.querySelectorAll('[data-analytics-cta-view="true"]'));
     if (!elements.length || typeof window.IntersectionObserver !== "function") return;
-    var observer = new IntersectionObserver(function (entries) {
+    var observer = ctaObserver = new IntersectionObserver(function (entries) {
+      if (window.FaberMeasurement && !window.FaberMeasurement.allowed()) return;
       entries.forEach(function (entry) {
         if (!entry.isIntersecting || entry.intersectionRatio < 0.5) return;
         var element = entry.target;

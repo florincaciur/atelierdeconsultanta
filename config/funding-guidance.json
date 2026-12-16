@@ -1,7 +1,7 @@
 {
   "/e-move": {
-    "question": "Ce trebuie verificat pentru amplasament, punctaj și documentația stației?",
-    "answer": "Pentru stațiile publice de încărcare, caută Submăsura 3 e-MOVE RO în MySMIS după codul PFM/1247/PFM_P9/NA/P9_OS3/FM_9.3. Ordinul MTI nr. 1.218/2026 stabilește depunerea între 2 decembrie 2026 și 15 ianuarie 2027, ora 23.59. Verifică pentru fiecare amplasament dreptul asupra terenului, accesul public și puterea disponibilă.",
+    "question": "Până când pot depune un proiect e-MOVE RO pentru stații publice?",
+    "answer": "Pentru Submăsura 3, Ordinul MTI nr. 1.218/2026 stabilește depunerea între 2 decembrie 2026 și 15 ianuarie 2027, ora 23.59. În MySMIS caută codul PFM/1247/PFM_P9/NA/P9_OS3/FM_9.3. Verifică pentru fiecare amplasament accesul public, dreptul asupra terenului și puterea disponibilă.",
     "example": "FABER poate corela planul stației, producția locală și bateria cu devizul și cu cererea. Pentru grila din anexa 2.2, verifică ajutorul cerut pe kW disponibil simultan la încărcare și pe MW de producție pentru regenerabile și stocare. La e-Mobility, amplasamentul se verifică față de sectoarele de drum din harta MTI.",
     "links": [
       [
@@ -44,8 +44,8 @@
         "/metodologie-verificare-eligibilitate"
       ]
     ],
-    "title": "e-MOVE RO – ghid Submăsura 3, cod MySMIS și termen",
-    "description": "MTI a stabilit depunerea pentru Submăsura 3 între 2 decembrie 2026 și 15 ianuarie 2027. Consultă codul MySMIS, condițiile de racordare și grila.",
+    "title": "e-MOVE RO – ghid Submăsura 3 și termen 15 ianuarie 2027",
+    "description": "Ghid e-MOVE RO pentru stații publice de încărcare. Vezi codul MySMIS, grila de punctaj, actele de racordare și termenul de 15 ianuarie 2027, ora 23.59.",
     "jump": "Vezi perioada și codul MySMIS",
     "shareImage": "https://atelierdeconsultanta.ro/assets/share/e-move.jpg",
     "shareAlt": "e-MOVE RO Submăsura 3 – calendar MySMIS și stații publice",
@@ -61,14 +61,14 @@
     ],
     "quick": [
       [
-        "Ordinul 1.218 (PDF)",
-        "https://fonduri.mt.ro/documente/omt_1218_apel_e_move_ro_3_1.pdf",
-        "emove_ordin_1218"
-      ],
-      [
-        "Ghid și grilă",
+        "Ghid și grilă (PDF)",
         "https://fonduri.mt.ro/documente/Monitorul_oficial_nr._990_si_bis.pdf",
         "emove_ghid_1207"
+      ],
+      [
+        "Termen și cod MySMIS",
+        "#repere-solicitant",
+        "emove_mysmis_termen"
       ],
       [
         "Racordare fără ATR",
@@ -76,13 +76,23 @@
         "emove_racordare"
       ],
       [
-        "Cod și termen",
-        "#repere-solicitant",
-        "emove_mysmis_termen"
+        "Ordin de lansare (PDF)",
+        "https://fonduri.mt.ro/documente/omt_1218_apel_e_move_ro_3_1.pdf",
+        "emove_ordin_1218"
       ]
     ],
     "contactProgram": "e-move-ro",
-    "offerLabel": "Verifică amplasamentul stațiilor pentru Submăsura 3"
+    "offerLabel": "Verifică amplasamentul stațiilor pentru Submăsura 3",
+    "choices": [
+      [
+        "Ce document folosesc pentru punctaj?",
+        "Pornește de la grila din anexa 2.2 la ghid. Compară puterea de încărcare și ajutorul solicitat cu valorile din proiectul tehnic și din buget."
+      ],
+      [
+        "Unde verific o eventuală modificare a termenului?",
+        "Deschide pagina apelului MTI și verifică numărul ordinului, submăsura și perioada de depunere. Compară apoi codul din MySMIS cu cel din ordin."
+      ]
+    ]
   },
   "/digitalizare-imm-regiunea-centru-apel-2": {
     "question": "Cum verific versiunea ghidului, eligibilitatea firmei și bugetul digital?",
@@ -161,9 +171,14 @@
     "offerLabel": "Verifică eligibilitatea proiectului de digitalizare în Centru"
   },
   "/sme-eco-tech": {
-    "question": "Cum verific aportul finanțat prin credit și investiția eligibilă înainte de solicitare?",
+    "question": "Unde găsesc ghidul SME Eco-Tech și cât trebuie să finanțez prin credit?",
     "answer": "Pornește de la valoarea eligibilă a investiției și verifică pragurile din procedura SME Eco-Tech. Proiectul minim este de 668.100 lei. Grantul poate acoperi până la 40%, în limita a 267.240 lei, iar creditul de la o bancă parteneră acoperă cel puțin 60%. Banca decide acordarea creditului după analiza financiară.",
     "links": [
+      [
+        "Ministerul Economiei · termenul de înscriere anunțat pentru 30 decembrie 2026",
+        "https://economie.gov.ro/termenul-de-inscriere-in-cadrul-programului-sme-eco-tech-se-prelungeste-pana-la-30-decembrie-2026/",
+        "sme_termen_inscriere"
+      ],
       [
         "Ordinul nr. 1.241/2026, art. I",
         "https://legislatie.just.ro/Public/DetaliiDocumentAfis/313400"
@@ -193,21 +208,26 @@
         "/metodologie-verificare-eligibilitate"
       ]
     ],
-    "title": "SME Eco-Tech 2026 – ghid, cod CAEN, grant și credit",
-    "description": "Verifică eligibilitatea microîntreprinderii după eliminarea pragului de cifră de afaceri, condițiile pentru codul CAEN și termenul înscrierii la SME Eco-Tech.",
+    "title": "SME Eco-Tech 2026 – ghid, termen și grant de 267.240 lei",
+    "description": "Verifică procedura SME Eco-Tech 2026, codul CAEN, aportul prin credit și plafonul grantului de 267.240 lei. Termen anunțat pentru înscriere, 30 decembrie.",
     "shareImage": "https://atelierdeconsultanta.ro/assets/share/sme-eco-tech.jpg",
     "shareAlt": "SME Eco-Tech · Microîntreprinderi, grant și credit",
     "jump": "Verifică pragul pentru microîntreprinderi",
     "quick": [
+      [
+        "Procedura consolidată",
+        "https://legislatie.just.ro/Public/DetaliiDocument/299281",
+        "sme_procedura"
+      ],
       [
         "Grant, credit și aport",
         "#grant-si-credit",
         "sme_aport"
       ],
       [
-        "Procedură",
-        "https://legislatie.just.ro/Public/DetaliiDocument/299281",
-        "sme_procedura"
+        "Calendar",
+        "#calendar-depunere",
+        "sme_calendar"
       ],
       [
         "Ordinul 1.241",
@@ -309,9 +329,19 @@
     "offerLabel": "Verifică etapa în care se află firma ta"
   },
   "/e-drive": {
-    "question": "Ce măsură verific pentru flota mea și ce documente pregătesc?",
-    "answer": "Pentru înlocuirea vehiculelor din flota unui IMM, verifică Măsura 1 (proiect de ghid, ajutor de minimis). Pentru transport rutier de pasageri, verifică Măsura 2 (proiect de ghid, ajutor de stat), inclusiv când operatorul este IMM. Activitatea și categoria vehiculului determină ce condiții compari.",
+    "question": "Ce ghid e-DRIVE aleg pentru vehiculele firmei?",
+    "answer": "Pentru înlocuirea flotei unui IMM, consultă proiectul Măsurii 1. Dacă firma asigură transport rutier de pasageri, verifică mai întâi Măsura 2, chiar dacă este IMM. Compară utilizarea vehiculului și categoria din cartea de identitate cu cerințele măsurii.",
     "links": [
+      [
+        "MTI · verifică versiunea ghidului solicitantului",
+        "https://fonduri.mt.ro/documente-si-publicatii/finantari-fm/scheme-de-ajutor-de-stat/schema-de-ajutor-de-stat-8/ghidul-solicitantului",
+        "edrive_ghid_versiune"
+      ],
+      [
+        "MTI · verifică deschiderea apelului",
+        "https://fonduri.mt.ro/documente-si-publicatii/finantari-fm/scheme-de-ajutor-de-stat/schema-de-ajutor-de-stat-8/apeluri-de-proiecte",
+        "edrive_apel_mti"
+      ],
       [
         "Proiectul Măsurii 1 și anexele pentru flotele IMM",
         "https://www.mt.ro/transparenta-decizionala/consultare-publica/acte-normative-in-avizare/omti03112026dgpet-2",
@@ -351,10 +381,10 @@
         "/metodologie-verificare-eligibilitate"
       ]
     ],
-    "title": "e-DRIVE 2026 – proiecte de ghid, Măsurile 1 și 2 și calendar",
-    "description": "Compară proiectele de ghid e-DRIVE pentru flote IMM și transport de pasageri. Vezi condițiile propuse și unde va publica MTI ghidul final.",
+    "title": "e-DRIVE 2026 – proiecte de ghid pentru IMM și transport de pasageri",
+    "description": "Ghidul e-DRIVE 2026 pentru flote IMM și transport de pasageri. Descarcă proiectele M1 și M2 și verifică la MTI ghidul final și calendarul depunerii.",
     "shareImage": "https://atelierdeconsultanta.ro/assets/share/e-drive.jpg",
-    "shareAlt": "e-DRIVE · Flote IMM și transportatori",
+    "shareAlt": "e-DRIVE 2026 – proiecte de ghid pentru IMM și transport de pasageri",
     "jump": "Alege între Măsura 1 și Măsura 2",
     "quick": [
       [
@@ -368,9 +398,14 @@
         "edrive_pasageri"
       ],
       [
-        "Proiecte MTI (ZIP)",
+        "Ghiduri în proiect (ZIP)",
         "https://fonduri.mt.ro/documente/GS_M1_%C8%99i_M2.zip",
         "edrive_ambele_zip"
+      ],
+      [
+        "Calendar MTI",
+        "#calendar-depunere",
+        "edrive_calendar"
       ]
     ],
     "example": "De exemplu, categoria din rubrica J a certificatului de înmatriculare se compară cu cea din cartea de identitate a vehiculului și cu oferta de înlocuire. Pentru consultanță e-DRIVE pregătește și istoricul utilizării, RCA, ITP și, pentru transportatori, actele de licențiere. FABER poate întocmi o fișă pe vehicul cu documentele lipsă și condițiile de reverificat la aprobarea ghidului.",
@@ -381,8 +416,8 @@
       "Fișa vehiculelor înlocuite": "La analiza flotei, grupăm vehiculele după activitate, categorie și documentele de înmatriculare."
     },
     "decision": [
-      "Ce s-a schimbat după consultare",
-      "MTI a publicat proiectele la 3 noiembrie 2026. Perioada pentru observații s-a încheiat la 18 noiembrie. Înainte de a decide achiziția, caută la MTI ordinul de aprobare și calendarul de depunere. Data consultării nu stabilește deschiderea apelului."
+      "Unde verific ghidul final e-DRIVE?",
+      "Arhiva din 3 noiembrie 2026 conține proiectele puse în consultare. Consultarea s-a încheiat pe 18 noiembrie. Înainte de a comanda vehiculele, caută ordinul de aprobare în secțiunea de ghiduri MTI și data deschiderii în lista apelurilor."
     ],
     "table": {
       "caption": "Proiectele MTI din 3 noiembrie 2026",
@@ -591,9 +626,14 @@
     "offerLabel": "Solicită verificarea dosarului de digitalizare"
   },
   "/dr12-afir": {
-    "question": "Cum verific încadrarea pe componentă și ce documente justifică investiția după închiderea sesiunii?",
-    "answer": "AFIR indică fonduri epuizate la ambele componente DR-12 din 2026. Alte sectoare s-a închis la 11 noiembrie, iar Sector zootehnic la 24 noiembrie. Pentru o cerere depusă compară sectorul investiției și componenta din recipisă cu suprafețele APIA, efectivele din registrul exploatației și calculul producției standard (SO).",
+    "question": "Se mai pot depune proiecte DR-12 în sesiunea din 2026?",
+    "answer": "Ambele componente s-au închis prin epuizarea fondurilor. AFIR indică 11 noiembrie 2026 pentru „Alte sectoare” și 24 noiembrie 2026 pentru „Sector zootehnic”. Pentru o sesiune viitoare, urmărește lista publicată de AFIR.",
     "links": [
+      [
+        "AFIR · sesiunile și fondurile disponibile",
+        "https://depunerepspac.afir.ro/Sesiune/Lista",
+        "dr12_sesiuni"
+      ],
       [
         "Nota AFIR pentru istoricul de la criteriul 6.2",
         "https://www.afir.ro/media/nzghktz5/nota-clarificare-dr12_06112026.pdf"
@@ -609,10 +649,6 @@
       [
         "Calculează SO pentru culturile și animalele fermei",
         "/calculator-soc"
-      ],
-      [
-        "AFIR · componentele DR-12 și datele efective de închidere",
-        "https://depunerepspac.afir.ro/Sesiune/Lista"
       ],
       [
         "Consultanță AFIR pentru dosarul DR-12",
@@ -632,23 +668,28 @@
       "Verifică punctajul depus",
       "#dr12-punctaj"
     ],
-    "title": "DR-12 AFIR 2026 – ghid, punctaj și pași după închidere",
-    "description": "Ambele componente DR-12 s-au închis prin epuizare. Vezi datele pe sector, grila AFIR și dovezile cu care verifici punctajul dosarului depus.",
+    "title": "DR-12 AFIR 2026 – sesiune închisă, ghid și punctaj",
+    "description": "Vezi când s-au epuizat fondurile DR-12 pentru zootehnie și alte sectoare. Verifică grila de punctaj, eligibilitatea fermei și actele dosarului depus.",
     "quick": [
       [
-        "Grila AFIR · p. 48",
-        "https://www.afir.ro/media/aqtlitop/ghidul-solicitantului-dr-12.pdf#page=48",
-        "dr12_grila_depus"
+        "Datele închiderii",
+        "#este-deschis-apelul-dr12",
+        "dr12_date_inchidere"
       ],
       [
-        "Punctaj",
+        "Eligibilitatea fermei",
+        "#dr12-conditii",
+        "dr12_ferma"
+      ],
+      [
+        "Verifică punctajul",
         "#dr12-punctaj",
         "dr12_punctaj"
       ],
       [
-        "Sesiuni AFIR",
-        "https://depunerepspac.afir.ro/Sesiune/Lista",
-        "dr12_sesiuni"
+        "Grila AFIR · p. 48",
+        "https://www.afir.ro/media/aqtlitop/ghidul-solicitantului-dr-12.pdf#page=48",
+        "dr12_grila_depus"
       ],
       [
         "Acte pentru dosar",
@@ -689,10 +730,20 @@
       ]
     },
     "contactProgram": "dr12-afir",
-    "offerLabel": "Cere verificarea punctajului DR-12"
+    "offerLabel": "Cere verificarea punctajului DR-12",
+    "choices": [
+      [
+        "Am depus deja cererea. Care este primul pas?",
+        "Citește pe recipisă componenta și etapa. Compară datele APIA și efectivele din registrul exploatației cu calculul producției standard (SO) din cerere. Verifică apoi documentul care susține fiecare punct declarat."
+      ],
+      [
+        "Pregătesc o cerere nouă. Ce pot folosi din ghidul 2026?",
+        "Poți organiza actele fermei și estima dimensiunea economică. Recalculează încadrarea și punctajul după publicarea ghidului aferent noii sesiuni."
+      ]
+    ]
   },
   "/dr14": {
-    "question": "Cum verific dimensiunea economică și documentele pentru o fermă mică?",
+    "question": "Cum verific punctajul DR-14 după închiderea sesiunii?",
     "answer": "Pentru DR-14, însumează producția standard a culturilor și a animalelor înregistrate pe exploatație. Folosește codul, unitatea și coeficientul AFIR pentru fiecare poziție. Compară totalul și sectorul majoritar cu intervalul SO și categoria de fermă din ghidul sesiunii.",
     "links": [
       [
@@ -736,8 +787,8 @@
       "Verifică dimensiunea fermei",
       "#dr14-calculator"
     ],
-    "title": "DR-14 AFIR – sesiune închisă, calcul SO și grile de punctaj",
-    "description": "Verifică dimensiunea fermei, componenta DR-14 și documentele de montaj folosind ghidul și grila sesiunii 2026. Consultă separat data închiderii fiecărei componente.",
+    "title": "DR-14 AFIR 2026 – ghid, calcul SO și punctaj după închidere",
+    "description": "Sesiunea DR-14 este închisă. Consultă ghidul AFIR pentru ferme mici, calculează dimensiunea economică în SO și verifică grila pentru componenta depusă.",
     "shareImage": "https://atelierdeconsultanta.ro/assets/share/dr14.jpg",
     "shareAlt": "DR-14 AFIR – praguri SO și punctaj pe componente",
     "services": {
@@ -773,7 +824,13 @@
       ]
     ],
     "contactProgram": "dr14-afir",
-    "offerLabel": "Cere verificarea dimensiunii economice a fermei"
+    "offerLabel": "Cere verificarea dimensiunii economice a fermei",
+    "choices": [
+      [
+        "Ce grilă folosesc pentru proiectul meu?",
+        "Verifică în recipisă componenta aleasă. Compară valoarea SO din cerere cu calculul pe culturi și efective, apoi consultă grila AFIR aferentă componentei."
+      ]
+    ]
   },
   "/pro-infra": {
     "question": "Ce date despre utilaj și consum sunt necesare înainte de pregătirea dosarului?",
@@ -891,8 +948,8 @@
     "offerLabel": "Solicită analiza consumului fermei"
   },
   "/apeluri-gal": {
-    "question": "Cum aflu GAL-ul și intervenția aplicabilă localității proiectului?",
-    "answer": "Caută comuna investiției în teritoriul GAL, apoi deschide strategia de dezvoltare locală. Alege fișa care corespunde solicitantului și investiției. Verifică în calendarul GAL și pe portalul AFIR numărul apelului, ghidul, termenul și eventualele prelungiri.",
+    "question": "Cum aflu dacă se pot depune proiecte în comuna mea?",
+    "answer": "Caută localitatea investiției și alege grupul care o include în strategia sa. În lista AFIR a grupului, verifică dacă intervenția pentru investiția ta are o sesiune în derulare. Deschide anunțul de selecție și compară data și ora închiderii cu ultima prelungire publicată.",
     "links": [
       [
         "GAL Ținutul Bârsei · teritoriul din SDL",
@@ -903,7 +960,7 @@
         "https://tinutulbarsei.ro/dr-36-apel-de-selectie-nr-2-masura-investitii-publice-in-tinutul-barsei/"
       ],
       [
-        "Fișa și calendarul apelului în portalul AFIR",
+        "Exemplu · termenele apelurilor GAL Ținutul Bârsei",
         "https://gal.afir.ro/GalApel/Lista?g=191f5d6b-dcb7-41db-b1cc-c62496611dad"
       ],
       [
@@ -920,13 +977,13 @@
       ]
     ],
     "action": [
-      "Caută apelul în teritoriul meu",
-      "#repere-solicitant"
+      "Caută după localitate",
+      "#alegere-gal"
     ],
-    "title": "Apeluri GAL după comună – calendar local și ghid AFIR",
-    "description": "Identifică GAL-ul după comuna investiției, apoi verifică intervenția, termenul și anexele publicate de grup. Vezi un exemplu din Ținutul Bârsei.",
+    "title": "Apeluri GAL pe județe – caută după comună și verifică termenul",
+    "description": "Găsește grupul de acțiune locală din comuna ta. Consultă listele celor 246 de GAL-uri, calendarul depunerii, ghidul și prelungirile în portalul AFIR.",
     "shareImage": "https://atelierdeconsultanta.ro/assets/share/apeluri-gal.jpg",
-    "shareAlt": "Apeluri GAL după comună – calendar local și ghid AFIR",
+    "shareAlt": "Apeluri GAL pe județe și comune",
     "services": {
       "Consultanță pentru pregătirea dosarului de finanțare": "Identificăm GAL-ul, intervenția activă și condițiile din ghidul local înainte de pregătirea dosarului. Corelăm cererea cu nevoia din teritoriu și criteriile de selecție.",
       "Consultanță și management în implementarea proiectului": "Urmărim activitățile, cheltuielile și documentele de plată prevăzute în contractul proiectului local.",
@@ -934,28 +991,29 @@
       "Fișă de încadrare locală": "Înaintea pregătirii proiectului, identificăm intervenția, teritoriul și documentele pentru grila GAL."
     },
     "decision": [
-      "Cum găsești teritoriul",
-      "Caută comuna și județul în lista teritoriilor GAL. Verifică la organizația locală fișa intervenției, beneficiarii, ora închiderii și ultima prelungire. Pentru o comună care lipsește din lista unei asociații, confirmă teritoriul în portalul AFIR înainte de a alege apelul."
+      "Ce fac dacă două comune au același nume?",
+      "Alege județul și verifică în strategia GAL denumirea unității administrativ-teritoriale. Dacă investiția este într-un sat, caută comuna de care aparține. Pentru un proiect în mai multe localități, verifică separat fiecare amplasament."
     ],
     "quick": [
       [
-        "Localitatea proiectului",
-        "#alegere-gal",
-        "gal_localitate"
+        "Alege județul",
+        "#apeluri-pe-judete",
+        "gal_judet"
       ],
       [
-        "Strategii locale",
-        "https://gal.afir.ro/",
+        "Lista oficială AFIR",
+        "https://gal.afir.ro/Gal/Lista?h=1",
         "gal_strategii"
       ],
       [
-        "Apeluri în portalul GAL",
-        "https://gal.afir.ro/GalApel/Lista?g=191f5d6b-dcb7-41db-b1cc-c62496611dad",
+        "Verifică termenul",
+        "#repere-solicitant",
         "gal_calendar"
       ]
     ],
     "contactProgram": "apeluri-gal",
-    "offerLabel": "Identifică intervenția GAL pentru comuna ta"
+    "offerLabel": "Identifică intervenția GAL pentru comuna ta",
+    "heading": "Apeluri GAL după comună și județ"
   },
   "/autoconsum-public-fotovoltaice-institutii-publice": {
     "question": "Ce pregătește instituția pentru un SF de producție fotovoltaică și stocare integrată?",
@@ -1861,7 +1919,7 @@
     "offerLabel": "Identifică apelurile disponibile în județul investiției"
   },
   "/gal-afir": {
-    "question": "Cum se corelează proiectul cu intervenția din strategia GAL?",
+    "question": "Ce condiții verific în ghidul DR-36 și ce stabilește GAL-ul?",
     "answer": "DR-36 stabilește cadrul național LEADER. Strategia de dezvoltare locală a GAL-ului identifică nevoile teritoriului și intervențiile. Pentru un proiect dintr-o comună inclusă în strategie, verifică solicitantul, obiectul investiției și cheltuielile în fișa intervenției, apoi aplică grila din ghidul apelului local.",
     "links": [
       [
@@ -1894,7 +1952,7 @@
       "Compară ghidul AFIR și ghidul local",
       "#repere-solicitant"
     ],
-    "title": "DR-36 LEADER – cine stabilește condițiile unui proiect GAL",
+    "title": "DR-36 LEADER – eligibilitate, strategie și ghid local GAL",
     "description": "Urmărește relația dintre ghidul AFIR DR-36, strategia locală și anexele apelului GAL. Verifică separat documentele beneficiarului public și privat.",
     "shareImage": "https://atelierdeconsultanta.ro/assets/share/gal-afir.jpg",
     "shareAlt": "DR-36 LEADER – cine stabilește condițiile unui proiect GAL",
@@ -1913,6 +1971,11 @@
         "GAL după comună",
         "/apeluri-gal#alegere-gal",
         "dr36_comuna"
+      ],
+      [
+        "Apeluri pe județe",
+        "/apeluri-gal#apeluri-pe-judete",
+        "dr36_judet"
       ],
       [
         "Platforma AFIR",
@@ -2997,6 +3060,10 @@
       [
         "AFIR · fonduri disponibile și închideri efective",
         "https://depunerepspac.afir.ro/Sesiune/Lista"
+      ],
+      [
+        "Verifică apelurile GAL din județul investiției",
+        "/apeluri-gal#apeluri-pe-judete"
       ],
       [
         "Începe calculul SO",

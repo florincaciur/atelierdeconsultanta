@@ -44,7 +44,7 @@
       started = true;
       command("js", new Date());
       const config = {
-        allow_google_signals: false, allow_ad_personalization_signals: false,
+        send_page_view: true, allow_google_signals: false, allow_ad_personalization_signals: false,
         page_location: location.origin + location.pathname,
         page_referrer: ""
       };
@@ -63,8 +63,8 @@
     }
     if (!allow) {
       if (typeof window.clarity === "function" && started) {
-        window.clarity("consentv2", { ad_Storage: "denied", analytics_Storage: "denied" });
-        window.clarity("stop");
+        try { window.clarity("consentv2", { ad_Storage: "denied", analytics_Storage: "denied" }); } catch (_) {}
+        try { window.clarity("stop"); } catch (_) {}
       }
       clearStats();
     }
@@ -89,7 +89,7 @@
   panel.setAttribute("aria-label", "Preferințe de analiză");
   panel.setAttribute("data-clarity-mask", "true");
   panel.hidden = !!choice;
-  panel.innerHTML = '<p>Permiți cookie-uri pentru Google Analytics și Microsoft Clarity? Analizăm paginile vizitate și interacțiunile, inclusiv prin înregistrări de sesiune. <a href="/politica-de-confidentialitate#cookies">Detalii</a></p>' +
+  panel.innerHTML = '<p>Accepți cookie-uri pentru statistici în Google Analytics și înregistrări de sesiune în Microsoft Clarity? <a href="/politica-de-confidentialitate#cookies">Detalii</a></p>' +
     '<div><button type="button" data-choice="denied">Refuz</button><button type="button" data-choice="granted">Accept</button></div>';
   if (forced) panel.innerHTML = '<p>Analiza este oprită conform preferințelor de confidențialitate.</p><button type="button">Închide</button>';
   const opener = document.createElement("button");
@@ -128,9 +128,10 @@
   window.addEventListener("pageshow", e => {
     if (e.persisted && started && saved() !== "granted") { apply("denied", false); close(); }
   });
-  const intro = document.querySelector("main .opportunity-intro, main .fund-intro, main > :first-child");
-  if (intro) intro.after(panel);
-  else document.body.appendChild(panel);
+  // Some pages have the entire guide inside the first section.
+  const main = document.querySelector("main");
+  if (main) main.before(panel);
+  else document.body.prepend(panel);
   const footer = document.querySelector("footer") || document.body;
   footer.appendChild(opener);
   reflect();

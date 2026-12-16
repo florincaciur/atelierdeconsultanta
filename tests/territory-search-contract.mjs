@@ -1,5 +1,6 @@
 import { readFile } from "node:fs/promises";
 import assert from "node:assert/strict";
+import { load } from "cheerio";
 import { chromium } from "playwright";
 
 const read = async file => readFile(new URL("../" + file, import.meta.url), "utf8");
@@ -14,6 +15,25 @@ for (const [id, name, counties] of gal) {
   assert(!JSON.stringify([name, counties]).includes("@"));
   assert(Object.values(counties).flat().length);
 }
+const $ = load(await read("apeluri-gal/index.html"));
+const directory = $("#apeluri-pe-judete details");
+assert.equal(directory.length, 41);
+assert.equal($(".hero-actions a").first().attr("href"), "#alegere-gal");
+const expected = new Set();
+for (const [id, , areas] of gal) {
+  for (const county of Object.keys(areas).flatMap(area => area.split(" / "))) {
+    expected.add(county + ":" + id);
+  }
+}
+directory.each((_, section) => {
+  const county = $(section).find("summary").text().replace(/ \(\d+\)$/, "");
+  $(section).find("a").each((_, link) => {
+    const url = new URL($(link).attr("href"));
+    assert.equal(url.origin + url.pathname, "https://gal.afir.ro/GalApel/Lista");
+    assert(expected.delete(county + ":" + url.searchParams.get("g")), county + " invalid or duplicate group");
+  });
+});
+assert.equal(expected.size, 0, "All groups must be reachable without JS");
 const browser = await chromium.launch();
 try {
   const page = await browser.newPage({ viewport: {width: 320, height: 800} });

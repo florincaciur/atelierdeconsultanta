@@ -3,7 +3,7 @@ import fs from 'node:fs';
 import { createRequire } from 'node:module';
 import * as cheerio from 'cheerio';
 const require=createRequire(import.meta.url);
-const registry=require('../config/seo-programs.json').programs;
+const { programs: registry, updatedAt } = require('../config/seo-programs.json');
 const program=registry.find(p=>p.id==='e-drive');
 const $=cheerio.load(fs.readFileSync(new URL('../e-drive/index.html',import.meta.url),'utf8'));
 assert.equal(program.canonicalStatus,'CONSULTATIVE_GUIDE');
@@ -61,8 +61,10 @@ assert.doesNotMatch(syncHtml(sample('index, max-snippet:20')),/max-snippet:-1/);
 const headers=fs.readFileSync(new URL('../_headers',import.meta.url),'utf8');
 const assetsRule=headers.match(/^\/assets\/\*\r?\n((?:[ \t]+[^\n]*\r?\n)*)/m)?.[1]||'';
 assert.doesNotMatch(assetsRule,/noindex/i,'Shared image assets must remain eligible for image indexing');
+// Check the registry snapshot, including calls launched after the consultation.
+assert.match(updatedAt, /^\d{4}-\d{2}-\d{2}$/);
 for(const p of registry.filter(p=>p.canonicalStatus==='OPEN')) {
- assert(p.applicationStart<='2026-11-03' && p.applicationEnd>='2026-11-03',`${p.id}: OPEN requires a current verified window`);
+ assert(p.applicationStart && p.applicationEnd && p.applicationStart<=updatedAt && p.applicationEnd>=updatedAt,`${p.id}: OPEN requires a current verified window`);
 }
 // Authored explanations and FAQ must not contradict a newly synchronized status banner.
 for (const [file, obsolete] of [

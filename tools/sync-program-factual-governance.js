@@ -4,6 +4,7 @@
 const fs = require("fs");
 const path = require("path");
 const cheerio = require("cheerio");
+const { annotateAnchor } = require("./sync-analytics-events");
 const {
   ROOT,
   archivedRobotsDecision,
@@ -491,7 +492,8 @@ function syncProgramHtml(source, program) {
   const opportunity = /<body\b[^>]*\bopportunity-page\b/i.test(output);
   const factualMode = templateMode ? "template-header" : opportunity ? "opportunity" : "default";
   const block = preserveFactualBooleanAttributeStyle(
-    renderProgramFactualStatus(program, { mode: factualMode }).replace(/\r?\n/g, eol),
+    renderProgramFactualStatus(program, { mode: factualMode })
+      .replace(/<a\b[^>]*>/gi, annotateAnchor).replace(/^[ \t]+$/gm, "").replace(/\r?\n/g, eol),
     existingFactualBlock
   );
   const markedWithWhitespace = /\s*<!-- PROGRAM_FACTUAL_STATUS_START -->[\s\S]*?<!-- PROGRAM_FACTUAL_STATUS_END -->\s*/;

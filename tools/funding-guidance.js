@@ -42,6 +42,33 @@ function formatGuidance(entry, route) {
     (entry.example ? '<p>' + escapeText(entry.example) + '</p>' : '') + steps + comparison + choices + formatLinks(entry.links) + details + services + '</section>';
 }
 
+function countyDirectory(eol) {
+  const groups = require("../assets/teritorii-gal.json");
+  const counties = new Map();
+  for (const [id, name, territories] of groups) {
+    // A name shared by two counties is marked "A / B" in the locality lookup.
+    const areas = new Set(Object.keys(territories).flatMap(area => area.split(" / ")));
+    for (const area of areas) {
+      if (!counties.has(area)) counties.set(area, []);
+      counties.get(area).push([name, id]);
+    }
+  }
+  const byName = ([a], [b]) => a.localeCompare(b, "ro");
+  const listing = [...counties].sort(byName).map(([county, rows]) => {
+    const links = rows.sort(byName).map(([name, id]) =>
+      '<li><a href="https://gal.afir.ro/GalApel/Lista?g=' + encodeURIComponent(id) + '">' + escapeText(name) + '</a></li>'
+    ).join("");
+    return "<details><summary>" + escapeText(county) + " (" + rows.length + ")</summary><ul>" + links + "</ul></details>";
+  }).join(eol);
+  return '<section id="apeluri-pe-judete" class="decision-guide decision-guide--standalone">' +
+    '<h2>Apeluri GAL pe județe</h2><p>Alege județul investiției și deschide lista de apeluri a grupului tău pe portalul AFIR. ' +
+    'Verifică numărul apelului, perioada de depunere și ultima prelungire înainte de a descărca anexele.</p>' +
+    '<p>Cifrele din dreptul județelor arată câte grupuri acoperă localități din județ. Unele dintre cele ' +
+    groups.length + ' de grupuri deservesc mai multe județe. Listele includ și apeluri încheiate.</p>' +
+    '<div class="gal-counties">' + listing + '</div>' +
+    '<p><a href="#alegere-gal">Caută după comună</a> · <a href="https://gal.afir.ro/Gal/Lista?h=1">Lista grupurilor la AFIR</a></p></section>';
+}
+
 function syncGuidance(html, route) {
   const entry = entries[route];
   if (!entry) return html;
@@ -59,6 +86,11 @@ function syncGuidance(html, route) {
     }
   });
   const hero = heading.closest(".hero, .post-hero, .article-hero, .program-hero").first();
+  if (route === "/apeluri-gal") {
+    const previous = $("#apeluri-pe-judete")[0]?.sourceCodeLocation;
+    const searchEnd = $("#alegere-gal")[0].sourceCodeLocation.endOffset;
+    replace(previous?.startOffset ?? searchEnd, previous?.endOffset ?? searchEnd, countyDirectory(html.includes("\r\n") ? "\r\n" : "\n"));
+  }
   const existing = $("#repere-solicitant")[0];
   const position = existing || hero[0] || heading[0];
   if (!position?.sourceCodeLocation?.endTag) throw new Error("Titlu sau secțiune absentă pe " + route);

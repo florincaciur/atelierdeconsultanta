@@ -1,8 +1,8 @@
 #masurare-faber[hidden] {display:none!important}
 #masurare-faber {
-  position:relative; margin:1rem auto; grid-column:1/-1;
+  position:relative; margin:.5rem auto; grid-column:1/-1;
   box-sizing:border-box; width:min(52rem,calc(100% - 2rem));
-  padding:1rem; background:#fff; color:#142d40; border:1px solid #aebfc6; border-radius:14px;
+  padding:.75rem 1rem; background:#fff; color:#142d40; border:1px solid #aebfc6; border-radius:14px;
   box-shadow:0 6px 24px #001c3026; text-align:left; font:normal 15px/1.45 system-ui,sans-serif;
 }
 #masurare-faber p {margin:0 0 .75rem; color:inherit; font:inherit}
@@ -15,7 +15,19 @@
 button.faber-cookie-control {display:block; margin:.75rem auto; max-width:100%; flex:none}
 #masurare-faber button:hover,button.faber-cookie-control:hover {background:#07586f}
 #masurare-faber :focus-visible,button.faber-cookie-control:focus-visible {outline:3px solid #cc6414; outline-offset:2px}
+@media (min-width:768px) {
+  #masurare-faber {display:flex; align-items:center; gap:1rem; width:min(66rem,calc(100% - 2rem))}
+  #masurare-faber p {flex:1; margin:0}
+  #masurare-faber div {flex:0 0 14rem}
+  #masurare-faber > button {flex:none}
+}
 @media (max-width:767px) {
   #masurare-faber {width:calc(100% - 1rem); padding:.75rem; font-size:14px}
+}
+body.page-family-home #masurare-faber:not([hidden]) {
+  margin-top:calc(var(--global-header-height, 80px) + .5rem);
+}
+body.page-family-home #masurare-faber:not([hidden]) + main #hero.im-hero {
+  padding-top:1.75rem;
 }
 @media print {#masurare-faber,button.faber-cookie-control {display:none!important}}

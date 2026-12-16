@@ -6,6 +6,7 @@ const path = require("path");
 const cheerio = require("cheerio");
 const { SITE, cleanText, fileForRoute, sitemapRoutes } = require("./structured-data-utils");
 
+const { annotateAnchors } = require("./sync-analytics-events");
 const { entries, syncGuidance } = require("./funding-guidance");
 const ROOT = path.resolve(__dirname, "..");
 const DEFAULT_SHARE_IMAGE = `${SITE}/og-image.jpg`;
@@ -103,7 +104,9 @@ function syncSite(root = ROOT, checkOnly = false) {
   for (const route of routes) {
     const file = fileForRoute(root, route);
     const input = fs.readFileSync(file, "utf8");
-    const output = syncHtml(syncGuidance(input, route), route);
+    // Regenerating guidance also replaces CTAs and document links.
+    const html = syncHtml(syncGuidance(input, route), route);
+    const output = entries[route] ? annotateAnchors(html, path.relative(root, file).split(path.sep).join("/")) : html;
     if (input === output) continue;
     changed.push(path.relative(root, file).split(path.sep).join("/"));
     if (!checkOnly) fs.writeFileSync(file, output, "utf8");

@@ -227,3 +227,13 @@ body[data-site-immersive] main:has(> .post-container):has(> .funding-guidance) {
 :is(#alegere-ptj,#alegere-gal) [data-choice-controls] label {display:grid; gap:.3rem; min-width:0}
 :is(#alegere-ptj,#alegere-gal) :is(select,input) {width:100%; min-width:0; max-width:100%; min-height:44px; font-size:16px}
 :is(#alegere-ptj,#alegere-gal) [role=status] {grid-column:1/-1}
+
+#apeluri-pe-judete, #alegere-gal {scroll-margin-top:6rem}
+.gal-counties {columns: 3 16rem; column-gap:1.25rem}
+.gal-counties details {border-block-end:1px solid #aebfc6; break-inside:avoid}
+.gal-counties details[open] {column-span:all}
+.gal-counties summary {padding:.8rem .35rem; cursor:pointer; font-weight:650}
+.gal-counties summary:hover, .gal-counties summary:focus-visible {text-decoration:underline}
+.gal-counties ul {padding-inline-start:1.3rem}
+.gal-counties a {display:inline-block; padding-block:.55rem; overflow-wrap:anywhere; text-decoration:underline}
+@media (max-width:640px) {.gal-counties {columns:1}}
