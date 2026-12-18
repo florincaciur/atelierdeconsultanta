@@ -49,14 +49,22 @@ for (const route of routes) {
   const web = graph.find(node => node['@type'] === 'WebPage');
   assert.equal(web.primaryImageOfPage.url, image, route);
   assert(web.citation?.length, route + ' source');
+  const reference = $('#repere-solicitant-titlu + p + p.funding-source > a');
+  assert.equal(reference.length, 1, route + ' missing primary source after answer');
+  assert.match(reference.attr('href'), /^https:\/\//u, route + ' primary source URL');
+  assert(reference.text().trim().length > 5, route + ' source label');
   const sources = new Set($('main a[href]').map((_,a) => $(a).attr('href')).get());
+  const citedUrls = new Set();
   for (const ref of web.citation) {
     const node = graph.find(n => n['@id'] === ref['@id']) || graph.find(n => n.subjectOf?.['@id'] === ref['@id'])?.subjectOf;
+    citedUrls.add(node?.url);
     assert(node?.url && sources.has(node.url), route + ' invisible citation ' + ref['@id']);
   }
   assert.equal(link.length, 1, route);
   const target = new URL(link.attr('href'), web.url);
   assert.equal(target.pathname, '/contact');
+  assert(citedUrls.has(reference.attr('href')), route + ' primary source absent from WebPage.citation');
+  assert.equal(reference.attr('data-analytics-event'), 'source_document_click', route + ' source analytics');
   const params = new URLSearchParams(target.hash.slice(1));
   assert.equal(params.get('source_page'), route);
   if (route !== '/fonduri-regionale') {

@@ -54,9 +54,15 @@
       "officialSourceUrl": "https://www.afir.ro/rapoarte/rapoarte-feadr/selectie/",
       "sourceVersion": "Raport final de selecție Schema de Energie, sesiunea 03/2026, solar peste 1 MW, publicat la 03.11.2026; Ghidul V7 aprobat prin OMADR 180/09.06.2026",
       "nextReviewAt": "2026-12-29",
-      "lastMeaningfulUpdate": "2026-12-14",
+      "lastMeaningfulUpdate": "2026-12-18",
       "statusSnapshot": "apel_inchis",
       "changelog": [
+        {
+          "date": "2026-12-18",
+          "summary": "Comparația pe intervale orare și verificarea investiției la contractare.",
+          "reviewer": "Echipa editorială FABER",
+          "meaningful": true
+        },
         {
           "date": "2026-12-14",
           "summary": "Exemplu de verificare pentru solicitant. Ce compari la contractare.",
@@ -150,9 +156,15 @@
       "officialSourceUrl": "https://gal.afir.ro/",
       "sourceVersion": "Catalogul apelurilor locale AFIR GAL",
       "nextReviewAt": "2026-12-29",
-      "lastMeaningfulUpdate": "2026-12-16",
+      "lastMeaningfulUpdate": "2026-12-18",
       "statusSnapshot": "calendar_estimativ",
       "changelog": [
+        {
+          "date": "2026-12-18",
+          "summary": "Identificarea intervenției locale după comună, județ și ultima prelungire.",
+          "reviewer": "Echipa editorială FABER",
+          "meaningful": true
+        },
         {
           "date": "2026-12-16",
           "summary": "Am adăugat un director de apeluri pe județe cu legături directe către listele AFIR.",
@@ -240,9 +252,15 @@
       "officialSourceUrl": "https://www.afir.ro/domenii-de-interventie/detalii-si-anexe-producere-energie-pentru-autoconsum-beneficiari-publici/",
       "sourceVersion": "Ghidul solicitantului și anexele publicate de AFIR la 11.09.2026",
       "nextReviewAt": "2026-12-29",
-      "lastMeaningfulUpdate": "2026-12-14",
+      "lastMeaningfulUpdate": "2026-12-18",
       "statusSnapshot": "apel_inchis",
       "changelog": [
+        {
+          "date": "2026-12-18",
+          "summary": "Separarea proiectului cu panouri noi de investiția exclusivă în stocare.",
+          "reviewer": "Echipa editorială FABER",
+          "meaningful": true
+        },
         {
           "date": "2026-12-14",
           "summary": "Exemplu de verificare pentru solicitant. Clădire publică și centrală nouă.",
@@ -444,9 +462,15 @@
       "officialSourceUrl": "https://mfe.gov.ro/pnrr-ordinul-nr-607-28-04-2026-pentru-modificarea-ghidului-solicitantului-digitalizarea-imm-urilor-grant-de-pana-la-100-000-euro-pe-intreprindere-care-sa-sprijine-imm-urile-in-adoptarea-tehnologii/",
       "sourceVersion": "Ordinul MIPE nr. 607/28.04.2026; modifică Ghidul aprobat prin Ordinul nr. 3185/2022",
       "nextReviewAt": "2026-12-29",
-      "lastMeaningfulUpdate": "2026-12-14",
+      "lastMeaningfulUpdate": "2026-12-18",
       "statusSnapshot": "apel_inchis",
       "changelog": [
+        {
+          "date": "2026-12-18",
+          "summary": "Verificarea licenței instalate și a indicatorului de digitalizare din contract.",
+          "reviewer": "Echipa editorială FABER",
+          "meaningful": true
+        },
         {
           "date": "2026-12-14",
           "summary": "Exemplu de verificare pentru solicitant. Recepția unui ERP.",
@@ -534,9 +558,15 @@
       "officialSourceUrl": "https://www.afir.ro/domenii-de-interventie/detalii-si-anexe-dr-12/",
       "sourceVersion": "Ghid DR-12, Ediția I, Revizia 0, OMADR 268/17.09.2026, și contorul AFIR: fonduri epuizate la ambele componente",
       "nextReviewAt": "2026-12-29",
-      "lastMeaningfulUpdate": "2026-12-16",
+      "lastMeaningfulUpdate": "2026-12-18",
       "statusSnapshot": "apel_inchis",
       "changelog": [
+        {
+          "date": "2026-12-18",
+          "summary": "Identificarea componentei DR-12 din recipisă și verificarea producției standard.",
+          "reviewer": "Echipa editorială FABER",
+          "meaningful": true
+        },
         {
           "date": "2026-12-16",
           "summary": "Am separat verificarea dosarelor depuse de pregătirea pentru o sesiune viitoare.",
@@ -792,9 +822,15 @@
       "officialSourceUrl": "https://depunerepspac.afir.ro/Sesiune/Lista",
       "sourceVersion": "Cerere DR-14 v1.1/25.08.2026, clarificare 21.08.2026 și comunicat AFIR de prelungire din 30.10.2026",
       "nextReviewAt": "2026-12-29",
-      "lastMeaningfulUpdate": "2026-12-16",
+      "lastMeaningfulUpdate": "2026-12-18",
       "statusSnapshot": "apel_inchis",
       "changelog": [
+        {
+          "date": "2026-12-18",
+          "summary": "Reconstituirea calculului SO pentru a verifica componenta și grila DR-14.",
+          "reviewer": "Echipa editorială FABER",
+          "meaningful": true
+        },
         {
           "date": "2026-12-16",
           "summary": "Am clarificat alegerea grilei după componenta din recipisă.",
@@ -924,9 +960,15 @@
       "officialSourceUrl": "https://www.afir.ro/instrumente/sesiuni/sesiuni-primire-proiecte/",
       "sourceVersion": "Ghidul final DR-18 și anunțul AFIR din 30.10.2026: prelungire până la 16.11.2026, prag 40 de puncte",
       "nextReviewAt": "2026-12-29",
-      "lastMeaningfulUpdate": "2026-12-14",
+      "lastMeaningfulUpdate": "2026-12-18",
       "statusSnapshot": "apel_inchis",
       "changelog": [
+        {
+          "date": "2026-12-18",
+          "summary": "Cultura, suprafața declarată și dovada punctajului solicitat la DR-18.",
+          "reviewer": "Echipa editorială FABER",
+          "meaningful": true
+        },
         {
           "date": "2026-12-14",
           "summary": "Exemplu de verificare pentru solicitant. Cum justifici criteriul ecologic.",
@@ -1056,9 +1098,15 @@
       "officialSourceUrl": "https://fonduri.mt.ro/documente-si-publicatii/finantari-fm/scheme-de-ajutor-de-stat/schema-de-ajutor-de-stat-5/apeluri-de-proiecte",
       "sourceVersion": "OMTI nr. 1.218/27.11.2026 – lansarea și calendarul apelului e-MOVE RO, Submăsura 3",
       "nextReviewAt": "2026-12-21",
-      "lastMeaningfulUpdate": "2026-12-16",
+      "lastMeaningfulUpdate": "2026-12-18",
       "statusSnapshot": "apel_deschis",
       "changelog": [
+        {
+          "date": "2026-12-18",
+          "summary": "Termenul Submăsurii 3 și diferența dintre dovada solicitării și actul tehnic de racordare.",
+          "reviewer": "Echipa editorială FABER",
+          "meaningful": true
+        },
         {
           "date": "2026-12-16",
           "summary": "Am evidențiat termenul Submăsurii 3, codul MySMIS și accesul la ghid și grilă.",
@@ -1176,9 +1224,15 @@
       "officialSourceUrl": "https://minimis.imm.gov.ro/fa2024/ordine_evaluare",
       "sourceVersion": "Femeia Antreprenor 2024 – ordinea finală la evaluare",
       "nextReviewAt": "2026-12-29",
-      "lastMeaningfulUpdate": "2026-12-14",
+      "lastMeaningfulUpdate": "2026-12-18",
       "statusSnapshot": "apel_inchis",
       "changelog": [
+        {
+          "date": "2026-12-18",
+          "summary": "Distincția dintre ordinea finală a ediției 2024 și decizia transmisă firmei.",
+          "reviewer": "Echipa editorială FABER",
+          "meaningful": true
+        },
         {
           "date": "2026-12-14",
           "summary": "Exemplu de verificare pentru solicitant. Cum identifici rezultatul.",
@@ -1266,9 +1320,15 @@
       "officialSourceUrl": "https://resurse.mysmis2021.gov.ro/ords/repo_bo/r/mysmis-2021/finantari-programe-2021-2027",
       "sourceVersion": "Catalogul oficial al finanțărilor 2021–2027; Fondul pentru Modernizare are statut distinct pentru fiecare apel",
       "nextReviewAt": "2026-12-29",
-      "lastMeaningfulUpdate": "2026-12-14",
+      "lastMeaningfulUpdate": "2026-12-18",
       "statusSnapshot": "calendar_estimativ",
       "changelog": [
+        {
+          "date": "2026-12-18",
+          "summary": "Trasee distincte pentru producție, autoconsum și stocare în Fondul pentru Modernizare.",
+          "reviewer": "Echipa editorială FABER",
+          "meaningful": true
+        },
         {
           "date": "2026-12-14",
           "summary": "Exemplu de verificare pentru solicitant. Vânzare, consum sau baterie.",
@@ -1344,9 +1404,15 @@
       "officialSourceUrl": "https://resurse.mysmis2021.gov.ro/ords/repo_bo/r/mysmis-2021/finantari-programe-2021-2027",
       "sourceVersion": "MySMIS2021: apelurile pentru capacități regenerabile destinate autoconsumului sunt marcate FINALIZAT",
       "nextReviewAt": "2026-12-29",
-      "lastMeaningfulUpdate": "2026-12-14",
+      "lastMeaningfulUpdate": "2026-12-18",
       "statusSnapshot": "apel_inchis",
       "changelog": [
+        {
+          "date": "2026-12-18",
+          "summary": "Perioada de 12 luni din ghidul de autoconsum și delimitarea apelurilor.",
+          "reviewer": "Echipa editorială FABER",
+          "meaningful": true
+        },
         {
           "date": "2026-12-14",
           "summary": "Exemplu de verificare pentru solicitant. Câtă energie rămâne în fabrică.",
@@ -1422,9 +1488,15 @@
       "officialSourceUrl": "https://resurse.mysmis2021.gov.ro/ords/repo_bo/r/mysmis-2021/finantari-programe-2021-2027",
       "sourceVersion": "MySMIS2021: apelurile pentru noi capacități din surse regenerabile sunt marcate FINALIZAT",
       "nextReviewAt": "2026-12-29",
-      "lastMeaningfulUpdate": "2026-12-14",
+      "lastMeaningfulUpdate": "2026-12-18",
       "statusSnapshot": "apel_inchis",
       "changelog": [
+        {
+          "date": "2026-12-18",
+          "summary": "Diferența dintre puterea instalată, energia livrată și consumul propriu.",
+          "reviewer": "Echipa editorială FABER",
+          "meaningful": true
+        },
         {
           "date": "2026-12-14",
           "summary": "Exemplu de verificare pentru solicitant. Ce putere poți livra în rețea.",
@@ -1500,9 +1572,15 @@
       "officialSourceUrl": "https://resurse.mysmis2021.gov.ro/ords/repo_bo/r/mysmis-2021/finantari-programe-2021-2027",
       "sourceVersion": "Registrul oficial MySMIS2021 al apelurilor validate 2021–2027",
       "nextReviewAt": "2026-12-29",
-      "lastMeaningfulUpdate": "2026-12-14",
+      "lastMeaningfulUpdate": "2026-12-18",
       "statusSnapshot": "calendar_estimativ",
       "changelog": [
+        {
+          "date": "2026-12-18",
+          "summary": "Identificarea agenției regionale și verificarea punctului de lucru al firmei.",
+          "reviewer": "Echipa editorială FABER",
+          "meaningful": true
+        },
         {
           "date": "2026-12-14",
           "summary": "Exemplu de verificare pentru solicitant. Două trasee în județul Brașov.",
@@ -1578,9 +1656,15 @@
       "officialSourceUrl": "https://gal.afir.ro/",
       "sourceVersion": "Catalogul apelurilor locale AFIR GAL",
       "nextReviewAt": "2026-12-29",
-      "lastMeaningfulUpdate": "2026-12-16",
+      "lastMeaningfulUpdate": "2026-12-18",
       "statusSnapshot": "calendar_estimativ",
       "changelog": [
+        {
+          "date": "2026-12-18",
+          "summary": "Relația dintre cadrul național DR-36, strategia teritorială și punctajul local.",
+          "reviewer": "Echipa editorială FABER",
+          "meaningful": true
+        },
         {
           "date": "2026-12-16",
           "summary": "Am separat condițiile DR-36 de căutarea apelurilor locale după comună.",
@@ -1734,9 +1818,15 @@
       "officialSourceUrl": "https://regionordest.ro/prioritatea-1/modernizare-microintreprinderi/",
       "sourceVersion": "Ghidul final și anexele publicate la 27.08.2026; cod apel PR/NE/2026/P1/RSO1.3/2/1",
       "nextReviewAt": "2026-12-29",
-      "lastMeaningfulUpdate": "2026-12-14",
+      "lastMeaningfulUpdate": "2026-12-18",
       "statusSnapshot": "apel_inchis",
       "changelog": [
+        {
+          "date": "2026-12-18",
+          "summary": "Legătura dintre oferta de utilaj, activitatea finanțată și grila Apelului 2.",
+          "reviewer": "Echipa editorială FABER",
+          "meaningful": true
+        },
         {
           "date": "2026-12-14",
           "summary": "Exemplu de verificare pentru solicitant. Exemplu de punctaj pentru contribuția proprie.",
@@ -1836,9 +1926,15 @@
       "officialSourceUrl": "https://mfe.gov.ro/pnrr-dashboard/",
       "sourceVersion": "Tabloul de bord oficial PNRR; program în implementare, cu situație distinctă pe componente și apeluri",
       "nextReviewAt": "2026-12-29",
-      "lastMeaningfulUpdate": "2026-12-14",
+      "lastMeaningfulUpdate": "2026-12-18",
       "statusSnapshot": "calendar_estimativ",
       "changelog": [
+        {
+          "date": "2026-12-18",
+          "summary": "Termenele de implementare și documentele de probă pentru fiecare indicator PNRR.",
+          "reviewer": "Echipa editorială FABER",
+          "meaningful": true
+        },
         {
           "date": "2026-12-14",
           "summary": "Exemplu de verificare pentru solicitant. Ce termen treci în calendarul proiectului.",
@@ -1908,9 +2004,15 @@
       "officialSourceUrl": "https://mfe.gov.ro/ghiduri_pocidif/pocidif-ghidul-solicitantului-dezvoltarea-de-noi-servicii-aplicatii-produse-prin-inovare-si-adoptarea-de-tehnologii-avansate-2/",
       "sourceVersion": "Ghid PoCIDIF 2.1, Ordinul MIPE 965/23.06.2026, modificat prin Ordinul 1500/29.09.2026",
       "nextReviewAt": "2026-12-29",
-      "lastMeaningfulUpdate": "2026-12-14",
+      "lastMeaningfulUpdate": "2026-12-18",
       "statusSnapshot": "apel_inchis",
       "changelog": [
+        {
+          "date": "2026-12-18",
+          "summary": "Legătura dintre problema tehnică, activitatea de cercetare și bugetul TIC.",
+          "reviewer": "Echipa editorială FABER",
+          "meaningful": true
+        },
         {
           "date": "2026-12-14",
           "summary": "Exemplu de verificare pentru solicitant. Cum documentezi noutatea unui produs TIC.",
@@ -2070,9 +2172,15 @@
       "officialSourceUrl": "https://legislatie.just.ro/Public/DetaliiDocument/306916",
       "sourceVersion": "Schema PRO INFRA consolidată, art. 5, 13 și 16, cu modificările Ordinului nr. 101/12.02.2026",
       "nextReviewAt": "2026-12-29",
-      "lastMeaningfulUpdate": "2026-12-14",
+      "lastMeaningfulUpdate": "2026-12-18",
       "statusSnapshot": "ghid_aprobat_nedeschis",
       "changelog": [
+        {
+          "date": "2026-12-18",
+          "summary": "Situația de referință și calculul economiei de energie pentru producția de materiale.",
+          "reviewer": "Echipa editorială FABER",
+          "meaningful": true
+        },
         {
           "date": "2026-12-14",
           "summary": "Exemplu de verificare pentru solicitant. Cum compari două utilaje.",
@@ -2172,9 +2280,15 @@
       "officialSourceUrl": "https://resurse.mysmis2021.gov.ro/ords/repo_bo/r/mysmis-2021/finantari-programe-2021-2027",
       "sourceVersion": "Catalogul oficial al finanțărilor 2021–2027; apelurile sunt afișate în cadrul Programului Dezvoltare Durabilă și Tranziție Justă (fost PTJ), cu statut distinct pentru fiecare apel",
       "nextReviewAt": "2026-12-29",
-      "lastMeaningfulUpdate": "2026-12-14",
+      "lastMeaningfulUpdate": "2026-12-18",
       "statusSnapshot": "calendar_estimativ",
       "changelog": [
+        {
+          "date": "2026-12-18",
+          "summary": "Identificarea localității și a codului PTJ pentru Hunedoara și Valea Jiului.",
+          "reviewer": "Echipa editorială FABER",
+          "meaningful": true
+        },
         {
           "date": "2026-12-14",
           "summary": "Exemplu de verificare pentru solicitant. Investiție în județul Hunedoara.",
@@ -2280,9 +2394,15 @@
       "officialSourceUrl": "https://economie.gov.ro/start-up-nation-inscrierile-la-cursurile-gratuite-de-formare-antreprenoriala-continua-pana-la-finalul-anului-peste-8-600-de-aplicanti-inscrisi-cu-succes/",
       "sourceVersion": "MEDAT, comunicatul din 27.11.2026 pentru sesiunea a doua de cursuri Start-Up Nation, ediția 2024",
       "nextReviewAt": "2026-12-29",
-      "lastMeaningfulUpdate": "2026-12-14",
+      "lastMeaningfulUpdate": "2026-12-18",
       "statusSnapshot": "apel_inchis",
       "changelog": [
+        {
+          "date": "2026-12-18",
+          "summary": "Calendarul cursurilor ediției 2024 și obligațiile societății după contractare.",
+          "reviewer": "Echipa editorială FABER",
+          "meaningful": true
+        },
         {
           "date": "2026-12-14",
           "summary": "Exemplu de verificare pentru solicitant. Cursant sau firmă înființată.",
@@ -2562,9 +2682,15 @@
       "officialSourceUrl": "https://www.bidromania.eu/produse/garantii/diaspora-investeste-acasa",
       "sourceVersion": "Ghidul BID din 11 decembrie 2026 și anunțul de preselecție a băncilor partenere",
       "nextReviewAt": "2026-12-23",
-      "lastMeaningfulUpdate": "2026-12-16",
+      "lastMeaningfulUpdate": "2026-12-18",
       "statusSnapshot": "ghid_aprobat_nedeschis",
       "changelog": [
+        {
+          "date": "2026-12-18",
+          "summary": "Termenul de participare al băncilor și momentul în care firma poate cere un credit.",
+          "reviewer": "Echipa editorială FABER",
+          "meaningful": true
+        },
         {
           "date": "2026-12-16",
           "summary": "Ghidul BID, vechimea firmei la semnarea contractului, calculul grantului și termenul pentru băncile partenere.",
@@ -2664,9 +2790,15 @@
       "officialSourceUrl": "https://fonduri.mt.ro/transparenta/consultare-publica/fondul-pentru-modernizare/fm-mti-demareaza-procesul-de-consultare-publica-pentru-ghidurile-solicitantului-aferente-masurilor-1-si-2-ale-schemei-e-drive",
       "sourceVersion": "Ghidurile solicitantului e-DRIVE Măsura 1 și Măsura 2, versiuni în consultare publică publicate la 03.11.2026; observații până la 18.11.2026",
       "nextReviewAt": "2026-12-29",
-      "lastMeaningfulUpdate": "2026-12-16",
+      "lastMeaningfulUpdate": "2026-12-18",
       "statusSnapshot": "consultare_publica",
       "changelog": [
+        {
+          "date": "2026-12-18",
+          "summary": "Alegerea măsurii e-DRIVE și documentele de casare pentru fiecare vehicul.",
+          "reviewer": "Echipa editorială FABER",
+          "meaningful": true
+        },
         {
           "date": "2026-12-16",
           "summary": "Am separat proiectele celor două măsuri de verificarea versiunii aprobate și a calendarului MTI.",
@@ -2784,9 +2916,15 @@
       "officialSourceUrl": "https://resurse.mysmis2021.gov.ro/ords/repo_bo/r/mysmis-2021/finantari-programe-2021-2027",
       "sourceVersion": "Registrul MySMIS 2021, apelul PFM/1233/PFM_P9/NA/P9_OS3/FM_9.3, statut FINALIZAT",
       "nextReviewAt": "2026-12-29",
-      "lastMeaningfulUpdate": "2026-12-14",
+      "lastMeaningfulUpdate": "2026-12-18",
       "statusSnapshot": "apel_inchis",
       "changelog": [
+        {
+          "date": "2026-12-18",
+          "summary": "Traseul de la ieșirea de pe rețeaua rutieră până la parcela stației.",
+          "reviewer": "Echipa editorială FABER",
+          "meaningful": true
+        },
         {
           "date": "2026-12-14",
           "summary": "Exemplu de verificare pentru solicitant. Stație lângă o ieșire de pe autostradă.",
@@ -2892,9 +3030,15 @@
       "officialSourceUrl": "https://energie.gov.ro/lansare-apel-sprijinirea-investitiilor-in-dezvoltarea-instalatiilor-autonome-stand-alone-de-stocare-in-baterii-a-energiei-electrice-cu-finantare-din-fondul-pentru-modernizare-p/",
       "sourceVersion": "Anunț de lansare 14.08.2026 și prelungire 22.10.2026: depuneri 01.09–15.11.2026; ghid aprobat prin OME nr. 915/2026",
       "nextReviewAt": "2026-12-29",
-      "lastMeaningfulUpdate": "2026-12-14",
+      "lastMeaningfulUpdate": "2026-12-18",
       "statusSnapshot": "apel_inchis",
       "changelog": [
+        {
+          "date": "2026-12-18",
+          "summary": "Calculul duratei la putere nominală și verificarea celor două plafoane de ajutor.",
+          "reviewer": "Echipa editorială FABER",
+          "meaningful": true
+        },
         {
           "date": "2026-12-14",
           "summary": "Exemplu de verificare pentru solicitant. Puterea și durata descărcării.",
@@ -2996,9 +3140,15 @@
       "officialSourceUrl": "https://www.afir.ro/domenii-de-interventie/detalii-si-anexe-stocare-energie-regenerabila-beneficiari-publici/",
       "sourceVersion": "Ghidul solicitantului și anexele publicate de AFIR la 11.09.2026",
       "nextReviewAt": "2026-12-29",
-      "lastMeaningfulUpdate": "2026-12-14",
+      "lastMeaningfulUpdate": "2026-12-18",
       "statusSnapshot": "apel_inchis",
       "changelog": [
+        {
+          "date": "2026-12-18",
+          "summary": "Amplasarea bateriei față de contor și identificarea proprietarului instalației.",
+          "reviewer": "Echipa editorială FABER",
+          "meaningful": true
+        },
         {
           "date": "2026-12-14",
           "summary": "Exemplu de verificare pentru solicitant. Ce dovedește surplusul centralei.",
@@ -3084,9 +3234,15 @@
       "officialSourceUrl": "https://www.regiocentru.ro/actiuni/2-2-intreprinderi-digitale-pentru-o-economie-avansata-apel-2/",
       "sourceVersion": "Ghidul solicitantului, versiunea 2, cu Corrigendum 1 publicat de ADR Centru la 25.11.2026",
       "nextReviewAt": "2026-12-21",
-      "lastMeaningfulUpdate": "2026-12-14",
+      "lastMeaningfulUpdate": "2026-12-18",
       "statusSnapshot": "apel_deschis",
       "changelog": [
+        {
+          "date": "2026-12-18",
+          "summary": "Versiunea ghidului 2.2, anul fiscal și justificarea indicatorului prin auditul digital.",
+          "reviewer": "Echipa editorială FABER",
+          "meaningful": true
+        },
         {
           "date": "2026-12-14",
           "summary": "Exemplu de verificare pentru solicitant. Licență ERP în bugetul PRC/1059.",
@@ -3150,9 +3306,15 @@
       "officialSourceUrl": "https://economie.gov.ro/termenul-de-inscriere-in-cadrul-programului-sme-eco-tech-se-prelungeste-pana-la-30-decembrie-2026/",
       "sourceVersion": "Comunicarea MEDAT din 22.09.2026 de prelungire a înscrierilor până la 30.12.2026, ora 20:00",
       "nextReviewAt": "2026-12-29",
-      "lastMeaningfulUpdate": "2026-12-16",
+      "lastMeaningfulUpdate": "2026-12-18",
       "statusSnapshot": "apel_deschis",
       "changelog": [
+        {
+          "date": "2026-12-18",
+          "summary": "Separarea plafonului grantului, a creditului și a sumelor plătite de firmă.",
+          "reviewer": "Echipa editorială FABER",
+          "meaningful": true
+        },
         {
           "date": "2026-12-16",
           "summary": "Am adăugat acces direct la procedura consolidată și la anunțul privind termenul.",
@@ -3260,15 +3422,21 @@
       "attributionType": "organization",
       "personalNameConsent": false,
       "datePublished": "2026-12-02",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-18",
       "officialSourceUpdatedAt": "DE_VALIDAT_UMAN",
       "officialSourceName": "ADR Centru",
       "officialSourceUrl": "https://www.regiocentru.ro/actiuni/1-4-3-cresterea-competitivitatii-imm-din-cadrul-iti/",
       "sourceVersion": "Intervenția 1.4.3, ghidul cu Corrigendum nr. 1 și clarificarea privind teritoriul ITI",
-      "nextReviewAt": "2026-12-16",
-      "lastMeaningfulUpdate": "2026-12-14",
-      "statusSnapshot": "apel_deschis",
+      "nextReviewAt": "2027-01-17",
+      "lastMeaningfulUpdate": "2026-12-18",
+      "statusSnapshot": "apel_inchis",
       "changelog": [
+        {
+          "date": "2026-12-18",
+          "summary": "Închiderea intervalului de depunere și verificarea localității în cele două teritorii ITI.",
+          "reviewer": "Revizie documentară FABER",
+          "meaningful": true
+        },
         {
           "date": "2026-12-14",
           "summary": "Exemplu de verificare pentru solicitant. Sediul și locul investiției.",
@@ -3296,15 +3464,21 @@
       "attributionType": "organization",
       "personalNameConsent": false,
       "datePublished": "2026-12-02",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-18",
       "officialSourceUpdatedAt": "DE_VALIDAT_UMAN",
       "officialSourceName": "Banca de Investiții și Dezvoltare",
       "officialSourceUrl": "https://www.bidromania.eu/produse/credite/fondul-de-participare-regional",
       "sourceVersion": "Fișa Fondului de Participare Regional pentru competitivitatea IMM",
-      "nextReviewAt": "2026-12-16",
-      "lastMeaningfulUpdate": "2026-12-14",
+      "nextReviewAt": "2027-01-08",
+      "lastMeaningfulUpdate": "2026-12-18",
       "statusSnapshot": "ghid_aprobat_nedeschis",
       "changelog": [
+        {
+          "date": "2026-12-18",
+          "summary": "Rolul BID, alegerea intermediarului regional și verificarea produsului de credit.",
+          "reviewer": "Revizie documentară FABER",
+          "meaningful": true
+        },
         {
           "date": "2026-12-14",
           "summary": "Exemplu de verificare pentru solicitant. Ce costuri compari în oferta de credit.",
@@ -3338,9 +3512,15 @@
       "officialSourceUrl": "https://regionordvest.ro/dte2-sprijin-pentru-pregatirea-documentatiilor-tehnico-economice-pentru-proiecte-care-vizeaza-urmatoarea-perioada-de-programare/",
       "sourceVersion": "Ghidul DTE2 actualizat prin Instrucțiunea 81 din 28 octombrie 2026",
       "nextReviewAt": "2026-12-30",
-      "lastMeaningfulUpdate": "2026-12-14",
+      "lastMeaningfulUpdate": "2026-12-18",
       "statusSnapshot": "apel_deschis",
       "changelog": [
+        {
+          "date": "2026-12-18",
+          "summary": "Ce acoperă DTE2 și cum se confruntă tema de proiectare cu fișa selectată.",
+          "reviewer": "Revizie documentară FABER",
+          "meaningful": true
+        },
         {
           "date": "2026-12-14",
           "summary": "Exemplu de verificare pentru solicitant. Diferențe între fișa selectată și deviz.",
@@ -3368,15 +3548,21 @@
       "attributionType": "organization",
       "personalNameConsent": false,
       "datePublished": "2026-12-14",
-      "verifiedAt": "2026-12-14",
+      "verifiedAt": "2026-12-18",
       "officialSourceUpdatedAt": "DE_VALIDAT_UMAN",
       "officialSourceName": "AFIR",
       "officialSourceUrl": "https://www.afir.ro/comunicare/utile/dezbatere-publica/",
       "sourceVersion": "Ghidul solicitantului DR-26, varianta consultativă V01 din 10.12.2026, secțiunile 2.1–2.6 și lista documentelor",
-      "nextReviewAt": "2026-12-18",
-      "lastMeaningfulUpdate": "2026-12-14",
+      "nextReviewAt": "2026-12-22",
+      "lastMeaningfulUpdate": "2026-12-18",
       "statusSnapshot": "consultare_publica",
       "changelog": [
+        {
+          "date": "2026-12-18",
+          "summary": "Verificarea parcelei, a sursei de apă și a documentelor pentru irigații.",
+          "reviewer": "Revizie documentară FABER",
+          "meaningful": true
+        },
         {
           "date": "2026-12-14",
           "summary": "Ghidul solicitantului DR-26, varianta consultativă V01 din 10.12.2026, secțiunile 2.1–2.6 și lista documentelor.",
@@ -3404,9 +3590,15 @@
       "officialSourceUrl": "https://www.bidromania.eu/produse/credite/fondul-de-participare-regional",
       "sourceVersion": "Schema Investiții productive pentru IMM-uri finanțate prin Instrumente Financiare din 18.02.2026, art. 12, 18 și anexa 1",
       "nextReviewAt": "2026-12-21",
-      "lastMeaningfulUpdate": "2026-12-14",
+      "lastMeaningfulUpdate": "2026-12-18",
       "statusSnapshot": "ghid_aprobat_nedeschis",
       "changelog": [
+        {
+          "date": "2026-12-18",
+          "summary": "Momentul reducerii principalului și dovada punerii în funcțiune la termen.",
+          "reviewer": "Revizie documentară FABER",
+          "meaningful": true
+        },
         {
           "date": "2026-12-14",
           "summary": "Schema Investiții productive pentru IMM-uri finanțate prin Instrumente Financiare din 18.02.2026, art. 12, 18 și anexa 1.",
@@ -3428,15 +3620,21 @@
       "attributionType": "organization",
       "personalNameConsent": false,
       "datePublished": "2026-12-14",
-      "verifiedAt": "2026-12-14",
+      "verifiedAt": "2026-12-18",
       "officialSourceUpdatedAt": "DE_VALIDAT_UMAN",
       "officialSourceName": "DGP AM POPAM",
       "officialSourceUrl": "https://ampeste.ro/informari/1835-dgp-am-popam-anunta-publicarea-varianta-consultativa-versiunea-3-a-ghidului-pentru-actiunea-2-2-1-prelucrarea-procesarea-produselor-pescaresti-si-de-acvacultura.html",
       "sourceVersion": "Anunțul din 4 decembrie 2026 privind versiunea consultativă 3 a ghidului pentru Acțiunea 2.2.1",
-      "nextReviewAt": "2026-12-15",
-      "lastMeaningfulUpdate": "2026-12-14",
+      "nextReviewAt": "2026-12-22",
+      "lastMeaningfulUpdate": "2026-12-18",
       "statusSnapshot": "calendar_estimativ",
       "changelog": [
+        {
+          "date": "2026-12-18",
+          "summary": "Delimitarea procesării de activitatea fermei piscicole conform versiunii consultative 3.",
+          "reviewer": "Revizie documentară FABER",
+          "meaningful": true
+        },
         {
           "date": "2026-12-14",
           "summary": "Anunțul din 4 decembrie 2026 privind versiunea consultativă 3 a ghidului pentru Acțiunea 2.2.1.",
@@ -3458,15 +3656,21 @@
       "attributionType": "organization",
       "personalNameConsent": false,
       "datePublished": "2026-12-14",
-      "verifiedAt": "2026-12-14",
+      "verifiedAt": "2026-12-18",
       "officialSourceUpdatedAt": "DE_VALIDAT_UMAN",
       "officialSourceName": "Ministerul Finanțelor",
       "officialSourceUrl": "https://mfinante.gov.ro/domenii/ajutor-de-stat/anunturi-ajutor-de-stat",
       "sourceVersion": "HG nr. 486/2026, articolele 7, 11, 15–17 și anexele 1, 3 și 4, cu modificarea din HG nr. 992/2026",
       "nextReviewAt": "2026-12-21",
-      "lastMeaningfulUpdate": "2026-12-14",
+      "lastMeaningfulUpdate": "2026-12-18",
       "statusSnapshot": "apel_deschis",
       "changelog": [
+        {
+          "date": "2026-12-18",
+          "summary": "Cele două ore de închidere din 21 decembrie și încadrarea produsului în anexa 1.",
+          "reviewer": "Revizie documentară FABER",
+          "meaningful": true
+        },
         {
           "date": "2026-12-14",
           "summary": "HG nr. 486/2026, articolele 7, 11, 15–17 și anexele 1, 3 și 4, cu modificarea din HG nr. 992/2026.",

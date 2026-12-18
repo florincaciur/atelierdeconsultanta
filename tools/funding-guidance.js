@@ -19,6 +19,13 @@ function formatLinks(items) {
 
 function formatGuidance(entry, route) {
   const target = entry.contactProgram ? "/contact#program_slug=" + encodeURIComponent(entry.contactProgram) + "&amp;source_page=" + encodeURIComponent(route) : entry.offerLabel ? "/contact#source_page=" + encodeURIComponent(route) : "/contact";
+  const source = entry.answerSource && entry.links.find(([, href]) => href === entry.answerSource);
+  if (entry.answerSource && (!source || !source[1].startsWith('https://'))) {
+    throw new Error("Sursă lipsă pentru răspunsul de pe " + route);
+  }
+  const reference = source ? '<p class="funding-source"><a href="' + escapeText(source[1]) + '"' +
+    intentAttributes(source[2]) + '>' + escapeText(source[0]) + '</a></p>' : '';
+  const related = entry.links.filter(link => link !== source);
   const decision = entry.decision ? '<div class="decision-guide"' + (entry.decisionAnchor ? ' id="' + escapeText(entry.decisionAnchor) + '"' : '') + '><h3>' + escapeText(entry.decision[0]) +
     '</h3><p>' + escapeText(entry.decision[1]) + '</p></div>' : '';
   const table = entry.table;
@@ -38,8 +45,8 @@ function formatGuidance(entry, route) {
     '<ul><li><a href="' + target + '" data-analytics-event="cta_click" data-analytics-cta-id="program_offer">' + escapeText(entry.offerLabel || "Solicită o ofertă prin formular") + '</a></li>' +
     '<li><a href="/contact" data-whatsapp-dialog-open aria-haspopup="dialog" aria-controls="eligibility-whatsapp-dialog">Discută pe WhatsApp</a></li></ul></section>' : '';
   return '<section class="funding-guidance" id="repere-solicitant" aria-labelledby="repere-solicitant-titlu"><h2 id="repere-solicitant-titlu">' +
-    escapeText(entry.question) + '</h2><p>' + escapeText(entry.answer) + '</p>' + decision +
-    (entry.example ? '<p>' + escapeText(entry.example) + '</p>' : '') + steps + comparison + choices + formatLinks(entry.links) + details + services + '</section>';
+    escapeText(entry.question) + '</h2><p>' + escapeText(entry.answer) + '</p>' + reference + decision +
+    (entry.example ? '<p>' + escapeText(entry.example) + '</p>' : '') + steps + comparison + choices + (related.length ? formatLinks(related) : '') + details + services + '</section>';
 }
 
 function countyDirectory(eol) {
