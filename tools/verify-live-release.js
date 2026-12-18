@@ -4,6 +4,8 @@
 const { execFileSync } = require("child_process");
 const fs = require("fs");
 const path = require("path");
+const { gunzipSync } = require("node:zlib");
+const { sitemapUrls } = require("./sitemap-utils");
 const { groupFor, parseRobots } = require("./crawler-policy");
 const { assetDigest, verifyHomepageContent } = require("./homepage-release-contract");
 const { fileForRoute, sitemapRoutes } = require("./structured-data-utils");
@@ -192,6 +194,17 @@ async function main() {
   if (assetDigest(sitemap) !== assetDigest(fs.readFileSync(path.join(ROOT, "sitemap.xml"), "utf8"))) {
     throw new Error("Public sitemap index differs from the commit.");
   }
+  const textList = sitemapUrls(ROOT).join("\n") + "\n";
+  for (const name of ["sitemap_index.xml", "sitemaps.xml", "sitemap.xml.gz", "sitemap.txt"]) {
+    const response = await request("/" + name);
+    if (response.status !== 200) throw new Error(name + ": HTTP " + response.status);
+    const content = name.endsWith(".gz")
+      ? gunzipSync(Buffer.from(await response.arrayBuffer())).toString("utf8")
+      : await response.text();
+    if (assetDigest(content) !== assetDigest(name === "sitemap.txt" ? textList : sitemap)) {
+      throw new Error(name + " differs from the canonical sitemap.");
+    }
+  }
   const sitemapDocuments = [sitemap];
   if (/<sitemapindex\b/iu.test(sitemap)) {
     const childUrls = [...sitemap.matchAll(/<loc>(https:\/\/atelierdeconsultanta\.ro\/[^<]+\.xml)<\/loc>/giu)].map((match) => match[1]);
@@ -214,8 +227,8 @@ async function main() {
   const robotsResponse = await request(`/robots.txt?t=${Date.now()}`);
   const robots = await robotsResponse.text();
   if (robotsResponse.status !== 200) throw new Error(`robots.txt: HTTP ${robotsResponse.status}`);
-  const namedAgents = parseRobots(robots).groups.flatMap((group) => group.agents).filter((agent) => agent !== "*");
-  for (const agent of new Set(namedAgents)) {
+  const agents = parseRobots(robots).groups.flatMap((group) => group.agents);
+  for (const agent of new Set(["*", ...agents, ...CRAWLER_POLICY.crawlers.map((entry) => entry.robotsGroup)])) {
     assertCrawlerPolicy(robots, agent);
   }
   const sitemapLines = robots.match(/^Sitemap:\s*https:\/\/atelierdeconsultanta\.ro\/sitemap\.xml\s*$/gimu) || [];
@@ -230,7 +243,7 @@ async function main() {
     await safeFormProbe("email");
     await safeFormProbe("phone");
   }
-  console.log(`Live release verified: ${release.commit} (homepage ${homepage.revision}, ${programRoutes.length} program routes without Cuprins/rail, ${publicPrograms.length} registry programs, request form, exact HTML and ${releaseAssets.size} CSS/JS assets, ordinary and cache-busted URL, ${criticalRoutes.length} canonical pages, sitemap, crawler policy${skipFormProbes ? ", GET-only verification" : ", email/phone form probes"}).`);
+  console.log(`Live release verified: ${release.commit} (homepage ${homepage.revision}, ${programRoutes.length} program routes without Cuprins/rail, ${publicPrograms.length} registry programs, request form, exact HTML and ${releaseAssets.size} CSS/JS assets, ordinary and cache-busted URL, ${criticalRoutes.length} canonical pages, sitemap and 4 variants, crawler policy${skipFormProbes ? ", GET-only verification" : ", email/phone form probes"}).`);
 }
 
 main().catch((error) => {

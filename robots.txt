@@ -1,7 +1,7 @@
 User-agent: *
-Allow: /
 Disallow: /api
 Disallow: /api/
+Allow: /
 
 # Crawler-ele AI publice, de căutare, răspuns și antrenare sunt permise.
 # Lista explicită acoperă token-urile cunoscute; crawler-ele noi sunt permise
@@ -37,8 +37,8 @@ User-agent: Diffbot
 User-agent: PetalBot
 User-agent: Timpibot
 User-agent: ImagesiftBot
-Allow: /
 Disallow: /api
 Disallow: /api/
+Allow: /
 
 Sitemap: https://atelierdeconsultanta.ro/sitemap.xml

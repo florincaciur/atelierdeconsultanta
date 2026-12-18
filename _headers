@@ -58,6 +58,23 @@
   X-Robots-Tag: noindex, nofollow
   Cache-Control: public, max-age=3600
 
+/sitemap_index.xml
+  X-Robots-Tag: noindex, nofollow
+  Cache-Control: public, max-age=3600
+
+/sitemaps.xml
+  X-Robots-Tag: noindex, nofollow
+  Cache-Control: public, max-age=3600
+
+/sitemap.xml.gz
+  Content-Type: application/gzip
+  X-Robots-Tag: noindex, nofollow
+  Cache-Control: public, max-age=3600
+
+/sitemap.txt
+  X-Robots-Tag: noindex, nofollow
+  Cache-Control: public, max-age=3600
+
 /site.webmanifest
   X-Robots-Tag: noindex, nofollow
   Cache-Control: public, max-age=3600

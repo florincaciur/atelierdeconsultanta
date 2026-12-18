@@ -2,6 +2,8 @@ require("./check-publishing-provider");
 const cp = require("child_process");
 const fs = require("fs");
 const path = require("path");
+const { gzipSync } = require("node:zlib");
+const { sitemapUrls } = require("./sitemap-utils");
 const { collectSiteState } = require("./generate-sitemap");
 const { auditSite } = require("./on-page-seo-audit");
 const { syncSite } = require("./sync-on-page-seo");
@@ -200,6 +202,18 @@ function copyFile(relativePath) {
   fs.copyFileSync(source, target);
 }
 
+// Keep alternate discovery paths in sync with the one index declared in robots.txt.
+function writeSitemapVariants() {
+  const index = fs.readFileSync(path.join(OUT_DIR, "sitemap.xml"));
+  const urls = sitemapUrls(OUT_DIR);
+  if (!urls.length || new Set(urls).size !== urls.length) throw new Error("Empty or duplicate sitemap URLs");
+  for (const name of ["sitemap_index.xml", "sitemaps.xml"]) {
+    fs.writeFileSync(path.join(OUT_DIR, name), index);
+  }
+  fs.writeFileSync(path.join(OUT_DIR, "sitemap.xml.gz"), gzipSync(index));
+  fs.writeFileSync(path.join(OUT_DIR, "sitemap.txt"), urls.join("\n") + "\n", "utf8");
+}
+
 function gitCommit() {
   const fromEnvironment = process.env.WORKERS_CI_COMMIT_SHA || process.env.GITHUB_SHA || process.env.COMMIT_SHA;
   if (/^[a-f0-9]{40}$/i.test(fromEnvironment || "")) return fromEnvironment.toLowerCase();
@@ -243,6 +257,7 @@ fs.mkdirSync(OUT_DIR, { recursive: true });
 
 const files = trackedFiles().map(posixPath).filter(isPublicFile).sort();
 for (const file of files) copyFile(file);
+writeSitemapVariants();
 
 for (const route of CANONICAL_DIRECTORY_HTML_ROUTES) {
   const indexFile = `${route}/index.html`;

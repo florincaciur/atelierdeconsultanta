@@ -9,6 +9,15 @@ const { groupFor, validatePolicy } = require("../tools/crawler-policy");
 const { policy, parsed, errors } = validatePolicy();
 assert.deepEqual(errors, [], `crawler policy errors:\n${errors.join("\n")}`);
 
+// First-match parsers must also respect API exclusions before the broad allow rule.
+for (const group of parsed.groups) {
+  for (const route of [...policy.privatePaths, "/api/contact-triage", "/sitemap.xml", "/sitemap.txt", "/e-drive", "/"]) {
+    const first = group.rules.find((rule) => route.startsWith(rule.value));
+    const expected = policy.privatePaths.some((prefix) => route.startsWith(prefix)) ? "disallow" : "allow";
+    assert.equal(first?.directive, expected, group.agents.join(", ") + " " + route);
+  }
+}
+
 const oai = groupFor(parsed, "OAI-SearchBot");
 const perplexity = groupFor(parsed, "PerplexityBot");
 const gpt = groupFor(parsed, "GPTBot");
