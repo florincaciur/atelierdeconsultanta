@@ -25,11 +25,18 @@ function formatGuidance(entry, route) {
   }
   const reference = source ? '<p class="funding-source"><a href="' + escapeText(source[1]) + '"' +
     intentAttributes(source[2]) + '>' + escapeText(source[0]) + '</a></p>' : '';
-  const related = entry.links.filter(link => link !== source);
+  const detail = entry.decisionSource && entry.links.find(([, href]) => href === entry.decisionSource);
+  if (entry.decisionSource && (!entry.decision || !detail || !detail[1].startsWith("https://") || detail === source)) {
+    throw new Error("Sursă secundară invalidă pe " + route);
+  }
+  const detailLink = detail ? '<p class="funding-source"><a href="' + escapeText(detail[1]) + '"' +
+    intentAttributes(detail[2]) + '>' + escapeText(detail[0]) + '</a></p>' : '';
+  const related = entry.links.filter(link => link !== source && link !== detail);
   const decision = entry.decision ? '<div class="decision-guide"' + (entry.decisionAnchor ? ' id="' + escapeText(entry.decisionAnchor) + '"' : '') + '><h3>' + escapeText(entry.decision[0]) +
-    '</h3><p>' + escapeText(entry.decision[1]) + '</p></div>' : '';
+    '</h3><p>' + escapeText(entry.decision[1]) + '</p>' + detailLink + '</div>' : '';
   const table = entry.table;
-  const comparison = table ? '<div class="funding-table" role="region" tabindex="0" aria-label="' + escapeText(table.caption) + '"><table><caption>' +
+  const anchor = table?.id ? ' id="' + escapeText(table.id) + '"' : "";
+  const comparison = table ? '<div class="funding-table"' + anchor + ' role="region" tabindex="0" aria-label="' + escapeText(table.caption) + '"><table><caption>' +
     escapeText(table.caption) + '</caption><thead><tr>' + table.columns.map(label => '<th scope="col">' + escapeText(label) + '</th>').join('') +
     '</tr></thead><tbody>' + table.rows.map(row => '<tr><th scope="row">' + escapeText(row[0]) + '</th>' +
       row.slice(1).map(text => '<td>' + escapeText(text) + '</td>').join('') + '</tr>').join('') + '</tbody></table></div>' : '';

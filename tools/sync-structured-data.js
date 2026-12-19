@@ -48,6 +48,13 @@ const CONTENT_TYPES = new Set(["Article", "BlogPosting", "NewsArticle", "Service
 const PROGRAMS = loadProgramConfig().programs;
 const { isOfficialUrl } = require("./generate-status-governance-docs");
 const fundingRoutes = new Set(sitemapRoutes(ROOT, "sitemap-programs.xml"));
+// These local and transport authorities publish the documents linked in the decision examples.
+const localEvidence = new Set([
+  "https://tinutulbarsei.ro/noutati/",
+  "https://tinutulbarsei.ro/wp-content/uploads/2025/07/SDL-2023-2027-GAL-Tinutul-Barsei-3.pdf",
+  "https://mtransporturi.maps.arcgis.com/apps/webappviewer/index.html?id=af599b237eb1476e8f20b6620b553d99",
+  "https://adrvest.ro/wp-content/uploads/2025/11/Comunicat_ultima_luna_PTJ.pdf"
+]);
 const EDITORIAL = loadEditorialGovernance().byRoute;
 
 function isBrandedOrganization(node) {
@@ -179,7 +186,7 @@ function synchronizedGraph(html, route, hints) {
     $("#repere-solicitant a[href^='https://']").each((_, link) => {
       const url = $(link).attr("href");
       const name = cleanText($(link).text());
-      if (!name || !isOfficialUrl(url) || seen.has(url)) return;
+      if (!name || seen.has(url) || !(isOfficialUrl(url) || localEvidence.has(url))) return;
       seen.add(url);
       sources.push({ "@type": "CreativeWork", name, url });
     });

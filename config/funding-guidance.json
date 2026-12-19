@@ -1,8 +1,8 @@
 {
   "/e-move": {
-    "question": "Până când pot depune un proiect e-MOVE RO pentru stații publice?",
-    "answer": "Pentru e-MOVE RO, Submăsura 3, termenul stabilit prin Ordinul MTI nr. 1.218/2026 este 15 ianuarie 2027, ora 23.59. Depunerea a început la 2 decembrie 2026 în MySMIS, cu codul PFM/1247/PFM_P9/NA/P9_OS3/FM_9.3. Pentru fiecare stație, arată pe plan accesul public, amplasamentul și puterea solicitată la racordare.",
-    "example": "FABER poate corela planul stației, producția locală și bateria cu devizul și cu cererea. Pentru grila din anexa 2.2, verifică ajutorul cerut pe kW disponibil simultan la încărcare și pe MW de producție pentru regenerabile și stocare. La e-Mobility, amplasamentul se verifică față de sectoarele de drum din harta MTI.",
+    "question": "Pot pregăti stații de încărcare e-MOVE RO fără aviz tehnic de racordare?",
+    "answer": "Poți pregăti proiectul e-MOVE RO, Submăsura 3, înainte să primești avizul tehnic de racordare (ATR). Pentru depunere contează când ai trimis documentația operatorului de rețea și ce dovadă acceptă ghidul în vigoare. Informarea MTI din 7 decembrie 2026 anunță intenția de a modifica această condiție.",
+    "example": "Pentru grila din anexa 2.2, compară ajutorul solicitat cu puterea disponibilă simultan la încărcare. Dacă stațiile împart puterea, folosește valoarea pe care o poate susține instalația.",
     "links": [
       [
         "MTI · informarea din 7 decembrie despre data solicitării racordării",
@@ -28,8 +28,8 @@
         "#sectiune-de-ce-racordarea-este-un-filtru-critic"
       ],
       [
-        "Amplasamente pe rețeaua rutieră e-Mobility",
-        "/e-mobility"
+        "e-Mobility RO și accesul stației din rețeaua rutieră",
+        "/e-mobility#traseu-racordare"
       ],
       [
         "MTI · lansarea Submăsurii 3 și calendarul aprobat",
@@ -45,7 +45,7 @@
       ]
     ],
     "title": "e-MOVE RO – ghid Submăsura 3 și termen 15 ianuarie 2027",
-    "description": "Ghid e-MOVE RO pentru stații publice de încărcare. Vezi codul MySMIS, grila de punctaj, actele de racordare și termenul de 15 ianuarie 2027, ora 23.59.",
+    "description": "Poți pregăti stații fără ATR? Consultă regulile de racordare, codul MySMIS și termenul e-MOVE RO pentru Submăsura 3, 15 ianuarie 2027, ora 23.59.",
     "jump": "Vezi perioada și codul MySMIS",
     "shareImage": "https://atelierdeconsultanta.ro/assets/share/e-move.jpg",
     "shareAlt": "e-MOVE RO Submăsura 3 – calendar MySMIS și stații publice",
@@ -56,8 +56,8 @@
       "Verificarea grilei pe locații": "Confruntăm ipotezele de punctaj cu oferta, planul stației și documentele de racordare pentru fiecare adresă."
     },
     "decision": [
-      "Ce faci dacă încă nu ai ATR?",
-      "Păstrează dovada datată a trimiterii documentației către operatorul de rețea. În informarea din 7 decembrie, MTI propune acceptarea solicitărilor transmise și după lansare, dar înainte de depunerea cererii, cu prezentarea documentului tehnic la contractare. Verifică ordinul modificator și erata publicată înainte să aplici această regulă."
+      "Care sunt termenul și codul MySMIS pentru e-MOVE RO?",
+      "Ordinul MTI nr. 1.218/2026 stabilește termenul de 15 ianuarie 2027, ora 23.59, pentru Submăsura 3. Caută în MySMIS codul PFM/1247/PFM_P9/NA/P9_OS3/FM_9.3. Păstrează dovada transmiterii documentației către operator. MTI a anunțat prezentarea documentului tehnic de racordare la contractare. Verifică forma publicată a modificării înainte de a depune."
     ],
     "quick": [
       [
@@ -93,11 +93,38 @@
         "Deschide pagina apelului MTI și verifică numărul ordinului, submăsura și perioada de depunere. Compară apoi codul din MySMIS cu cel din ordin."
       ]
     ],
-    "answerSource": "https://fonduri.mt.ro/documente/omt_1218_apel_e_move_ro_3_1.pdf"
+    "answerSource": "https://fonduri.mt.ro/transparenta/comunicate-de-presa/fondul-pentru-modernizare/fm-schema-de-ajutor-de-stat-e-move-ro-submasura-3-informare-privind-modificarea-conditiilor-de-accesare-a-finantarii",
+    "table": {
+      "id": "calendar-racordare",
+      "caption": "e-MOVE RO. Trei date de comparat înainte de depunere",
+      "columns": [
+        "Moment",
+        "Ce consemnezi",
+        "Ce clarifică"
+      ],
+      "rows": [
+        [
+          "Lansarea apelului",
+          "2 decembrie 2026",
+          "Data de referință din condiția inițială"
+        ],
+        [
+          "Cererea de racordare",
+          "Data și numărul de înregistrare la operator",
+          "Dacă solicitarea este ulterioară lansării, caută ordinul modificator și erata MTI."
+        ],
+        [
+          "Depunerea în MySMIS",
+          "Data înregistrării cererii de finanțare",
+          "În varianta anunțată de MTI, documentația de racordare se trimite înaintea cererii de finanțare."
+        ]
+      ]
+    },
+    "decisionSource": "https://fonduri.mt.ro/documente/omt_1218_apel_e_move_ro_3_1.pdf"
   },
   "/digitalizare-imm-regiunea-centru-apel-2": {
-    "question": "Ce ghid și ce an fiscal folosesc la Digitalizare IMM Centru, apelul 2?",
-    "answer": "Pentru Digitalizare IMM Centru, apelul 2 (PRC/1059), consultă ghidul versiunea 2, Corrigendum 1 și clarificările ADR Centru. Perioada publicată este 2 decembrie 2026 – 2 februarie 2027, ora 12.00 la ambele capete. La depunerea în decembrie verifică activitatea și profitul din 2025. Pentru depunerea în 2027, exercițiul de referință este 2026.",
+    "question": "În ce condiții poate o firmă din Regiunea Centru să finanțeze un ERP?",
+    "answer": "În apelul 2 pentru Digitalizare IMM Centru, cod PRC/1059, verifică activitatea CAEN și justifică funcțiile ERP prin auditul digital. Consultă versiunea 2 a ghidului, Corrigendum 1 și clarificările ADR Centru. Perioada publicată pentru depunere este 2 decembrie 2026, ora 12.00 – 2 februarie 2027, ora 12.00.",
     "links": [
       [
         "Clarificările ADR Centru privind dosarul (PDF)",
@@ -132,12 +159,16 @@
         "/cheltuieli-eligibile-digitalizare-imm"
       ],
       [
+        "Exemplu de recepție pentru 12 licențe ERP într-un proiect PNRR",
+        "/digitalizare-imm#receptie-licente"
+      ],
+      [
         "Cum verifică FABER dosarul",
         "/metodologie-verificare-eligibilitate"
       ]
     ],
-    "title": "Digitalizare IMM Centru 2.2 – calendar, CAEN și grant",
-    "description": "Depuneri pentru Digitalizare IMM Centru 2.2 până la 2 februarie 2027, ora 12.00. Verifică anul fiscal, activitatea CAEN și costurile din auditul digital.",
+    "title": "Digitalizare IMM Centru 2.2 – ERP, CAEN și termenul de depunere",
+    "description": "Apelul 2, PRC/1059, are termen la 2 februarie 2027, ora 12.00. Vezi cum justifici un ERP, ce cod CAEN verifici și ce an fiscal folosești.",
     "shareImage": "https://atelierdeconsultanta.ro/assets/share/digitalizare-imm-regiunea-centru-apel-2.jpg",
     "shareAlt": "Digitalizare IMM · Regiunea Centru · Apelul 2",
     "jump": "Vezi calendarul și actele financiare",
@@ -165,16 +196,39 @@
       "Corelarea bugetului cu indicatorii": "Înainte de depunere, legăm fiecare achiziție de procesul digitalizat și de proba realizării lui."
     },
     "decision": [
-      "Ce dovedește digitalizarea comenzilor prin ERP?",
-      "Dacă auditul constată introducerea manuală a comenzilor, indică modulul ERP care preia automat datele. Separă licențele, configurarea și instruirea în buget. Compară aceeași activitate cu anexa CAEN actualizată și dovedește indicatorul din ghid prin rapoarte de utilizare. Durata procesării poate măsura eficiența internă a firmei."
+      "Ce exercițiu financiar se ia în calcul dacă depun în ianuarie 2027?",
+      "Pentru o cerere depusă în decembrie 2026, verifică activitatea și profitul din 2025. La depunerea în 2027, exercițiul de referință este 2026. Consultă clarificările ADR Centru pentru documentele prin care poți proba aceste valori la data depunerii."
     ],
     "contactProgram": "digitalizare-imm-regiunea-centru-apel-2",
     "offerLabel": "Verifică eligibilitatea proiectului de digitalizare în Centru",
-    "answerSource": "https://www.regiocentru.ro/actiuni/2-2-intreprinderi-digitale-pentru-o-economie-avansata-apel-2/"
+    "answerSource": "https://www.regiocentru.ro/actiuni/2-2-intreprinderi-digitale-pentru-o-economie-avansata-apel-2/",
+    "table": {
+      "id": "erp-centru",
+      "caption": "Digitalizare IMM Centru 2.2. Exemplu pentru preluarea comenzilor",
+      "columns": [
+        "Element din dosar",
+        "Ce descrii"
+      ],
+      "rows": [
+        [
+          "Auditul inițial",
+          "Operatorul introduce manual fiecare comandă primită prin magazinul online."
+        ],
+        [
+          "Oferta ERP",
+          "Modulul de import, configurarea interfeței și instruirea, cu prețuri separate"
+        ],
+        [
+          "Test de recepție",
+          "Urmărește aceeași comandă de la înregistrare până la scăderea automată din stoc."
+        ]
+      ]
+    },
+    "decisionSource": "https://www.regiocentru.ro/wp-content/uploads/2026/09/Intrebari-frecvente-Ghid-2.2-Intreprinderi-digitale-pentru-o-economie-ava.pdf"
   },
   "/sme-eco-tech": {
-    "question": "Cum împart bugetul SME Eco-Tech între grant, credit și bani proprii?",
-    "answer": "În SME Eco-Tech, la investiția minimă de 668.100 lei eligibili, grantul maxim de 40% înseamnă 267.240 lei, iar creditul minim de 60% înseamnă 400.860 lei. La un buget eligibil mai mare, plafonul grantului rămâne 267.240 lei. Diferența de finanțat se calculează după scăderea grantului și a creditului aprobat de bancă.",
+    "question": "Ce credit trebuie să ia firma pentru un utilaj prin SME Eco-Tech?",
+    "answer": "În SME Eco-Tech, creditul acoperă cel puțin 60% din cheltuielile eligibile, dar minimum 400.860 lei. Grantul poate acoperi cel mult 40%, până la 267.240 lei. La investiția minimă de 668.100 lei, cele două sume acoperă integral bugetul eligibil dacă firma obține grantul maxim.",
     "links": [
       [
         "Ministerul Economiei · termenul de înscriere anunțat pentru 30 decembrie 2026",
@@ -204,6 +258,10 @@
       [
         "Când poate scădea principalul unui credit pentru investiții productive",
         "/instrumente-financiare-imm"
+      ],
+      [
+        "Cum calculezi consumul unui utilaj pe tonă de produs",
+        "/pro-infra#consum-specific-utilaj"
       ],
       [
         "Cum verifică FABER dosarul",
@@ -249,16 +307,43 @@
       "Fișa financiară pentru bancă": "Înaintea analizei bancare, centralizăm grantul, împrumutul, aportul firmei și costurile suplimentare."
     },
     "decision": [
-      "Cât rămâne de acoperit la un proiect de 800.000 lei?",
-      "Dacă banca aprobă un credit de 480.000 lei și firma obține grantul maxim de 267.240 lei, rămân 52.760 lei de acoperit din surse proprii. Calculul presupune 800.000 lei eligibili fără TVA. Adaugă separat TVA de achitat și costurile neeligibile. Confirmă structura finanțării cu banca."
+      "Cum calculez suma pe care o aduc din fonduri proprii?",
+      "Scade din bugetul eligibil grantul și creditul aprobat. Pentru 800.000 lei, dacă banca acordă 500.000 lei și grantul este de 267.240 lei, diferența este 32.760 lei. Adaugă separat cheltuielile neeligibile. Confirmă cu banca valoarea finanțată și calendarul plăților. Termenul de înscriere anunțat pentru această sesiune este 30 decembrie 2026, ora 20.00."
     ],
     "contactProgram": "sme-eco-tech",
     "offerLabel": "Cere calculul grantului și al creditului SME Eco-Tech",
-    "answerSource": "https://legislatie.just.ro/Public/DetaliiDocument/299281"
+    "answerSource": "https://legislatie.just.ro/Public/DetaliiDocument/299281",
+    "table": {
+      "id": "credit-grant-utilaj",
+      "caption": "SME Eco-Tech. Trei bugete la credit minim și grant maxim, în lei",
+      "columns": [
+        "Buget eligibil",
+        "Credit minim",
+        "Aport la costurile eligibile"
+      ],
+      "rows": [
+        [
+          "668.100",
+          "400.860",
+          "0"
+        ],
+        [
+          "800.000",
+          "480.000",
+          "52.760"
+        ],
+        [
+          "1.000.000",
+          "600.000",
+          "132.760"
+        ]
+      ]
+    },
+    "decisionSource": "https://economie.gov.ro/termenul-de-inscriere-in-cadrul-programului-sme-eco-tech-se-prelungeste-pana-la-30-decembrie-2026/"
   },
   "/start-up-nation-2026": {
-    "question": "Când se înscrie persoana fizică la curs și când depune firma proiectul Start-Up Nation?",
-    "answer": "La Start-Up Nation, ediția 2024, persoana fizică se înscrie la curs. Pentru a doua sesiune de cursuri, termenul anunțat este 30 decembrie 2026, ora 20.00, în limita locurilor disponibile. După absolvire și înființarea societății, firma depune cererea în sesiunea de finanțare care i se aplică. După semnare, urmărește în contract termenele pentru investiții și menținerea locurilor de muncă.",
+    "question": "Ce face firma după absolvirea cursului Start-Up Nation?",
+    "answer": "La Start-Up Nation, ediția 2024, după absolvire și înființarea societății, firma verifică în MINIMIS sesiunea de finanțare aplicabilă. Pregătește certificatul de absolvire, actele societății, activitatea CAEN și bugetul. Termenul de 30 decembrie 2026, ora 20.00, anunțat pentru a doua sesiune de cursuri, privește persoanele fizice, în limita locurilor disponibile.",
     "links": [
       [
         "Persoană fizică – locuri la cursuri în MINIMIS",
@@ -293,12 +378,16 @@
         "/start-up-nation-2026-plan-de-afaceri"
       ],
       [
+        "Pașii pentru o afacere finanțată prin Diaspora Investește Acasă",
+        "/diaspora-investeste-acasa#banca-diaspora"
+      ],
+      [
         "Cum verifică FABER dosarul",
         "/metodologie-verificare-eligibilitate"
       ]
     ],
     "title": "Start-Up Nation, ediția 2024 – cursuri și finanțarea firmelor",
-    "description": "Înscrierile la cursurile ediției 2024 au termen anunțat la 30 decembrie 2026. Verifică locurile în MINIMIS și calendarul separat al cererilor firmelor.",
+    "description": "Ce face firma după cursul Start-Up Nation? Verifică documentele absolventului și calendarul cererii, separat de termenul cursurilor din 30 decembrie 2026.",
     "quick": [
       [
         "Locuri la cursuri",
@@ -325,24 +414,47 @@
       "Dosar după absolvire": "Verificăm corespondența dintre absolvent, societatea înființată, activitate și bugetul propus."
     },
     "decision": [
-      "Cursant sau firmă înființată",
-      "Pentru curs, verifică înscrierea și confirmarea locului în platformă. După absolvire, compară datele din certificat, actele societății și activitatea CAEN din proiect. Păstrează separat calendarul cererii de finanțare pentru firmă."
+      "Cum verific dacă este deschisă înscrierea firmelor?",
+      "În platforma MINIMIS, verifică modulul pentru societăți și anunțul dedicat pilonului în care se încadrează absolventul. Disponibilitatea locurilor la cursuri indică doar etapa de formare. Păstrează recipisa firmei separat de confirmarea cursului."
     ],
     "contactProgram": "start-up-nation",
     "offerLabel": "Verifică etapa în care se află firma ta",
-    "answerSource": "https://economie.gov.ro/start-up-nation-inscrierile-la-cursurile-gratuite-de-formare-antreprenoriala-continua-pana-la-finalul-anului-peste-8-600-de-aplicanti-inscrisi-cu-succes/"
+    "answerSource": "https://economie.gov.ro/start-up-nation-inscrierile-la-cursurile-gratuite-de-formare-antreprenoriala-continua-pana-la-finalul-anului-peste-8-600-de-aplicanti-inscrisi-cu-succes/",
+    "table": {
+      "id": "dupa-curs",
+      "caption": "Start-Up Nation. De la curs la finanțarea societății",
+      "columns": [
+        "Cine acționează",
+        "Ce trebuie verificat"
+      ],
+      "rows": [
+        [
+          "Persoana fizică",
+          "Confirmarea înscrierii la curs și certificatul de absolvire"
+        ],
+        [
+          "Firma nouă",
+          "Concordanța datelor absolventului cu actele firmei, activitatea finanțată și perioada de depunere"
+        ],
+        [
+          "Beneficiarul după semnare",
+          "Termenele din contract pentru investiție și menținerea locurilor de muncă"
+        ]
+      ]
+    },
+    "decisionSource": "https://minimis.imm.gov.ro/sn2024/transparenta_cursanti"
   },
   "/e-drive": {
-    "question": "Ce ghid e-DRIVE aleg pentru flota proprie sau transportul de pasageri?",
-    "answer": "În proiectele de ghid e-DRIVE, un IMM care își înlocuiește vehiculele folosite în activitatea proprie verifică Măsura 1. Pentru transport rutier de pasageri, verifică Măsura 2, chiar dacă firma este IMM. Compară categoria fiecărui vehicul cu lista din măsura aleasă și identifică vehiculul pentru care vei prezenta dovada casării.",
+    "question": "Ce finanțare e-DRIVE se aplică unei firme de transport de pasageri?",
+    "answer": "Pentru înlocuirea flotei unui operator rutier de pasageri, proiectul de ghid e-DRIVE relevant este cel al Măsurii 2, inclusiv când operatorul este IMM. Măsura 1 privește flota folosită de un IMM în activitatea proprie. La o flotă mixtă, verifică destinația și categoria fiecărui vehicul înainte să compari ofertele.",
     "links": [
       [
-        "MTI · secțiunea pentru ghidul aprobat",
+        "MTI · verifică publicarea ghidului final",
         "https://fonduri.mt.ro/documente-si-publicatii/finantari-fm/scheme-de-ajutor-de-stat/schema-de-ajutor-de-stat-8/ghidul-solicitantului",
         "edrive_ghid_versiune"
       ],
       [
-        "MTI · secțiunea pentru apeluri de proiecte",
+        "MTI · verifică anunțul de lansare",
         "https://fonduri.mt.ro/documente-si-publicatii/finantari-fm/scheme-de-ajutor-de-stat/schema-de-ajutor-de-stat-8/apeluri-de-proiecte",
         "edrive_apel_mti"
       ],
@@ -377,8 +489,8 @@
         "/consultanta-fonduri-europene"
       ],
       [
-        "e-MOVE RO – Submăsura 3 pentru stații publice de încărcare",
-        "/e-move"
+        "Racordarea unei stații cu acces public prin e-MOVE RO",
+        "/e-move#calendar-racordare"
       ],
       [
         "Cum verifică FABER dosarul",
@@ -386,7 +498,7 @@
       ]
     ],
     "title": "e-DRIVE 2026 – proiecte de ghid pentru IMM și transport de pasageri",
-    "description": "Ghidul e-DRIVE 2026 pentru flote IMM și transport de pasageri. Descarcă proiectele M1 și M2 și verifică la MTI ghidul final și calendarul depunerii.",
+    "description": "e-DRIVE 2026 pentru vehicule electrice. Compară proiectele de ghid pentru flota unui IMM și transportul rutier de pasageri. Verifică lansarea la MTI.",
     "shareImage": "https://atelierdeconsultanta.ro/assets/share/e-drive.jpg",
     "shareAlt": "e-DRIVE 2026 – proiecte de ghid pentru IMM și transport de pasageri",
     "jump": "Alege între Măsura 1 și Măsura 2",
@@ -412,7 +524,7 @@
         "edrive_calendar"
       ]
     ],
-    "example": "De exemplu, categoria din rubrica J a certificatului de înmatriculare se compară cu cea din cartea de identitate a vehiculului și cu oferta de înlocuire. Pentru consultanță e-DRIVE pregătește și istoricul utilizării, RCA, ITP și, pentru transportatori, actele de licențiere. FABER poate întocmi o fișă pe vehicul cu documentele lipsă și condițiile de reverificat la aprobarea ghidului.",
+    "example": "Compară rubrica J din certificatul de înmatriculare cu categoria din cartea de identitate a vehiculului (CIV). Pentru transportul de pasageri, pregătește actele de licențiere și istoricul utilizării vehiculului.",
     "services": {
       "Consultanță pentru pregătirea dosarului de finanțare": "Pentru flote, identificăm măsura după activitatea operatorului și categoria vehiculului. Pregătim inventarul flotei și corelăm vehiculele propuse cu bugetul și ghidul aplicabil la depunere.",
       "Consultanță și management în implementarea proiectului": "Urmărim înlocuirea vehiculelor, termenele, recepțiile și documentele de plată prevăzute în contract.",
@@ -420,32 +532,39 @@
       "Fișa vehiculelor înlocuite": "La analiza flotei, grupăm vehiculele după activitate, categorie și documentele de înmatriculare."
     },
     "decision": [
-      "Unde verific ghidul final e-DRIVE?",
-      "Arhiva din 3 noiembrie 2026 conține proiectele puse în consultare. Consultarea s-a încheiat pe 18 noiembrie. Înainte de a comanda vehiculele, caută ordinul de aprobare în secțiunea de ghiduri MTI și data deschiderii în lista apelurilor."
+      "Unde verific ghidul final și lansarea apelului e-DRIVE?",
+      "MTI a publicat proiectele la 3 noiembrie 2026. Consultarea s-a încheiat la 18 noiembrie. Înainte de a comanda vehiculele, caută ordinul de aprobare și anunțul de deschidere. Arhiva de consultare nu stabilește perioada de depunere."
     ],
     "table": {
-      "caption": "Proiectele MTI din 3 noiembrie 2026",
+      "id": "masura-flota",
+      "caption": "e-DRIVE 2026. Cum separi vehiculele unei flote mixte",
       "columns": [
-        "Măsură",
-        "Activitate",
-        "Documentul de pornire"
+        "Utilizare",
+        "Proiect de ghid",
+        "Ce compari în dosar"
       ],
       "rows": [
         [
-          "1 · minimis",
-          "Înlocuirea flotei unui IMM",
-          "Categoria vehiculului din CIV și oferta de înlocuire"
+          "Livrări proprii ale IMM-ului",
+          "Măsura 1, minimis",
+          "Categoria din CIV, activitatea firmei și oferta de înlocuire"
         ],
         [
-          "2 · ajutor de stat",
           "Transport rutier de pasageri",
-          "Documentele operatorului și oferta pe vehicul"
+          "Măsura 2, ajutor de stat",
+          "Documentele operatorului, vehiculul exploatat și cel propus"
+        ],
+        [
+          "Ambele activități",
+          "Fișe distincte pe vehicul",
+          "Asociază fiecărei oferte un vehicul de înlocuit și dovada casării cerută în proiect."
         ]
       ]
     },
     "contactProgram": "e-drive",
     "offerLabel": "Verifică măsura e-DRIVE potrivită flotei tale",
-    "answerSource": "https://fonduri.mt.ro/transparenta/consultare-publica/fondul-pentru-modernizare/fm-mti-demareaza-procesul-de-consultare-publica-pentru-ghidurile-solicitantului-aferente-masurilor-1-si-2-ale-schemei-e-drive"
+    "answerSource": "https://fonduri.mt.ro/transparenta/consultare-publica/fondul-pentru-modernizare/fm-mti-demareaza-procesul-de-consultare-publica-pentru-ghidurile-solicitantului-aferente-masurilor-1-si-2-ale-schemei-e-drive",
+    "decisionSource": "https://www.mt.ro/transparenta-decizionala/consultare-publica/acte-normative-in-avizare/omti03112026dgpet"
   },
   "/calendar-fonduri-europene": {
     "question": "Ce termene urmează pentru proiecte, cursuri și consultări?",
@@ -568,8 +687,8 @@
     ]
   },
   "/digitalizare-imm": {
-    "question": "Ce documente leagă achiziția IT de indicatorii proiectului contractat?",
-    "answer": "Într-un proiect PNRR de digitalizare IMM, identifică indicatorul și poziția bugetară din contractul actualizat. Pentru o licență software, compară numărul de utilizatori din ofertă, factură și procesul-verbal de recepție cu cel din consola de administrare. Păstrează dovada plății și un raport datat care arată utilizarea funcției finanțate.",
+    "question": "Cum dovedesc la recepție îndeplinirea indicatorilor de digitalizare IMM prin PNRR?",
+    "answer": "Într-un proiect PNRR de digitalizare IMM, citește mai întâi definiția indicatorului din contractul actualizat. Pentru o licență software, separă achiziția, activarea și utilizarea. Compară numărul de licențe din ofertă și factură cu procesul-verbal de recepție și cu raportul datat din aplicație. Păstrează și dovada plății.",
     "links": [
       [
         "MIPE · Ordinul nr. 607/2026, modificarea cap. 5.1 privind implementarea",
@@ -588,6 +707,10 @@
         "/digitalizare-imm-regiunea-centru-apel-2"
       ],
       [
+        "Obligațiile din contractul PNRR după recepție",
+        "/pnrr#obligatii-contract-pnrr"
+      ],
+      [
         "Cum verifică FABER dosarul",
         "/metodologie-verificare-eligibilitate"
       ]
@@ -597,7 +720,7 @@
       "#repere-solicitant"
     ],
     "title": "Digitalizarea IMM prin PNRR – recepție și dosarul proiectului",
-    "description": "Ai un proiect PNRR contractat? Urmărește traseul dintre achiziție, recepție și dovada indicatorului digital. Pentru investiții noi, verifică apelurile ADR.",
+    "description": "Verifică licențele, conturile active și indicatorii din contractul PNRR de digitalizare IMM. Vezi un exemplu de recepție pentru 12 licențe ERP.",
     "shareImage": "https://atelierdeconsultanta.ro/assets/share/digitalizare-imm.jpg",
     "shareAlt": "Digitalizarea IMM prin PNRR – recepție și dosarul proiectului",
     "services": {
@@ -607,8 +730,8 @@
       "Dosar de recepție": "La predarea soluției, centralizăm licențele, procesele-verbale și probele de utilizare pe fiecare indicator."
     },
     "decision": [
-      "Recepția unui ERP",
-      "Compară numărul de licențe din contract și din factură cu lista conturilor active. Pentru 12 licențe facturate și 10 utilizatori activi, explică diferența înaintea recepției. Atașează dovada activării, procesul-verbal și raportul pentru indicatorul asumat."
+      "Ce fac dacă am cumpărat mai multe licențe decât folosesc?",
+      "Verifică dacă indicatorul privește drepturile de utilizare, conturile active sau operațiunile procesate. Explică diferența și data activării fiecărui cont. Dacă trimiți capturi de ecran, elimină datele personale care nu sunt necesare verificării."
     ],
     "quick": [
       [
@@ -629,11 +752,33 @@
     ],
     "contactProgram": "digitalizare-imm",
     "offerLabel": "Solicită verificarea dosarului de digitalizare",
-    "answerSource": "https://mfe.gov.ro/pnrr-ordinul-nr-607-28-04-2026-pentru-modificarea-ghidului-solicitantului-digitalizarea-imm-urilor-grant-de-pana-la-100-000-euro-pe-intreprindere-care-sa-sprijine-imm-urile-in-adoptarea-tehnologii/"
+    "answerSource": "https://mfe.gov.ro/pnrr-ordinul-nr-607-28-04-2026-pentru-modificarea-ghidului-solicitantului-digitalizarea-imm-urilor-grant-de-pana-la-100-000-euro-pe-intreprindere-care-sa-sprijine-imm-urile-in-adoptarea-tehnologii/",
+    "table": {
+      "id": "receptie-licente",
+      "caption": "Digitalizare IMM prin PNRR. Exemplu de recepție ERP",
+      "columns": [
+        "Document",
+        "Ce poate dovedi"
+      ],
+      "rows": [
+        [
+          "Factura pentru 12 licențe",
+          "Numărul cumpărat și costul, fără a proba folosirea aplicației"
+        ],
+        [
+          "Consola cu 10 conturi active",
+          "Numărul de conturi active la data extragerii și diferența de două față de licențele cumpărate"
+        ],
+        [
+          "Raportul de utilizare",
+          "Operațiunile efectuate în perioada de raportare, dacă indicatorul privește utilizarea"
+        ]
+      ]
+    }
   },
   "/dr12-afir": {
-    "question": "Se mai pot depune proiecte DR-12 în sesiunea din 2026?",
-    "answer": "Ambele componente DR-12 din 2026 s-au închis prin epuizarea fondurilor. AFIR indică 11 noiembrie pentru „Alte sectoare” și 24 noiembrie pentru „Sector zootehnic”. Citește componenta de pe recipisă, apoi verifică dacă suprafețele și efectivele folosite la calculul producției standard (SO) corespund evidențelor fermei de la data depunerii.",
+    "question": "Cum verific punctajul DR-12 după ce am depus proiectul de consolidare a fermei?",
+    "answer": "Pentru DR-12 AFIR, pornește de la cererea depusă și grila componentei înscrise pe recipisă. Notează separat punctele solicitate, documentul care le susține și punctele acceptate în evaluare. În grila pentru sectorul zootehnic, criteriile 6.1 și 6.2 nu se cumulează. Folosește istoricul exploatației la data cererii.",
     "links": [
       [
         "AFIR · sesiunile și fondurile disponibile",
@@ -665,21 +810,21 @@
         "/dr12-vs-dr14"
       ],
       [
-        "Preluarea fermei și diferența dintre DR-12 și DR-30",
-        "/dr-12-afir-instalarea-tinerilor-fermieri"
+        "Prima instalare prin DR-30 sau consolidarea fermei prin DR-12",
+        "/dr-12-afir-instalarea-tinerilor-fermieri#instalare-consolidare"
       ],
       [
         "Cum verifică FABER dosarul",
         "/metodologie-verificare-eligibilitate"
       ]
     ],
-    "example": "Pentru criteriul 6.2, nota AFIR explică verificarea istoricului și după CUI dacă interogarea după CNP este insuficientă. FABER poate reconcilia calculul SO cu actele fermei și pregăti răspunsul la clarificări. Dacă proiectul include construcții, verificăm cu proiectantul capacitatea din temă, fluxul tehnologic, planurile și cantitățile din deviz.",
+    "example": "Pentru criteriul 6.2, nota AFIR explică verificarea istoricului și după CUI dacă interogarea după CNP este insuficientă.",
     "action": [
       "Verifică punctajul depus",
       "#dr12-punctaj"
     ],
     "title": "DR-12 AFIR 2026 – sesiune închisă, ghid și punctaj",
-    "description": "Vezi când s-au epuizat fondurile DR-12 pentru zootehnie și alte sectoare. Verifică grila de punctaj, eligibilitatea fermei și actele dosarului depus.",
+    "description": "Refă punctajul DR-12 după depunere. Verifică grila AFIR, criteriile 6.1 și 6.2 pentru zootehnie și datele închiderii celor două componente.",
     "quick": [
       [
         "Datele închiderii",
@@ -716,26 +861,27 @@
       "Răspuns la clarificări DR-12": "La primirea notificării, legăm fiecare întrebare de criteriul evaluat și de pagina din dosarul depus."
     },
     "decision": [
-      "Ce verifici după depunere",
-      "Identifică etapa din recipisă. În ghid, pragurile sunt 80 de puncte în prima etapă și 45 în următoarea. Închiderea anticipată poate împiedica trecerea la etapa a doua. Justifică fiecare punct printr-un document valabil la data cererii."
+      "Cum contează etapa de depunere la DR-12?",
+      "Ghidul prevede un prag de 80 de puncte în prima etapă și 45 în următoarea. Epuizarea fondurilor poate închide componenta înaintea etapei a doua. Ambele componente din 2026 s-au închis anticipat. Compară punctajul propriu cu pragul etapei de pe recipisă."
     ],
     "table": {
-      "caption": "Componentele DR-12 în 2026",
+      "id": "refacere-punctaj",
+      "caption": "DR-12. Controlul punctajului pe componente",
       "columns": [
         "Componentă",
-        "Închidere efectivă",
-        "Document de confruntat"
+        "Epuizarea fondurilor în 2026",
+        "De unde începi verificarea"
       ],
       "rows": [
         [
           "Alte sectoare",
           "11 noiembrie",
-          "Recipisă și suprafețele declarate la APIA"
+          "Suprafețele declarate la APIA și calculul SO folosit la depunere"
         ],
         [
           "Sector zootehnic",
           "24 noiembrie",
-          "Recipisă și extras din registrul exploatației"
+          "Efectivele din registrul exploatației și istoricul sprijinului pentru criteriul 6.2"
         ]
       ]
     },
@@ -751,11 +897,12 @@
         "Poți organiza actele fermei și estima dimensiunea economică. Recalculează încadrarea și punctajul după publicarea ghidului aferent noii sesiuni."
       ]
     ],
-    "answerSource": "https://depunerepspac.afir.ro/Sesiune/Lista"
+    "answerSource": "https://www.afir.ro/media/aqtlitop/ghidul-solicitantului-dr-12.pdf#page=48",
+    "decisionSource": "https://depunerepspac.afir.ro/Sesiune/Lista"
   },
   "/dr14": {
-    "question": "Cum verific punctajul DR-14 după închiderea sesiunii?",
-    "answer": "Pentru DR-14, înmulțește suprafața fiecărei culturi și efectivul fiecărei categorii de animale cu coeficientul SO corespunzător, respectând unitatea din tabelul AFIR. Adună rezultatele pe sectoare și apoi pe exploatație. Compară totalul și sectorul majoritar cu limitele componentei din recipisă înainte de a reface punctajul.",
+    "question": "Cum calculez dimensiunea economică a unei ferme mici pentru DR-14?",
+    "answer": "Pentru DR-14 AFIR, înmulțește suprafața fiecărei culturi și efectivul fiecărei categorii de animale cu coeficientul SO din tabelul aplicabil sesiunii. Respectă unitatea de măsură a fiecărui rând. Adună rezultatele și identifică sectorul majoritar înainte să aplici grila de punctaj a componentei.",
     "links": [
       [
         "Simulează dimensiunea fermei",
@@ -770,8 +917,8 @@
         "https://www.afir.ro/domenii-de-interventie/detalii-si-anexe-dr-14/"
       ],
       [
-        "DR14 AFIR: condiții, eligibilitate și greșeli frecvente",
-        "/dr-14-afir-conditii-eligibilitate-greseli-frecvente"
+        "Verifică oferta pentru un utilaj cu montaj în DR-14",
+        "/dr-14-afir-conditii-eligibilitate-greseli-frecvente#oferta-cu-montaj"
       ],
       [
         "DR-16 – legume și cartofi, fonduri epuizate",
@@ -799,7 +946,7 @@
       "#dr14-calculator"
     ],
     "title": "DR-14 AFIR 2026 – ghid, calcul SO și punctaj după închidere",
-    "description": "DR-14 AFIR 2026 pentru ferme mici – sesiune închisă. Consultă ghidul, calculează dimensiunea economică în SO și verifică punctajul pentru componenta depusă.",
+    "description": "Calculează dimensiunea unei ferme mici în euro SO. Vezi exemplul pentru grâu și bovine și ce documente verifici după închiderea sesiunii DR-14.",
     "shareImage": "https://atelierdeconsultanta.ro/assets/share/dr14.jpg",
     "shareAlt": "DR-14 AFIR – praguri SO și punctaj pe componente",
     "services": {
@@ -809,8 +956,8 @@
       "Recalcularea SO la clarificări": "Refacem centralizatorul pe cultură și categorie de vârstă, pornind de la evidențele fermei."
     },
     "decision": [
-      "Calcul SO pentru o fermă mixtă",
-      "Exemplu cu coeficienții SOC 2020. La 8 ha de grâu comun și 4 bovine sub un an, calculul este 8 × 777,94 + 4 × 270,76 = 7.306,56 euro SO. Compară suprafața APIA și efectivele din registru la data cerută pentru componenta depusă. Pentru construcții verifică și actele imobilului."
+      "Ce verific după închiderea sesiunii DR-14?",
+      "Pentru dosarul depus, folosește suprafața declarată la APIA și efectivele din registru la data cerută pentru componenta ta. Dacă totalul SO diferă de cel din cerere, verifică întâi codul culturii, unitatea de măsură și vârsta animalelor."
     ],
     "quick": [
       [
@@ -842,11 +989,38 @@
         "Verifică în recipisă componenta aleasă. Compară valoarea SO din cerere cu calculul pe culturi și efective, apoi consultă grila AFIR aferentă componentei."
       ]
     ],
-    "answerSource": "https://www.afir.ro/api/file?filename=Lista+detaliata+a+Coeficientilor+standard+output+SOC+2020+nov+2024&filetype=pdf&url=%2Fmedia%2Fye3ppryg%2Flista-detaliata-a-coeficientilor-standard-output-soc-2020-nov-2024.pdf#page=1"
+    "answerSource": "https://www.afir.ro/api/file?filename=Lista+detaliata+a+Coeficientilor+standard+output+SOC+2020+nov+2024&filetype=pdf&url=%2Fmedia%2Fye3ppryg%2Flista-detaliata-a-coeficientilor-standard-output-soc-2020-nov-2024.pdf#page=1",
+    "table": {
+      "id": "calcul-so-mixt",
+      "caption": "DR-14. Exemplu de fermă mixtă cu coeficienții SOC 2020",
+      "columns": [
+        "Activitate",
+        "Calcul",
+        "Producție standard"
+      ],
+      "rows": [
+        [
+          "Grâu comun",
+          "8 ha × 777,94",
+          "6.223,52 € SO"
+        ],
+        [
+          "Bovine sub un an",
+          "4 capete × 270,76",
+          "1.083,04 € SO"
+        ],
+        [
+          "Total fermă",
+          "6.223,52 + 1.083,04",
+          "7.306,56 € SO"
+        ]
+      ]
+    },
+    "decisionSource": "https://www.afir.ro/domenii-de-interventie/detalii-si-anexe-dr-14/"
   },
   "/pro-infra": {
-    "question": "Ce date despre utilaj și consum sunt necesare înainte de pregătirea dosarului?",
-    "answer": "Pentru PRO INFRA, identifică materialul produs pentru infrastructura de transport și utilajul folosit în producție. În auditul energetic, raportează consumul măsurat la cantitatea produsă în aceeași perioadă. Compară consumul pe tonă înainte și după investiție la același volum de producție și păstrează măsurătorile care justifică economia estimată.",
+    "question": "Cum calculez consumul unui utilaj industrial pentru PRO INFRA?",
+    "answer": "Pentru PRO INFRA, identifică materialul produs pentru infrastructura de transport și operația realizată de utilaj. Împarte consumul măsurat la cantitatea produsă în aceeași perioadă. Compară utilajul existent și cel propus la același volum de producție. Păstrează citirile contoarelor și rapoartele de producție pentru auditul energetic.",
     "links": [
       [
         "Schema consolidată PRO INFRA · art. 5, 13 și 16",
@@ -865,13 +1039,17 @@
         "/hg-486-2026-industria-prelucratoare"
       ],
       [
+        "Încadrarea unui produs fabricat în sectoarele HG 486/2026",
+        "/hg-486-2026-industria-prelucratoare#incadrare-produs"
+      ],
+      [
         "Cum verifică FABER dosarul",
         "/metodologie-verificare-eligibilitate"
       ]
     ],
     "heading": "PRO INFRA – utilaje pentru producția de materiale",
-    "title": "PRO INFRA – producători eligibili, audit și stadiul schemei",
-    "description": "Verifică legătura producției cu infrastructura de transport, consumul utilajului înlocuit și documentele cerute. Urmărește anunțul de lansare al MTI.",
+    "title": "PRO INFRA – utilaje, audit energetic și consum pe tonă",
+    "description": "Compară consumul utilajelor în kWh pe tonă la același volum de producție. Vezi ce pregătești pentru auditul PRO INFRA și unde verifici lansarea.",
     "shareImage": "https://atelierdeconsultanta.ro/assets/share/pro-infra.jpg",
     "shareAlt": "PRO INFRA – producători eligibili, audit și stadiul schemei",
     "services": {
@@ -881,8 +1059,8 @@
       "Fișă de consum comparabil": "Înaintea auditului energetic, pregătim ipotezele și centralizăm dovezile pentru fiecare echipament."
     },
     "decision": [
-      "Cum compari două utilaje",
-      "Exemplu pentru excavatorul U1, în același regim de lucru. La 1.200 ore/an, scăderea de la 15 la 11 litri/oră înseamnă 4.800 litri/an economisiți. Verifică seria în inventar, orele în jurnal și consumul în bonurile de alimentare. Pentru utilajul nou cere fișa tehnică."
+      "Ce se întâmplă dacă producția diferă între luni?",
+      "Un consum mai mic poate proveni dintr-un volum mai mic de producție. Alege aceeași unitate de produs și delimitează aceiași consumatori în ambele perioade. Dacă folosești valori din fișa utilajului nou, prezintă economia ca estimare până la măsurarea efectivă."
     ],
     "quick": [
       [
@@ -903,11 +1081,37 @@
     ],
     "contactProgram": "pro-infra",
     "offerLabel": "Discută investiția industrială și auditul energetic",
-    "answerSource": "https://legislatie.just.ro/Public/DetaliiDocument/306916"
+    "answerSource": "https://legislatie.just.ro/Public/DetaliiDocument/306916",
+    "table": {
+      "id": "consum-specific-utilaj",
+      "caption": "PRO INFRA. Exemplu pentru o producție lunară de 500 de tone",
+      "columns": [
+        "Situație",
+        "Consum lunar",
+        "Consum specific"
+      ],
+      "rows": [
+        [
+          "Utilaj actual",
+          "20.000 kWh",
+          "40 kWh/t"
+        ],
+        [
+          "Utilaj propus",
+          "15.000 kWh",
+          "30 kWh/t"
+        ],
+        [
+          "Economie estimată",
+          "5.000 kWh",
+          "10 kWh/t, adică 25%"
+        ]
+      ]
+    }
   },
   "/afir-autoconsum-agroalimentar": {
-    "question": "Ce măsurători folosește proiectantul pentru a compara autoconsumul cu varianta cu stocare?",
-    "answer": "Pentru autoconsumul agroalimentar AFIR, compară în fiecare oră producția solară estimată cu sarcina fermei sau a fabricii. Într-o oră cu 80 kWh produși și 50 kWh consumați, cel mult 50 kWh acoperă direct consumul. Pentru restul de 30 kWh, compară livrarea în rețea cu stocarea, ținând cont de pierderi și de spațiul disponibil în baterie.",
+    "question": "Ce profil de consum folosește o unitate de procesare pentru autoconsumul AFIR?",
+    "answer": "Pentru schema AFIR de autoconsum agroalimentar, compară consumul fabricii cu producția fotovoltaică pe aceleași intervale orare. Separă orele de procesare, consumul instalațiilor frigorifice și perioadele fără producție. Calculează întâi consumul simultan, apoi verifică ce surplus poate încărca bateria. Folosește ghidul V7 al sesiunii 2026 pentru indicatorul cerut.",
     "links": [
       [
         "AFIR · raport final de selecție, componenta solar peste 1 MW",
@@ -926,12 +1130,16 @@
         "/studiu-fezabilitate-fonduri-europene"
       ],
       [
+        "Calculul energiei utilizate direct de o fabrică",
+        "/fondul-de-modernizare-finantari-energie-fotovoltaice-autoconsum#calcul-autoconsum"
+      ],
+      [
         "Cum verifică FABER dosarul",
         "/metodologie-verificare-eligibilitate"
       ]
     ],
-    "title": "Autoconsum agroalimentar AFIR – selecție și contractare",
-    "description": "Ai depus pentru energie solară în agricultură sau procesare? Identifică raportul AFIR după putere și verifică documentele din notificarea de contractare.",
+    "title": "Autoconsum AFIR 2026 – fotovoltaice, baterii și selecție",
+    "description": "Calculează consumul direct și surplusul pentru baterii într-o unitate de procesare. Consultă ghidul AFIR V7 și rapoartele de selecție pentru 2026.",
     "quick": [
       [
         "Dimensionarea instalației",
@@ -958,16 +1166,43 @@
       "Proiectare pentru sisteme de stocare a energiei": "Comparăm producția din timpul zilei cu consumul de irigare, răcire sau procesare. Dimensionăm bateria pentru surplusul utilizabil și orele de consum ulterioare. FABER PUBLISHING întocmește ca proiectant general documentația din faza contractată, SF, PTh sau DDE."
     },
     "decision": [
-      "Ce compari la contractare",
-      "După raportul AFIR, verifică puterea din proiectul selectat și avizul de racordare. Dacă într-o oră ferma consumă 80 kWh și produce 105 kWh, poate folosi direct 80 kWh. Cei 25 kWh rămași se evidențiază separat în bilanț."
+      "Cât din surplus poate acoperi consumul de seară?",
+      "În prima oră din exemplul de mai jos sunt disponibili cel mult 30 kWh pentru încărcare. Deficitul total este de 45 kWh. Chiar și fără pierderi, ar rămâne 15 kWh de cumpărat dacă bateria era inițial goală. La contractare confruntă puterea din raportul de selecție cu documentul de racordare."
     ],
     "contactProgram": "afir-energie-autoconsum",
     "offerLabel": "Solicită analiza consumului fermei",
-    "answerSource": "https://www.afir.ro/media/hkfp4w0v/ghidul-solicitantului-schem%C4%83-energie-autoconsum-v7-iunie-2026.pdf"
+    "answerSource": "https://www.afir.ro/media/hkfp4w0v/ghidul-solicitantului-schem%C4%83-energie-autoconsum-v7-iunie-2026.pdf",
+    "table": {
+      "id": "profil-consum-procesare",
+      "caption": "Autoconsum AFIR. Trei ore de funcționare fără baterie, în kWh",
+      "columns": [
+        "Producție și consum",
+        "Consum direct",
+        "Surplus sau deficit"
+      ],
+      "rows": [
+        [
+          "80 produși și 50 consumați",
+          "50",
+          "30 surplus"
+        ],
+        [
+          "35 produși și 60 consumați",
+          "35",
+          "25 deficit"
+        ],
+        [
+          "0 produși și 20 consumați",
+          "0",
+          "20 deficit"
+        ]
+      ]
+    },
+    "decisionSource": "https://www.afir.ro/info-la-zi/raport-final-de-selectie-schema-de-energie-solar-peste-1-mw/"
   },
   "/apeluri-gal": {
-    "question": "Cum găsesc apelul GAL pentru comuna mea și verific dacă mai pot depune?",
-    "answer": "Caută comuna investiției în județul ei. Deschide fișa grupului de acțiune locală (GAL) și verifică dacă strategia sa include comuna. Pentru intervenția aleasă, compară termenul din anunțul de selecție cu ultima prelungire publicată de GAL. Prezența comunei în directorul AFIR nu confirmă o sesiune deschisă.",
+    "question": "Cum găsesc apelurile GAL după comună și ultima prelungire?",
+    "answer": "Caută în portalul AFIR județul și comuna în care faci investiția. Dacă terenul este într-un sat, folosește comuna de care aparține. În fișa grupului de acțiune locală (GAL), identifică intervenția și numărul apelului. Compară data din anunțul inițial cu ultima prelungire pentru același apel.",
     "links": [
       [
         "GAL Ținutul Bârsei · teritoriul din SDL",
@@ -982,12 +1217,16 @@
         "https://gal.afir.ro/GalApel/Lista?g=191f5d6b-dcb7-41db-b1cc-c62496611dad"
       ],
       [
-        "Cadrul DR-36 pentru proiecte locale",
-        "/gal-afir"
+        "Cum se împart regulile între AFIR și GAL în DR-36",
+        "/gal-afir#reguli-leader"
       ],
       [
         "AFIR · platforma GAL, lista apelurilor și termenele locale",
         "https://gal.afir.ro/"
+      ],
+      [
+        "GAL Ținutul Bârsei · anunțul de prelungire pentru investiții publice și sănătate",
+        "https://tinutulbarsei.ro/noutati/"
       ],
       [
         "Cum verifică FABER dosarul",
@@ -999,7 +1238,7 @@
       "#alegere-gal"
     ],
     "title": "Apeluri GAL pe județe – caută după comună și verifică termenul",
-    "description": "Găsește grupul de acțiune locală din comuna ta. Consultă listele celor 246 de GAL-uri, calendarul depunerii, ghidul și prelungirile în portalul AFIR.",
+    "description": "Caută comuna în lista celor 246 de GAL-uri. Verifică intervenția, ghidul și prelungirile în portalul AFIR. Vezi exemplul din Hărman, județul Brașov.",
     "shareImage": "https://atelierdeconsultanta.ro/assets/share/apeluri-gal.jpg",
     "shareAlt": "Apeluri GAL pe județe și comune",
     "services": {
@@ -1009,8 +1248,8 @@
       "Fișă de încadrare locală": "Înaintea pregătirii proiectului, identificăm intervenția, teritoriul și documentele pentru grila GAL."
     },
     "decision": [
-      "Ce fac dacă două comune au același nume?",
-      "Alege județul și verifică în strategia GAL denumirea unității administrativ-teritoriale. Dacă investiția este într-un sat, caută comuna de care aparține. Pentru un proiect în mai multe localități, verifică separat fiecare amplasament."
+      "Ce termen s-a aplicat în Hărman, județul Brașov?",
+      "În Ținutul Bârsei, prelungirea pentru investiții publice și sănătate a vizat două intervenții precise. Pentru o afacere privată din aceeași comună, caută fișa proprie și anunțul de selecție corespunzător. O prelungire a evaluării nu redeschide depunerea proiectelor."
     ],
     "quick": [
       [
@@ -1032,15 +1271,38 @@
     "contactProgram": "apeluri-gal",
     "offerLabel": "Identifică intervenția GAL pentru comuna ta",
     "heading": "Apeluri GAL după comună și județ",
-    "answerSource": "https://gal.afir.ro/"
+    "answerSource": "https://gal.afir.ro/",
+    "table": {
+      "id": "harman-termen-gal",
+      "caption": "Apeluri GAL. Exemplu pentru comuna Hărman, județul Brașov",
+      "columns": [
+        "Ce cauți",
+        "Ce trebuie să coincidă"
+      ],
+      "rows": [
+        [
+          "Teritoriul",
+          "Comuna Hărman apare în strategia GAL Ținutul Bârsei."
+        ],
+        [
+          "Intervenția",
+          "Pentru investiții publice, caută anunțul de selecție nr. 2 și anexele lui."
+        ],
+        [
+          "Prelungirea",
+          "GAL a anunțat 26 noiembrie 2026 pentru investiții publice și sănătate. Data a trecut și privește doar sesiunile menționate."
+        ]
+      ]
+    },
+    "decisionSource": "https://tinutulbarsei.ro/noutati/"
   },
   "/autoconsum-public-fotovoltaice-institutii-publice": {
-    "question": "Ce pregătește instituția pentru un SF de producție fotovoltaică și stocare integrată?",
-    "answer": "Pentru o centrală fotovoltaică nouă cu stocare integrată, instituția publică prezintă proiectantului facturile și curbele de sarcină pentru fiecare loc de consum, împreună cu actele imobilului și datele racordului. Dacă panourile sunt deja în funcțiune și investiția constă doar în baterie, consultă fișa de stocare pentru centrale existente.",
+    "question": "Ce trebuie să arate studiul de fezabilitate al unei primării pentru panouri noi și stocare?",
+    "answer": "Pentru investiția publică în panouri fotovoltaice noi cu stocare integrată, studiul de fezabilitate trebuie să explice ce consum acoperă centrala și când se folosește bateria. Separă clădirile după locul de consum. Leagă fiecare curbă de sarcină de contorul corespunzător și de amplasamentul din plan.",
     "links": [
       [
-        "PC1 Stocare 2026 pentru entități publice – baterii în spatele contorului",
-        "/fondul-modernizare-pc1-stocare-entitati-publice"
+        "Baterie la o centrală publică deja în funcțiune",
+        "/fondul-modernizare-pc1-stocare-entitati-publice#surplus-centrala"
       ],
       [
         "AFIR – autoconsum pentru beneficiari publici",
@@ -1063,8 +1325,8 @@
         "/metodologie-verificare-eligibilitate"
       ]
     ],
-    "title": "PC1 autoconsum public – panouri noi și stocare integrată",
-    "description": "Fișa sesiunii pentru entități publice explică relația dintre panouri, baterie și consum. Compară cu stocarea pentru o centrală regenerabilă existentă.",
+    "title": "Panouri fotovoltaice și stocare pentru instituții publice",
+    "description": "Ce include studiul de fezabilitate al unei primării? Compară consumul școlii cu cel al sediului și separă panourile noi de stocarea la o centrală existentă.",
     "quick": [
       [
         "Panouri noi",
@@ -1091,16 +1353,39 @@
       "Proiectare pentru sisteme de stocare a energiei": "Proiectăm împreună câmpul fotovoltaic, bateria și regimul de funcționare la locul de consum. Soluția pornește de la sarcina instituției și producția estimată. FABER PUBLISHING întocmește ca proiectant general documentația din faza contractată, SF, PTh sau DDE."
     },
     "decision": [
-      "Clădire publică și centrală nouă",
-      "Pregătește actul asupra clădirii, identificatorul punctului de consum și facturile instituției pentru același loc. Dacă panourile funcționează deja și cumperi doar o baterie, consultă condițiile pentru stocare la o centrală existentă."
+      "Când este relevant apelul separat pentru baterii?",
+      "Dacă instituția are deja panouri în funcțiune și dorește doar o baterie, identifică procesul-verbal de punere în funcțiune și datele contorului existent. Consultă ghidul de stocare pentru entități publice înainte de a comanda un studiu pentru o centrală nouă."
     ],
     "contactProgram": "autoconsum-institutii-publice",
     "offerLabel": "Cere analiza consumului instituției",
-    "answerSource": "https://www.afir.ro/media/uwymsxzy/ghidul-solicitantului_autoconsum-res_fm_entitati-publice.docx"
+    "answerSource": "https://www.afir.ro/media/uwymsxzy/ghidul-solicitantului_autoconsum-res_fm_entitati-publice.docx",
+    "table": {
+      "id": "studiu-fotovoltaice-publice",
+      "caption": "Autoconsum public. Exemplu pentru două clădiri ale unei primării",
+      "columns": [
+        "Clădire",
+        "Date de cerut proiectantului"
+      ],
+      "rows": [
+        [
+          "Școală",
+          "Profilul orar din timpul cursurilor și din vacanță. Comparația arată ce energie rămâne disponibilă vara."
+        ],
+        [
+          "Sediul primăriei",
+          "Consumul din programul de lucru și sarcina din afara lui. Identifică separat consumul nocturn."
+        ],
+        [
+          "Verificare comună",
+          "Pentru fiecare contor, compară producția, consumul direct și energia rămasă pentru încărcarea bateriei."
+        ]
+      ]
+    },
+    "decisionSource": "https://www.afir.ro/domenii-de-interventie/detalii-si-anexe-producere-si-stocare-energie-regenerabila-beneficiari-publici/"
   },
   "/diaspora-investeste-acasa": {
-    "question": "De când poate cere firma un credit prin Diaspora Investește Acasă?",
-    "answer": "Pentru Diaspora Investește Acasă, 31 martie 2027 este termenul anunțat de BID pentru participarea instituțiilor de credit. Firma poate depune dosarul la o bancă parteneră după ce aceasta începe să primească cereri. Cere băncii data deschiderii și lista actelor acceptate pentru perioada de reședință în străinătate.",
+    "question": "Cum solicit creditul prin Diaspora Investește Acasă după revenirea în România?",
+    "answer": "Firma depune cererea de credit la o bancă parteneră după ce banca începe să primească dosare pentru Diaspora Investește Acasă. Data de 31 martie 2027 anunțată de BID se referă la participarea instituțiilor de credit. Înainte de a face cheltuieli, cere băncii calendarul pentru firme și lista documentelor de reședință acceptate.",
     "links": [
       [
         "Ghidul solicitantului și modelul de plan de afaceri (PDF)",
@@ -1123,8 +1408,8 @@
         "/plan-de-afaceri-fonduri-europene"
       ],
       [
-        "Credite regionale pentru IMM prin intermediarii BID",
-        "/fondul-de-participare-regional-bid"
+        "Ce întrebări să pui când compari ofertele de credit regional",
+        "/fondul-de-participare-regional-bid#oferta-credit-regional"
       ],
       [
         "Cum verifică FABER dosarul",
@@ -1136,8 +1421,8 @@
       "Verifică băncile participante la BID",
       "https://www.bidromania.eu/produse/garantii/diaspora-investeste-acasa"
     ],
-    "title": "Diaspora Investește Acasă – ghid BID, grant și contribuție",
-    "description": "Credit de 5.000–500.000 € în echivalent lei și grant de până la 200.000 €. Vezi condițiile pentru firmă, aportul de 5%, 10% sau 15% și stadiul băncilor.",
+    "title": "Diaspora Investește Acasă – credit prin bancă și grant",
+    "description": "Vezi când depune firma dosarul la banca parteneră, ce acte dovedesc reședința și cui i se aplică termenul BID din 31 martie 2027.",
     "shareImage": "https://atelierdeconsultanta.ro/assets/share/diaspora-investeste-acasa.jpg",
     "shareAlt": "Diaspora Investește Acasă – ghid BID, grant și contribuție",
     "services": {
@@ -1169,11 +1454,34 @@
     ],
     "contactProgram": "diaspora-investeste-acasa",
     "offerLabel": "Cere un plan de investiții pentru creditul BID",
-    "answerSource": "https://www.bidromania.eu/produse/garantii/diaspora-investeste-acasa"
+    "answerSource": "https://www.bidromania.eu/produse/garantii/diaspora-investeste-acasa",
+    "table": {
+      "id": "banca-diaspora",
+      "caption": "Diaspora Investește Acasă. Ce întrebi banca la prima discuție",
+      "columns": [
+        "Subiect",
+        "Întrebare pentru bancă"
+      ],
+      "rows": [
+        [
+          "Acces la produs",
+          "În ce zi primiți dosare pentru acest program și prin ce canal?"
+        ],
+        [
+          "Perioada în străinătate",
+          "Ce documente acoperă fiecare lună și cum tratați două acte pentru aceeași perioadă?"
+        ],
+        [
+          "Bugetul afacerii",
+          "Ce contribuție îmi revine, când o dovedesc și ce parte din investiție acoperă creditul?"
+        ]
+      ]
+    },
+    "decisionSource": "https://www.bidromania.eu/sites/default/files/2026-12/GHID%20PROGRAM%20DIASPORA%2011.12.2026.pdf"
   },
   "/dr-12-afir-instalarea-tinerilor-fermieri": {
-    "question": "Cum aleg între prima instalare și consolidarea exploatației?",
-    "answer": "La prima instalare ca șef al exploatației, verifică în ghidul DR-30 când începe perioada de instalare. Pentru consolidarea unei ferme pe care o conduci deja, verifică profilul și istoricul cerute de DR-12. Compară data numirii ca administrator cu actele din care rezultă când ai preluat efectiv deciziile privind exploatația.",
+    "question": "Când aleg DR-30 pentru prima instalare și când aleg DR-12 pentru consolidare?",
+    "answer": "DR-30 privește prima instalare a tânărului fermier ca șef al exploatației. DR-12 privește consolidarea unei exploatații conduse deja de un fermier care îndeplinește condițiile ghidului. Stabilește când ai preluat efectiv conducerea și ce acte dovedesc acest moment. Verifică separat starea sesiunii care te interesează.",
     "links": [
       [
         "Ghidul DR-30",
@@ -1184,8 +1492,8 @@
         "https://www.afir.ro/media/aqtlitop/ghidul-solicitantului-dr-12.pdf#page=8"
       ],
       [
-        "DR-12 · eligibilitate și componente după instalare",
-        "/dr12-afir"
+        "Refacerea punctajului la consolidarea fermei prin DR-12",
+        "/dr12-afir#refacere-punctaj"
       ],
       [
         "Consultanță AFIR pentru încadrarea exploatației",
@@ -1201,7 +1509,7 @@
       ]
     ],
     "title": "DR-12 sau DR-30 – consolidarea fermei și prima instalare",
-    "description": "Ești deja instalat ca șef al exploatației? Compară scopul DR-12 cu prima instalare prin DR-30 și identifică documentul care dovedește momentul instalării.",
+    "description": "Compară prima instalare prin DR-30 cu investițiile de consolidare prin DR-12. Identifică actele care arată de când conduci efectiv ferma.",
     "quick": [
       [
         "Prima instalare · DR-30",
@@ -1228,11 +1536,34 @@
     ],
     "contactProgram": "dr12-afir",
     "offerLabel": "Discută etapa de dezvoltare a fermei",
-    "answerSource": "https://www.afir.ro/media/aqtlitop/ghidul-solicitantului-dr-12.pdf#page=8"
+    "answerSource": "https://www.afir.ro/media/aqtlitop/ghidul-solicitantului-dr-12.pdf#page=8",
+    "table": {
+      "id": "instalare-consolidare",
+      "caption": "DR-30 și DR-12. Repere pentru preluarea unei exploatații",
+      "columns": [
+        "Situație",
+        "Documentul de analizat"
+      ],
+      "rows": [
+        [
+          "Preiei ferma familiei",
+          "Actul de transfer și evidențele privind conducerea fermei, pentru a identifica momentul instalării"
+        ],
+        [
+          "Devii administrator al societății",
+          "Actul de numire și documentele privind controlul efectiv asupra deciziilor"
+        ],
+        [
+          "Extinzi o fermă pe care o conduci",
+          "Istoricul exploatației, dimensiunea economică și documentele investiției propuse"
+        ]
+      ]
+    },
+    "decisionSource": "https://www.afir.ro/domenii-de-interventie/detalii-si-anexe-dr-30/"
   },
   "/dr-14-afir-conditii-eligibilitate-greseli-frecvente": {
-    "question": "Cum afectează calculul SO și montajul încadrarea proiectului DR-14?",
-    "answer": "În DR-14, o unitate de măsură greșită la calculul producției standard poate schimba intervalul SO în care pare să se încadreze ferma. Recalculează totalul înainte de a alege componenta. Separat, verifică în oferta furnizorului dacă utilajul necesită montaj, inclusiv atunci când instalarea se poate face fără autorizație de construire.",
+    "question": "Cum schimbă montajul unui utilaj încadrarea proiectului DR-14?",
+    "answer": "În DR-14 AFIR, verifică dacă echipamentul poate fi folosit după livrare sau necesită lucrări de montaj. Cere furnizorului să identifice distinct fundația, fixarea și racordurile. Pentru încadrarea la achiziție simplă contează operațiile efective, inclusiv atunci când lucrarea se poate realiza fără autorizație de construire.",
     "links": [
       [
         "Termenul AFIR pe componente",
@@ -1243,8 +1574,8 @@
         "https://www.afir.ro/domenii-de-interventie/detalii-si-anexe-dr-14/"
       ],
       [
-        "DR-14 · ghid, componente și punctaj",
-        "/dr14"
+        "Exemplu DR-14 de calcul al producției standard",
+        "/dr14#calcul-so-mixt"
       ],
       [
         "Consultanță AFIR pentru verificarea devizului",
@@ -1263,8 +1594,8 @@
         "/metodologie-verificare-eligibilitate"
       ]
     ],
-    "title": "DR-14 – greșeli de încadrare SO și montajul utilajelor",
-    "description": "Verifică dacă documentele fermei, coeficienții SO și ofertele de echipamente corespund componentei DR-14 analizate în sesiunea 2026.",
+    "title": "DR-14 AFIR – utilaje cu montaj sau achiziție simplă?",
+    "description": "Verifică fișa tehnică, oferta de montaj și lucrările de racordare înainte de a încadra utilajul în proiectul DR-14 pentru ferme mici.",
     "shareImage": "https://atelierdeconsultanta.ro/assets/share/dr-14-afir-conditii-eligibilitate-greseli-frecvente.jpg",
     "shareAlt": "DR-14 – greșeli de încadrare SO și montajul utilajelor",
     "choices": [
@@ -1288,8 +1619,8 @@
       "Verificarea ofertelor cu montaj": "Separăm echipamentul de lucrări și identificăm documentația tehnică aferentă fiecărei poziții."
     },
     "decision": [
-      "Două oferte pentru același utilaj",
-      "Prima ofertă include doar livrarea. A doua include fundația, racordurile și montajul. Cere deviz separat pentru lucrări și plan de amplasare înainte să declari o achiziție simplă. Corectează în calculul SO suprafețele trecute în metri pătrați la o poziție exprimată în hectare."
+      "Ce cer furnizorului înainte de a accepta oferta?",
+      "Solicită o precizare scrisă despre instalare, durata lucrărilor și persoana care asigură racordarea. Compară răspunsul cu planul de amplasare și cu devizul. AFIR a publicat o notă distinctă privind încadrarea pe componente."
     ],
     "quick": [
       [
@@ -1310,11 +1641,34 @@
     ],
     "contactProgram": "dr14-afir",
     "offerLabel": "Verifică încadrarea utilajelor în proiectul DR-14",
-    "answerSource": "https://www.afir.ro/info-la-zi/nota-clarificare-privind-incadrarea-pe-componente-dr-14/"
+    "answerSource": "https://www.afir.ro/info-la-zi/nota-clarificare-privind-incadrarea-pe-componente-dr-14/",
+    "table": {
+      "id": "oferta-cu-montaj",
+      "caption": "DR-14. Cum citești două oferte pentru același utilaj",
+      "columns": [
+        "Ce scrie în ofertă",
+        "Ce verifici înainte de încadrare"
+      ],
+      "rows": [
+        [
+          "Livrare la fermă",
+          "Citește fișa tehnică pentru a identifica operațiile necesare înainte de utilizare."
+        ],
+        [
+          "Montaj inclus în preț",
+          "Cere defalcarea serviciilor și a lucrărilor. O singură poziție în ofertă poate ascunde operații distincte."
+        ],
+        [
+          "Racord realizat de beneficiar",
+          "Include și lucrările din afara ofertei în descrierea investiției."
+        ]
+      ]
+    },
+    "decisionSource": "https://www.afir.ro/domenii-de-interventie/detalii-si-anexe-dr-14/"
   },
   "/dr18": {
-    "question": "Cum se verifică sectorul și investiția unei exploatații horticole?",
-    "answer": "Pentru DR-18, identifică specia și suprafața din evidențele exploatației. Caută aceeași cultură în ghidul AFIR pentru flori, plante ornamentale, medicinale sau aromatice. Verifică dacă suprafața documentată corespunde componentei și dacă poți dovedi fiecare criteriu punctat în fișa de evaluare. Sesiunea din 2026 s-a încheiat la 16 noiembrie.",
+    "question": "Cum justific investiția și punctajul DR-18 pentru flori sau plante aromatice?",
+    "answer": "Pentru DR-18 AFIR, identifică specia, suprafața și sistemul de cultură în evidențele fermei. Caută aceeași încadrare în ghid și verifică în anexa 10 ce document susține fiecare criteriu de selecție. Sesiunea din 2026 s-a încheiat la 16 noiembrie.",
     "links": [
       [
         "AFIR · ghidul final DR-18 și anexa 10, fișa de evaluare",
@@ -1341,13 +1695,16 @@
         "/afir"
       ],
       [
+        "DR-26 și estimarea sprijinului pentru irigarea culturilor",
+        "/dr26-afir-irigatii#sprijin-irigatii"
+      ],
+      [
         "Cum verifică FABER dosarul",
         "/metodologie-verificare-eligibilitate"
       ]
     ],
-    "example": "La o seră, pune alături planul cu suprafața cotată, lista dotărilor și devizul. La un solar, verifică în fișa foliei protecția UV și durata de viață cerută de ghid. FABER poate confrunta documentele tehnice și actele parcelei cu criteriul pentru spații protejate și cu suprafața din cerere.",
     "title": "DR-18 AFIR – ghid și punctaj pentru flori și plante aromatice",
-    "description": "Verifică investițiile și punctajul din sesiunea DR-18 pentru flori, plante medicinale și aromatice. Consultă condițiile tehnice pentru spațiile protejate.",
+    "description": "Identifică suprafața, cultura și condițiile de punctaj pentru DR-18. Exemple pentru flori în seră și plante aromatice în câmp, cu trimitere la anexa 10.",
     "shareImage": "https://atelierdeconsultanta.ro/assets/share/dr18.jpg",
     "shareAlt": "DR-18 AFIR – floricultură, plante aromatice și grila 2026",
     "quick": [
@@ -1374,16 +1731,39 @@
       "Fișa culturilor și a probelor": "Pentru dosarul depus, asociem culturile cu suprafețele, documentele de certificare și criteriile din grilă."
     },
     "decision": [
-      "Cum justifici criteriul ecologic",
-      "Pentru lavandă în câmp sau flori în seră, identifică specia și suprafața în nomenclator. Compară parcelele cu certificatul ecologic și verifică în anexa 10 dacă documentul acoperă întreaga suprafață declarată. O linie de procesare necesită o verificare distinctă."
+      "Cum verific punctele pentru agricultura ecologică?",
+      "Pentru o cultură de lavandă, confruntă suprafața din certificatul ecologic cu parcela din cerere. Dacă documentul acoperă doar o parte din teren, verifică în fișa de evaluare ce suprafață se ia în calcul și la ce dată trebuie dovedită."
     ],
     "contactProgram": "dr18-afir",
     "offerLabel": "Cere analiza investiției horticole",
-    "answerSource": "https://www.afir.ro/domenii-de-interventie/detalii-si-anexe-dr-18/"
+    "answerSource": "https://www.afir.ro/domenii-de-interventie/detalii-si-anexe-dr-18/",
+    "table": {
+      "id": "criterii-culturi",
+      "caption": "DR-18. Cum corelezi cultura cu documentele exploatației",
+      "columns": [
+        "Cultură sau criteriu",
+        "Verificare în dosar"
+      ],
+      "rows": [
+        [
+          "Flori în seră",
+          "Compară suprafața cultivată din cerere cu planul cotat al serei și separă zonele tehnice."
+        ],
+        [
+          "Plante aromatice în câmp",
+          "Urmărește aceeași specie, parcelă și suprafață în declarație și în actele de folosință."
+        ],
+        [
+          "Agricultură ecologică",
+          "Verifică dacă parcela este acoperită de documentul de certificare pentru perioada cerută."
+        ]
+      ]
+    },
+    "decisionSource": "https://www.afir.ro/instrumente/sesiuni/sesiuni-primire-proiecte/"
   },
   "/e-mobility": {
-    "question": "Cum verific amplasamentul și racordarea unei stații pe rețeaua vizată?",
-    "answer": "Pentru e-Mobility RO, Submăsura 1, identifică sectorul de drum și ieșirea pe harta MTI. Marchează traseul rutier până la intrarea auto a parcelei și confruntă numărul cadastral cu actul asupra terenului. În documentul de racordare verifică dacă puterea aprobată acoperă funcționarea simultană a punctelor de încărcare. Apelul este finalizat în MySMIS.",
+    "question": "Cum verific traseul rutier și racordarea unei stații e-Mobility RO?",
+    "answer": "Pentru e-Mobility RO, Submăsura 1, identifică pe harta MTI sectorul de drum, sensul și ieșirea spre stație. Urmărește traseul pe care îl poate parcurge un vehicul până la intrarea pe parcelă. Compară apoi puterea necesară încărcării simultane cu puterea aprobată la racordare. Apelul figurează finalizat în MySMIS.",
     "links": [
       [
         "MTI · harta sectoarelor de drum administrate de CNAIR",
@@ -1410,12 +1790,16 @@
         "/fondul-de-modernizare"
       ],
       [
+        "Finanțarea vehiculelor prin e-DRIVE, separată de stația de încărcare",
+        "/e-drive#masura-flota"
+      ],
+      [
         "Cum verifică FABER dosarul",
         "/metodologie-verificare-eligibilitate"
       ]
     ],
     "title": "e-Mobility RO – harta CNAIR și verificarea amplasamentului",
-    "description": "Consultă harta CNAIR și condițiile amplasamentului pentru Submăsura 1. Sesiunea s-a încheiat la 27 noiembrie 2026. Vezi și alternativa e-MOVE pentru stații.",
+    "description": "Compară traseul rutier până la teren cu harta MTI și verifică puterea de racordare. Submăsura 1 s-a închis la 27 noiembrie 2026.",
     "shareImage": "https://atelierdeconsultanta.ro/assets/share/e-mobility.jpg",
     "shareAlt": "e-Mobility RO – harta CNAIR și verificarea amplasamentului",
     "services": {
@@ -1425,8 +1809,8 @@
       "Documentația amplasamentului rutier": "Înaintea proiectării, confruntăm planul de acces, limitele terenului și racordul propus."
     },
     "decision": [
-      "Stație lângă o ieșire de pe autostradă",
-      "Localizează pe hartă tronsonul și sensul de mers. Trasează accesul până la teren și verifică dreptul de folosință, puterea simultană și soluția de racordare. Pentru încărcare publică cu producție locală și stocare, compară Submăsura 3 e-MOVE."
+      "Ce faci dacă accesul dinspre drum este ocolitor?",
+      "Desenează traseul real pe plan și marchează ieșirea folosită de șofer. Verifică dreptul de acces până la intrare și măsoară distanța conform ghidului. Păstrează captura hărții cu sectorul analizat și data consultării."
     ],
     "quick": [
       [
@@ -1447,11 +1831,34 @@
     ],
     "contactProgram": "e-mobility-ro",
     "offerLabel": "Cere analiza amplasamentului de pe rețeaua CNAIR",
-    "answerSource": "https://legislatie.just.ro/Public/DetaliiDocumentAfis/314947"
+    "answerSource": "https://legislatie.just.ro/Public/DetaliiDocumentAfis/314947",
+    "table": {
+      "id": "traseu-racordare",
+      "caption": "e-Mobility RO. De la ieșirea rutieră la puterea stației",
+      "columns": [
+        "Verificare",
+        "Ce poate schimba concluzia"
+      ],
+      "rows": [
+        [
+          "Acces",
+          "O parcelă apropiată în linie dreaptă poate avea intrarea pe sensul opus."
+        ],
+        [
+          "Amplasament",
+          "Poziția intrării din plan trebuie să corespundă parcelei din documentul de folosință."
+        ],
+        [
+          "Putere",
+          "Două puncte de 150 kW care funcționează simultan la putere maximă cer împreună 300 kW, înaintea pierderilor."
+        ]
+      ]
+    },
+    "decisionSource": "https://mtransporturi.maps.arcgis.com/apps/webappviewer/index.html?id=af599b237eb1476e8f20b6620b553d99"
   },
   "/femeia-antreprenor-2026": {
-    "question": "Ce înseamnă poziția din lista finală Femeia Antreprenor 2024?",
-    "answer": "Lista finală Femeia Antreprenor 2024 arată poziția cererii identificate prin numărul RUE. Pentru decizia care privește firma și eventualul termen de răspuns, deschide notificarea din contul MINIMIS. Poziția în listă nu ține loc de acord de finanțare și nu anunță înscrieri pentru ediția 2026.",
+    "question": "Unde găsesc numărul RUE la Femeia Antreprenor și ce înseamnă poziția din listă?",
+    "answer": "Copiază numărul RUE din recipisa înscrierii și caută-l în ordinea finală Femeia Antreprenor 2024. Pentru decizia care privește firma și eventualul termen de răspuns, deschide notificarea din contul MINIMIS. Lista din 2024 nu confirmă o înscriere în 2026.",
     "links": [
       [
         "MINIMIS · Femeia Antreprenor 2024, ordinea finală la evaluare",
@@ -1474,6 +1881,10 @@
         "/fonduri-europene-femei-antreprenor"
       ],
       [
+        "Etapele Start-Up Nation pentru o firmă nouă",
+        "/start-up-nation-2026#dupa-curs"
+      ],
+      [
         "Cum verifică FABER dosarul",
         "/metodologie-verificare-eligibilitate"
       ]
@@ -1483,8 +1894,8 @@
       "Caută numărul RUE în MINIMIS",
       "https://minimis.imm.gov.ro/fa2024/ordine_evaluare"
     ],
-    "title": "Femeia Antreprenor – rezultate RUE 2024 și ediția 2026",
-    "description": "Caută numărul RUE în lista finală a ediției 2024. Vezi ce dovedește poziția în listă și unde se publică informații despre o ediție ulterioară.",
+    "title": "Femeia Antreprenor 2026 – stadiu și rezultate RUE 2024",
+    "description": "Unde găsești numărul RUE, ce dovedește ordinea finală din 2024 și cum verifici în MINIMIS anunțurile despre o nouă sesiune Femeia Antreprenor.",
     "shareImage": "https://atelierdeconsultanta.ro/assets/share/femeia-antreprenor-2026.jpg",
     "shareAlt": "Femeia Antreprenor 2024 – cum verifici rezultatul după RUE",
     "services": {
@@ -1494,8 +1905,8 @@
       "Verificarea notificării RUE": "După comunicarea rezultatului, identificăm actele cerute firmei și termenul înscris în notificare."
     },
     "decision": [
-      "Cum identifici rezultatul",
-      "Pentru ediția 2024, copiază numărul RUE de pe recipisă, caută-l în ordinea finală și verifică notificările firmei în platformă. Pentru o înscriere nouă, urmărește separat publicarea procedurii și a perioadei de înscriere."
+      "Cum verific dacă s-a anunțat o ediție nouă?",
+      "Caută în secțiunea de transparență MINIMIS procedura și perioada de înscriere aferente anului vizat. O notificare de clarificare pentru ediția 2024 privește dosarul existent, chiar dacă a fost transmisă ulterior."
     ],
     "quick": [
       [
@@ -1511,11 +1922,34 @@
     ],
     "contactProgram": "femeia-antreprenor",
     "offerLabel": "Discută rezultatul evaluării proiectului",
-    "answerSource": "https://minimis.imm.gov.ro/fa2024/ordine_evaluare"
+    "answerSource": "https://minimis.imm.gov.ro/fa2024/ordine_evaluare",
+    "table": {
+      "id": "rezultat-rue",
+      "caption": "Femeia Antreprenor. Trei documente cu roluri diferite",
+      "columns": [
+        "Document",
+        "Ce afli din el"
+      ],
+      "rows": [
+        [
+          "Recipisa",
+          "Ce cerere ai înregistrat și ce număr cauți"
+        ],
+        [
+          "Ordinea finală 2024",
+          "Poziția cererii în lista ediției respective"
+        ],
+        [
+          "Notificarea din MINIMIS",
+          "Ce răspuns sau document ți se cere și până când"
+        ]
+      ]
+    },
+    "decisionSource": "https://minimis.imm.gov.ro/transparenta-femeia-antreprenor"
   },
   "/fondul-de-modernizare": {
-    "question": "Ce fișă aleg pentru producție, autoconsum sau baterii?",
-    "answer": "În Fondul pentru Modernizare, pornește de la destinația energiei. Pentru livrare în rețea, consultă fișa de producție. Pentru consum la amplasament, alege fișa dedicată firmei, fermei sau instituției publice. Dacă investiția constă într-o baterie, verifică dacă va funcționa independent sau în spatele contorului unei centrale existente.",
+    "question": "Cum aleg între producție, autoconsum și stocare în Fondul pentru Modernizare?",
+    "answer": "În Fondul pentru Modernizare, destinația energiei și tipul beneficiarului determină ce apel merită analizat. Pentru vânzare, verifică schema de producție. Dacă folosești energia la amplasament, caută apelul de autoconsum pentru firmă, fermă sau instituție publică. Pentru o baterie contează dacă funcționează independent sau împreună cu o centrală.",
     "links": [
       [
         "Panouri noi pentru instituții publice",
@@ -1542,8 +1976,8 @@
         "/finantari-panouri-fotovoltaice"
       ],
       [
-        "Capacități noi de producere a energiei regenerabile",
-        "/fondul-modernizare-energie-regenerabila-2026"
+        "Cum verifici capacitatea de producție și energia livrată",
+        "/fondul-modernizare-energie-regenerabila-2026#productie-livrare"
       ],
       [
         "Autoconsum pentru întreprinderi",
@@ -1558,9 +1992,8 @@
         "/metodologie-verificare-eligibilitate"
       ]
     ],
-    "example": "Trimite tipul beneficiarului, locul de consum, puterea existentă și obiectul investiției. FABER poate identifica programul relevant și documentația tehnică necesară. Fiecare fișă de mai jos are propriul ghid și calendar, inclusiv pentru instituțiile care instalează simultan panouri și baterii.",
     "title": "Fondul pentru Modernizare – alege apelul după investiție",
-    "description": "Identifică apelul pentru producție, autoconsum, stocare sau transport după beneficiar, echipamentul existent și autoritatea care publică documentele.",
+    "description": "Alege apelul de energie după tipul beneficiarului, destinația energiei și racord. Compară producția pentru vânzare, autoconsumul și stocarea în baterii.",
     "quick": [
       [
         "Producție",
@@ -1592,16 +2025,39 @@
       "Proiectare pentru sisteme de stocare a energiei": "Proiectăm sisteme autonome de stocare, baterii integrate în centrale noi sau echipamente asociate unei centrale existente. Alegerea soluției ține de racord, consum și obiectul schemei. FABER PUBLISHING întocmește ca proiectant general documentația din faza contractată, SF, PTh sau DDE."
     },
     "decision": [
-      "Vânzare, consum sau baterie",
-      "Pentru vânzarea energiei produse verifică schema capacităților noi. Pentru o fabrică ce își alimentează linia tehnologică folosește curba de consum. Pentru o instituție cu panouri deja instalate pornește de la excedentul măsurat."
+      "Cum separ proiectele aceleiași firme?",
+      "O fabrică poate avea panouri la punctul de consum și un proiect separat de producție pe alt teren. Notează pentru fiecare amplasament titularul racordului, puterea solicitată și destinația energiei. Verifică individual starea apelului în MySMIS."
     ],
     "contactProgram": "fondul-de-modernizare",
     "offerLabel": "Identifică apelul potrivit investiției în energie",
-    "answerSource": "https://resurse.mysmis2021.gov.ro/ords/repo_bo/r/mysmis-2021/finantari-programe-2021-2027"
+    "answerSource": "https://resurse.mysmis2021.gov.ro/ords/repo_bo/r/mysmis-2021/finantari-programe-2021-2027",
+    "table": {
+      "id": "alegere-energie",
+      "caption": "Fondul pentru Modernizare. Alegerea apelului după investiție",
+      "columns": [
+        "Investiție",
+        "Prima întrebare tehnică"
+      ],
+      "rows": [
+        [
+          "Centrală pentru livrare în rețea",
+          "Ce putere pot evacua prin racord și câți MWh pot livra anual?"
+        ],
+        [
+          "Autoconsum la fabrică",
+          "Cât din producția estimată coincide cu orele de funcționare a fabricii?"
+        ],
+        [
+          "Baterie",
+          "Există deja o centrală în spatele aceluiași contor sau proiectul are racord independent?"
+        ]
+      ]
+    },
+    "decisionSource": "https://www.afir.ro/info-la-zi/comunicat-derulare-sesiune-autoconsum-si-stocare-energie-electrica-beneficiari-publici/"
   },
   "/fondul-de-modernizare-finantari-energie-fotovoltaice-autoconsum": {
-    "question": "Cum verific perioada de consum pentru PFM/320 și PFM/527?",
-    "answer": "Identifică pe recipisă apelul de autoconsum, PFM/320 sau PFM/527. Compară pentru fiecare loc de consum aceleași date din facturi, curba de sarcină și producția estimată. Ghidul aprobat prin OME 356/2024 prevede analiza curbelor pe 12 luni. Înainte de a aplica formula sau pragul de autoconsum, verifică ediția ghidului indicată în contract.",
+    "question": "Cum compar PFM/320 și PFM/527 pentru autoconsumul unei firme?",
+    "answer": "Identifică pe recipisă codul PFM/320 sau PFM/527 și ediția ghidului indicată în contract. Pentru fiecare loc de consum, aliniază curba de sarcină cu producția estimată. Ghidul aprobat prin OME 356/2024 prevede analiza curbelor pe 12 luni. Aplică formula și pragul din documentația propriului apel.",
     "links": [
       [
         "MySMIS · situația apelurilor pentru autoconsum",
@@ -1620,8 +2076,8 @@
         "/autoconsum-public-fotovoltaice-institutii-publice"
       ],
       [
-        "Autoconsum în ferme și industria alimentară",
-        "/afir-autoconsum-agroalimentar"
+        "Profilul orar pentru o unitate de procesare agroalimentară",
+        "/afir-autoconsum-agroalimentar#profil-consum-procesare"
       ],
       [
         "Studiu de fezabilitate pentru o centrală cu sau fără baterie",
@@ -1633,7 +2089,7 @@
       ]
     ],
     "title": "Autoconsum pentru firme – comparație PFM/320 și PFM/527",
-    "description": "Compară PFM/320 și PFM/527 pentru autoconsumul firmelor. Vezi cum verifici curba de consum, producția estimată și pragul de 70% din ghidul aplicabil.",
+    "description": "Compară PFM/320 și PFM/527 pentru autoconsumul firmelor. Vezi consumul simultan pe trei intervale și cum verifici pragul anual în ghidul aplicabil.",
     "shareImage": "https://atelierdeconsultanta.ro/assets/share/fondul-de-modernizare-finantari-energie-fotovoltaice-autoconsum.jpg",
     "shareAlt": "Autoconsum pentru firme – comparație PFM/320 și PFM/527",
     "services": {
@@ -1643,8 +2099,8 @@
       "Proiectare pentru sisteme de stocare a energiei": "Dimensionăm bateria după surplusul fotovoltaic și perioadele cu consum din rețea. Comparăm variantele cu și fără stocare la același punct de consum. FABER PUBLISHING întocmește ca proiectant general documentația din faza contractată, SF, PTh sau DDE."
     },
     "decision": [
-      "Câtă energie rămâne în fabrică",
-      "Exemplu orar fără baterie. La orele 9, 12 și 16 consumul este 60, 70 și 40 kWh, iar producția 35, 90 și 25 kWh. Consumul simultan este 35 + 70 + 25 = 130 kWh. Excedentul de 20 kWh de la prânz se evidențiază separat. Compară rezultatul cu formula din apelul PFM/320 sau PFM/527 înscris pe recipisă."
+      "Cum interpretez un excedent la prânz?",
+      "În cele trei ore de mai jos se produc 150 kWh și se consumă direct 130 kWh. Raportul este de 86,7% pentru aceste ore. Excedentul de 20 kWh de la prânz nu acoperă deficitul de dimineață. Pentru verificarea pragului din ghid ai nevoie de întreaga perioadă de referință."
     ],
     "quick": [
       [
@@ -1665,11 +2121,38 @@
     ],
     "contactProgram": "fondul-modernizare-autoconsum",
     "offerLabel": "Cere o comparație pentru investiția în autoconsum",
-    "answerSource": "https://legislatie.just.ro/Public/DetaliiDocument/296215"
+    "answerSource": "https://legislatie.just.ro/Public/DetaliiDocument/296215",
+    "table": {
+      "id": "calcul-autoconsum",
+      "caption": "Autoconsum fără baterie. Exemplu pentru trei intervale de câte o oră",
+      "columns": [
+        "Ora",
+        "Producție și consum",
+        "Energie folosită direct"
+      ],
+      "rows": [
+        [
+          "09.00",
+          "35 și 60 kWh",
+          "35 kWh"
+        ],
+        [
+          "12.00",
+          "90 și 70 kWh",
+          "70 kWh"
+        ],
+        [
+          "16.00",
+          "25 și 40 kWh",
+          "25 kWh"
+        ]
+      ]
+    },
+    "decisionSource": "https://resurse.mysmis2021.gov.ro/ords/repo_bo/r/mysmis-2021/finantari-programe-2021-2027"
   },
   "/fondul-modernizare-energie-regenerabila-2026": {
-    "question": "Ce diferențiază o capacitate de producere de un proiect de autoconsum?",
-    "answer": "PFM/322 vizează capacități noi de producere a energiei regenerabile. În tema de proiectare, identifică tehnologia și destinația energiei. Compară puterea instalată în MW cu limita de evacuare din actul de racordare și estimează energia livrată anual în MWh. La autoconsum contează și câtă energie folosește beneficiarul în orele de producție.",
+    "question": "Ce verific la o centrală nouă de energie regenerabilă pentru producție prin PFM/322?",
+    "answer": "Apelul PFM/322 pentru capacități noi de producere a energiei regenerabile figurează finalizat în MySMIS. Pentru verificarea dosarului, identifică tehnologia, amplasamentul și destinația energiei. Compară puterea instalată în MW cu limita de evacuare din actul de racordare. Estimează separat energia anuală în MWh.",
     "links": [
       [
         "MySMIS · stadiul apelului pentru capacități noi de producere",
@@ -1688,6 +2171,10 @@
         "/proiectare-fonduri-europene"
       ],
       [
+        "Ce se schimbă dacă energia se folosește la amplasament",
+        "/fondul-de-modernizare#alegere-energie"
+      ],
+      [
         "Cum verifică FABER dosarul",
         "/metodologie-verificare-eligibilitate"
       ]
@@ -1697,8 +2184,8 @@
       "Consultă fișa PFM/322 în MySMIS",
       "https://resurse.mysmis2021.gov.ro/ords/repo_bo/r/mysmis-2021/finantari-programe-2021-2027"
     ],
-    "title": "PFM/322 – capacități noi de energie regenerabilă",
-    "description": "Fișa PFM/322 reunește tehnologiile, amplasamentul, racordarea și ghidul apelului finalizat pentru capacități noi de producere a energiei.",
+    "title": "PFM/322 – producție de energie regenerabilă și racordare",
+    "description": "Verifică puterea instalată, limita de evacuare și energia livrată anual în apelul încheiat PFM/322. Vezi un calcul pentru o centrală de 1.200 MWh pe an.",
     "shareImage": "https://atelierdeconsultanta.ro/assets/share/fondul-modernizare-energie-regenerabila-2026.jpg",
     "shareAlt": "PFM/322 – capacități noi de energie regenerabilă",
     "services": {
@@ -1730,11 +2217,34 @@
     ],
     "contactProgram": "fondul-modernizare-regenerabile",
     "offerLabel": "Solicită analiza capacității noi de producție",
-    "answerSource": "https://legislatie.just.ro/Public/DetaliiDocumentAfis/282265"
+    "answerSource": "https://legislatie.just.ro/Public/DetaliiDocumentAfis/282265",
+    "table": {
+      "id": "productie-livrare",
+      "caption": "PFM/322. De la capacitatea centralei la energia livrată",
+      "columns": [
+        "Mărime",
+        "Ce reprezintă"
+      ],
+      "rows": [
+        [
+          "Putere instalată, MW",
+          "Capacitatea nominală prevăzută în soluția tehnică"
+        ],
+        [
+          "Putere aprobată pentru evacuare, MW",
+          "Limita instantanee la punctul de racordare"
+        ],
+        [
+          "Energie livrată, MWh pe an",
+          "Producția rămasă după consum tehnologic, pierderi și eventuale limitări de evacuare"
+        ]
+      ]
+    },
+    "decisionSource": "https://resurse.mysmis2021.gov.ro/ords/repo_bo/r/mysmis-2021/finantari-programe-2021-2027"
   },
   "/fondul-modernizare-pc1-stocare": {
-    "question": "Cum calculez durata de descărcare și limitele ajutorului pentru o baterie autonomă?",
-    "answer": "Pentru o baterie autonomă, împarte capacitatea în MWh la puterea de descărcare în MW ca să obții durata teoretică în ore. Pentru durata efectivă, folosește energia utilizabilă și verifică pierderile și limita racordului. Ajutorul se verifică atât în funcție de capacitatea eligibilă, cât și prin cumul la nivelul întreprinderii.",
+    "question": "Cum estimez sprijinul PC1 pentru o baterie independentă de o centrală electrică?",
+    "answer": "Pentru stocare stand-alone prin PC1, înmulțește capacitatea de stocare instalată eligibilă în MWh cu plafonul de 69.000 euro/MWh din schema aferentă Ordinului nr. 915/2026. Verifică separat plafonul la nivelul întreprinderii și celelalte limite ale ajutorului. Puterea în MW intervine în calculul duratei de descărcare.",
     "links": [
       [
         "Ministerul Energiei · Ordinul nr. 915/2026 și anexa privind bateriile autonome",
@@ -1745,20 +2255,24 @@
         "https://energie.gov.ro/wp-content/uploads/2026/10/Anunt-prelungire-apel-proiecte-STOCARE-STAND-ALONE.docx"
       ],
       [
-        "PC1 Stocare 2026 pentru entități publice – baterii în spatele contorului",
-        "/fondul-modernizare-pc1-stocare-entitati-publice"
+        "Stocare în spatele contorului la o instituție publică",
+        "/fondul-modernizare-pc1-stocare-entitati-publice#surplus-centrala"
       ],
       [
         "Studiu de fezabilitate pentru stocarea energiei",
         "/studiu-fezabilitate-fonduri-europene"
       ],
       [
+        "Ministerul Energiei · ghidul aprobat prin Ordinul nr. 915/2026, anexa din Monitorul Oficial 680 bis (PDF)",
+        "https://energie.gov.ro/wp-content/uploads/2026/08/Anexa_OME_915_2026_Ghid-solicitant_stand-alone_publicat_M-Of_680-Bis.pdf"
+      ],
+      [
         "Cum verifică FABER dosarul",
         "/metodologie-verificare-eligibilitate"
       ]
     ],
-    "title": "PC1 stocare stand-alone – plafon pe MWh și pe beneficiar",
-    "description": "Vezi cum se aplică plafoanele pe MWh și pe beneficiar în apelul încheiat la 15 noiembrie 2026, cu exemple pentru capacități de stocare independente.",
+    "title": "PC1 stocare în baterii – calcul pe MWh și plafon pe firmă",
+    "description": "Compară capacități de 2, 4 și 8 MWh la aceeași putere. Verifică durata de descărcare și plafoanele schemei pentru stocare independentă.",
     "shareImage": "https://atelierdeconsultanta.ro/assets/share/fondul-modernizare-pc1-stocare.jpg",
     "shareAlt": "PC1 stocare stand-alone – plafon pe MWh și pe beneficiar",
     "services": {
@@ -1768,8 +2282,8 @@
       "Proiectare pentru sisteme de stocare a energiei": "Proiectăm sisteme BESS autonome după regimul de încărcare și descărcare, capacitatea utilă și limitele racordului. Documentația acoperă configurația echipamentelor și interfețele de control. FABER PUBLISHING întocmește ca proiectant general documentația din faza contractată, SF, PTh sau DDE."
     },
     "decision": [
-      "Ce plafon se aplică unei baterii de 2 MW și 4 MWh?",
-      "La putere nominală, descărcarea teoretică durează 4 MWh ÷ 2 MW = 2 ore. La 69.000 EUR/MWh, limita pentru 4 MWh este 276.000 EUR. Compară suma cu cheltuielile eligibile și cu plafonul de 15 milioane EUR pe întreprindere, ținând seama de ajutorul deja acordat în schemă."
+      "Cum se verifică limita pe întreprindere?",
+      "La 2 MW și 4 MWh, durata teoretică este de două ore. Pentru exploatare, folosește energia utilizabilă și pierderile. Compară plafonul obținut pe MWh cu cheltuielile eligibile și cu suma disponibilă din limita de 15 milioane de euro pe întreprindere, după cumularea ajutoarelor relevante. Sesiunea a avut termenul prelungit până la 15 noiembrie 2026."
     ],
     "quick": [
       [
@@ -1790,11 +2304,38 @@
     ],
     "contactProgram": "fondul-modernizare-pc1-stocare",
     "offerLabel": "Verifică bugetul pentru stocare independentă",
-    "answerSource": "https://energie.gov.ro/lansare-apel-sprijinirea-investitiilor-in-dezvoltarea-instalatiilor-autonome-stand-alone-de-stocare-in-baterii-a-energiei-electrice-cu-finantare-din-fondul-pentru-modernizare-p/"
+    "answerSource": "https://energie.gov.ro/wp-content/uploads/2026/08/Anexa_OME_915_2026_Ghid-solicitant_stand-alone_publicat_M-Of_680-Bis.pdf",
+    "table": {
+      "id": "plafon-baterie",
+      "caption": "PC1. Trei baterii cu aceeași putere de 2 MW",
+      "columns": [
+        "Capacitate eligibilă",
+        "Durată teoretică",
+        "Plafon calculat pe capacitate"
+      ],
+      "rows": [
+        [
+          "2 MWh",
+          "1 oră",
+          "138.000 €"
+        ],
+        [
+          "4 MWh",
+          "2 ore",
+          "276.000 €"
+        ],
+        [
+          "8 MWh",
+          "4 ore",
+          "552.000 €"
+        ]
+      ]
+    },
+    "decisionSource": "https://energie.gov.ro/lansare-apel-sprijinirea-investitiilor-in-dezvoltarea-instalatiilor-autonome-stand-alone-de-stocare-in-baterii-a-energiei-electrice-cu-finantare-din-fondul-pentru-modernizare-p/"
   },
   "/fondul-modernizare-pc1-stocare-entitati-publice": {
-    "question": "Ce trebuie să demonstreze instituția despre producția existentă și stocarea din spatele contorului?",
-    "answer": "Pentru stocare la o centrală publică existentă, marchează pe schema electrică centrala, contorul și bateria din spatele acestuia. Identifică proprietarul echipamentelor în actele de achiziție și în inventar. Compară producția măsurată cu consumul instituției pe aceleași intervale pentru a calcula surplusul disponibil pentru încărcare.",
+    "question": "Poate o instituție publică să solicite doar baterii pentru o centrală existentă?",
+    "answer": "Pentru o centrală regenerabilă publică deja în funcțiune, verifică ghidul AFIR pentru stocare la capacități existente. Identifică pe schema electrică centrala, contorul și bateria propusă în spatele contorului. Dacă proiectul include și panouri noi, consultă separat condițiile pentru producție cu stocare integrată.",
     "links": [
       [
         "AFIR – stocare la capacitățile beneficiarilor publici",
@@ -1817,12 +2358,16 @@
         "/proiectare-fonduri-europene"
       ],
       [
+        "Cum diferă o instalație autonomă de stocare",
+        "/fondul-modernizare-pc1-stocare#plafon-baterie"
+      ],
+      [
         "Cum verifică FABER dosarul",
         "/metodologie-verificare-eligibilitate"
       ]
     ],
     "title": "PC1 stocare publică – baterii la centrale regenerabile existente",
-    "description": "Vezi documentele pentru o baterie în spatele contorului la o entitate publică și diferența față de proiectele cu panouri noi și stocare integrată.",
+    "description": "Verifică dacă bateria deservește o centrală publică deja în funcțiune. Vezi actele necesare și cum estimezi energia disponibilă pentru stocare.",
     "quick": [
       [
         "Centrală existentă",
@@ -1854,11 +2399,34 @@
     ],
     "contactProgram": "fondul-modernizare-pc1-stocare-entitati-publice",
     "offerLabel": "Discută integrarea bateriei în centrala instituției",
-    "answerSource": "https://www.afir.ro/media/yo1h41gu/ghidul-solicitantului_stocare_res_fm_publici.docx"
+    "answerSource": "https://www.afir.ro/media/yo1h41gu/ghidul-solicitantului_stocare_res_fm_publici.docx",
+    "table": {
+      "id": "surplus-centrala",
+      "caption": "Stocare la o centrală publică existentă. Documente pentru dimensionare",
+      "columns": [
+        "Ce trebuie stabilit",
+        "Unde cauți"
+      ],
+      "rows": [
+        [
+          "Centrala este în funcțiune",
+          "Procesul-verbal de punere în funcțiune și inventarul instituției"
+        ],
+        [
+          "Bateria deservește centrala analizată",
+          "Schema electrică și poziția contorului"
+        ],
+        [
+          "Există surplus pentru încărcare",
+          "Seriile de producție și consum înregistrate în aceleași intervale"
+        ]
+      ]
+    },
+    "decisionSource": "https://www.afir.ro/domenii-de-interventie/detalii-si-anexe-stocare-energie-regenerabila-beneficiari-publici/"
   },
   "/fonduri-regionale": {
-    "question": "Ce autoritate și ce apel verific pentru județul și activitatea firmei?",
-    "answer": "Alege agenția pentru dezvoltare regională (ADR) după județul în care se face investiția. În calendarul ADR, caută apelul pentru categoria firmei și tipul de investiție. În ghid și în anexa CAEN, verifică localitatea punctului de lucru, activitatea finanțată și momentul la care trebuie autorizată. Confirmă codul și stadiul apelului în MySMIS.",
+    "question": "Unde caut finanțări regionale pentru codul CAEN și județul investiției?",
+    "answer": "Alege agenția pentru dezvoltare regională (ADR) după județul investiției. În calendarul ADR, caută apelul destinat categoriei firmei și tipului de investiție. Verifică localitatea, versiunea codului CAEN și momentul autorizării activității în ghid și în anexele sale. Confirmă codul și stadiul apelului în MySMIS.",
     "links": [
       [
         "ADR Centru – competitivitatea IMM din teritoriile ITI",
@@ -1873,8 +2441,8 @@
         "/digitalizare-imm-regiunea-centru-apel-2"
       ],
       [
-        "Centru 1.4.3 – granturi IMM în cele două teritorii ITI",
-        "/competitivitate-imm-iti-centru"
+        "Codurile MySMIS ale celor două teritorii ITI Centru",
+        "/competitivitate-imm-iti-centru#teritoriu-iti-centru"
       ],
       [
         "Fondul de Participare Regional BID – credit pentru IMM",
@@ -1902,7 +2470,7 @@
       ]
     ],
     "title": "Finanțări regionale pentru IMM – apeluri ADR după județ",
-    "description": "Alege județul investiției și verifică apelul regional, localitatea eligibilă, calendarul și ghidul. Pentru intervențiile ITI verifică și teritoriul aprobat.",
+    "description": "Caută apelul ADR după județ, activitate CAEN și punct de lucru. Compară un proiect ERP cu unul de producție într-un teritoriu ITI din Brașov.",
     "topic": {
       "id": "parcuri-nord-vest",
       "title": "Nord-Vest 132.A.2 – investiții în parcuri de specializare inteligentă",
@@ -1952,15 +2520,38 @@
       "Încadrare pe regiune": "Comparăm localitatea, tipul întreprinderii și investiția cu documentația apelurilor regionale."
     },
     "decision": [
-      "Două trasee în județul Brașov",
-      "Pentru un ERP, o firmă din Brașov verifică Acțiunea 2.2 Centru și anexa CAEN a apelului 2. Pentru utilaje în teritoriile ITI, termenul publicat al Acțiunii 1.4.3 a fost 16 decembrie 2026. O depunere nouă depinde de un anunț ulterior al ADR."
+      "Când trebuie autorizată activitatea?",
+      "Caută în ghid dacă autorizarea trebuie dovedită la depunere, la contractare sau la un alt moment precizat de autoritate. Compară locul înscris în certificatul constatator cu adresa la care va funcționa echipamentul."
     ],
     "offerLabel": "Identifică apelurile disponibile în județul investiției",
-    "answerSource": "https://resurse.mysmis2021.gov.ro/ords/repo_bo/r/mysmis-2021/finantari-programe-2021-2027"
+    "answerSource": "https://resurse.mysmis2021.gov.ro/ords/repo_bo/r/mysmis-2021/finantari-programe-2021-2027",
+    "table": {
+      "id": "alegere-adr",
+      "caption": "Finanțări regionale. Cum restrângi căutarea în același județ",
+      "columns": [
+        "Exemplu în Brașov",
+        "Unde verifici"
+      ],
+      "rows": [
+        [
+          "Software ERP",
+          "Acțiunea 2.2 Centru, apelul 2, anexa CAEN și auditul digital"
+        ],
+        [
+          "Utilaj într-o localitate ITI",
+          "Lista localităților aferentă acțiunii 1.4.3 și codul activității de producție"
+        ],
+        [
+          "Investiție în afara teritoriului ITI",
+          "Calendarul regional pentru apelurile al căror teritoriu include punctul de lucru"
+        ]
+      ]
+    },
+    "decisionSource": "https://www.regiocentru.ro/actiuni/1-4-3-cresterea-competitivitatii-imm-din-cadrul-iti/"
   },
   "/gal-afir": {
-    "question": "Ce condiții verific în ghidul DR-36 și ce stabilește GAL-ul?",
-    "answer": "DR-36 stabilește cadrul național LEADER. Grupul de acțiune locală (GAL) stabilește prin strategie intervențiile pentru teritoriul său. Verifică dacă strategia include comuna investiției, apoi confruntă solicitantul și cheltuielile cu fișa intervenției. Pentru punctaj și termen, folosește grila și ultimul anunț al apelului local.",
+    "question": "Ce stabilește AFIR prin DR-36 LEADER și ce decide GAL-ul local?",
+    "answer": "Ghidul AFIR DR-36 stabilește cadrul național LEADER. Grupul de acțiune locală alege prin strategie intervențiile pentru teritoriul său. În fișa intervenției, caută categoria solicitantului și investiția. Pentru punctaj, termen și documente, consultă grila de selecție și ultima versiune a anunțului local.",
     "links": [
       [
         "GAL Ținutul Bârsei · teritoriul din SDL",
@@ -1983,17 +2574,21 @@
         "https://gal.afir.ro/"
       ],
       [
+        "Cum verifici prelungirea unui apel în comuna Hărman",
+        "/apeluri-gal#harman-termen-gal"
+      ],
+      [
         "Cum verifică FABER dosarul",
         "/metodologie-verificare-eligibilitate"
       ]
     ],
-    "example": "De exemplu, pentru Hărman consultă strategia GAL Ținutul Bârsei. FABER poate întocmi o fișă în care fiecare criteriu local este legat de o activitate, un cost și un document justificativ. Verifică în lista AFIR de apeluri în derulare dacă intervenția primește cereri.",
+    "example": "Pentru Hărman, consultă strategia GAL Ținutul Bârsei și anunțul intervenției care corespunde activității tale. Verifică separat perioada de depunere pe portalul AFIR.",
     "action": [
       "Compară ghidul AFIR și ghidul local",
       "#repere-solicitant"
     ],
     "title": "DR-36 LEADER – eligibilitate, strategie și ghid local GAL",
-    "description": "Urmărește relația dintre ghidul AFIR DR-36, strategia locală și anexele apelului GAL. Verifică separat documentele beneficiarului public și privat.",
+    "description": "Află ce stabilește AFIR prin DR-36 LEADER și unde găsești condițiile pentru comuna ta, grila de punctaj, termenul și prelungirile publicate de GAL.",
     "shareImage": "https://atelierdeconsultanta.ro/assets/share/gal-afir.jpg",
     "shareAlt": "DR-36 LEADER – cine stabilește condițiile unui proiect GAL",
     "services": {
@@ -2030,11 +2625,34 @@
     ],
     "contactProgram": "gal-afir-leader",
     "offerLabel": "Verifică proiectul în raport cu strategia GAL",
-    "answerSource": "https://gal.afir.ro/"
+    "answerSource": "https://gal.afir.ro/",
+    "table": {
+      "id": "reguli-leader",
+      "caption": "DR-36 LEADER. Ce document răspunde fiecărei întrebări",
+      "columns": [
+        "Întrebare",
+        "Document de consultat"
+      ],
+      "rows": [
+        [
+          "Ce reguli comune se aplică proiectului?",
+          "Ghidul DR-36 și anexele publicate de AFIR"
+        ],
+        [
+          "Comuna și investiția sunt incluse?",
+          "Strategia de dezvoltare locală și fișa intervenției GAL"
+        ],
+        [
+          "Ce punctaj pot obține și până când pot depune?",
+          "Grila locală, apelul de selecție și eventualele prelungiri"
+        ]
+      ]
+    },
+    "decisionSource": "https://tinutulbarsei.ro/wp-content/uploads/2025/07/SDL-2023-2027-GAL-Tinutul-Barsei-3.pdf"
   },
   "/investitii-modernizarea-microintreprinderilor-apel-2": {
-    "question": "Ce documente leagă echipamentele sau lucrările de activitatea finanțată?",
-    "answer": "Pentru Apelul 2 Nord-Est, închis la 28 octombrie 2026, identifică activitatea CAEN și operația din fluxul tehnologic pe care o va realiza utilajul. Compară capacitatea, cantitatea și prețul din ofertă cu planul de afaceri și bugetul depus. Pentru fiecare criteriu punctat, notează pagina din dosar care îl susține.",
+    "question": "Cum justific un echipament pentru modernizarea unei microîntreprinderi din Nord-Est?",
+    "answer": "Pentru Apelul 2 Nord-Est, închis la 28 octombrie 2026, leagă utilajul de o operație efectivă a activității CAEN finanțate. Compară capacitatea și prețul din ofertă cu planul de afaceri și bugetul depus. Pentru fiecare criteriu de selecție, indică documentul și pagina din dosar care susțin punctajul.",
     "links": [
       [
         "Ghidul și anexele publicate de ADR Nord-Est la 27 august 2026 (ZIP)",
@@ -2053,6 +2671,10 @@
         "/consultanta-fonduri-europene"
       ],
       [
+        "Ce aport cere o investiție în utilaje prin SME Eco-Tech",
+        "/sme-eco-tech#credit-grant-utilaj"
+      ],
+      [
         "Cum verifică FABER dosarul",
         "/metodologie-verificare-eligibilitate"
       ]
@@ -2063,7 +2685,7 @@
       "#simulator-punctaj-apel-2"
     ],
     "title": "Modernizarea microîntreprinderilor Nord-Est – grilă Apel 2",
-    "description": "Refă simularea pentru sesiunea închisă la 28 octombrie 2026. Verifică întâi criteriile eliminatorii, apoi documentul care susține fiecare punct declarat.",
+    "description": "Verifică utilajul, capacitatea de producție și contribuția proprie pentru Apelul 2 Nord-Est, închis la 28 octombrie 2026. Exemplu pentru un atelier.",
     "shareImage": "https://atelierdeconsultanta.ro/assets/share/investitii-modernizarea-microintreprinderilor-apel-2.jpg",
     "shareAlt": "Modernizarea microîntreprinderilor Nord-Est – punctaj Apel 2",
     "services": {
@@ -2095,11 +2717,34 @@
     ],
     "contactProgram": "modernizare-microintreprinderi-ne-2",
     "offerLabel": "Cere verificarea grilei pentru microîntreprinderi",
-    "answerSource": "https://regionordest.ro/prioritatea-1/modernizare-microintreprinderi/"
+    "answerSource": "https://regionordest.ro/prioritatea-1/modernizare-microintreprinderi/",
+    "table": {
+      "id": "justificare-utilaj",
+      "caption": "Nord-Est, Apelul 2. Exemplu de justificare pentru un utilaj de debitare",
+      "columns": [
+        "Element",
+        "Cum verifici estimarea"
+      ],
+      "rows": [
+        [
+          "Capacitate actuală",
+          "La 20 de piese pe oră și 6 ore productive, atelierul prelucrează 120 de piese pe zi."
+        ],
+        [
+          "Capacitate propusă",
+          "La 30 de piese pe oră, în aceleași 6 ore rezultă 180 de piese."
+        ],
+        [
+          "Diferență",
+          "Justifică cele 60 de piese suplimentare prin cerere, personal și capacitatea operației următoare."
+        ]
+      ]
+    },
+    "decisionSource": "https://regionordest.ro/wp-content/uploads/2026/08/Ghid-microintreprinderi-27.08.2026.zip"
   },
   "/pnrr": {
-    "question": "Unde verific componenta PNRR și ce obligații îmi revin după contractare?",
-    "answer": "Pentru un proiect PNRR contractat, identifică în contract componenta, investiția și codul apelului. Verifică în actele adiționale termenul de implementare și în instrucțiunile coordonatorului data raportării. Pentru fiecare indicator, consemnează valoarea asumată, rezultatul obținut și documentul datat care îl dovedește.",
+    "question": "Unde verific obligațiile unei firme după semnarea contractului PNRR?",
+    "answer": "Pentru un proiect PNRR, identifică în contract componenta, investiția și codul apelului. Citește contractul împreună cu actele adiționale și instrucțiunile coordonatorului. Notează separat termenele de implementare, raportare și menținere a rezultatelor care se aplică proiectului tău.",
     "links": [
       [
         "Ghidul MIPE și Ordinul nr. 607/2026",
@@ -2110,8 +2755,8 @@
         "https://pnrr.fonduri-ue.ro/ords/pnrr/r/dashboard-status-pnrr/home"
       ],
       [
-        "Digitalizarea IMM-urilor prin PNRR",
-        "/digitalizare-imm"
+        "Documente de recepție pentru un proiect IT prin PNRR",
+        "/digitalizare-imm#receptie-licente"
       ],
       [
         "MIPE · tabloul componentelor și investițiilor PNRR",
@@ -2131,7 +2776,7 @@
       "#repere-solicitant"
     ],
     "title": "PNRR România – componente, contracte și termene de implementare",
-    "description": "Identifică investiția PNRR din contract și verifică în tabloul MIPE ce document sau ordin se aplică etapei proiectului tău.",
+    "description": "Ce obligații are firma după semnarea contractului PNRR? Verifică termenele, indicatorii, actele adiționale și dovezile pentru raportare și monitorizare.",
     "shareImage": "https://atelierdeconsultanta.ro/assets/share/pnrr.jpg",
     "shareAlt": "PNRR România – componente, contracte și termene de implementare",
     "services": {
@@ -2163,11 +2808,34 @@
     ],
     "contactProgram": "pnrr",
     "offerLabel": "Solicită verificarea obligațiilor din contractul PNRR",
-    "answerSource": "https://mfe.gov.ro/pnrr-dashboard/"
+    "answerSource": "https://mfe.gov.ro/pnrr-dashboard/",
+    "table": {
+      "id": "obligatii-contract-pnrr",
+      "caption": "PNRR. Cum urmărești o obligație după contractare",
+      "columns": [
+        "Etapă",
+        "Ce treci în evidența proiectului"
+      ],
+      "rows": [
+        [
+          "Implementare",
+          "Data-limită din ultima versiune aprobată și documentul care confirmă livrarea"
+        ],
+        [
+          "Raportare",
+          "Valoarea indicatorului asumat, rezultatul măsurat și dovada transmisă"
+        ],
+        [
+          "Monitorizare",
+          "Perioada de menținere din contract, responsabilul și data următoarei verificări"
+        ]
+      ]
+    },
+    "decisionSource": "https://mfe.gov.ro/pnrr-ordinul-nr-607-28-04-2026-pentru-modificarea-ghidului-solicitantului-digitalizarea-imm-urilor-grant-de-pana-la-100-000-euro-pe-intreprindere-care-sa-sprijine-imm-urile-in-adoptarea-tehnologii/"
   },
   "/pocidif-21": {
-    "question": "Cum justific activitatea de cercetare și bugetul pentru un produs TIC?",
-    "answer": "Pentru un proiect PoCIDIF 2.1, descrie problema tehnică rămasă nerezolvată de produsele existente. Leagă fiecare activitate de cercetare de un rezultat măsurabil, expertul responsabil și poziția din buget. De exemplu, pentru un algoritm de detecție, compară rata de eroare înainte și după testare pe același set de date. Apelul figurează finalizat în MySMIS.",
+    "question": "Cum demonstrez noutatea unui produs software în PoCIDIF 2.1?",
+    "answer": "Într-un proiect PoCIDIF 2.1, descrie limita tehnică a soluției existente, ipoteza pe care o testezi și rezultatul măsurabil. Pentru fiecare activitate de cercetare, indică expertul, costul și proba rezultatului. Dacă ai depus proiectul, folosește versiunea cererii înregistrate în MySMIS și grila aplicabilă acesteia.",
     "links": [
       [
         "Buget",
@@ -2194,13 +2862,17 @@
         "/consultanta-fonduri-europene"
       ],
       [
+        "Exemplu de implementare ERP la beneficiar prin Digitalizare Centru",
+        "/digitalizare-imm-regiunea-centru-apel-2#erp-centru"
+      ],
+      [
         "Cum verifică FABER dosarul",
         "/metodologie-verificare-eligibilitate"
       ]
     ],
     "heading": "PoCIDIF 2.1 – inovare pentru IMM-uri TIC",
     "title": "PoCIDIF 2.1 – inovare TIC, documente și punctaj după depunere",
-    "description": "Consultă condițiile și documentele sesiunii PoCIDIF 2.1 încheiate la 30 octombrie 2026. Verifică separat inovarea produsului, cheltuielile și grila.",
+    "description": "Cum demonstrezi noutatea unui produs software în PoCIDIF 2.1? Vezi un test comparativ, documentele de cercetare și grila sesiunii închise.",
     "topic": {
       "id": "step-nord-vest",
       "title": "STEP Nord-Vest 961 – documente pentru proiecte depuse",
@@ -2245,16 +2917,43 @@
       "Dosar de clarificare tehnică": "Legăm cerința evaluatorului de funcționalități, rezultate ale testării și capitolele tehnice deja depuse."
     },
     "decision": [
-      "Cum documentezi noutatea unui produs TIC",
-      "La o solicitare privind inovarea, descrie funcția existentă, ce ați dezvoltat și cum ați testat rezultatul. Exemplu ipotetic cu același lot de date, de la 18 la 11 minute pentru procesare. Atașează protocolul, versiunile și raportul testului."
+      "Cum interpretezi diferența dintre două versiuni?",
+      "În exemplul de mai jos, prototipul produce cu 30 de erori mai puține la 1.000 de cazuri. Reducerea relativă este de 37,5% față de cele 80 de erori inițiale. Prezintă condițiile testului și explică problema de cercetare care a dus la rezultat. Procentul singur nu demonstrează noutatea."
     ],
     "contactProgram": "pocidif-21",
     "offerLabel": "Cere analiza documentelor și a punctajului PoCIDIF",
-    "answerSource": "https://mfe.gov.ro/ghiduri_pocidif/pocidif-ghidul-solicitantului-dezvoltarea-de-noi-servicii-aplicatii-produse-prin-inovare-si-adoptarea-de-tehnologii-avansate-2/"
+    "answerSource": "https://mfe.gov.ro/ghiduri_pocidif/pocidif-ghidul-solicitantului-dezvoltarea-de-noi-servicii-aplicatii-produse-prin-inovare-si-adoptarea-de-tehnologii-avansate-2/",
+    "table": {
+      "id": "test-inovare",
+      "caption": "PoCIDIF 2.1. Exemplu de test pentru un algoritm de detecție",
+      "columns": [
+        "Test pe aceleași 1.000 de cazuri",
+        "Rezultat",
+        "Dovada de păstrat"
+      ],
+      "rows": [
+        [
+          "Soluția inițială",
+          "80 de erori, 8%",
+          "Versiunea inițială și lista cazurilor testate"
+        ],
+        [
+          "Prototip",
+          "50 de erori, 5%",
+          "Versiunea algoritmului, parametrii și raportul testului"
+        ],
+        [
+          "Diferență",
+          "3 puncte procentuale",
+          "Explică modificarea tehnică și limitele testului."
+        ]
+      ]
+    },
+    "decisionSource": "https://mfe.gov.ro/wp-content/uploads/2026/07/da09bb1133d05f75c137a6f1fa2cea4b.pdf"
   },
   "/programul-tranzitie-justa": {
-    "question": "Aleg PTJ/669 sau PTJ/670 pentru o investiție în județul Hunedoara?",
-    "answer": "Pentru microîntreprinderile din județul Hunedoara, verifică în anexa teritorială unitatea administrativ-teritorială a punctului de lucru. PTJ/670 privește ITI Valea Jiului, iar PTJ/669 acoperă teritoriul indicat în anexa apelului județean. Pentru localități cu nume asemănătoare, compară comuna și județul cu actele punctului de lucru. MySMIS le indica pe ambele ca finalizate la 3 decembrie 2026.",
+    "question": "Cum aleg între apelul PTJ pentru Hunedoara și cel pentru ITI Valea Jiului?",
+    "answer": "Pentru microîntreprinderile din Hunedoara, caută localitatea punctului de lucru în anexa teritorială. PTJ/670 privește ITI Valea Jiului, iar PTJ/669 acoperă teritoriul definit de apelul județean. Ambele apeluri figurau finalizate în MySMIS la 3 decembrie 2026.",
     "links": [
       [
         "ADR Vest · termenul pentru Hunedoara și ITI",
@@ -2273,12 +2972,16 @@
         "/metodologie-verificare-eligibilitate"
       ],
       [
+        "Cum verifici un apel regional pentru județul investiției",
+        "/fonduri-regionale#alegere-adr"
+      ],
+      [
         "Acte pe județe",
         "/programul-tranzitie-justa-intrebari-documente#documente-judete"
       ]
     ],
     "title": "Programul Tranziție Justă – apeluri și documente pe județ",
-    "description": "Găsește apelul PTJ după județ, teritoriu și tipul întreprinderii. Confirmă codul și termenul în MySMIS sau la organismul intermediar.",
+    "description": "Alege apelul Tranziție Justă după județ și localitate. Vezi diferența dintre PTJ/669 Hunedoara și PTJ/670 ITI Valea Jiului și verifică stadiul în MySMIS.",
     "shareImage": "https://atelierdeconsultanta.ro/assets/share/programul-tranzitie-justa.jpg",
     "shareAlt": "Programul Tranziție Justă – apeluri și documente pe județ",
     "quick": [
@@ -2299,25 +3002,23 @@
       ]
     ],
     "table": {
-      "caption": "Apelurile pentru microîntreprinderi din Hunedoara",
+      "id": "hunedoara-valea-jiului",
+      "caption": "Tranziție Justă. Identificarea apelului pentru microîntreprinderi",
       "columns": [
         "Teritoriu",
-        "Codul apelului",
-        "Organism intermediar",
-        "Stadiu MySMIS la 3 decembrie 2026"
+        "Cod MySMIS",
+        "Organism intermediar"
       ],
       "rows": [
         [
-          "Hunedoara, conform anexei teritoriale",
+          "Hunedoara, potrivit anexei teritoriale",
           "PTJ/669",
-          "ADR Vest",
-          "Finalizat"
+          "ADR Vest"
         ],
         [
           "ITI Valea Jiului",
           "PTJ/670",
-          "ADR Vest",
-          "Finalizat"
+          "ADR Vest"
         ]
       ]
     },
@@ -2333,7 +3034,8 @@
     ],
     "contactProgram": "programul-tranzitie-justa",
     "offerLabel": "Verifică județul și investiția propusă prin PTJ",
-    "answerSource": "https://resurse.mysmis2021.gov.ro/ords/repo_bo/r/mysmis-2021/finantari-programe-2021-2027"
+    "answerSource": "https://resurse.mysmis2021.gov.ro/ords/repo_bo/r/mysmis-2021/finantari-programe-2021-2027",
+    "decisionSource": "https://adrvest.ro/wp-content/uploads/2025/11/Comunicat_ultima_luna_PTJ.pdf"
   },
   "/blog-afir-fotovoltaice-ferme-2026": {
     "question": "Cum justific puterea fotovoltaică atunci când consumul fermei este sezonier?",
@@ -3847,8 +4549,8 @@
     ]
   },
   "/dte2-nord-vest-documentatii-tehnico-economice": {
-    "question": "Ce trebuie să coincidă în fișa selectată, tema de proiectare și deviz?",
-    "answer": "DTE2 Nord-Vest finanțează pregătirea documentațiilor tehnico-economice. Selectarea fișei în parteneriatul cu ADR Nord-Vest nu asigură finanțarea execuției. Verifică obiectul, amplasamentul și capacitățile din fișa selectată în raport cu tema de proiectare, planurile și cantitățile din deviz.",
+    "question": "Ce documente justifică pregătirea unei investiții publice prin DTE2 Nord-Vest?",
+    "answer": "Prin DTE2 Nord-Vest se finanțează pregătirea documentațiilor tehnico-economice. Pentru investiția selectată în parteneriatul cu ADR Nord-Vest, confruntă fișa de proiect cu tema de proiectare, planurile și devizul. Finanțarea lucrărilor de execuție necesită o decizie separată.",
     "links": [
       [
         "ADR Nord-Vest · ghidul DTE2 actualizat prin Instrucțiunea nr. 81/2026",
@@ -3867,6 +4569,14 @@
         "/fonduri-regionale"
       ],
       [
+        "ADR Nord-Vest · ghidul și instrucțiunea din 28 octombrie 2026 (ZIP)",
+        "https://regionordvest.ro/wp-content/uploads/2026/10/Ghidul-Solicitantului-DTE2_INSTRUCTIUNE_28.10.2026.zip"
+      ],
+      [
+        "Exemplu de studiu pentru panouri și baterii la clădiri publice",
+        "/autoconsum-public-fotovoltaice-institutii-publice#studiu-fotovoltaice-publice"
+      ],
+      [
         "Cum verifică FABER dosarul",
         "/metodologie-verificare-eligibilitate"
       ]
@@ -3878,8 +4588,8 @@
       "Controlul versiunilor DTE2": "La predare, întocmim lista diferențelor dintre tema aprobată, planuri, indicatori și deviz."
     },
     "decision": [
-      "Diferențe între fișa selectată și deviz",
-      "Dacă fișa prevede 120 de locuri și tema de proiectare descrie 150, identifică soluția care a schimbat capacitatea. Verifică acceptarea modificării înainte de a actualiza indicatorii, devizul și documentația de predat."
+      "Ce termen urmăresc în documentația DTE2?",
+      "Calendarul publicat pentru DTE2 indică 29 ianuarie 2027, ora 10.00. Verifică arhiva ghidului actualizată prin Instrucțiunea AM PR Nord-Vest nr. 81 din 28 octombrie 2026 și folosește formularele din aceeași versiune pentru fișă și anexe."
     ],
     "shareImage": "https://atelierdeconsultanta.ro/assets/share/dte2-nord-vest-documentatii-tehnico-economice.jpg",
     "shareAlt": "DTE2 Nord-Vest – pregătirea documentațiilor tehnico-economice — FABER",
@@ -3902,11 +4612,35 @@
         "dte2_calendar"
       ]
     ],
-    "answerSource": "https://regionordvest.ro/dte2-sprijin-pentru-pregatirea-documentatiilor-tehnico-economice-pentru-proiecte-care-vizeaza-urmatoarea-perioada-de-programare/"
+    "answerSource": "https://regionordvest.ro/dte2-sprijin-pentru-pregatirea-documentatiilor-tehnico-economice-pentru-proiecte-care-vizeaza-urmatoarea-perioada-de-programare/",
+    "table": {
+      "id": "documentatii-dte2",
+      "caption": "DTE2 Nord-Vest. Cum urmărești o schimbare de capacitate",
+      "columns": [
+        "Etapă",
+        "Exemplu pentru o clădire publică"
+      ],
+      "rows": [
+        [
+          "Fișa selectată",
+          "Proiectul prevede 120 de locuri la amplasamentul identificat."
+        ],
+        [
+          "Tema de proiectare",
+          "Varianta de 150 de locuri adaugă 30 de locuri, adică 25% față de fișă."
+        ],
+        [
+          "Planuri și deviz",
+          "Verifică acceptarea modificării și justifică diferența de suprafață și cantități înainte de avizare."
+        ]
+      ]
+    },
+    "decisionSource": "https://regionordvest.ro/wp-content/uploads/2026/10/Ghidul-Solicitantului-DTE2_INSTRUCTIUNE_28.10.2026.zip",
+    "description": "Ce finanțează DTE2 Nord-Vest până la 29 ianuarie 2027? Compară fișa selectată cu tema, planurile și devizul conform documentației actualizate."
   },
   "/fondul-de-participare-regional-bid": {
-    "question": "Cui îi cere un IMM credit prin Fondul de Participare Regional?",
-    "answer": "BID administrează Fondul de Participare Regional. Firma din Nord-Est, Sud-Est sau București-Ilfov verifică ce intermediar oferă produsul în regiunea investiției. Cere intermediarului condițiile creditului și data de la care primește dosare. Acesta verifică bonitatea firmei și decide acordarea împrumutului.",
+    "question": "Unde depune un IMM cererea de credit prin Fondul de Participare Regional BID?",
+    "answer": "BID administrează Fondul de Participare Regional. IMM-ul depune cererea la intermediarul care oferă produsul în regiunea investiției. Pentru Nord-Est, Sud-Est sau București-Ilfov, cere confirmarea disponibilității produsului și data primirii dosarelor. Intermediarul verifică bonitatea firmei și decide acordarea creditului.",
     "links": [
       [
         "BID · Fondul de Participare Regional, structura împrumutului și condițiile grantului",
@@ -3923,6 +4657,10 @@
       [
         "Criteriile BID pentru antreprenorii reveniți din străinătate",
         "/diaspora-investeste-acasa"
+      ],
+      [
+        "Exemplu de calcul pentru reducerea de 40% a principalului",
+        "/instrumente-financiare-imm#reducere-principal"
       ],
       [
         "Cum verifică FABER dosarul",
@@ -3960,11 +4698,34 @@
         "fpr_caen"
       ]
     ],
-    "answerSource": "https://www.bidromania.eu/produse/credite/fondul-de-participare-regional"
+    "answerSource": "https://www.bidromania.eu/produse/credite/fondul-de-participare-regional",
+    "table": {
+      "id": "oferta-credit-regional",
+      "caption": "Credit regional BID. Cum compari ofertele pentru aceeași investiție",
+      "columns": [
+        "Condiție",
+        "Ce ceri în scris"
+      ],
+      "rows": [
+        [
+          "Finanțare",
+          "Valoarea creditului, partea din proiect acoperită și contribuția proprie"
+        ],
+        [
+          "Cost",
+          "Dobânda aplicabilă, comisioanele și graficul de rambursare pentru aceeași durată"
+        ],
+        [
+          "Reducerea principalului",
+          "Condițiile produsului regional, documentele și data la care se verifică finalizarea investiției"
+        ]
+      ]
+    },
+    "description": "Unde depui dosarul în Nord-Est, Sud-Est sau București-Ilfov? Verifică intermediarul, costul creditului și condițiile pentru reducerea principalului."
   },
   "/competitivitate-imm-iti-centru": {
-    "question": "Cum verific localitatea, codul MySMIS și activitatea CAEN după închiderea apelurilor ITI?",
-    "answer": "Depunerea pentru Centru 1.4.3 s-a încheiat la 16 decembrie 2026, ora 12.00, potrivit calendarului ADR Centru. Pentru ITI Microregiunea Țara Făgărașului, verifică pe recipisă codul PRC/1057/PRC_P1/OP1. Pentru ITI Moții, Țara de Piatră, codul este PRC/1232/PRC_P1/OP1. În ambele cazuri, compară activitatea de la locul investiției cu anexa 3 actualizată și cu precizările ADR despre trecerea la CAEN Rev. 3.",
+    "question": "Firma are sediul în alt județ. Cum identific apelul ITI Centru 1.4.3?",
+    "answer": "Pentru Centru 1.4.3, identifică mai întâi localitatea investiției și caut-o în anexa teritorială a apelului. Verifică separat cerințele privind sediul și punctul de lucru. Compară activitatea finanțată cu anexa 3 actualizată și cu precizările ADR Centru privind CAEN Rev. 3. Depunerea s-a încheiat la 16 decembrie 2026, ora 12.00.",
     "links": [
       [
         "ADR Centru · ghidul 1.4.3, cele două apeluri și clarificările CAEN",
@@ -3975,8 +4736,8 @@
         "/consultanta-fonduri-europene"
       ],
       [
-        "Programe regionale și apeluri ADR",
-        "/fonduri-regionale"
+        "Alte apeluri regionale după tipul investiției",
+        "/fonduri-regionale#alegere-adr"
       ],
       [
         "Digitalizare IMM Centru 2.2 pentru investiții în software",
@@ -3998,10 +4759,11 @@
       "O firmă cu sediul într-o localitate ITI montează utilajul într-o comună vecină. Caută comuna din actul spațiului în lista UAT aferentă codului PRC și verifică punctul de lucru în certificatul constatator."
     ],
     "table": {
-      "caption": "Teritoriul investiției în regiunea Centru",
+      "id": "teritoriu-iti-centru",
+      "caption": "Centru 1.4.3. Ce cod trebuie să apară pe recipisa MySMIS",
       "columns": [
         "Teritoriu ITI",
-        "Cod"
+        "Codul apelului"
       ],
       "rows": [
         [
@@ -4039,8 +4801,8 @@
     "answerSource": "https://www.regiocentru.ro/actiuni/1-4-3-cresterea-competitivitatii-imm-din-cadrul-iti/"
   },
   "/dr26-afir-irigatii": {
-    "question": "Pot cere finanțare pentru o parcelă aflată lângă un canal de irigații?",
-    "answer": "În proiectul de ghid DR-26, apropierea de un canal nu stabilește eligibilitatea parcelei. Cere ANIF să confirme dacă terenul este deservit de infrastructura ANIF, a unei organizații de utilizatori de apă pentru irigații sau a unei federații. Pentru aceeași parcelă verifică sursa de apă și dreptul de utilizare. Proiectul de ghid propune 65% din cheltuielile eligibile, în limita a 500.000 € pe proiect.",
+    "question": "Pot primi fonduri DR-26 pentru irigații dacă parcela este lângă un canal?",
+    "answer": "Pentru DR-26 AFIR, contează dacă parcela este deservită de o infrastructură de irigații existentă, chiar dacă terenul este lângă un canal. Ghidul consultativ din decembrie 2026 vizează terenuri care nu sunt deservite de infrastructura ANIF, FOUAI sau OUAI. Confirmă situația prin adeverința ANIF și studiul de fezabilitate. Sprijinul propus este de 65% din cheltuielile eligibile, în limita a 500.000 € pe proiect.",
     "links": [
       [
         "AFIR · Dezbatere publică, ghidul DR-26 și anexele",
@@ -4061,6 +4823,10 @@
       [
         "Consumul de energie al fermei și dimensionarea sistemului fotovoltaic",
         "/afir-autoconsum-agroalimentar"
+      ],
+      [
+        "Calculul dimensiunii economice SO pentru o fermă mixtă",
+        "/dr14#calcul-so-mixt"
       ],
       [
         "Cum verifică FABER dosarul",
@@ -4098,24 +4864,56 @@
         "dr26_calcul"
       ]
     ],
-    "example": "La 400.000 € eligibili, sprijinul estimat este de 260.000 €. La 900.000 €, plafonul de 500.000 € lasă fermei 400.000 € de acoperit, plus costurile neeligibile. Ambele calcule folosesc procentul de 65% din ghidul consultativ.",
-    "answerSource": "https://www.afir.ro/comunicare/utile/dezbatere-publica/"
+    "example": "La bugetul de 900.000 €, aplicarea procentului de 65% ar da 585.000 €. Plafonul reduce suma cu 85.000 €. La contribuția fermei din tabel se adaugă toate cheltuielile neeligibile.",
+    "answerSource": "https://www.afir.ro/comunicare/utile/dezbatere-publica/",
+    "table": {
+      "id": "sprijin-irigatii",
+      "caption": "DR-26. Simularea sprijinului propus în ghidul consultativ",
+      "columns": [
+        "Buget eligibil",
+        "Sprijin estimat",
+        "Partea fermei"
+      ],
+      "rows": [
+        [
+          "400.000 €",
+          "260.000 €",
+          "140.000 €"
+        ],
+        [
+          "750.000 €",
+          "487.500 €",
+          "262.500 €"
+        ],
+        [
+          "900.000 €",
+          "500.000 € după plafonare",
+          "400.000 €"
+        ]
+      ]
+    },
+    "title": "DR-26 AFIR – irigații în fermă, ghid consultativ și calcul",
+    "description": "Ce verifici la ANIF dacă parcela este lângă un canal? Compară trei bugete pentru irigații și plafonul de 500.000 € propus în ghidul consultativ DR-26."
   },
   "/instrumente-financiare-imm": {
-    "question": "Când se aplică reducerea de 40% din împrumutul pentru IMM?",
-    "answer": "Pentru investițiile productive ale IMM-urilor, reducerea de 40% se aplică principalului împrumutului la finalizarea investiției, dacă firma respectă termenul contractual și celelalte condiții ale schemei. Dacă punerea în funcțiune are loc după termenul asumat, dar până la 30 septembrie 2029, articolul 12 prevede doar împrumutul cu dobândă subvenționată.",
+    "question": "Când pierde un IMM reducerea de 40% din împrumutul pentru investiții productive?",
+    "answer": "În schema pentru investiții productive ale IMM-urilor, reducerea de 40% privește principalul împrumutului. Se aplică la finalizarea investiției dacă firma respectă termenul contractual și celelalte condiții. Pentru punerea în funcțiune după termenul asumat, dar până la 30 septembrie 2029, articolul 12 prevede doar împrumutul cu dobândă subvenționată.",
     "links": [
       [
         "BID · Fondul de Participare Regional și documentația schemei",
         "https://www.bidromania.eu/produse/credite/fondul-de-participare-regional"
       ],
       [
-        "Cum funcționează împrumutul prin Fondul de Participare Regional",
-        "/fondul-de-participare-regional-bid"
+        "Cum compari două oferte ale intermediarilor regionali",
+        "/fondul-de-participare-regional-bid#oferta-credit-regional"
       ],
       [
         "Finanțări pentru IMM",
         "/fonduri-europene-imm"
+      ],
+      [
+        "ADR Nord-Est · schema pentru IMM, articolul 12 și anexa CAEN (ZIP)",
+        "https://regionordest.ro/wp-content/uploads/2026/02/Schema-ajutor-stat-instrumente-financiare-feb-2026.zip"
       ],
       [
         "Cum verifică FABER dosarul",
@@ -4129,8 +4927,8 @@
       "Proiectare pentru investiții productive": "Pentru extinderi sau construcții, corelăm soluția tehnică și utilitățile cu fluxul de producție și calendarul de creditare."
     },
     "decision": [
-      "Calendarul punerii în funcțiune",
-      "Dacă termenul contractual este 30 iunie și probele se încheie pe 5 iulie, verifică data acceptată contractual pentru punerea în funcțiune. Simplul fapt că utilajul a fost livrat pe 20 iunie nu dovedește respectarea termenului."
+      "Care dată poate schimba valoarea de rambursat?",
+      "Dacă termenul contractual este 30 iunie și probele utilajului se încheie pe 5 iulie, verifică data recunoscută pentru punerea în funcțiune. Factura din iunie dovedește achiziția. Pentru calculul de mai jos presupunem un principal eligibil integral, fără alte rambursări, dobânzi sau comisioane."
     ],
     "shareImage": "https://atelierdeconsultanta.ro/assets/share/instrumente-financiare-imm.jpg",
     "shareAlt": "Instrumente financiare pentru investiții productive ale IMM-urilor — FABER",
@@ -4154,12 +4952,34 @@
       ]
     ],
     "title": "Instrumente financiare IMM – credit, reducerea de 40% și CAEN",
-    "answerSource": "https://www.bidromania.eu/produse/credite/fondul-de-participare-regional"
+    "answerSource": "https://regionordest.ro/wp-content/uploads/2026/02/Schema-ajutor-stat-instrumente-financiare-feb-2026.zip",
+    "table": {
+      "id": "reducere-principal",
+      "caption": "Instrumente financiare IMM. Exemplu pentru un principal de 500.000 lei",
+      "columns": [
+        "Scenariu ipotetic",
+        "Reducere",
+        "Principal după reducere"
+      ],
+      "rows": [
+        [
+          "Condițiile sunt îndeplinite integral",
+          "200.000 lei",
+          "300.000 lei"
+        ],
+        [
+          "Întârziere în situația descrisă la art. 12",
+          "0 lei",
+          "500.000 lei"
+        ]
+      ]
+    },
+    "decisionSource": "https://www.bidromania.eu/produse/credite/fondul-de-participare-regional",
+    "description": "Când se pierde reducerea de 40% din principal? Compară două scenarii pentru 500.000 lei și verifică termenul contractual de punere în funcțiune."
   },
   "/pap-2-2-1-procesare-peste": {
-    "question": "Ce parte din investiția unei ferme piscicole ține de procesare în PAP 2.2.1?",
-    "answer": "Versiunea consultativă 3 a ghidului PAP 2.2.1 indică activitatea de procesare și conservare a peștelui, crustaceelor și moluștelor, cod CAEN 1020. O fermă care produce file de păstrăv separă secția de procesare de bazinele de creștere. Pentru o secție existentă, pornește de la capacitatea din autorizația sanitar-veterinară valabilă. Pentru o activitate nouă, ghidul propune o valoare de referință zero.",
-    "example": "Dacă aceeași firmă crește păstrăv și produce file afumat, întocmește devize separate pentru bazinele fermei și linia de procesare. Explică modul de repartizare a costurilor comune.",
+    "question": "Poate o fermă piscicolă să finanțeze o linie de procesare a peștelui prin PAP 2.2.1?",
+    "answer": "O fermă piscicolă poate analiza prin PAP 2.2.1 investiția în procesare și conservare, cod CAEN 1020. Separă utilajele pentru obținerea fileului de echipamentele bazinelor de creștere. Versiunea consultativă 3 propune drept referință capacitatea din autorizația sanitar-veterinară pentru secția existentă și valoarea zero pentru o activitate nouă. Verifică ghidul final înainte de depunere.",
     "links": [
       [
         "PAP 2.2.1 · ghid consultativ, versiunea 3, paginile 10–12 și 25–26 (PDF)",
@@ -4182,8 +5002,8 @@
         "/calendar-fonduri-europene"
       ],
       [
-        "Autoconsum pentru unități de procesare agroalimentară",
-        "/afir-autoconsum-agroalimentar"
+        "Consumul orar al unei unități de procesare cu panouri solare",
+        "/afir-autoconsum-agroalimentar#profil-consum-procesare"
       ],
       [
         "Cum verifică FABER dosarul",
@@ -4197,8 +5017,8 @@
       "Proiectare pentru unități de procesare": "Pregătim tema de proiectare pentru fluxurile unității, spațiile frigorifice și utilități în funcție de produsul finit și capacitatea de procesare."
     },
     "decision": [
-      "Cum demonstrezi fluxul de procesare",
-      "La 1.000 kg de pește și un randament ipotetic de 62%, rezultă 620 kg de produs finit. Explică destinația celorlalte 380 kg. Pentru fiecare etapă, leagă utilajul, capacitatea pe oră, spațiul și costul din deviz."
+      "Ce separ în bugetul fermei de pește?",
+      "Pentru o linie de filetat, urmărește cantitatea intrată, randamentul și capacitatea de răcire. Dacă un echipament deservește și acvacultura, explică utilizarea pentru fiecare activitate înainte de a-i include costul în proiect."
     ],
     "shareImage": "https://atelierdeconsultanta.ro/assets/share/pap-2-2-1-procesare-peste.jpg",
     "shareAlt": "PAP 2.2.1 pentru procesarea peștelui și a produselor de acvacultură — FABER",
@@ -4221,12 +5041,40 @@
         "pap_avize"
       ]
     ],
-    "description": "Ce prevede versiunea consultativă 3 a ghidului PAP 2.2.1 pentru procesarea peștelui. Verifică activitatea, fluxul tehnologic și actele unității.",
-    "answerSource": "https://ampeste.ro/docs/PAP_/Ghiduri/Consultativ/2.2.1/Decembrie_2026/Ghid_2.2.1_VERSIUNE_3_.pdf#page=25"
+    "description": "Poate o fermă piscicolă să finanțeze o linie de filetat? Vezi condițiile din ghidul consultativ V3 și un bilanț de procesare pentru 1.000 kg de pește.",
+    "answerSource": "https://ampeste.ro/docs/PAP_/Ghiduri/Consultativ/2.2.1/Decembrie_2026/Ghid_2.2.1_VERSIUNE_3_.pdf#page=25",
+    "table": {
+      "id": "bilant-procesare",
+      "caption": "PAP 2.2.1. Exemplu de bilanț pentru o linie de filetat",
+      "columns": [
+        "Etapă",
+        "Cantitate",
+        "Ce documentezi"
+      ],
+      "rows": [
+        [
+          "Intrare",
+          "1.000 kg",
+          "Lotul de pește trimis la procesare"
+        ],
+        [
+          "Produs finit",
+          "620 kg de file",
+          "Randamentul ipotetic de 62% și capacitatea utilajului"
+        ],
+        [
+          "Diferență",
+          "380 kg",
+          "Cantitățile de subproduse și pierderi, cu destinația fiecărei fracții"
+        ]
+      ]
+    },
+    "decisionSource": "https://ampeste.ro/informari/1835-dgp-am-popam-anunta-publicarea-varianta-consultativa-versiunea-3-a-ghidului-pentru-actiunea-2-2-1-prelucrarea-procesarea-produselor-pescaresti-si-de-acvacultura.html",
+    "title": "PAP 2.2.1 – procesarea peștelui, CAEN 1020 și ghidul V3"
   },
   "/hg-486-2026-industria-prelucratoare": {
-    "question": "Care sunt termenele pentru cerere și documentele justificative la HG 486/2026?",
-    "answer": "Pentru HG 486/2026, Ministerul Finanțelor a prelungit sesiunea până la 21 decembrie 2026. Cererea de acord pentru finanțare se înregistrează până la ora 17.00, iar documentele justificative se pot depune până la ora 18.00, inclusiv. În dosar, identifică produsul finit, codul CAEN și sectorul din anexa 1.",
+    "question": "Cum verific dacă produsul fabricat se încadrează în HG 486/2026?",
+    "answer": "Pentru HG 486/2026, pornește de la produsul finit și operația de fabricație. Identifică activitatea CAEN aferentă investiției în anexa 1 a hotărârii și citește restricțiile asociate poziției. Arată în planul de afaceri cum transformă utilajele propuse materia primă în produsul respectiv.",
     "links": [
       [
         "Ministerul Finanțelor · prelungirea sesiunii HG 486/2026",
@@ -4253,6 +5101,10 @@
         "/studiu-fezabilitate-fonduri-europene"
       ],
       [
+        "Cum justifici capacitatea de producție a unui utilaj",
+        "/investitii-modernizarea-microintreprinderilor-apel-2#justificare-utilaj"
+      ],
+      [
         "Cum verifică FABER dosarul",
         "/metodologie-verificare-eligibilitate"
       ]
@@ -4264,8 +5116,8 @@
       "Proiectare pentru capacități industriale": "Verificăm tema de proiectare și concordanța dintre deviz, lucrările pentru hală, utilități și integrarea liniei tehnologice."
     },
     "decision": [
-      "Cum legi produsul și devizul de pragul minim?",
-      "Leagă fiecare utilaj de operația de producție, amplasament și capacitatea anuală estimată. Un deviz de 54 milioane lei fără TVA cu 6 milioane lei costuri neeligibile lasă 48 milioane lei eligibili. Diferența până la pragul de 50 milioane lei este de 2 milioane lei."
+      "Până la ce oră se depun cererea și documentele pentru HG 486/2026?",
+      "Ministerul Finanțelor a prelungit sesiunea până la 21 decembrie 2026. Cererea de acord pentru finanțare se înregistrează până la ora 17.00 inclusiv. Documentele justificative se pot depune până la ora 18.00 inclusiv. Păstrează confirmarea fiecărei operațiuni."
     ],
     "shareImage": "https://atelierdeconsultanta.ro/assets/share/hg-486-2026-industria-prelucratoare.jpg",
     "shareAlt": "HG 486/2026 pentru produse cu deficit comercial din industria prelucrătoare — FABER",
@@ -4289,6 +5141,31 @@
       ]
     ],
     "description": "HG 486/2026 pentru industria prelucrătoare. Pe 21 decembrie, cererile se înregistrează până la ora 17.00, iar documentele până la 18.00. Verifică anexa 1.",
-    "answerSource": "https://mfinante.gov.ro/domenii/ajutor-de-stat/anunturi-ajutor-de-stat"
+    "answerSource": "https://legislatie.just.ro/Public/DetaliiDocument/311486",
+    "table": {
+      "id": "incadrare-produs",
+      "caption": "HG 486/2026. De la produs la deviz",
+      "columns": [
+        "Punct de control",
+        "Dovadă în proiect"
+      ],
+      "rows": [
+        [
+          "Produs finit",
+          "Fișa produsului, utilizarea și capacitatea anuală exprimată în aceeași unitate cu prognoza vânzărilor"
+        ],
+        [
+          "Activitate de producție",
+          "Poziția din anexa 1, codul CAEN și operațiile efectuate la amplasamentul proiectului"
+        ],
+        [
+          "Investiție",
+          "Pentru fiecare utilaj, indică operația, capacitatea și valoarea din deviz. Separă costurile neeligibile."
+        ]
+      ]
+    },
+    "decisionSource": "https://mfinante.gov.ro/domenii/ajutor-de-stat/anunturi-ajutor-de-stat",
+    "example": "Un deviz de 54 milioane lei fără TVA cu 6 milioane lei neeligibili lasă 48 milioane lei eligibili. În acest exemplu lipsesc 2 milioane lei până la pragul de 50 milioane lei.",
+    "title": "HG 486/2026 – industria prelucrătoare, CAEN și termene"
   }
 }

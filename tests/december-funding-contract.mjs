@@ -22,7 +22,11 @@ for (const [slug, type, values, pattern] of checks) {
   assert.equal($("main h1").length, 1);
   assert.equal($("#servicii-faber details").length, 4);
   assert.equal($("main .fund-contact").attr("data-analytics-event"), "cta_click");
-  assert.equal($("main .fund-contact").attr("href"), "/contact");
+  const target = new URL($("main .fund-contact").attr("href"), "https://atelierdeconsultanta.ro");
+  assert.equal(target.origin + target.pathname + target.search, "https://atelierdeconsultanta.ro/contact");
+  const context = new URLSearchParams(target.hash.slice(1));
+  assert.equal(context.get("source_page"), route);
+  assert.equal(context.get("program_slug"), guide[route].contactProgram);
   assert($("main a[href='" + guide[route].links[0][1] + "']").length);
   assert(Object.values(guide).filter(g => g.links?.some(pair => pair[1] === route)).length >= 3);
   assert.equal($("link[rel=canonical]").attr("href"), "https://atelierdeconsultanta.ro" + route);

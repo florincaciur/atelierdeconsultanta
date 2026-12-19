@@ -183,6 +183,13 @@ body[data-site-immersive] main:has(> .post-container):has(> .funding-guidance) {
 .funding-table th, .funding-table td { text-align: start; padding: .5rem; border: 1px solid #b1c6c8; }
 .funding-table thead th { background: #193748; color: white; }
 .funding-table:focus-visible { outline: 3px solid #134f72; }
+.funding-table[id] { scroll-margin-block-start: 7rem; }
+.funding-table[id]:target { outline: 2px solid #147264; outline-offset: 3px; }
+.funding-table[id] th, .funding-table[id] td { vertical-align: top; overflow-wrap: anywhere; }
+@media (max-width: 40rem) {
+  .funding-table[id] table { min-width: 0; table-layout: fixed; }
+  .funding-table[id] th, .funding-table[id] td { padding: .45rem .35rem; font-size: .9rem; line-height: 1.4; }
+}
 .micro-evidence { min-width: 0; margin: 1rem 0; padding: .7rem; }
 .micro-evidence label { display: flex; gap: .5rem; align-items: baseline; margin: .4rem 0; }
 .micro-evidence input { width: auto; flex: none; }

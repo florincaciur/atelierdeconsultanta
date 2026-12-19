@@ -65,6 +65,26 @@ for (const route of routes) {
   assert.equal(target.pathname, '/contact');
   assert(citedUrls.has(reference.attr('href')), route + ' primary source absent from WebPage.citation');
   assert.equal(reference.attr('data-analytics-event'), 'source_document_click', route + ' source analytics');
+  const table = $('#repere-solicitant .funding-table[id]');
+  assert.equal(table.length, 1, route + ' comparison table');
+  assert.match(table.attr('id'), /^[a-z][a-z0-9-]+$/);
+  assert.equal($('[id="' + table.attr('id') + '"]').length, 1, route + ' unique table anchor');
+  assert.equal(table.find('caption').text().trim(), table.attr('aria-label'));
+  const columns = table.find('thead th[scope="col"]').length;
+  assert(columns >= 2 && table.find('tbody tr').length >= 2, route + ' comparison content');
+  for (const row of table.find('tbody tr').toArray()) {
+    assert.equal($(row).find('th[scope="row"]').length, 1, route + ' row label');
+    assert.equal($(row).children().length, columns, route + ' complete row');
+  }
+  for (const source of $('#repere-solicitant .decision-guide .funding-source a').toArray()) {
+    assert(citedUrls.has($(source).attr('href')), route + ' decision source missing in structured data');
+    assert.equal($(source).attr('data-analytics-event'), 'source_document_click', route + ' decision source analytics');
+  }
+  for (const anchor of $('#repere-solicitant a[href^="/"][href*="#"]').toArray()) {
+    const url = new URL($(anchor).attr('href'), web.url);
+    if (!routes.includes(url.pathname) || !url.hash) continue;
+    assert.equal(read(url.pathname)('[id="' + decodeURIComponent(url.hash.slice(1)) + '"]').length, 1, route + ' ' + url.href);
+  }
   const params = new URLSearchParams(target.hash.slice(1));
   assert.equal(params.get('source_page'), route);
   if (route !== '/fonduri-regionale') {
