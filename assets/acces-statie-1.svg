@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="250" viewBox="0 0 600 250" role="img" aria-labelledby="title">
+<title id="title">A. Acces direct dinspre vest</title>
+<defs><marker id="arrow" markerWidth="5" markerHeight="5" refX="4" refY="2.5" orient="auto-start-reverse"><path d="M0 0L5 2.5L0 5Z" fill="#005e56"/></marker></defs>
+<rect width="600" height="250" fill="#f3f7f6" rx="14"/>
+<g font-family="Arial,sans-serif" font-size="21" font-weight="600" fill="#19384a">
+<rect x="304" y="12" width="268" height="72" rx="9" stroke="#006457" fill="#c6ecdc"/>
+<text x="322" y="42">Terenul stației</text><text x="322" y="68" font-size="18">Aceeași intrare ↓</text>
+<path d="M0 127H600M0 184H600M487 128V84" stroke="#c9d6dd" stroke-width="46"/>
+<circle cx="92" cy="155.5" r="44" stroke="#c9d6dd" stroke-width="24" fill="#f3f7f6"/>
+<path stroke="#334655" stroke-width="5" d="M162 155H600"/>
+<text x="172" y="99" font-size="18">spre est →</text><text x="165" y="236" font-size="18">← spre vest</text>
+<text x="10" y="45">Giratoriu</text><path d="M88 52V95" stroke="#19384a" stroke-width="2"/>
+<path d="M165 127H472Q487 127 487 112V69" fill="none" stroke="#005e56" stroke-width="6" marker-end="url(#arrow)"/>
+<circle cx="165" cy="127" r="9" fill="#bf5400"/>
+</g></svg>

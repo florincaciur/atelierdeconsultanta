@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="250" viewBox="0 0 600 250" role="img" aria-labelledby="title">
+<title id="title">Baterie instalată în spatele contorului de schimb cu rețeaua</title>
+<defs><marker id="arrow" markerWidth="5" markerHeight="5" refX="4" refY="2.5" orient="auto-start-reverse"><path d="M0 0L5 2.5L0 5Z" fill="#005e56"/></marker></defs>
+<rect width="600" height="250" fill="#f3f7f6" rx="14"/>
+<g font-family="Arial,sans-serif" font-size="21" font-weight="600" fill="#19384a">
+<g fill="#c6ecdc"><rect x="10" y="85" width="157" height="68" rx="10"/><rect x="193" y="10" width="141" height="56" rx="10"/><rect x="193" y="176" width="141" height="56" rx="10"/><rect x="352" y="85" width="109" height="68" rx="10"/><rect x="499" y="85" width="95" height="68" rx="10"/></g>
+<g text-anchor="middle"><text x="89" y="112">Centrală</text><text x="89" y="137">existentă</text><text x="264" y="45">Consum</text><text x="264" y="211">Baterie</text><text x="407" y="126">Contor</text><text x="546" y="126">Rețea</text></g>
+<g fill="none" stroke="#005e56" stroke-width="4" marker-end="url(#arrow)"><path d="M167 119H255"/><path d="M264 119V70"/><g marker-start="url(#arrow)"><path d="M264 128V172"/><path d="M276 119H348"/><path d="M465 119H495"/></g></g><circle cx="264" cy="119" r="7" fill="#005e56"/>
+</g></svg>

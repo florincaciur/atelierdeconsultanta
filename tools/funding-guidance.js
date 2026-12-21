@@ -38,9 +38,12 @@ function formatGuidance(entry, route) {
   const anchor = table?.id ? ' id="' + escapeText(table.id) + '"' : "";
   const comparison = table ? '<div class="funding-table"' + anchor + ' role="region" tabindex="0" aria-label="' + escapeText(table.caption) + '"><table><caption>' +
     escapeText(table.caption) + '</caption><thead><tr>' + table.columns.map(label => '<th scope="col">' + escapeText(label) + '</th>').join('') +
-    '</tr></thead><tbody>' + table.rows.map(row => '<tr><th scope="row">' + escapeText(row[0]) + '</th>' +
+    '</tr></thead><tbody>' + table.rows.map((row, i) => '<tr><th scope="row">' + escapeText(row[0]) + (table.rowLinks?.[i] ? formatLinks(table.rowLinks[i]) : '') + '</th>' +
       row.slice(1).map(text => '<td>' + escapeText(text) + '</td>').join('') + '</tr>').join('') + '</tbody></table></div>' : '';
   const steps = entry.steps ? '<ol>' + entry.steps.map(text => '<li>' + escapeText(text) + '</li>').join('') + '</ol>' : '';
+  const figures = (entry.figures || []).map(([src, caption, height]) =>
+    '<figure><img loading="lazy" width="600" height="' + Number(height) + '" style="width:100%;max-width:600px;height:auto" src="' +
+    escapeText(src) + '" alt="' + escapeText(caption) + '"><figcaption>' + escapeText(caption) + '</figcaption></figure>').join("");
   const choices = (entry.choices || []).map(([label, explanation]) =>
     '<details><summary>' + escapeText(label) + '</summary><p>' + escapeText(explanation) + '</p></details>').join('');
   const topic = entry.topic;
@@ -53,7 +56,7 @@ function formatGuidance(entry, route) {
     '<li><a href="/contact" data-whatsapp-dialog-open aria-haspopup="dialog" aria-controls="eligibility-whatsapp-dialog">Discută pe WhatsApp</a></li></ul></section>' : '';
   return '<section class="funding-guidance" id="repere-solicitant" aria-labelledby="repere-solicitant-titlu"><h2 id="repere-solicitant-titlu">' +
     escapeText(entry.question) + '</h2><p>' + escapeText(entry.answer) + '</p>' + reference + decision +
-    (entry.example ? '<p>' + escapeText(entry.example) + '</p>' : '') + steps + comparison + choices + (related.length ? formatLinks(related) : '') + details + services + '</section>';
+    (entry.example ? '<p>' + escapeText(entry.example) + '</p>' : '') + steps + figures + comparison + choices + (related.length ? formatLinks(related) : '') + details + services + '</section>';
 }
 
 function countyDirectory(eol) {

@@ -48,8 +48,12 @@ const CONTENT_TYPES = new Set(["Article", "BlogPosting", "NewsArticle", "Service
 const PROGRAMS = loadProgramConfig().programs;
 const { isOfficialUrl } = require("./generate-status-governance-docs");
 const fundingRoutes = new Set(sitemapRoutes(ROOT, "sitemap-programs.xml"));
-// These local and transport authorities publish the documents linked in the decision examples.
+// Exact links for local authorities and the specific legislative texts reviewed for the funding pages.
 const localEvidence = new Set([
+  "https://www.ilegis.ro/oficiale/index/act/317153",
+  "https://tinutulbarsei.ro/2026/10/26/prelungire-apeluri-de-selectie-investitii-publice-in-tinutul-barsei-si-investitii-in-sanatate-in-tinutul-barsei/",
+  "https://www.legistm.ro/legislatie/acte-normative/10-ORDIN-1649-07-12-2026",
+  "https://www.legistm.ro/legislatie/acte-normative/9-HOTARARE-1034-10-12-2026",
   "https://tinutulbarsei.ro/noutati/",
   "https://tinutulbarsei.ro/wp-content/uploads/2025/07/SDL-2023-2027-GAL-Tinutul-Barsei-3.pdf",
   "https://mtransporturi.maps.arcgis.com/apps/webappviewer/index.html?id=af599b237eb1476e8f20b6620b553d99",
@@ -181,7 +185,7 @@ function synchronizedGraph(html, route, hints) {
   const factualProgram = programForRoute(route, PROGRAMS);
   const sources = [...(hints?.citation || [])];
   if (fundingRoutes.has(route)) {
-    // Cite only official documents also linked in the visible applicant guidance.
+    // Limit references to official documents and reviewed sources linked in the visible guidance.
     const seen = new Set(sources.map(source => source.url));
     $("#repere-solicitant a[href^='https://']").each((_, link) => {
       const url = $(link).attr("href");
