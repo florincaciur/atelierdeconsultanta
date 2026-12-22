@@ -59,6 +59,16 @@ function formatGuidance(entry, route) {
     (entry.example ? '<p>' + escapeText(entry.example) + '</p>' : '') + steps + figures + comparison + choices + (related.length ? formatLinks(related) : '') + details + services + '</section>';
 }
 
+// Normalize the display labels only. The AFIR identifier and underlying directory stay unchanged.
+function groupLabel(name) {
+  return name.replace(/Asociatia/gu, "Asociația").replace(/Actiune Locala/gu, "Acțiune Locală")
+    .replace("Ariesul Mare", "Arieșul Mare").replace("Pe Mures si pe Tarnave", "Pe Mureș și pe Târnave")
+    .replace("Tara Nasaudului", "Țara Năsăudului").replace("Ialomita Centrala Balaciu-Cazanesti", "Ialomița Centrală Balaciu-Căzănești")
+    .replace("Colinele Buzaului", "Colinele Buzăului").replace("Cricov-Provita", "Cricov-Provița")
+    .replace("Campia Blahnitei", "Câmpia Blahniței").replace("Dealurile Tarnavelor", "Dealurile Târnavelor")
+    .replace("Regiunea Vlasca", "Regiunea Vlașca");
+}
+
 function countyDirectory(eol) {
   const groups = require("../assets/teritorii-gal.json");
   const counties = new Map();
@@ -73,7 +83,7 @@ function countyDirectory(eol) {
   const byName = ([a], [b]) => a.localeCompare(b, "ro");
   const listing = [...counties].sort(byName).map(([county, rows]) => {
     const links = rows.sort(byName).map(([name, id]) =>
-      '<li><a href="https://gal.afir.ro/GalApel/Lista?g=' + encodeURIComponent(id) + '">' + escapeText(name) + '</a></li>'
+      '<li><a href="https://gal.afir.ro/GalApel/Lista?g=' + encodeURIComponent(id) + '">' + escapeText(groupLabel(name)) + '</a></li>'
     ).join("");
     return "<details><summary>" + escapeText(county) + " (" + rows.length + ")</summary><ul>" + links + "</ul></details>";
   }).join(eol);

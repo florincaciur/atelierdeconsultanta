@@ -47,8 +47,15 @@ assert($("main a").length < config.baseline.desktop.mainLinks, "numărul de link
 assert.equal($("#homepage-contact .homepage-flow-action").attr("href"), config.contact.primaryHref);
 assert.equal($("#homepage-contact .homepage-flow-action").attr("data-analytics-event"), "cta_click");
 assert.equal($("#homepage-contact .homepage-flow-action").attr("data-analytics-cta-view"), "true");
-assert.equal($("#homepage-contact a[href^='tel:']").length, 2);
-assert.equal($("#homepage-contact a[href^='mailto:']").length, 1);
+const directFallback = $("#homepage-contact [data-form-alert][hidden] .contact-alternative");
+assert.equal(directFallback.length, 1);
+for (const [prefix, count] of [["tel:", 2], ["mailto:", 1]]) {
+  const selector = `a[href^='${prefix}']`;
+  const visibleContacts = $("#homepage-contact").find(selector).not(".contact-alternative a");
+  assert.equal(visibleContacts.length, count);
+  assert.equal(directFallback.find(selector).length, 1);
+  assert.ok(visibleContacts.toArray().some(a => $(a).attr("href") === directFallback.find(selector).attr("href")));
+}
 assert.equal($("main > aside.long-form-toc").length, 0, "cuprinsul nu trebuie să rămână o secțiune separată în main");
 assert.equal($("[data-homepage-navbar-toc]").length, 0, "cuprinsul a fost eliminat din navigare");
 assert.equal($("link[data-homepage-decision-flow-style='p1_22']").length, 1);

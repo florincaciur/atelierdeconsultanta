@@ -190,8 +190,8 @@
   <script src="/assets/homepage-program-explorer.js?v=20260809-2" defer data-homepage-program-explorer-script="p1_08"></script>
 <link rel="stylesheet" href="/assets/homepage-decision-flow.css?v=20261203-1" data-homepage-decision-flow-style="p1_22">
   <script src="/assets/homepage-decision-flow.js?v=20261203-1" defer="" data-homepage-decision-flow-script="p1_22"></script>
-  <link rel="stylesheet" href="/assets/contact-triage.css?v=20260831-3" data-home-contact-style="">
-  <script src="/assets/contact-triage.js?v=20261216-1" defer="" data-home-contact-script=""></script>
+  <link rel="stylesheet" href="/assets/contact-triage.css?v=20261222-1" data-home-contact-style="">
+  <script src="/assets/contact-triage.js?v=20261222-1" defer="" data-home-contact-script=""></script>
 <style id="homepage-hero-critical-css">
 #hero.homepage-decision-hero {
   min-height: 0;
@@ -1107,7 +1107,7 @@
           <div class="priority-program-slide" role="group" aria-roledescription="slide" aria-label="4 din 20" data-priority-slide="" data-banner-id="dr26-afir-irigatii" data-program-id="dr26-afir-irigatii" data-program-family="afir" data-program-status="consultare_publica" data-status-label="Ghid consultativ AFIR" data-verified-at="2026-12-18" data-source-url="https://www.afir.ro/comunicare/utile/dezbatere-publica/" aria-hidden="true" inert="" style="--program-image:url('/assets/share/dr26-afir-irigatii.jpg')">
             <span class="priority-program-status"><span aria-hidden="true">◐</span><span>Ghid consultativ AFIR</span></span>
             <h3>DR-26 Irigații</h3>
-            <p>Ghidul consultativ propune 65% din cheltuielile eligibile, până la 500.000 € pe proiect. Calculează aportul fermei.</p>
+            <p>Ghidul consultativ propune 65% din cheltuielile eligibile, până la 500.000 € pe proiect. Calculează contribuția proprie a fermei.</p>
             <p class="priority-program-date">Verificat la <time datetime="2026-12-18">18 decembrie 2026</time>.</p>
             <a class="priority-program-link" href="/dr26-afir-irigatii" tabindex="-1" data-analytics-event="program_card_click" data-analytics-cta-id="priority_program_dr26-afir-irigatii" data-analytics-program-slug="dr26-afir-irigatii" data-analytics-program-family="afir" data-analytics-target="/dr26-afir-irigatii">Vezi condițiile</a>
             <div class="priority-program-art" aria-hidden="true" data-priority-art="dr26-afir-irigatii"><div class="hero-program-scene is-active"><svg viewBox="0 0 420 270" focusable="false"><ellipse class="pv-shadow" cx="213" cy="231" rx="142" ry="18"/><path class="pv-platform" d="m55 216 149-51 158 51-150 48Z"/><g class="pv-sun"><circle cx="334" cy="54" r="18"/><path d="M334 24v-8m0 76v-8m30-30h8m-76 0h8m9-21-6-6m48 48-6-6m0-42 6-6m-48 48 6-6"/></g><path class="pv-field-bed" d="m52 203 136-46 182 34-141 51Z"/><path class="pv-crops" d="m94 207 115-41m-74 51 115-43m-70 51 114-43m-67 51 107-44"/><path class="pv-building" d="M75 186V85h10v101zm0-101 127-30 135 30v10H75zm225 12-17 99h10l13-63 15 63h10l-23-99Z"/><path d="m97 82 48 10 54-34 46 34 58-13M134 95v20m94-20v20"/><g class="pv-wheels"><circle cx="287" cy="197" r="13"/><circle cx="327" cy="197" r="13"/><circle cx="287" cy="197" r="4"/><circle cx="327" cy="197" r="4"/></g><path class="pv-flow" style="stroke:#95e6ff" d="M87 176Q98 95 134 115q35-19 47 61m0 0q14-80 47-61 36-19 49 61m-143-61v76m94-76v76"/><path class="pv-accent" d="M124 111h20v7h-20zm94 0h20v7h-20Z"/></svg></div></div>
@@ -1300,7 +1300,7 @@
           <div class="contact-triage-heading">
             <span class="core-kicker">Solicitare inițială</span>
             <h2 id="contact-form-title">Spune-ne pe scurt ce vrei să realizezi</h2>
-            <p id="contact-form-intro">Pasul 1 cere patru răspunsuri operaționale și confirmarea citirii informării. Detaliile din pasul 2 sunt opționale.</p>
+            <p id="contact-form-intro">Spune-ne cine investește, în ce localitate și ce vrei să faci. Alege telefonul sau e-mailul pentru răspuns. Poți adăuga detalii la pasul următor.</p>
           </div>
 
           <form id="contact-triage-form" class="contact-form contact-triage" action="/api/contact-triage" method="post" accept-charset="UTF-8" data-analytics-form="contact_triage" data-analytics-form-version="short_v1" data-analytics-component="public_form" data-clarity-mask="true" data-legal-copy-state="approved" aria-describedby="contact-form-intro">
@@ -1329,6 +1329,7 @@
 
             <div class="contact-form-alert" data-form-alert="" role="alert" aria-live="assertive" tabindex="-1" hidden="">
               <p data-form-alert-message=""></p>
+              <p class="contact-alternative">Contact direct prin <a href="tel:+40769828338">telefon la 0769 828 338</a> sau prin <a href="mailto:atelier.consultanta@gmail.com">atelier.consultanta@gmail.com</a>.</p>
               <button class="btn btn-secondary" type="button" data-retry-submit="" hidden="">Încearcă din nou</button>
             </div>
 
@@ -1446,6 +1447,7 @@
                   <input id="privacy-notice-acknowledged" name="privacy_notice_acknowledged" type="checkbox" value="true" required="" aria-describedby="privacy-legal-copy-note privacy-notice-error">
                   <label class="consent-label" for="privacy-notice-acknowledged">Confirm că am citit informarea privind prelucrarea datelor din <a href="/politica-de-confidentialitate" target="_blank" rel="noopener">Politica de confidențialitate</a>. <span aria-hidden="true">*</span></label>
                   <p id="privacy-legal-copy-note" class="legal-copy-note" data-legal-copy-note="">Confirmarea privește procesarea solicitării și nu reprezintă acord pentru newsletter sau alte comunicări de marketing.</p>
+                  <p class="legal-copy-note">FormSubmit transmite solicitarea prin e-mail către FABER. Dacă preferi, poți folosi <a href="/contact#contact-direct">datele de contact direct</a>.</p>
                   <p id="privacy-notice-error" class="error-message" data-field-error-for="privacy-notice-acknowledged" aria-hidden="true" hidden=""></p>
                 </div>
               </div>

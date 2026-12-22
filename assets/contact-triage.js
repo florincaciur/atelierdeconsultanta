@@ -356,7 +356,7 @@
     if (isSubmitting || !validateStepOne()) return;
 
     setLoading(true);
-    if (window.FaberAnalytics) window.FaberAnalytics.track("form_submit_attempt", { step: "2" });
+    try { window.FaberAnalytics?.track?.("form_submit_attempt", { step: "2" }); } catch (_) {}
     clearAlert();
 
     try {
@@ -369,24 +369,25 @@
       var data = {};
       try { data = await response.json(); } catch (_) {}
 
-      if (!response.ok || data.success !== true) {
+      if (!response.ok || data.success !== true || !data.leadId) {
         throw new Error(data.message || "Solicitarea nu a putut fi trimisă.");
       }
 
-      if (window.FaberAnalytics && data.leadId) {
-        window.FaberAnalytics.formSubmitSuccess(form, { leadCorrelationId: data.leadId });
-      }
+      // A failure in the optional measurement layer must never invite a duplicate submission.
+      try {
+        window.FaberAnalytics?.formSubmitSuccess?.(form, { leadCorrelationId: data.leadId });
+      } catch (_) {}
       setLoading(false);
       form.hidden = true;
       success.hidden = false;
       success.focus({ preventScroll: true });
       success.scrollIntoView({ behavior: scrollBehavior(), block: "center" });
     } catch (error) {
-      if (window.FaberAnalytics) window.FaberAnalytics.track("form_submit_error", {
+      try { window.FaberAnalytics?.track?.("form_submit_error", {
         step: "2", error_type: response ? "server" : "network"
-      });
+      }); } catch (_) {}
       setLoading(false);
-      showAlert(error.message || "Solicitarea nu a putut fi trimisă. Valorile au fost păstrate; folosește butonul de reîncercare.", true);
+      showAlert((response && error.message ? error.message : "Nu am putut confirma trimiterea.") + " Datele completate au rămas în formular.", true);
     }
   }
 

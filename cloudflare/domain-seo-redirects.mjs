@@ -173,7 +173,7 @@ function responseBody(request, status, payload) {
 
   const successful = status >= 200 && status < 300;
   const title = successful ? "Solicitarea a fost trimisă" : "Solicitarea nu a fost trimisă";
-  const message = successful
+  const message = status >= 500 ? "Trimiterea nu a fost confirmată. Poți suna la <a href='tel:+40769828338'>0769 828 338</a> sau scrie la <a href='mailto:atelier.consultanta@gmail.com'>atelier.consultanta@gmail.com</a>." : successful
     ? "Următorul pas este citirea contextului și stabilirea informațiilor care mai trebuie verificate. Confirmarea nu reprezintă un verdict de eligibilitate și nu promite un termen de răspuns."
     : "Verifică răspunsurile obligatorii și completează o adresă de email sau un număr de telefon. Valorile nu sunt repetate în această pagină pentru a evita expunerea lor.";
   const errors = Array.isArray(payload.errors) && payload.errors.length
@@ -507,25 +507,37 @@ export async function handleContactTriageRequest(request, options = {}) {
   if (!forwardUrl) {
     return responseBody(request, 503, {
       success: false,
-      message: "Canalul de trimitere nu este configurat încă. Valorile au rămas în formular; încearcă din nou după configurare."
+      message: "Formularul este temporar indisponibil. Poți contacta direct echipa FABER."
     });
   }
   try {
     const parsed = new URL(forwardUrl);
     if (parsed.protocol !== "https:") throw new Error("forward_url_must_use_https");
     const forwardFetch = options.forwardFetch || fetch;
+    const data = contactForwardPayload(checked.payload, options.submittedAt || new Date());
+    const headers = { "content-type": "application/json", accept: "application/json" };
+    const isFormSubmit = parsed.hostname === "formsubmit.co" && parsed.pathname.startsWith("/ajax/");
+    if (isFormSubmit) {
+      // The relay needs the public form URL. Never pass a visitor-supplied Referer or query string.
+      headers.origin = `https://${CANONICAL_HOST}`;
+      headers.referer = headers.origin + CONTACT_PAGE;
+      data._url = headers.referer;
+      if (!checked.payload.email) delete data.email;
+    }
     const forwarded = await forwardFetch(parsed.toString(), {
-      method: "POST",
-      headers: { "content-type": "application/json", accept: "application/json" },
-      body: JSON.stringify(contactForwardPayload(checked.payload, options.submittedAt || new Date()))
+      method: "POST", headers, redirect: "error", signal: AbortSignal.timeout(15000),
+      body: JSON.stringify(data)
     });
     if (!forwarded.ok) throw new Error("forward_failed");
-    const leadId = checked.payload.lead_id || "generated-server-side";
-    return responseBody(request, 200, { success: true, leadId });
+    if (isFormSubmit) {
+      const result = await forwarded.json();
+      if (result?.success !== true && result?.success !== "true") throw new Error("not_accepted");
+    }
+    return responseBody(request, 200, { success: true, leadId: data.lead_id });
   } catch {
     return responseBody(request, 502, {
       success: false,
-      message: "Canalul de trimitere nu a confirmat solicitarea. Valorile au rămas în formular; încearcă din nou."
+      message: "Nu am primit confirmarea trimiterii. Verifică prin telefon sau e-mail înainte de a retrimite cererea."
     });
   }
 }

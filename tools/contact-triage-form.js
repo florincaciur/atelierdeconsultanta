@@ -4,6 +4,7 @@ const fs = require("fs");
 const path = require("path");
 const { isPublicationApproved, loadLegalIdentity } = require("./legal-identity-governance");
 
+const { canonicalContactIdentity } = require("./canonical-contact");
 const CONTACT_CONFIG_PATH = path.resolve(__dirname, "..", "config", "contact-triage.json");
 
 function escapeHtml(value) {
@@ -57,13 +58,14 @@ function programOptions(programs, aliasesByProgram = {}) {
 
 function renderContactTriageLayout(programs, aliasesByProgram = {}, { pagePath = "/contact" } = {}) {
   const privacy = approvedPrivacyNotice();
+  const contact = canonicalContactIdentity();
   return `
       <div class="contact-layout contact-triage-layout">
         <section class="contact-form-panel" aria-labelledby="contact-form-title">
           <div class="contact-triage-heading">
             <span class="core-kicker">${pagePath === '/' ? 'Solicitare inițială' : 'Triage inițial'}</span>
             <h2 id="contact-form-title">Spune-ne pe scurt ce vrei să realizezi</h2>
-            <p id="contact-form-intro">Pasul 1 cere patru răspunsuri operaționale și confirmarea citirii informării. Detaliile din pasul 2 sunt opționale.</p>
+            <p id="contact-form-intro">Spune-ne cine investește, în ce localitate și ce vrei să faci. Alege telefonul sau e-mailul pentru răspuns. Poți adăuga detalii la pasul următor.</p>
           </div>
 
           <form id="contact-triage-form" class="contact-form contact-triage" action="/api/contact-triage" method="post" accept-charset="UTF-8" data-analytics-form="contact_triage" data-analytics-form-version="short_v1" data-analytics-component="public_form" data-clarity-mask="true" data-legal-copy-state="${privacy.state}" aria-describedby="contact-form-intro">
@@ -92,6 +94,7 @@ function renderContactTriageLayout(programs, aliasesByProgram = {}, { pagePath =
 
             <div class="contact-form-alert" data-form-alert role="alert" aria-live="assertive" tabindex="-1" hidden>
               <p data-form-alert-message></p>
+              <p class="contact-alternative">Contact direct prin <a href="${escapeHtml(contact.phone.href)}">telefon la ${escapeHtml(contact.phone.display)}</a> sau prin <a href="${escapeHtml(contact.email.href)}">${escapeHtml(contact.email.display)}</a>.</p>
               <button class="btn btn-secondary" type="button" data-retry-submit hidden>Încearcă din nou</button>
             </div>
 
@@ -177,6 +180,7 @@ ${programOptions(programs, aliasesByProgram)}
                   <input id="privacy-notice-acknowledged" name="privacy_notice_acknowledged" type="checkbox" value="true" required aria-describedby="privacy-legal-copy-note privacy-notice-error">
                   <label class="consent-label" for="privacy-notice-acknowledged">${privacy.labelHtml} <span aria-hidden="true">*</span></label>
                   <p id="privacy-legal-copy-note" class="legal-copy-note" data-legal-copy-note>${escapeHtml(privacy.note)}</p>
+                  <p class="legal-copy-note">FormSubmit transmite solicitarea prin e-mail către FABER. Dacă preferi, poți folosi <a href="/contact#contact-direct">datele de contact direct</a>.</p>
                   <p id="privacy-notice-error" class="error-message" data-field-error-for="privacy-notice-acknowledged" aria-hidden="true" hidden></p>
                 </div>
               </div>

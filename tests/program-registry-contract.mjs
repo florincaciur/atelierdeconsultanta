@@ -139,7 +139,7 @@ assert.equal(dr12Calendar.find('time[datetime="2026-11-11T00:00:00+02:00"]').len
 assert.equal(dr12Calendar.find('time[datetime="2026-11-24T00:41:18+02:00"]').length, 1);
 assert.equal(calendar('[data-calendar-program="e-drive"] time[datetime="2026-11-18"]').length, 1, "Consultarea e-DRIVE trebuie afișată separat de depunere");
 const verification = JSON.parse(fs.readFileSync(path.join(ROOT, 'reports/funding-review-2026-11-10/official-sources.json'), 'utf8'));
-const additional = JSON.parse(fs.readFileSync(path.join(ROOT, 'reports/funding-review-2026-12-16/official-sources.json'), 'utf8'));
+const additional = JSON.parse(fs.readFileSync(path.join(ROOT, 'reports/funding-review-2026-12-22/official-sources.json'), 'utf8'));
 assert.deepEqual(new Set([...verification.records, ...additional.records].map(record => record.id)), new Set(calendarPrograms.map(program => program.id)), "Fiecare program public trebuie să aibă fișă de verificare");
 for (const record of additional.records) {
   const program = calendarPrograms.find(p => p.id === record.id);

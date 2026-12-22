@@ -155,6 +155,17 @@
   padding: 12px 14px;
 }
 
+.contact-form-alert .contact-alternative a {
+  display: inline-block;
+  max-width: 100%;
+  min-height: 44px;
+  padding-block: 10px;
+  color: inherit;
+  font-weight: 700;
+  text-decoration: underline;
+  overflow-wrap: anywhere;
+}
+
 .contact-form-alert p {
   margin: 0;
 }

@@ -149,7 +149,29 @@ async function verifyServerContract() {
   assert.equal(validResponse.status, 200);
   assert.deepEqual(await validResponse.json(), { success: true, leadId: "test-lead-001" });
   assert.equal(forwarded.length, 1);
-  assert.equal(forwarded[0].body.email, "—");
+  assert.equal(forwarded[0].body.email, undefined);
+  assert.equal(forwarded[0].options.redirect, "error");
+  assert.equal(forwarded[0].options.headers.referer, "https://atelierdeconsultanta.ro/contact");
+  assert.equal(forwarded[0].body._url, forwarded[0].options.headers.referer);
+  for (const body of ['{"success":"false"}', '{"success":false}', '{}', '<html>Blocked</html>']) {
+    const rejected = await handleRequest(requestFor(basePayload()), null, {
+      CONTACT_FORM_FORWARD_URL: "https://formsubmit.co/ajax/approved-destination",
+      forwardFetch: async () => new Response(body, { status: 200 }), now: NOW
+    });
+    assert.equal(rejected.status, 502);
+    assert.equal((await rejected.json()).success, false);
+  }
+  let forwardedId;
+  const accepted = await handleRequest(requestFor(basePayload({ lead_id: "" })), null, {
+    CONTACT_FORM_FORWARD_URL: "https://formsubmit.co/ajax/approved-destination",
+    forwardFetch: async (_, init) => {
+      forwardedId = JSON.parse(init.body).lead_id;
+      return Response.json({ success: "true" });
+    }, now: NOW
+  });
+  assert.equal(accepted.status, 200);
+  assert.ok(forwardedId);
+  assert.equal((await accepted.json()).leadId, forwardedId);
   assert.equal(forwarded[0].body.phone, "0769828338");
   assert.equal(forwarded[0].body.privacy_notice_version, "approved_2026-11-09");
   assert.equal(forwarded[0].body.utm_source, "chatgpt.com", "raw ChatGPT UTM must be preserved in CRM payload");
@@ -201,7 +223,7 @@ async function verifyServerContract() {
     async () => new Response(null, { status: 500 }),
     {
       CONTACT_FORM_FORWARD_URL: "https://formsubmit.co/ajax/approved-destination",
-      forwardFetch: async () => new Response("{}", { status: 200 }),
+      forwardFetch: async () => Response.json({ success: true }),
       now: NOW,
       submittedAt: new Date(NOW)
     }
