@@ -15,7 +15,7 @@
     "active": true,
     "programStatus": "apel_deschis",
     "statusLabel": "Apelul 2 deschis · termen 2 februarie 2027, ora 12.00",
-    "verifiedAt": "2026-12-14",
+    "verifiedAt": "2026-12-22",
     "sourceName": "ADR Centru",
     "sourceUrl": "https://www.regiocentru.ro/actiuni/2-2-intreprinderi-digitale-pentru-o-economie-avansata-apel-2/",
     "sourceVersion": "Ghidul solicitantului, versiunea 2, cu Corrigendum 1 publicat de ADR Centru la 25.11.2026",
@@ -68,7 +68,7 @@
     "active": true,
     "programStatus": "ghid_aprobat_nedeschis",
     "statusLabel": "Ghid publicat · preselecția băncilor",
-    "verifiedAt": "2026-12-16",
+    "verifiedAt": "2026-12-22",
     "sourceName": "Banca de Investiții și Dezvoltare (BID)",
     "sourceUrl": "https://www.bidromania.eu/produse/garantii/diaspora-investeste-acasa",
     "sourceVersion": "Ghidul BID din 11 decembrie 2026 și anunțul de preselecție a băncilor partenere",
@@ -100,39 +100,52 @@
     "sourceOfTruth": "config/seo-programs.json#programs"
   },
   {
-    "id": "slide-hg-486-2026-industria-prelucratoare",
-    "programId": "hg-486-2026-industria-prelucratoare",
-    "title": "HG 486/2026 – industria prelucrătoare",
-    "tag": "Depunere până la 21 decembrie 2026",
-    "description": "HG 486/2026 pentru industria prelucrătoare. Vezi Revizia 2, anexa CAEN și termenele din 21 decembrie 2026. Cereri până la 17.00 și documente până la 18.00.",
-    "ctaText": "Detalii program",
-    "ctaLink": "/hg-486-2026-industria-prelucratoare",
-    "icon": "ph-factory",
-    "image": "/assets/share/hg-486-2026-industria-prelucratoare.jpg",
-    "pageTitle": null,
+    "id": "slide-e-move",
+    "programId": "e-move-ro",
+    "title": "Programul e-MOVE RO",
+    "tag": "Submăsura 3 deschisă · termen 15 ianuarie 2027, ora 23.59",
+    "description": "e-MOVE RO, Submăsura 3. Ce dovadă poți depune fără ATR, ce document trebuie la contractare și cum verifici termenul din 15 ianuarie 2027 în MySMIS.",
+    "ctaText": "Detalii e-MOVE →",
+    "ctaLink": "/e-move",
+    "icon": "ph-battery-charging",
+    "image": "/assets/hero/hero-solar.webp",
+    "pageTitle": "e-MOVE RO – Submăsura 3 pentru stații publice de încărcare",
     "order": 3,
     "estimate": null,
     "active": true,
     "programStatus": "apel_deschis",
-    "statusLabel": "Depunere până la 21 decembrie 2026",
-    "verifiedAt": "2026-12-18",
-    "sourceName": "Ministerul Finanțelor",
-    "sourceUrl": "https://mfinante.gov.ro/domenii/ajutor-de-stat/anunturi-ajutor-de-stat",
-    "sourceVersion": "HG nr. 486/2026, articolele 7, 11, 15–17 și anexele 1, 3 și 4, cu modificarea din HG nr. 992/2026",
-    "applicationStart": "2026-10-15",
-    "applicationEnd": "2026-12-21",
-    "applicationEndAt": "2026-12-21T17:00:00+02:00",
+    "statusLabel": "Submăsura 3 deschisă · termen 15 ianuarie 2027, ora 23.59",
+    "verifiedAt": "2026-12-22",
+    "sourceName": "Ministerul Transporturilor și Infrastructurii",
+    "sourceUrl": "https://fonduri.mt.ro/documente-si-publicatii/finantari-fm/scheme-de-ajutor-de-stat/schema-de-ajutor-de-stat-5/apeluri-de-proiecte",
+    "sourceVersion": "OMTI nr. 1.218/27.11.2026 – lansarea și calendarul apelului e-MOVE RO, Submăsura 3",
+    "applicationStart": "2026-12-02",
+    "applicationEnd": "2027-01-15",
+    "applicationStartAt": "2026-12-02T08:00:00+02:00",
+    "applicationEndAt": "2027-01-15T23:59:00+02:00",
     "grantSummary": {
       "minimum": null,
-      "maximum": null,
+      "maximum": {
+        "amount": 25000000,
+        "currency": "EUR",
+        "unit": "beneficiar"
+      },
       "budget": {
-        "amount": 759000000,
-        "currency": "RON"
+        "amount": 77000000,
+        "currency": "EUR"
       }
     },
-    "cofinancingSummary": null,
-    "fundingSummary": "Finanțare conform sursei oficiale: buget 759.000.000 RON",
-    "officialGuideKey": "hg-486-2026-industria-prelucratoare",
+    "cofinancingSummary": {
+      "intensity": [
+        {
+          "rate": 100,
+          "scope": "maximum din cheltuielile eligibile, prin ofertare concurențială"
+        }
+      ],
+      "ownContribution": "Beneficiarul acoperă diferența dintre grant și costul total, inclusiv TVA și celelalte cheltuieli neeligibile."
+    },
+    "fundingSummary": "Finanțare conform sursei oficiale: 25.000.000 EUR/beneficiar; buget 77.000.000 EUR; intensitate 100% (maximum din cheltuielile eligibile, prin ofertare concurențială); Beneficiarul acoperă diferența dintre grant și costul total, inclusiv TVA și celelalte cheltuieli neeligibile.",
+    "officialGuideKey": "emove",
     "sourceOfTruth": "config/seo-programs.json#programs"
   },
   {
@@ -195,7 +208,7 @@
     "active": true,
     "programStatus": "ghid_aprobat_nedeschis",
     "statusLabel": "Schemă aprobată",
-    "verifiedAt": "2026-12-14",
+    "verifiedAt": "2026-12-22",
     "sourceName": "Banca de Investiții și Dezvoltare",
     "sourceUrl": "https://www.bidromania.eu/produse/credite/fondul-de-participare-regional",
     "sourceVersion": "Schema Investiții productive pentru IMM-uri finanțate prin Instrumente Financiare din 18.02.2026, art. 12, 18 și anexa 1",
@@ -333,52 +346,48 @@
     "sourceOfTruth": "config/seo-programs.json#programs"
   },
   {
-    "id": "slide-e-move",
-    "programId": "e-move-ro",
-    "title": "Programul e-MOVE RO",
-    "tag": "Submăsura 3 deschisă · termen 15 ianuarie 2027, ora 23.59",
-    "description": "e-MOVE RO, Submăsura 3. Ce dovadă poți depune fără ATR, ce document trebuie la contractare și cum verifici termenul din 15 ianuarie 2027 în MySMIS.",
-    "ctaText": "Detalii e-MOVE →",
-    "ctaLink": "/e-move",
-    "icon": "ph-battery-charging",
-    "image": "/assets/hero/hero-solar.webp",
-    "pageTitle": "e-MOVE RO – Submăsura 3 pentru stații publice de încărcare",
+    "id": "slide-sme-eco-tech",
+    "programId": "sme-eco-tech",
+    "title": "Programul pentru consolidarea IMM-urilor prin acces îmbunătățit la finanțare – SME Eco-Tech",
+    "tag": "Înscrieri până la 30 decembrie 2026, ora 20:00",
+    "description": "Înscrieri SME Eco-Tech până la 30 decembrie 2026, ora 20.00. Calculează grantul de până la 267.240 lei, creditul minim și suma de acoperit din fonduri proprii.",
+    "ctaText": "Detalii program",
+    "ctaLink": "/sme-eco-tech",
+    "icon": "ph-leaf",
+    "image": "/assets/hero/hero-business.webp",
+    "pageTitle": null,
     "order": 9,
     "estimate": null,
     "active": true,
     "programStatus": "apel_deschis",
-    "statusLabel": "Submăsura 3 deschisă · termen 15 ianuarie 2027, ora 23.59",
-    "verifiedAt": "2026-12-14",
-    "sourceName": "Ministerul Transporturilor și Infrastructurii",
-    "sourceUrl": "https://fonduri.mt.ro/documente-si-publicatii/finantari-fm/scheme-de-ajutor-de-stat/schema-de-ajutor-de-stat-5/apeluri-de-proiecte",
-    "sourceVersion": "OMTI nr. 1.218/27.11.2026 – lansarea și calendarul apelului e-MOVE RO, Submăsura 3",
-    "applicationStart": "2026-12-02",
-    "applicationEnd": "2027-01-15",
-    "applicationStartAt": "2026-12-02T08:00:00+02:00",
-    "applicationEndAt": "2027-01-15T23:59:00+02:00",
+    "statusLabel": "Înscrieri până la 30 decembrie 2026, ora 20:00",
+    "verifiedAt": "2026-11-29",
+    "sourceName": "Ministerul Economiei, Digitalizării, Antreprenoriatului și Turismului",
+    "sourceUrl": "https://economie.gov.ro/termenul-de-inscriere-in-cadrul-programului-sme-eco-tech-se-prelungeste-pana-la-30-decembrie-2026/",
+    "sourceVersion": "Comunicarea MEDAT din 22.09.2026 de prelungire a înscrierilor până la 30.12.2026, ora 20:00",
+    "applicationStart": "2026-05-26",
+    "applicationEnd": "2026-12-30",
+    "applicationEndAt": "2026-12-30T20:00:00+02:00",
     "grantSummary": {
       "minimum": null,
       "maximum": {
-        "amount": 25000000,
-        "currency": "EUR",
+        "amount": 267240,
+        "currency": "RON",
         "unit": "beneficiar"
       },
-      "budget": {
-        "amount": 77000000,
-        "currency": "EUR"
-      }
+      "budget": null
     },
     "cofinancingSummary": {
       "intensity": [
         {
-          "rate": 100,
-          "scope": "maximum din cheltuielile eligibile, prin ofertare concurențială"
+          "rate": 40,
+          "scope": "maximum din cheltuielile eligibile"
         }
       ],
-      "ownContribution": "Beneficiarul acoperă diferența dintre grant și costul total, inclusiv TVA și celelalte cheltuieli neeligibile."
+      "ownContribution": "Credit de minimum 60% din cheltuielile eligibile, de cel puțin 400.860 lei, contractat de la o bancă parteneră. Cheltuielile neeligibile se bugetează separat."
     },
-    "fundingSummary": "Finanțare conform sursei oficiale: 25.000.000 EUR/beneficiar; buget 77.000.000 EUR; intensitate 100% (maximum din cheltuielile eligibile, prin ofertare concurențială); Beneficiarul acoperă diferența dintre grant și costul total, inclusiv TVA și celelalte cheltuieli neeligibile.",
-    "officialGuideKey": "emove",
+    "fundingSummary": "Finanțare conform sursei oficiale: 267.240 RON/beneficiar; intensitate 40% (maximum din cheltuielile eligibile); Credit de minimum 60% din cheltuielile eligibile, de cel puțin 400.860 lei, contractat de la o bancă parteneră. Cheltuielile neeligibile se bugetează separat.",
+    "officialGuideKey": "sme-eco-tech-termen",
     "sourceOfTruth": "config/seo-programs.json#programs"
   },
   {
@@ -431,51 +440,6 @@
     "sourceOfTruth": "config/seo-programs.json#programs"
   },
   {
-    "id": "slide-sme-eco-tech",
-    "programId": "sme-eco-tech",
-    "title": "Programul pentru consolidarea IMM-urilor prin acces îmbunătățit la finanțare – SME Eco-Tech",
-    "tag": "Înscrieri până la 30 decembrie 2026, ora 20:00",
-    "description": "Înscrieri SME Eco-Tech până la 30 decembrie 2026, ora 20.00. Calculează grantul de până la 267.240 lei, creditul minim și suma de acoperit din fonduri proprii.",
-    "ctaText": "Detalii program",
-    "ctaLink": "/sme-eco-tech",
-    "icon": "ph-leaf",
-    "image": "/assets/hero/hero-business.webp",
-    "pageTitle": null,
-    "order": 11,
-    "estimate": null,
-    "active": true,
-    "programStatus": "apel_deschis",
-    "statusLabel": "Înscrieri până la 30 decembrie 2026, ora 20:00",
-    "verifiedAt": "2026-11-29",
-    "sourceName": "Ministerul Economiei, Digitalizării, Antreprenoriatului și Turismului",
-    "sourceUrl": "https://economie.gov.ro/termenul-de-inscriere-in-cadrul-programului-sme-eco-tech-se-prelungeste-pana-la-30-decembrie-2026/",
-    "sourceVersion": "Comunicarea MEDAT din 22.09.2026 de prelungire a înscrierilor până la 30.12.2026, ora 20:00",
-    "applicationStart": "2026-05-26",
-    "applicationEnd": "2026-12-30",
-    "applicationEndAt": "2026-12-30T20:00:00+02:00",
-    "grantSummary": {
-      "minimum": null,
-      "maximum": {
-        "amount": 267240,
-        "currency": "RON",
-        "unit": "beneficiar"
-      },
-      "budget": null
-    },
-    "cofinancingSummary": {
-      "intensity": [
-        {
-          "rate": 40,
-          "scope": "maximum din cheltuielile eligibile"
-        }
-      ],
-      "ownContribution": "Credit de minimum 60% din cheltuielile eligibile, de cel puțin 400.860 lei, contractat de la o bancă parteneră. Cheltuielile neeligibile se bugetează separat."
-    },
-    "fundingSummary": "Finanțare conform sursei oficiale: 267.240 RON/beneficiar; intensitate 40% (maximum din cheltuielile eligibile); Credit de minimum 60% din cheltuielile eligibile, de cel puțin 400.860 lei, contractat de la o bancă parteneră. Cheltuielile neeligibile se bugetează separat.",
-    "officialGuideKey": "sme-eco-tech-termen",
-    "sourceOfTruth": "config/seo-programs.json#programs"
-  },
-  {
     "id": "slide-micro-apel-2",
     "programId": "modernizare-microintreprinderi-ne-2",
     "title": "Investiții pentru modernizarea microîntreprinderilor – Apel 2",
@@ -486,7 +450,7 @@
     "icon": "ph-buildings",
     "image": "/assets/hero/hero-local.webp",
     "pageTitle": null,
-    "order": 12,
+    "order": 11,
     "estimate": null,
     "active": true,
     "programStatus": "apel_inchis",
@@ -537,7 +501,7 @@
     "icon": "ph-solar-panel",
     "image": "/assets/hero/hero-solar.webp",
     "pageTitle": "PC1 Autoconsum 2026 – panouri fotovoltaice cu stocare pentru entități publice",
-    "order": 13,
+    "order": 12,
     "estimate": null,
     "active": true,
     "programStatus": "apel_inchis",
@@ -585,7 +549,7 @@
     "icon": "ph-battery-high",
     "image": "/assets/hero/hero-solar.webp",
     "pageTitle": null,
-    "order": 14,
+    "order": 13,
     "estimate": null,
     "active": true,
     "programStatus": "apel_inchis",
@@ -634,7 +598,7 @@
     "icon": "ph-battery-charging",
     "image": "/assets/hero/hero-solar.webp",
     "pageTitle": null,
-    "order": 15,
+    "order": 14,
     "estimate": null,
     "active": true,
     "programStatus": "apel_inchis",
@@ -682,7 +646,7 @@
     "icon": "ph-duotone ph-circuitry",
     "image": "/assets/hero/hero-digital.webp",
     "pageTitle": null,
-    "order": 16,
+    "order": 15,
     "estimate": null,
     "active": true,
     "programStatus": "apel_inchis",
@@ -744,7 +708,7 @@
     "icon": "ph-flower-lotus",
     "image": "/assets/hero/hero-agriculture.webp",
     "pageTitle": "DR 18 AFIR 2026 – investiții în floricultură, plante medicinale și aromatice",
-    "order": 17,
+    "order": 16,
     "estimate": null,
     "active": true,
     "programStatus": "apel_inchis",
@@ -797,7 +761,7 @@
     "icon": "ph-sun",
     "image": "/assets/hero/hero-solar.webp",
     "pageTitle": null,
-    "order": 18,
+    "order": 17,
     "estimate": null,
     "active": true,
     "programStatus": "apel_inchis",
@@ -831,6 +795,42 @@
     },
     "fundingSummary": "Valori istorice conform sursei oficiale: 20.000.000 EUR/beneficiar; buget 265.000.000 EUR; intensitate 100% (costuri eligibile în limitele costului unitar); Diferențele peste costurile unitare și cheltuielile neeligibile.",
     "officialGuideKey": "afir-energy-selection-2026",
+    "sourceOfTruth": "config/seo-programs.json#programs"
+  },
+  {
+    "id": "slide-hg-486-2026-industria-prelucratoare",
+    "programId": "hg-486-2026-industria-prelucratoare",
+    "title": "HG 486/2026 – industria prelucrătoare",
+    "tag": "Prima sesiune închisă · 21 decembrie 2026",
+    "description": "Prima sesiune HG 486/2026 s-a încheiat la 21 decembrie. Verifică înregistrarea cererii și anexelor în Big Project 486, Revizia 2 și pragul de 50 milioane lei.",
+    "ctaText": "Detalii program",
+    "ctaLink": "/hg-486-2026-industria-prelucratoare",
+    "icon": "ph-factory",
+    "image": "/assets/share/hg-486-2026-industria-prelucratoare.jpg",
+    "pageTitle": null,
+    "order": 18,
+    "estimate": null,
+    "active": true,
+    "programStatus": "apel_inchis",
+    "statusLabel": "Prima sesiune închisă · 21 decembrie 2026",
+    "verifiedAt": "2026-12-22",
+    "sourceName": "Ministerul Finanțelor",
+    "sourceUrl": "https://mfinante.gov.ro/domenii/ajutor-de-stat/anunturi-ajutor-de-stat",
+    "sourceVersion": "HG nr. 486/2026, articolele 7, 11, 15–17 și anexele 1, 3 și 4, cu modificarea din HG nr. 992/2026",
+    "applicationStart": "2026-10-15",
+    "applicationEnd": "2026-12-21",
+    "applicationEndAt": "2026-12-21T17:00:00+02:00",
+    "grantSummary": {
+      "minimum": null,
+      "maximum": null,
+      "budget": {
+        "amount": 759000000,
+        "currency": "RON"
+      }
+    },
+    "cofinancingSummary": null,
+    "fundingSummary": "Valori istorice conform sursei oficiale: buget 759.000.000 RON",
+    "officialGuideKey": "hg-486-2026-industria-prelucratoare",
     "sourceOfTruth": "config/seo-programs.json#programs"
   },
   {

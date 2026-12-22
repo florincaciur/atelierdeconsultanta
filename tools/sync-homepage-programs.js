@@ -202,6 +202,9 @@ function synchronizeAssets(source) {
   // may move head assets, but they must not change indentation or require a
   // second synchronization pass.
   const insertion = `  ${CSS_LINK}\n  ${JS_LINK}\n`;
+  // The decision flow owns the slot immediately before the hero's critical CSS.
+  const decisionStyle = /^[ \t]*<link\b[^>]*data-homepage-decision-flow-style=/im;
+  if (decisionStyle.test(output)) return output.replace(decisionStyle, insertion + "$&");
   if (/<script\b[^>]*src=["']\/assets\/lead-attribution\.js[^>]*>/i.test(output)) {
     return output.replace(/^[ \t]*(<script\b[^>]*src=["']\/assets\/lead-attribution\.js[^>]*>)/im, `${insertion}  $1`);
   }

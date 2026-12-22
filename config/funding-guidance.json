@@ -62,7 +62,7 @@
     },
     "decision": [
       "Care sunt termenul și codul MySMIS pentru e-MOVE RO?",
-      "Pentru Submăsura 3, Ordinul MTI nr. 1.218/2026 stabilește termenul de 15 ianuarie 2027, ora 23.59. Caută în MySMIS codul PFM/1247/PFM_P9/NA/P9_OS3/FM_9.3. Ghidul inițial cerea transmiterea documentației înaintea lansării din 2 decembrie. Textul modificat al schemei nu mai conține această limită. Dacă în MySMIS apare cerința inițială, cere o clarificare scrisă de la MTI înainte să trimiți proiectul."
+      "Pentru Submăsura 3, calendarul anexat Ordinului MTI nr. 1.218/2026 indică perioada 2 decembrie 2026 – 15 ianuarie 2027. Verifică ora de închidere în MySMIS la codul PFM/1247/PFM_P9/NA/P9_OS3/FM_9.3. Ghidul inițial cerea transmiterea documentației de racordare înainte de lansare. Ordinul nr. 1.244/2026 permite prezentarea dovezii la depunerea cererii, iar documentul tehnic este obligatoriu la contractare. Dacă formularul păstrează condiția inițială, cere MTI o clarificare scrisă înainte de depunere."
     ],
     "quick": [
       [
@@ -375,7 +375,7 @@
   },
   "/start-up-nation-2026": {
     "question": "Ce face firma după absolvirea cursului Start-Up Nation?",
-    "answer": "Anul 2026 din adresa paginii indică perioada de desfășurare. Procedura este cea a ediției 2024, ediția a IV-a. Înscrierea persoanelor fizice la a doua sesiune de cursuri continuă până la 30 decembrie 2026, ora 20.00, în limita locurilor disponibile. Prima sesiune pentru cererile firmelor este închisă.",
+    "answer": "După absolvire, verifică în MINIMIS condițiile pentru firma nouă și perioada de depunere aferentă pilonului tău. Prima sesiune pentru firme s-a încheiat. Termenul de 30 decembrie 2026, ora 20.00, privește doar înscrierea persoanelor fizice la cursuri, în limita locurilor disponibile. Programul derulat în 2026 este ediția a IV-a, Start-Up Nation 2024.",
     "links": [
       [
         "Persoană fizică – locuri la cursuri în MINIMIS",
@@ -418,8 +418,9 @@
         "https://economie.gov.ro/start-up-nation-doua-placute-informative-obligatorii-la-fiecare-proiect-finantat-macheta-oficiala-este-disponibila-pentru-beneficiari/"
       ],
       [
-        "Machetele pe agenții teritoriale – copie PDF publicată de StartupCafe",
-        "https://startupcafe.ro/wp-content/uploads/2026/12/Start-Up-Nation-placute-editia-a-4a.pdf"
+        "Ministerul Economiei · machetele A3 pentru Ploiești, Constanța și Brașov (PDF)",
+        "https://economie.gov.ro/wp-content/uploads/2026/12/Start-Up-Nation-placute-editia-a-4a.pdf",
+        "startup_machete_medat"
       ],
       [
         "MINIMIS – situația persoanelor juridice înscrise în ediția 2024",
@@ -482,12 +483,12 @@
         ],
         [
           "Beneficiarul după semnare",
-          "Termenele din contract pentru investiție și menținerea locurilor de muncă"
+          "Verifică termenele investiției, menținerea locurilor de muncă și afișarea celor două plăcuțe A3."
         ]
       ]
     },
-    "decisionSource": "https://minimis.imm.gov.ro/sn2024/transparenta_cursanti",
-    "example": "După contractare, folosește modelul pentru agenția teritorială indicată în dosar. Pregătește două plăcuțe A3. Una se amplasează în interior, într-un loc vizibil vizitatorilor, iar cealaltă la exterior, pe fațadă sau lângă intrare. Păstrează factura și fotografiile cu amplasarea."
+    "decisionSource": "https://minimis.imm.gov.ro/sn2024/transparenta_persoane_juridice",
+    "example": "După semnarea contractului, alege macheta agenției teritoriale din dosar. Cele două plăcuțe A3 sunt obligatorii. Montează una în interior, la vedere, și una pe fațadă sau lângă intrare. Păstrează-le trei ani de la data plății. Ministerul indică o cheltuială eligibilă de 10–500 de lei pentru cele două plăcuțe."
   },
   "/e-drive": {
     "question": "Ce finanțare e-DRIVE se aplică unei firme de transport de pasageri?",
@@ -637,7 +638,7 @@
   },
   "/calendar-fonduri-europene": {
     "question": "Ce termene urmează pentru proiecte, cursuri și consultări?",
-    "answer": "La 21 decembrie 2026, perioada de depunere pentru Centru 1.4.3 s-a încheiat. Verifică în MySMIS recipisa și eventualele clarificări pentru teritoriul ales. La e-MOVE, Submăsura 3 a început la 14 decembrie. Pentru PAP 2.2.1, aceeași dată a fost termenul pentru observații la proiectul de ghid.",
+    "answer": "Prima sesiune HG 486/2026 s-a încheiat la 21 decembrie. La e-MOVE RO, Submăsura 3, perioada de depunere este 2 decembrie 2026 – 15 ianuarie 2027. Pentru Start-Up Nation, termenul din 30 decembrie se aplică înscrierii la cursuri. La Centru 1.4.3 depunerea s-a încheiat. Pentru PAP 2.2.1, data de 14 decembrie a fost termenul pentru observații la proiectul de ghid.",
     "links": [
       [
         "ADR Centru · termenul ITI",
@@ -725,7 +726,7 @@
         [
           "21 decembrie 2026",
           "HG 486/2026",
-          "Cererea de acord până la 17.00, documentele justificative până la 18.00 inclusiv"
+          "Prima sesiune închisă. Cereri până la 17.00 și documente justificative până la 18.00 inclusiv."
         ],
         [
           "30 decembrie, 20.00",
@@ -751,8 +752,8 @@
     },
     "choices": [
       [
-        "HG 486/2026 · înregistrarea cererilor",
-        "Pentru cererea de acord, termenul este 21 decembrie 2026, ora 17.00 inclusiv. Documentele justificative se încarcă în aceeași zi până la ora 18.00 inclusiv. Bugetul primei sesiuni este de 759 milioane lei."
+        "HG 486/2026 · după depunere",
+        "La 21 decembrie 2026, termenul pentru cerere a fost ora 17.00, iar pentru documentele justificative ora 18.00, inclusiv. Compară orele cu cele din confirmările primite pentru fiecare operațiune."
       ],
       [
         "Sesiuni încheiate",
@@ -1528,6 +1529,11 @@
         "diaspora_aport_hg"
       ],
       [
+        "BID · invitația din 27 noiembrie pentru preselecția instituțiilor financiare",
+        "https://www.bidromania.eu/transparenta/anunturi",
+        "diaspora_selectie_banci"
+      ],
+      [
         "Cum verifică FABER dosarul",
         "/metodologie-verificare-eligibilitate"
       ]
@@ -1549,12 +1555,12 @@
     },
     "decision": [
       "Când pot depune cererea la bancă?",
-      "BID a anunțat 31 martie 2027 pentru participarea instituțiilor de credit. Firma depune dosarul la banca parteneră după ce aceasta confirmă că primește cereri. Solicită lista actelor pentru a dovedi cel puțin 12 luni de domiciliu sau reședință în străinătate din ultimele 18 luni înainte de cererea de credit."
+      "Termenul de 31 martie 2027 privește participarea instituțiilor financiare la program. BID va publica lista băncilor partenere după finalizarea pregătirilor. Înainte de a depune dosarul, confirmă cu banca data de la care primește solicitări și actele acceptate pentru cele 12 luni de domiciliu sau reședință în străinătate din ultimele 18 luni."
     ],
     "quick": [
       [
-        "Ghidul BID (PDF)",
-        "https://www.bidromania.eu/sites/default/files/2026-12/GHID%20PROGRAM%20DIASPORA%2011.12.2026.pdf",
+        "Condițiile și ghidul BID",
+        "https://www.bidromania.eu/produse/garantii/diaspora-investeste-acasa",
         "diaspora_ghid"
       ],
       [
@@ -1570,7 +1576,7 @@
     ],
     "contactProgram": "diaspora-investeste-acasa",
     "offerLabel": "Cere un plan de investiții pentru creditul BID",
-    "answerSource": "https://www.legistm.ro/legislatie/acte-normative/9-HOTARARE-1034-10-12-2026",
+    "answerSource": "https://www.bidromania.eu/produse/garantii/diaspora-investeste-acasa",
     "table": {
       "id": "banca-diaspora",
       "caption": "Diaspora Investește Acasă. Exemple în care întreaga investiție constă în active corporale și necorporale",
@@ -1597,7 +1603,7 @@
         ]
       ]
     },
-    "decisionSource": "https://www.bidromania.eu/produse/garantii/diaspora-investeste-acasa"
+    "decisionSource": "https://www.bidromania.eu/transparenta/anunturi"
   },
   "/dr-12-afir-instalarea-tinerilor-fermieri": {
     "question": "Când aleg DR-30 pentru prima instalare și când aleg DR-12 pentru consolidare?",
@@ -5629,16 +5635,16 @@
       "Proiectare pentru capacități industriale": "Verificăm tema de proiectare și concordanța dintre deviz, lucrările pentru hală, utilități și integrarea liniei tehnologice."
     },
     "decision": [
-      "Până la ce oră se depun cererea și documentele pentru HG 486/2026?",
-      "Ministerul Finanțelor a prelungit sesiunea până la 21 decembrie 2026. Cererea de acord pentru finanțare se înregistrează până la ora 17.00 inclusiv. Documentele justificative se pot depune până la ora 18.00 inclusiv. Păstrează confirmarea fiecărei operațiuni. Pentru condițiile dosarului folosește Revizia 2 a Ghidului solicitantului, aprobată prin Ordinul MF nr. 1.649/2026 și publicată pe 16 decembrie. Revizia 1 a fost abrogată. Instrucțiunile de depunere online explică separat utilizarea aplicației Big Project 486."
+      "Mai pot depune o cerere pentru prima sesiune HG 486/2026?",
+      "Prima sesiune s-a închis la 21 decembrie 2026. Cererea de acord trebuia înregistrată până la ora 17.00 inclusiv. Ora 18.00 se aplica doar documentelor justificative. Pentru dosarele depuse, verifică Revizia 2 a Ghidului solicitantului, aprobată prin Ordinul MF nr. 1.649/2026. Ghidul Big Project 486 explică separat utilizarea aplicației. O sesiune viitoare necesită un nou anunț al Ministerului Finanțelor."
     ],
     "shareImage": "https://atelierdeconsultanta.ro/assets/share/hg-486-2026-industria-prelucratoare.jpg",
     "shareAlt": "HG 486/2026 pentru produse cu deficit comercial din industria prelucrătoare — FABER",
     "contactProgram": "hg-486-2026-industria-prelucratoare",
-    "offerLabel": "Verifică produsul și costurile eligibile pentru HG 486",
+    "offerLabel": "Verifică dosarul depus pentru HG 486",
     "quick": [
       [
-        "Cele două termene",
+        "Confirmările depunerii",
         "#sesiune",
         "hg486_termene"
       ],
@@ -5653,7 +5659,7 @@
         "hg486_portal"
       ]
     ],
-    "description": "HG 486/2026 pentru industria prelucrătoare. Vezi Revizia 2, anexa CAEN și termenele din 21 decembrie 2026. Cereri până la 17.00 și documente până la 18.00.",
+    "description": "Prima sesiune HG 486/2026 s-a încheiat la 21 decembrie. Verifică înregistrarea cererii și anexelor în Big Project 486, Revizia 2 și pragul de 50 milioane lei.",
     "answerSource": "https://legislatie.just.ro/Public/DetaliiDocument/311486",
     "table": {
       "id": "incadrare-produs",
@@ -5677,8 +5683,8 @@
         ]
       ]
     },
-    "decisionSource": "https://www.legistm.ro/legislatie/acte-normative/10-ORDIN-1649-07-12-2026",
+    "decisionSource": "https://mfinante.gov.ro/domenii/ajutor-de-stat/anunturi-ajutor-de-stat",
     "example": "Un deviz de 54 milioane lei fără TVA cu 6 milioane lei neeligibili lasă 48 milioane lei eligibili. În acest exemplu lipsesc 2 milioane lei până la pragul de 50 milioane lei.",
-    "title": "HG 486/2026 – ghid Revizia 2 și înregistrarea cererii"
+    "title": "HG 486/2026 – prima sesiune închisă și verificarea dosarului"
   }
 }

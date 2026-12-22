@@ -134,6 +134,10 @@ function syncHomepageHero(source, programs) {
     : source.replace(/<!-- ✦ HERO ✦ -->[\s\S]*?<\/section>/, hero);
   if (output === source && !marked.test(source)) throw new Error("Nu am găsit hero-ul homepage pentru sincronizare.");
   const criticalCss = fs.readFileSync(STYLE_FILE, "utf8").trim();
+  // Keep the analytics pair at the end of the head, as written by sync-analytics-events.
+  const analyticsTail = /^[ \t]*<script\b[^>]*src=["']\/assets\/lead-attribution\.js(?:\?[^"']*)?["'][^>]*><\/script>\s*<script\b[^>]*src=["']\/assets\/analytics-events\.js(?:\?[^"']*)?["'][^>]*><\/script>\s*(?=<\/head>)/im;
+  const analytics = output.match(analyticsTail)?.[0];
+  if (analytics) output = output.replace(analyticsTail, "");
   output = output
     .replace(/\s*<link rel="stylesheet" href="\/assets\/homepage-hero\.css[^>]*>/g, "")
     .replace(/\s*<script\b[^>]*data-homepage-hero-script[^>]*><\/script>/gi, "")
@@ -156,6 +160,7 @@ function syncHomepageHero(source, programs) {
   // managed blocks last makes both generators converge in either run order.
   output = keepManagedBlockLast(output, "SITE_IMMERSIVE_HEAD_START", "SITE_IMMERSIVE_HEAD_END", "head");
   output = keepManagedBlockLast(output, "SITE_IMMERSIVE_SCRIPT_START", "SITE_IMMERSIVE_SCRIPT_END", "body");
+  if (analytics) output = output.replace(/<\/head>/i, () => analytics + "</head>");
   return output;
 }
 
