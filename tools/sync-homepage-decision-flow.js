@@ -16,7 +16,7 @@ const START = "<!-- P1_21_HOMEPAGE_FLOW_START -->";
 const END = "<!-- P1_21_HOMEPAGE_FLOW_END -->";
 const STYLE = '<link rel="stylesheet" href="/assets/homepage-decision-flow.css?v=20261203-1" data-homepage-decision-flow-style="p1_22">';
 const SCRIPT = '<script src="/assets/homepage-decision-flow.js?v=20261203-1" defer="" data-homepage-decision-flow-script="p1_22"></script>';
-const FORM_ASSETS = '<link rel="stylesheet" href="/assets/contact-triage.css?v=20261222-1" data-home-contact-style="">\n  <script src="/assets/contact-triage.js?v=20261222-1" defer="" data-home-contact-script=""></script>';
+const FORM_ASSETS = '<link rel="stylesheet" href="/assets/contact-triage.css?v=20261222-3" data-home-contact-style="">\n  <script src="/assets/contact-triage.js?v=20261222-3" defer="" data-home-contact-script=""></script>';
 
 function esc(value) {
   return String(value ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -40,7 +40,7 @@ function renderMethodExperience() {
   const nodes = CONFIG.methodSteps.map((step, index) => `<g class="homepage-method-node${index === 0 ? " is-active" : ""}" data-homepage-method-node="" data-method-index="${index}" transform="translate(${50 + index * 135} 70)"><circle r="18"></circle><text text-anchor="middle" dy="5">${index + 1}</text><title>${esc(step.title)}</title></g>`).join("\n");
   return `<section id="homepage-method" class="homepage-flow-section homepage-method" aria-labelledby="homepage-method-title" data-homepage-method="">
   <div class="homepage-flow-inner homepage-method-layout">
-    ${heading("Metoda FABER", "homepage-method-title", "Cum decidem dacă merită continuat", "Cinci verificări, într-o singură secvență. Alege etapa sau glisează pentru a vedea următorul filtru de decizie.")}
+    ${heading("Metoda FABER", "homepage-method-title", "Cum decidem dacă merită continuat", "Cinci verificări, într-o singură secvență. Alege etapa sau glisează pentru a vedea următorul filtru de decizie.").replace("</header>", '<a class="homepage-method-example" href="/e-drive#masura-flota">Exemplu e-DRIVE · Ce ghid aleg pentru flota mea?</a></header>')}
     <div class="homepage-method-experience">
       ${renderSculpture("im-method-sculpture")}
       <svg class="homepage-method-svg" viewBox="0 0 640 140" aria-hidden="true" focusable="false">
@@ -124,7 +124,7 @@ function renderContactExperience(programs) {
   const phones = item.phones.map((phone, index) => `<a href="${esc(phone.href)}" data-analytics-event="contact_phone" data-analytics-component="homepage_final_contact" data-analytics-cta-id="homepage_phone_${index + 1}"><span>Telefon</span><strong>${esc(phone.label)}</strong></a>`).join("");
   return `<section id="homepage-contact" class="homepage-flow-section" aria-labelledby="homepage-contact-title"><div class="homepage-flow-inner homepage-contact-card">
     <div class="homepage-contact-copy"><span class="homepage-eyebrow">Următorul pas</span><h2 id="homepage-contact-title">${esc(item.title)}</h2><p>${esc(item.text)}</p><div class="homepage-contact-direct" aria-label="Contact direct">${phones}<a href="${esc(item.email.href)}" data-analytics-event="contact_email" data-analytics-component="homepage_final_contact" data-analytics-cta-id="homepage_email"><span>Email</span><strong>${esc(item.email.label)}</strong></a></div></div>
-    <div class="homepage-contact-actions"><span class="homepage-contact-actions__label">Începe cu datele esențiale</span><a class="homepage-flow-action" href="${esc(item.primaryHref)}" data-analytics-event="cta_click" data-analytics-component="homepage_final_cta" data-analytics-cta-id="homepage_final_project_check" data-analytics-target="/contact" data-analytics-cta-view="true" data-analytics-copy-variant="p1_22">${esc(item.primaryLabel)} <span aria-hidden="true">→</span></a><a class="homepage-contact-secondary" href="/verificare-eligibilitate-fonduri-europene">Vezi ce date pregătești</a></div>
+    <div class="homepage-contact-actions"><span class="homepage-contact-actions__label">Începe cu datele esențiale</span><a class="homepage-flow-action" href="${esc(item.primaryHref)}" data-analytics-event="cta_click" data-analytics-component="homepage_final_cta" data-analytics-cta-id="homepage_final_project_check" data-analytics-target="/contact" data-analytics-cta-view="true" data-analytics-copy-variant="p1_22">${esc(item.primaryLabel)} <span aria-hidden="true">→</span></a></div>
   </div><details class="homepage-flow-inner im-contact-disclosure"><summary><span><strong>Trimite datele proiectului</strong><small>Formular scurt · răspuns după verificarea informațiilor transmise</small></span><span aria-hidden="true">Deschide formularul</span></summary><div class="im-contact-form-wrap">${renderContactTriageLayout(programs, {}, { pagePath: "/" })}</div></details></section>`;
 }
 

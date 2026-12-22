@@ -48,9 +48,62 @@
     }
   }
 
+  var copyStatus, copyField;
+  if (alertBox && retryButton && summaryList) {
+    var copyButton = document.createElement("button");
+    copyButton.type = "button";
+    copyButton.className = "btn btn-secondary";
+    copyButton.textContent = "Copiază rezumatul pentru e-mail";
+    copyStatus = document.createElement("p");
+    copyStatus.setAttribute("role", "status");
+    copyField = document.createElement("textarea");
+    copyField.setAttribute("aria-label", "Rezumat pentru copiere manuală");
+    copyField.readOnly = true;
+    copyField.rows = 7;
+    copyField.hidden = true;
+    copyButton.addEventListener("click", async function () {
+      var text = Array.from(summaryList.querySelectorAll("dt"), function (term) {
+        return term.textContent + ": " + term.nextElementSibling.textContent;
+      }).join("\n");
+      if (!text) return;
+      try {
+        await navigator.clipboard.writeText(text);
+        copyField.hidden = true;
+        copyStatus.textContent = "Rezumat copiat. Deschide adresa de e-mail de mai sus și lipește textul în mesaj.";
+      } catch (_) {
+        copyField.value = text;
+        copyField.hidden = false;
+        copyStatus.textContent = "Copiază textul selectat și lipește-l într-un e-mail către FABER.";
+        copyField.focus();
+        copyField.select();
+      }
+    });
+    var manual = document.createElement("details");
+    var label = document.createElement("summary");
+    label.textContent = "Preferi să trimiți rezumatul prin e-mail?";
+    manual.className = "contact-manual";
+    var instructions = document.createElement("p");
+    var address = alertBox.querySelector('a[href^="mailto:"]');
+    if (address) {
+      instructions.append("Copiază textul, apoi deschide adresa ", address.cloneNode(true), " și trimite mesajul din aplicația ta de e-mail.");
+      manual.append(label, instructions, copyButton, copyStatus, copyField);
+      summary.appendChild(manual);
+    }
+  }
+
   function clearAlert() {
     if (!alertBox) return;
     alertBox.hidden = true;
+    if (copyField) {
+      if (address) {
+        manual.open = false;
+        manual.hidden = false;
+        manual.append(copyButton, copyStatus, copyField);
+      }
+      copyField.value = "";
+      copyField.hidden = true;
+      copyStatus.textContent = "";
+    }
     if (alertMessage) alertMessage.textContent = "";
     if (retryButton) retryButton.hidden = true;
   }
@@ -59,6 +112,11 @@
     if (!alertBox) return;
     if (alertMessage) alertMessage.textContent = message;
     if (retryButton) retryButton.hidden = !allowRetry;
+    if (copyField) {
+      manual.hidden = true;
+      alertBox.insertBefore(copyButton, retryButton);
+      alertBox.append(copyStatus, copyField);
+    }
     alertBox.hidden = false;
     alertBox.focus({ preventScroll: true });
     alertBox.scrollIntoView({ behavior: "auto", block: "center" });
@@ -354,6 +412,7 @@
 
   async function submitForm() {
     if (isSubmitting || !validateStepOne()) return;
+    if (summary.hidden) { openSummary(!stepTwo.hidden); return; }
 
     setLoading(true);
     try { window.FaberAnalytics?.track?.("form_submit_attempt", { step: "2" }); } catch (_) {}
@@ -387,7 +446,11 @@
         step: "2", error_type: response ? "server" : "network"
       }); } catch (_) {}
       setLoading(false);
-      showAlert((response && error.message ? error.message : "Nu am putut confirma trimiterea.") + " Datele completate au rămas în formular.", true);
+      if (data && data.errorCode === "relay_http_429") {
+        showAlert("Serviciul de trimitere a limitat temporar solicitările. Mesajul nu a fost confirmat. Copiază rezumatul și trimite-l prin e-mail sau sună-ne.", false);
+      } else {
+        showAlert((response && error.message ? error.message : "Nu am putut confirma trimiterea.") + " Datele completate au rămas în formular.", true);
+      }
     }
   }
 

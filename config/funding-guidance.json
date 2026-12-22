@@ -125,7 +125,14 @@
         ]
       ]
     },
-    "decisionSource": "https://fonduri.mt.ro/documente/omt_1218_apel_e_move_ro_3_1.pdf"
+    "decisionSource": "https://fonduri.mt.ro/documente/omt_1218_apel_e_move_ro_3_1.pdf",
+    "practice": {
+      "label": "Actele pe etape",
+      "question": "Ce verific pe confirmarea operatorului?",
+      "answer": "Compară adresa amplasamentului și titularul din documentația trimisă cu cele din cerere. Păstrează numărul de înregistrare, data și lista anexelor. Dacă ai mai multe stații, asociază fiecăreia dovada aferentă și termenul pentru documentul tehnic.",
+      "intent": "exemplu_calendar_racordare",
+      "links": []
+    }
   },
   "/digitalizare-imm-regiunea-centru-apel-2": {
     "question": "În ce condiții poate o firmă din Regiunea Centru să finanțeze un ERP?",
@@ -251,6 +258,18 @@
           "https://www.regiocentru.ro/wp-content/uploads/2026/09/Intrebari-frecvente-Ghid-2.2-Intreprinderi-digitale-pentru-o-economie-ava.pdf"
         ]
       ]
+    },
+    "practice": {
+      "label": "Testul pe 50 de comenzi",
+      "question": "Cum compar două teste de import ERP?",
+      "answer": "Folosește loturi cu același număr de poziții, reduceri și retururi. Cronometrează de la primirea comenzii până la înregistrarea corectă și notează câte corecții manuale au rămas. Obiectivul de timp ales pentru demonstrație este o ipoteză a firmei.",
+      "intent": "exemplu_erp_centru",
+      "links": [
+        [
+          "Testează preluarea comenzilor (PDF completabil)",
+          "/resurse/descarcari/test-receptie-erp.pdf"
+        ]
+      ]
     }
   },
   "/sme-eco-tech": {
@@ -371,7 +390,14 @@
       ]
     },
     "decisionSource": "https://economie.gov.ro/termenul-de-inscriere-in-cadrul-programului-sme-eco-tech-se-prelungeste-pana-la-30-decembrie-2026/",
-    "example": "La bugetul minim de 668.100 lei, creditul de 400.860 lei și grantul de 267.240 lei acoperă exact costurile eligibile. Adaugă TVA și costurile neeligibile pe care firma le suportă separat. În schema regională pentru investiții productive, reducerea de 40% se aplică principalului creditului numai după îndeplinirea condițiilor contractuale."
+    "example": "La bugetul minim de 668.100 lei, creditul de 400.860 lei și grantul de 267.240 lei acoperă exact costurile eligibile. Adaugă TVA și costurile neeligibile pe care firma le suportă separat. În schema regională pentru investiții productive, reducerea de 40% se aplică principalului creditului numai după îndeplinirea condițiilor contractuale.",
+    "practice": {
+      "label": "Compară trei bugete",
+      "question": "Ce rămâne de acoperit la un buget de 800.000 lei?",
+      "answer": "Dacă toate costurile din exemplu sunt eligibile, din 800.000 lei scazi 480.000 lei credit și 267.240 lei grant. Diferența este de 52.760 lei în acest scenariu. Pentru necesarul de numerar, trece separat TVA, costurile neeligibile și scadențele furnizorului.",
+      "intent": "exemplu_credit_grant_utilaj",
+      "links": []
+    }
   },
   "/start-up-nation-2026": {
     "question": "Ce face firma după absolvirea cursului Start-Up Nation?",
@@ -416,11 +442,6 @@
       [
         "MEDAT – macheta plăcuțelor pentru ediția a IV-a",
         "https://economie.gov.ro/start-up-nation-doua-placute-informative-obligatorii-la-fiecare-proiect-finantat-macheta-oficiala-este-disponibila-pentru-beneficiari/"
-      ],
-      [
-        "Ministerul Economiei · machetele A3 pentru Ploiești, Constanța și Brașov (PDF)",
-        "https://economie.gov.ro/wp-content/uploads/2026/12/Start-Up-Nation-placute-editia-a-4a.pdf",
-        "startup_machete_medat"
       ],
       [
         "MINIMIS – situația persoanelor juridice înscrise în ediția 2024",
@@ -488,7 +509,20 @@
       ]
     },
     "decisionSource": "https://minimis.imm.gov.ro/sn2024/transparenta_persoane_juridice",
-    "example": "După semnarea contractului, alege macheta agenției teritoriale din dosar. Cele două plăcuțe A3 sunt obligatorii. Montează una în interior, la vedere, și una pe fațadă sau lângă intrare. Păstrează-le trei ani de la data plății. Ministerul indică o cheltuială eligibilă de 10–500 de lei pentru cele două plăcuțe."
+    "example": "După semnarea contractului, alege macheta agenției teritoriale din dosar. Cele două plăcuțe A3 sunt obligatorii. Montează una în interior, la vedere, și una pe fațadă sau lângă intrare. Păstrează-le trei ani de la data plății. Ministerul indică o cheltuială eligibilă de 10–500 de lei pentru cele două plăcuțe.",
+    "practice": {
+      "label": "De la persoană la firmă",
+      "question": "Ce verific pe confirmarea din platformă?",
+      "answer": "Identifică titularul înregistrării, pilonul și denumirea etapei. Confirmarea persoanei fizice la curs și recipisa cererii societății sunt documente diferite. După semnarea contractului, verifică separat obligațiile de afișare și macheta ediției.",
+      "intent": "exemplu_dupa_curs",
+      "links": [
+        [
+          "Macheta celor două plăcuțe (PDF)",
+          "https://economie.gov.ro/wp-content/uploads/2026/12/Start-Up-Nation-placute-editia-a-4a.pdf",
+          "startup_machete_medat"
+        ]
+      ]
+    }
   },
   "/e-drive": {
     "question": "Ce finanțare e-DRIVE se aplică unei firme de transport de pasageri?",
@@ -634,6 +668,13 @@
           "https://fonduri.mt.ro/documente-si-publicatii/finantari-fm/scheme-de-ajutor-de-stat/schema-de-ajutor-de-stat-8/apeluri-de-proiecte"
         ]
       ]
+    },
+    "practice": {
+      "label": "Cum aleg ghidul flotei?",
+      "question": "Cum verific două vehicule ale aceleiași firme?",
+      "answer": "Într-un registru al flotei, fă un rând pentru fiecare vehicul. Notează categoria din actele mașinii, cine îl operează și dacă transportul este pentru activitatea proprie sau pentru clienți. Acolo unde utilizarea diferă, verifică ghidurile separat înainte să cumulezi costurile.",
+      "intent": "exemplu_masura_flota",
+      "links": []
     }
   },
   "/calendar-fonduri-europene": {
@@ -703,6 +744,10 @@
       [
         "DR-14 · calcul SO",
         "/dr14"
+      ],
+      [
+        "Apeluri GAL după județ și comună",
+        "/apeluri-gal#apeluri-pe-judete"
       ]
     ],
     "title": "Calendar finanțări – termene pe apel, etapă și autoritate",
@@ -782,10 +827,6 @@
         "/digitalizare-imm-regiunea-centru-apel-2"
       ],
       [
-        "Regulile proiectului PNRR – contract, acte adiționale și termene",
-        "/pnrr#obligatii-contract-pnrr"
-      ],
-      [
         "Cum verifică FABER dosarul",
         "/metodologie-verificare-eligibilitate"
       ]
@@ -850,7 +891,23 @@
         ]
       ]
     },
-    "example": "Proces-verbal fictiv nr. 7 din 15 decembrie. Furnizorul a livrat 12 licențe ERP. Beneficiarul a testat autentificarea și înregistrarea unei comenzi cu fiecare cont. Zece utilizatori au încheiat testul, iar două conturi au rămas inactive. În acest contract, recepția cere 12 utilizatori activi. Rezultatul este 10 din 12. Se consemnează diferența, se solicită activarea și se repetă testul. Criteriul din exemplu depinde de contractul concret."
+    "example": "Proces-verbal fictiv nr. 7 din 15 decembrie. Furnizorul a livrat 12 licențe ERP. Beneficiarul a testat autentificarea și înregistrarea unei comenzi cu fiecare cont. Zece utilizatori au încheiat testul, iar două conturi au rămas inactive. În acest contract, recepția cere 12 utilizatori activi. Rezultatul este 10 din 12. Se consemnează diferența, se solicită activarea și se repetă testul. Criteriul din exemplu depinde de contractul concret.",
+    "practice": {
+      "label": "Recepția licențelor",
+      "question": "Ce trec în procesul-verbal de recepție?",
+      "answer": "Pentru fiecare funcție verificată, descrie operația, rezultatul așteptat, rezultatul observat și dovada păstrată. Dacă o licență a fost activată ulterior, înregistrează data retestării și persoana care a acceptat remedierea. Evită includerea parolelor și cheilor de activare.",
+      "intent": "exemplu_receptie_licente",
+      "links": [
+        [
+          "Fișa de test la recepție (PDF completabil)",
+          "/resurse/descarcari/test-receptie-erp.pdf"
+        ],
+        [
+          "Registrul obligațiilor din contract",
+          "/pnrr#obligatii-contract-pnrr"
+        ]
+      ]
+    }
   },
   "/dr12-afir": {
     "question": "Cum verific punctajul DR-12 după ce am depus proiectul de consolidare a fermei?",
@@ -979,7 +1036,19 @@
     ],
     "answerSource": "https://www.afir.ro/media/aqtlitop/ghidul-solicitantului-dr-12.pdf#page=48",
     "decisionSource": "https://depunerepspac.afir.ro/Sesiune/Lista",
-    "heading": "DR-12 AFIR 2026 – ghid final, eligibilitate și punctaj"
+    "heading": "DR-12 AFIR 2026 – ghid final, eligibilitate și punctaj",
+    "practice": {
+      "label": "Refacerea punctajului",
+      "question": "Cum urmăresc o diferență de punctaj?",
+      "answer": "Transcrie codul criteriului din grila componentei tale. Lângă punctele solicitate notează pagina dovezii din dosarul transmis. Compară cu rezultatul comunicat și copiază termenul aplicabil din notificare. Păstrează separat documentele obținute după depunere.",
+      "intent": "exemplu_refacere_punctaj",
+      "links": [
+        [
+          "Fișa de verificare a punctajului (PDF completabil)",
+          "/resurse/descarcari/punctaj-ferma.pdf"
+        ]
+      ]
+    }
   },
   "/dr14": {
     "question": "Cum calculez dimensiunea economică a unei ferme mici pentru DR-14?",
@@ -1106,7 +1175,14 @@
       ]
     },
     "decisionSource": "https://www.afir.ro/domenii-de-interventie/detalii-si-anexe-dr-14/",
-    "example": "Exemplu pentru sesiunea 2026, cu coeficienții SOC 2020 din anexa 1. La grâu, 80.000 m² înseamnă 8 hectare. O înscriere de 80 ha ar majora de zece ori producția standard a culturii. Pentru bovine, folosește rândul categoriei de vârstă la data de referință. Adună valorile înainte de rotunjire. Rezultatul este dimensiunea economică, exprimată în euro SO. Punctajul se stabilește separat."
+    "example": "Exemplu pentru sesiunea 2026, cu coeficienții SOC 2020 din anexa 1. La grâu, 80.000 m² înseamnă 8 hectare. O înscriere de 80 ha ar majora de zece ori producția standard a culturii. Pentru bovine, folosește rândul categoriei de vârstă la data de referință. Adună valorile înainte de rotunjire. Rezultatul este dimensiunea economică, exprimată în euro SO. Punctajul se stabilește separat.",
+    "practice": {
+      "label": "Exemplu de fermă mixtă",
+      "question": "Cum transform arii în hectare înainte de calcul?",
+      "answer": "Un hectar are 100 de ari. Pentru 50 de ari, introdu 0,5 ha când coeficientul este exprimat pe hectar. Folosirea valorii 50 ar mări rezultatul de o sută de ori. Verifică separat unitatea pentru efectivele de animale și ediția tabelului de coeficienți.",
+      "intent": "exemplu_calcul_so_mixt",
+      "links": []
+    }
   },
   "/pro-infra": {
     "question": "Cum calculez consumul unui utilaj industrial pentru PRO INFRA?",
@@ -1131,10 +1207,6 @@
       [
         "Încadrarea unui produs fabricat în sectoarele HG 486/2026",
         "/hg-486-2026-industria-prelucratoare#incadrare-produs"
-      ],
-      [
-        "Descarcă fișa PRO INFRA pentru calculul consumului în kWh/t (Excel)",
-        "/resurse/descarcari/pro-infra-consum-specific.xlsx"
       ],
       [
         "Cum verifică FABER dosarul",
@@ -1202,7 +1274,19 @@
         ]
       ]
     },
-    "example": "Ordinul MTI nr. 2.292/2025 și modificările din Ordinul nr. 101/2026 stabilesc cadrul schemei. Deschiderea depunerii se verifică separat în anunțul de lansare și în MySMIS. În fișa de mai jos, introdu indexurile de început și de sfârșit, perioada, orele productive, cantitatea în tone și sursa citirilor."
+    "example": "Ordinul MTI nr. 2.292/2025 și modificările din Ordinul nr. 101/2026 stabilesc cadrul schemei. Deschiderea depunerii se verifică separat în anunțul de lansare și în MySMIS. În fișa de mai jos, introdu indexurile de început și de sfârșit, perioada, orele productive, cantitatea în tone și sursa citirilor.",
+    "practice": {
+      "label": "Exemplu la 500 de tone",
+      "question": "Cum verific dacă economia se menține?",
+      "answer": "La 15.000 kWh pentru 500 de tone rezultă 30 kWh pe tonă. Dacă obții doar 400 de tone cu același consum, rezultatul este 37,5 kWh pe tonă. Raportează ambele scenarii la aceeași operație și aceeași calitate a produsului.",
+      "intent": "exemplu_consum_specific_utilaj",
+      "links": [
+        [
+          "Descarcă fișa PRO INFRA pentru calculul consumului în kWh/t (Excel)",
+          "/resurse/descarcari/pro-infra-consum-specific.xlsx"
+        ]
+      ]
+    }
   },
   "/afir-autoconsum-agroalimentar": {
     "question": "Ce profil de consum folosește o unitate de procesare pentru autoconsumul AFIR?",
@@ -1298,7 +1382,21 @@
       ]
     },
     "decisionSource": "https://www.afir.ro/info-la-zi/raport-final-de-selectie-schema-de-energie-solar-peste-1-mw/",
-    "example": "Schimb de noapte. Cu o baterie inițial goală, suficientă pentru surplus, și un randament dus-întors presupus de 90%, din 30 kWh recuperezi 27 kWh. Folosești 25 kWh în ora a doua. Pentru cele 20 kWh consumate noaptea de camerele frigorifice rămân 2 kWh în baterie, iar 18 kWh se cumpără din rețea. Pierderile sunt de 3 kWh. Pentru o linie de procesare a peștelui verifică separat sectorul, activitatea și costurile admise în fiecare schemă. Nu deconta aceeași factură de două ori."
+    "example": "Schimb de noapte. Cu o baterie inițial goală, suficientă pentru surplus, și un randament dus-întors presupus de 90%, din 30 kWh recuperezi 27 kWh. Folosești 25 kWh în ora a doua. Pentru cele 20 kWh consumate noaptea de camerele frigorifice rămân 2 kWh în baterie, iar 18 kWh se cumpără din rețea. Pierderile sunt de 3 kWh. Pentru o linie de procesare a peștelui verifică separat sectorul, activitatea și costurile admise în fiecare schemă. Nu deconta aceeași factură de două ori.",
+    "figures": [
+      [
+        "/assets/consum-procesare.svg",
+        "Din 80 kWh produși în aceeași oră, 50 kWh acoperă consumul fabricii și rămân 30 kWh surplus.",
+        356
+      ]
+    ],
+    "practice": {
+      "label": "Producție și consum",
+      "question": "Cum verific efectul schimbului de lucru?",
+      "answer": "Dacă muți o operație seara, marchează consumul ei în noul interval și refă suprapunerea cu producția solară. Pentru o fabrică sezonieră, compară și o zi de vârf cu o zi de repaus. Păstrează aceleași unități și aceeași durată a intervalelor.",
+      "intent": "exemplu_profil_consum_procesare",
+      "links": []
+    }
   },
   "/apeluri-gal": {
     "question": "Cum găsesc apelurile GAL după comună și ultima prelungire?",
@@ -1398,7 +1496,19 @@
         ]
       ]
     },
-    "decisionSource": "https://tinutulbarsei.ro/2026/10/26/prelungire-apeluri-de-selectie-investitii-publice-in-tinutul-barsei-si-investitii-in-sanatate-in-tinutul-barsei/"
+    "decisionSource": "https://tinutulbarsei.ro/2026/10/26/prelungire-apeluri-de-selectie-investitii-publice-in-tinutul-barsei-si-investitii-in-sanatate-in-tinutul-barsei/",
+    "practice": {
+      "label": "Exemplul Hărman",
+      "question": "Anunțul de prelungire privește proiectul meu?",
+      "answer": "Compară numărul intervenției, tipul beneficiarului și numărul sesiunii din ambele anunțuri. Un GAL poate avea mai multe intervenții în aceeași comună. Exemplul Hărman explică o sesiune anterioară pentru investiții publice. Pentru data de azi, deschide anunțurile GAL din județul investiției.",
+      "intent": "exemplu_harman_termen_gal",
+      "links": [
+        [
+          "Calendarul finanțărilor naționale",
+          "/calendar-fonduri-europene"
+        ]
+      ]
+    }
   },
   "/autoconsum-public-fotovoltaice-institutii-publice": {
     "question": "Ce trebuie să arate studiul de fezabilitate al unei primării pentru panouri noi și stocare?",
@@ -1493,7 +1603,14 @@
         ]
       ]
     },
-    "decisionSource": "https://www.afir.ro/domenii-de-interventie/detalii-si-anexe-producere-si-stocare-energie-regenerabila-beneficiari-publici/"
+    "decisionSource": "https://www.afir.ro/domenii-de-interventie/detalii-si-anexe-producere-si-stocare-energie-regenerabila-beneficiari-publici/",
+    "practice": {
+      "label": "Școală și primărie",
+      "question": "Cum schimbă vacanța de vară dimensionarea?",
+      "answer": "Compară pentru aceeași școală o săptămână din timpul cursurilor cu una din vacanță. Identifică intervalele cu surplus înainte de a alege capacitatea bateriei. Atribuie fiecărui grafic codul punctului de măsură pentru a evita cumularea consumurilor unor clădiri diferite.",
+      "intent": "exemplu_studiu_fotovoltaice_publice",
+      "links": []
+    }
   },
   "/diaspora-investeste-acasa": {
     "question": "Ce contribuție proprie cere banca pentru Diaspora Investește Acasă?",
@@ -1603,7 +1720,14 @@
         ]
       ]
     },
-    "decisionSource": "https://www.bidromania.eu/transparenta/anunturi"
+    "decisionSource": "https://www.bidromania.eu/transparenta/anunturi",
+    "practice": {
+      "label": "Exemple de contribuție",
+      "question": "Cum compar două oferte la pragul de 400.000 EUR?",
+      "answer": "Cere băncii să indice baza de calcul a contribuției și documentele care dovedesc situația asociatului. În exemplul de la prag, diferența dintre 10% și 5% este de 20.000 EUR. Oferta de credit, garanția și eventuala reducere a soldului au condiții distincte.",
+      "intent": "exemplu_banca_diaspora",
+      "links": []
+    }
   },
   "/dr-12-afir-instalarea-tinerilor-fermieri": {
     "question": "Când aleg DR-30 pentru prima instalare și când aleg DR-12 pentru consolidare?",
@@ -1686,7 +1810,21 @@
       ]
     },
     "decisionSource": "https://www.afir.ro/domenii-de-interventie/detalii-si-anexe-dr-30/",
-    "example": "Exemplu. La 3 martie 2026 se semnează transferul terenului. La 18 martie se înscrie schimbarea administratorului. Pentru o societate, verifică în actul constitutiv actualizat și în hotărârea asociaților cine poate lua decizii, de când și cu ce drepturi de vot. Compară înscrierile ONRC și APIA cu definiția instalării din ghid înainte de a alege data. Transferul terenului singur nu probează conducerea fermei."
+    "example": "Exemplu. La 3 martie 2026 se semnează transferul terenului. La 18 martie se înscrie schimbarea administratorului. Pentru o societate, verifică în actul constitutiv actualizat și în hotărârea asociaților cine poate lua decizii, de când și cu ce drepturi de vot. Compară înscrierile ONRC și APIA cu definiția instalării din ghid înainte de a alege data. Transferul terenului singur nu probează conducerea fermei.",
+    "figures": [
+      [
+        "/assets/dr12-cronologie.svg",
+        "Verifică separat transferul bunurilor, înscrierea în evidențe și data preluării conducerii fermei.",
+        356
+      ]
+    ],
+    "practice": {
+      "label": "Cronologia preluării",
+      "question": "Ce dată dovedesc actele familiei?",
+      "answer": "Separă pe o linie de timp transferul bunurilor, înscrierea în evidențe și preluarea conducerii fermei. Notează pentru fiecare document emitentul și data efectelor. Când datele diferă, citește definiția instalării din ghidul sesiunii înainte de a calcula perioada.",
+      "intent": "exemplu_instalare_consolidare",
+      "links": []
+    }
   },
   "/dr-14-afir-conditii-eligibilitate-greseli-frecvente": {
     "question": "Cum schimbă montajul unui utilaj încadrarea proiectului DR-14?",
@@ -1801,7 +1939,19 @@
       ]
     },
     "decisionSource": "https://www.afir.ro/domenii-de-interventie/detalii-si-anexe-dr-14/",
-    "example": "Solicitare către furnizor: „Pentru oferta transmisă, vă rugăm să descrieți fundația, fixările, racordurile și probele necesare. Indicați pentru fiecare operațiune executantul, costul și dacă prețul este inclus. Anexați planul de instalare și precizați ce lucrări rămân în sarcina beneficiarului.”"
+    "example": "Solicitare către furnizor: „Pentru oferta transmisă, vă rugăm să descrieți fundația, fixările, racordurile și probele necesare. Indicați pentru fiecare operațiune executantul, costul și dacă prețul este inclus. Anexați planul de instalare și precizați ce lucrări rămân în sarcina beneficiarului.”",
+    "practice": {
+      "label": "Compară ofertele",
+      "question": "Care cost lipsește din ofertă?",
+      "answer": "Dacă furnizorul scrie „montaj inclus”, cere să precizeze cine execută fundația, cine face racordarea și cine testează echipamentul. Compară răspunsul cu pozițiile din deviz pentru a identifica o lucrare omisă sau bugetată de două ori.",
+      "intent": "exemplu_oferta_cu_montaj",
+      "links": [
+        [
+          "Proiectarea lucrărilor aferente echipamentului",
+          "/proiectare-fonduri-europene"
+        ]
+      ]
+    }
   },
   "/dr18": {
     "question": "Cum justific investiția și punctajul DR-18 pentru flori sau plante aromatice?",
@@ -1921,7 +2071,14 @@
       ]
     },
     "decisionSource": "https://www.afir.ro/instrumente/sesiuni/sesiuni-primire-proiecte/",
-    "example": "Exemplu pentru flori. Din 1.000 m² incluși în baza de calcul din fișă, 600 m² sunt cultivați în spațiu protejat. Ponderea de 60% depășește 50% și corespunde tranșei de 25 de puncte dacă suprafețele se confirmă. Pentru lavanda din câmp verifică distinct parcela, cultura și documentul ecologic. Nu transfera punctajul serei la cultura în câmp."
+    "example": "Exemplu pentru flori. Din 1.000 m² incluși în baza de calcul din fișă, 600 m² sunt cultivați în spațiu protejat. Ponderea de 60% depășește 50% și corespunde tranșei de 25 de puncte dacă suprafețele se confirmă. Pentru lavanda din câmp verifică distinct parcela, cultura și documentul ecologic. Nu transfera punctajul serei la cultura în câmp.",
+    "practice": {
+      "label": "Criterii și acte",
+      "question": "Ce fac dacă dovada acoperă doar o parte din suprafață?",
+      "answer": "Un certificat care identifică doar una dintre parcele justifică suprafața menționată în document. Marchează diferența față de totalul declarat și verifică în fișa criteriului ce suprafață intră în calcul și la ce dată trebuie dovedită.",
+      "intent": "exemplu_criterii_culturi",
+      "links": []
+    }
   },
   "/e-mobility": {
     "question": "Cum verific traseul rutier și racordarea unei stații e-Mobility RO?",
@@ -2029,7 +2186,14 @@
         250
       ]
     ],
-    "example": "Schițe orientative, fără scară. Punctul portocaliu marchează plecarea. Din est, separatorul obligă șoferul să întoarcă la giratoriu. Salvează separat cele două trasee cu sensul, coordonatele ieșirii și ale porții, distanța pe drum și data. Pentru 300 kW solicitați și 250 kW confirmați în aviz, lipsesc cel puțin 50 kW la încărcare simultană. Include și pierderile și consumul auxiliar în bilanț."
+    "example": "Schițe orientative, fără scară. Punctul portocaliu marchează plecarea. Din est, separatorul obligă șoferul să întoarcă la giratoriu. Salvează separat cele două trasee cu sensul, coordonatele ieșirii și ale porții, distanța pe drum și data. Pentru 300 kW solicitați și 250 kW confirmați în aviz, lipsesc cel puțin 50 kW la încărcare simultană. Include și pierderile și consumul auxiliar în bilanț.",
+    "practice": {
+      "label": "Traseu și racordare",
+      "question": "Cum prezint accesul din ambele sensuri?",
+      "answer": "Desenează două trasee de la câte o ieșire permisă până la stație. Marchează intersecțiile, restricțiile de acces și eventualele ocoluri. Alătură schiței documentul de racordare cu amplasamentul corespunzător. Pentru o altă schemă, verifică regulile proprii de acces.",
+      "intent": "exemplu_traseu_racordare",
+      "links": []
+    }
   },
   "/femeia-antreprenor-2026": {
     "question": "Unde găsesc numărul RUE la Femeia Antreprenor și ce înseamnă poziția din listă?",
@@ -2120,7 +2284,14 @@
         ]
       ]
     },
-    "decisionSource": "https://minimis.imm.gov.ro/transparenta-femeia-antreprenor"
+    "decisionSource": "https://minimis.imm.gov.ro/transparenta-femeia-antreprenor",
+    "practice": {
+      "label": "Unde caut numărul RUE?",
+      "question": "Cum evit confuzia între ediții?",
+      "answer": "Păstrează în același dosar recipisa, lista datată a ediției și notificarea individuală. Dacă numărul nu apare, verifică ediția, etapa evaluării și eventualele liste rectificate înainte să ceri lămuriri prin canalul oficial.",
+      "intent": "exemplu_rezultat_rue",
+      "links": []
+    }
   },
   "/fondul-de-modernizare": {
     "question": "Ce apel aleg în funcție de beneficiar, consum și centrala existentă?",
@@ -2149,10 +2320,6 @@
       [
         "Finanțări pentru centrale fotovoltaice și eficiență energetică",
         "/finantari-panouri-fotovoltaice"
-      ],
-      [
-        "PFM/322 – producție pentru livrare în rețea și limita de evacuare",
-        "/fondul-modernizare-energie-regenerabila-2026#productie-livrare"
       ],
       [
         "Autoconsum pentru întreprinderi",
@@ -2285,7 +2452,27 @@
         ]
       ]
     },
-    "decisionSource": "https://www.afir.ro/info-la-zi/comunicat-derulare-sesiune-autoconsum-si-stocare-energie-electrica-beneficiari-publici/"
+    "decisionSource": "https://www.afir.ro/info-la-zi/comunicat-derulare-sesiune-autoconsum-si-stocare-energie-electrica-beneficiari-publici/",
+    "practice": {
+      "label": "Alege destinația energiei",
+      "question": "Ce traseu are investiția mea?",
+      "answer": "O hală care folosește energia în schimbul de zi are nevoie de profilul de consum. Pentru o centrală cu livrare în rețea, verifică energia livrabilă. Pentru o baterie adăugată unei centrale publice aflate în funcțiune, pornește de la surplusul măsurat.",
+      "intent": "exemplu_alegere_energie",
+      "links": [
+        [
+          "Producție și livrare",
+          "/fondul-modernizare-energie-regenerabila-2026#productie-livrare"
+        ],
+        [
+          "Consum propriu la firmă",
+          "/fondul-de-modernizare-finantari-energie-fotovoltaice-autoconsum#calcul-autoconsum"
+        ],
+        [
+          "Stocare la o centrală publică",
+          "/fondul-modernizare-pc1-stocare-entitati-publice#surplus-centrala"
+        ]
+      ]
+    }
   },
   "/fondul-de-modernizare-finantari-energie-fotovoltaice-autoconsum": {
     "question": "Cum compar PFM/320 și PFM/527 pentru autoconsumul unei firme?",
@@ -2406,7 +2593,14 @@
         ]
       ]
     },
-    "decisionSource": "https://resurse.mysmis2021.gov.ro/ords/repo_bo/r/mysmis-2021/finantari-programe-2021-2027"
+    "decisionSource": "https://resurse.mysmis2021.gov.ro/ords/repo_bo/r/mysmis-2021/finantari-programe-2021-2027",
+    "practice": {
+      "label": "Edițiile PFM/320 și PFM/527",
+      "question": "Cum aliniez măsurătorile?",
+      "answer": "Dacă producția este înregistrată la fiecare 15 minute, iar consumul la oră, însumează energia celor patru intervale din aceeași oră numai pentru comparația orară. Identifică pauzele de înregistrare și verifică separat granularitatea cerută de contract.",
+      "intent": "exemplu_calcul_autoconsum",
+      "links": []
+    }
   },
   "/fondul-modernizare-energie-regenerabila-2026": {
     "question": "Ce verific la o centrală nouă de energie regenerabilă pentru producție prin PFM/322?",
@@ -2503,7 +2697,14 @@
       ]
     },
     "decisionSource": "https://resurse.mysmis2021.gov.ro/ords/repo_bo/r/mysmis-2021/finantari-programe-2021-2027",
-    "example": "Aceeași centrală produce 1.200 MWh într-un an. După 60 MWh pierderi și consum tehnologic, rămân 1.140 MWh. În regim de producție poți livra cel mult 1.140 MWh, dacă racordul permite. Dacă fabrica folosește simultan 900 MWh, rămân cel mult 240 MWh pentru rețea. Cei 900 MWh reprezintă 75% din producția brută. Verifică definiția indicatorului din ghidul de autoconsum."
+    "example": "Aceeași centrală produce 1.200 MWh într-un an. După 60 MWh pierderi și consum tehnologic, rămân 1.140 MWh. În regim de producție poți livra cel mult 1.140 MWh, dacă racordul permite. Dacă fabrica folosește simultan 900 MWh, rămân cel mult 240 MWh pentru rețea. Cei 900 MWh reprezintă 75% din producția brută. Verifică definiția indicatorului din ghidul de autoconsum.",
+    "practice": {
+      "label": "Putere și energie livrată",
+      "question": "Unde măsor energia livrată?",
+      "answer": "Pe schema centralei marchează contorul producției și punctul de livrare în rețea. Pentru aceeași perioadă, urmărește consumurile auxiliare și pierderile până la punctul de livrare. Verifică dacă energia estimată în planul de venituri este exprimată la același punct.",
+      "intent": "exemplu_productie_livrare",
+      "links": []
+    }
   },
   "/fondul-modernizare-pc1-stocare": {
     "question": "Cum estimez sprijinul PC1 pentru o baterie independentă de o centrală electrică?",
@@ -2600,7 +2801,14 @@
       ]
     },
     "decisionSource": "https://energie.gov.ro/lansare-apel-sprijinirea-investitiilor-in-dezvoltarea-instalatiilor-autonome-stand-alone-de-stocare-in-baterii-a-energiei-electrice-cu-finantare-din-fondul-pentru-modernizare-p/",
-    "example": "Aplică cea mai mică limită dintre plafonul în EUR calculat pe capacitate, cheltuielile eligibile și plafonul rămas pe întreprindere. În ultimul caz, diferența dintre 552.000 EUR și 300.000 EUR este 252.000 EUR. La cumul verifică și solicitările societăților legate din același apel."
+    "example": "Aplică cea mai mică limită dintre plafonul în EUR calculat pe capacitate, cheltuielile eligibile și plafonul rămas pe întreprindere. În ultimul caz, diferența dintre 552.000 EUR și 300.000 EUR este 252.000 EUR. La cumul verifică și solicitările societăților legate din același apel.",
+    "practice": {
+      "label": "Durată și plafon",
+      "question": "Câte ore poate alimenta bateria consumatorul?",
+      "answer": "La 4 MWh de energie utilizabilă și 2 MW de putere constantă, durata ideală este de două ore. Cu 3,6 MWh disponibili la aceeași putere, durata ajunge la 1,8 ore. Verifică limitele de exploatare și pierderile înainte de a folosi exemplul în proiect.",
+      "intent": "exemplu_plafon_baterie",
+      "links": []
+    }
   },
   "/fondul-modernizare-pc1-stocare-entitati-publice": {
     "question": "Poate o instituție publică să solicite doar baterii pentru o centrală existentă?",
@@ -2703,7 +2911,14 @@
         250
       ]
     ],
-    "example": "Exemplu de principiu. Curba contorului de schimb arată energia care trece în rețea și energia cumpărată. Citește separat producția centralei și puterea maximă de încărcare a bateriei. Pentru panouri noi împreună cu stocare, verifică apelul dedicat producției noi."
+    "example": "Exemplu de principiu. Curba contorului de schimb arată energia care trece în rețea și energia cumpărată. Citește separat producția centralei și puterea maximă de încărcare a bateriei. Pentru panouri noi împreună cu stocare, verifică apelul dedicat producției noi.",
+    "practice": {
+      "label": "Surplusul centralei",
+      "question": "Cât din surplus poate fi folosit seara?",
+      "answer": "Într-o zi cu 60 kWh excedent și 35 kWh cerere după apus, cel mult 35 kWh pot acoperi acea cerere în exemplul ideal. Pentru dimensionare, compară mai multe zile, puterea de încărcare, capacitatea utilizabilă și pierderile sistemului.",
+      "intent": "exemplu_surplus_centrala",
+      "links": []
+    }
   },
   "/fonduri-regionale": {
     "question": "Unde caut finanțări regionale pentru codul CAEN și județul investiției?",
@@ -2976,7 +3191,19 @@
       ]
     },
     "decisionSource": "https://www.regiocentru.ro/actiuni/1-4-3-cresterea-competitivitatii-imm-din-cadrul-iti/",
-    "example": "Acestea sunt exemple din ediții diferite. Un ghid arhivat te ajută să verifici dosarul depus. Pentru o cerere nouă, confruntă calendarul cu starea din MySMIS și folosește anexa în vigoare pentru apelul respectiv. În mediul rural, consultă și strategia GAL. Pentru procesarea peștelui, verifică separat sectorul piscicol și investițiile din PAP."
+    "example": "Acestea sunt exemple din ediții diferite. Un ghid arhivat te ajută să verifici dosarul depus. Pentru o cerere nouă, confruntă calendarul cu starea din MySMIS și folosește anexa în vigoare pentru apelul respectiv. În mediul rural, consultă și strategia GAL. Pentru procesarea peștelui, verifică separat sectorul piscicol și investițiile din PAP.",
+    "practice": {
+      "label": "Județ, regiune și apel",
+      "question": "Unde verific o investiție cu două adrese?",
+      "answer": "Dacă firma are sediul în Iași și investiția se face în alt județ, identifică mai întâi agenția care acoperă locul de implementare. Notează separat condițiile despre sediu, punctul de lucru și activitatea autorizată, inclusiv data la care trebuie îndeplinite.",
+      "intent": "exemplu_alegere_adr",
+      "links": [
+        [
+          "Două exemple pentru Iași și Suceava",
+          "/fonduri-europene-nord-est#exemple-nord-est"
+        ]
+      ]
+    }
   },
   "/gal-afir": {
     "question": "Ce stabilește AFIR prin DR-36 LEADER și ce decide GAL-ul local?",
@@ -2991,7 +3218,7 @@
         "https://tinutulbarsei.ro/dr-36-apel-de-selectie-nr-2-masura-investitii-publice-in-tinutul-barsei/"
       ],
       [
-        "Caută GAL-ul după comună și județ",
+        "Caută apeluri GAL după comună și verifică termenul",
         "/apeluri-gal#alegere-gal"
       ],
       [
@@ -3081,7 +3308,14 @@
         ]
       ]
     },
-    "decisionSource": "https://tinutulbarsei.ro/wp-content/uploads/2025/07/SDL-2023-2027-GAL-Tinutul-Barsei-3.pdf"
+    "decisionSource": "https://tinutulbarsei.ro/wp-content/uploads/2025/07/SDL-2023-2027-GAL-Tinutul-Barsei-3.pdf",
+    "practice": {
+      "label": "Două comune, același atelier",
+      "question": "Cum urmăresc o modificare a intervenției?",
+      "answer": "Păstrează pentru fiecare comună strategia, fișa intervenției și anunțul datat. La apariția unei rectificări, notează pagina și condiția schimbată. Verifică dacă sunt afectate tipul solicitantului, achizițiile sau numai perioada de depunere.",
+      "intent": "exemplu_reguli_leader",
+      "links": []
+    }
   },
   "/investitii-modernizarea-microintreprinderilor-apel-2": {
     "question": "Cum justific un echipament pentru modernizarea unei microîntreprinderi din Nord-Est?",
@@ -3174,7 +3408,14 @@
       ]
     },
     "decisionSource": "https://regionordest.ro/wp-content/uploads/2026/08/Ghid-microintreprinderi-27.08.2026.zip",
-    "example": "Criteriul 2.3 din grilă privește contribuția proprie. La 100.000 lei cheltuieli eligibile, 20.000 lei aport înseamnă 20%. Pentru utilajul de debitare cere în ofertă capacitatea în piese pe oră, grosimea materialului și timpul de reglaj. Dacă prețul ofertat depășește bugetul cu 4.000 lei, separă transportul, instalarea și accesoriile, apoi justifică diferența și sursa de acoperire. Nu modifica automat procentul din grilă."
+    "example": "Criteriul 2.3 din grilă privește contribuția proprie. La 100.000 lei cheltuieli eligibile, 20.000 lei aport înseamnă 20%. Pentru utilajul de debitare cere în ofertă capacitatea în piese pe oră, grosimea materialului și timpul de reglaj. Dacă prețul ofertat depășește bugetul cu 4.000 lei, separă transportul, instalarea și accesoriile, apoi justifică diferența și sursa de acoperire. Nu modifica automat procentul din grilă.",
+    "practice": {
+      "label": "Capacitatea de producție",
+      "question": "Poate atelierul finaliza toate piesele?",
+      "answer": "Dacă debitarea crește la 180 de piese pe zi, iar finisarea rămâne la 150, se acumulează 30 de piese zilnic. Verifică personalul, turele și comenzile înainte de a transforma capacitatea utilajului în venituri estimate.",
+      "intent": "exemplu_justificare_utilaj",
+      "links": []
+    }
   },
   "/pnrr": {
     "question": "Unde verific obligațiile unei firme după semnarea contractului PNRR?",
@@ -3195,10 +3436,6 @@
       [
         "MIPE · tabloul componentelor și investițiilor PNRR",
         "https://mfe.gov.ro/pnrr-dashboard/"
-      ],
-      [
-        "Management și monitorizare pentru proiecte contractate",
-        "/management-proiecte-fonduri-europene"
       ],
       [
         "Cum verifică FABER dosarul",
@@ -3274,7 +3511,23 @@
       ]
     },
     "decisionSource": "https://mfe.gov.ro/pnrr-ordinul-nr-607-28-04-2026-pentru-modificarea-ghidului-solicitantului-digitalizarea-imm-urilor-grant-de-pana-la-100-000-euro-pe-intreprindere-care-sa-sprijine-imm-urile-in-adoptarea-tehnologii/",
-    "example": "Registru fictiv pentru o firmă care instalează un ERP. În exemplu, actul adițional nr. 2 schimbă numai data recepției. Responsabilul verifică separat dacă termenul raportării a rămas neschimbat. Datele de mai jos ilustrează un singur contract."
+    "example": "Registru fictiv pentru o firmă care instalează un ERP. În exemplu, actul adițional nr. 2 schimbă numai data recepției. Responsabilul verifică separat dacă termenul raportării a rămas neschimbat. Datele de mai jos ilustrează un singur contract.",
+    "practice": {
+      "label": "Registrul obligațiilor",
+      "question": "Ce actualizez după un act adițional?",
+      "answer": "Identifică articolul schimbat, data intrării în vigoare și obligațiile afectate. Păstrează termenul inițial în istoric. Asociază fiecărei obligații active o persoană responsabilă, o dovadă și data transmiterii.",
+      "intent": "exemplu_obligatii_contract_pnrr",
+      "links": [
+        [
+          "Registrul obligațiilor de completat (PDF completabil)",
+          "/resurse/descarcari/registru-obligatii.pdf"
+        ],
+        [
+          "Managementul proiectelor",
+          "/management-proiecte-fonduri-europene"
+        ]
+      ]
+    }
   },
   "/pocidif-21": {
     "question": "Cum demonstrez noutatea unui produs software în PoCIDIF 2.1?",
@@ -3393,7 +3646,14 @@
       ]
     },
     "decisionSource": "https://mfe.gov.ro/wp-content/uploads/2026/07/da09bb1133d05f75c137a6f1fa2cea4b.pdf",
-    "example": "Ipoteză de test: rata erorilor scade de la 8% la cel mult 5%. În exemplu, la 10 noiembrie se fixează 1.000 de cazuri anonimizate, cu răspunsul corect validat, excluse din antrenare. La 12 noiembrie se rulează ambele versiuni pe același lot. La 50 de erori ținta este atinsă. De la 51 de erori, ipoteza este infirmată pentru lotul respectiv. Arhivează setul de intrare și jurnalul fiecărei rulări."
+    "example": "Ipoteză de test: rata erorilor scade de la 8% la cel mult 5%. În exemplu, la 10 noiembrie se fixează 1.000 de cazuri anonimizate, cu răspunsul corect validat, excluse din antrenare. La 12 noiembrie se rulează ambele versiuni pe același lot. La 50 de erori ținta este atinsă. De la 51 de erori, ipoteza este infirmată pentru lotul respectiv. Arhivează setul de intrare și jurnalul fiecărei rulări.",
+    "practice": {
+      "label": "Compară testele",
+      "question": "Pot reproduce rezultatul prototipului?",
+      "answer": "Păstrează identificatorul lotului, regulile de selecție și versiunile analizate. Dacă schimbi cazurile între teste, descrie diferențele înainte să atribui îmbunătățirea algoritmului. Menționează tipurile de erori rămase și situațiile pe care lotul nu le acoperă.",
+      "intent": "exemplu_test_inovare",
+      "links": []
+    }
   },
   "/programul-tranzitie-justa": {
     "question": "Cum aleg între apelul PTJ pentru Hunedoara și cel pentru ITI Valea Jiului?",
@@ -3486,7 +3746,14 @@
     "contactProgram": "programul-tranzitie-justa",
     "offerLabel": "Verifică județul și investiția propusă prin PTJ",
     "answerSource": "https://resurse.mysmis2021.gov.ro/ords/repo_bo/r/mysmis-2021/finantari-programe-2021-2027",
-    "decisionSource": "https://adrvest.ro/wp-content/uploads/2025/11/Comunicat_ultima_luna_PTJ.pdf"
+    "decisionSource": "https://adrvest.ro/wp-content/uploads/2025/11/Comunicat_ultima_luna_PTJ.pdf",
+    "practice": {
+      "label": "Hunedoara și Valea Jiului",
+      "question": "Cum verific dacă anexele aparțin aceluiași apel?",
+      "answer": "Copiază pe prima pagină a dosarului localitatea de implementare și codul apelului. Compară-le cu anexa teritorială și codul din MySMIS. O anexă pentru un apel județean poate avea altă acoperire decât documentele pentru zona ITI.",
+      "intent": "exemplu_hunedoara_valea_jiului",
+      "links": []
+    }
   },
   "/blog-afir-fotovoltaice-ferme-2026": {
     "question": "Cum justific puterea fotovoltaică atunci când consumul fermei este sezonier?",
@@ -4773,7 +5040,26 @@
     "decision": [
       "Ce opțiuni are o firmă din Suceava?",
       "Pentru grant, consultă ghidul ADR Nord-Est și stadiul apelului pentru microîntreprinderi. Pentru împrumut, verifică la BID intermediarul, rata și termenul de punere în funcțiune. Include rambursările în fluxul firmei chiar dacă schema prevede o reducere condiționată."
-    ]
+    ],
+    "topic": {
+      "id": "exemple-nord-est",
+      "title": "Două investiții în regiunea Nord-Est",
+      "paragraphs": [
+        "Iași. Un atelier își înlocuiește fierăstrăul pentru a procesa mai multe comenzi. Compară piesele debitate într-un schimb cu numărul de piese pe care le poate finisa în același timp. Cere furnizorului să distingă costul utilajului de lucrările de instalare.",
+        "Suceava. Un procesator de fructe vrea panouri pentru camerele frigorifice. Așază consumul din săptămânile de recoltare lângă producția solară din aceleași ore și verifică separat consumul de noapte.",
+        "Aceste exemple sunt simulări. Pentru finanțare, verifică activitatea, localitatea de implementare și sesiunea publicată de autoritate."
+      ],
+      "links": [
+        [
+          "Capacitatea de producție a atelierului",
+          "/investitii-modernizarea-microintreprinderilor-apel-2#justificare-utilaj"
+        ],
+        [
+          "Consumul orar al procesatorului",
+          "/afir-autoconsum-agroalimentar#profil-consum-procesare"
+        ]
+      ]
+    }
   },
   "/fonduri-europene-imm": {
     "question": "Ce opțiuni verific pentru o microîntreprindere existentă care caută echipamente?",
@@ -5012,10 +5298,6 @@
         "/studiu-fezabilitate-fonduri-europene"
       ],
       [
-        "Proiectare pentru investiții finanțate din fonduri europene",
-        "/proiectare-fonduri-europene"
-      ],
-      [
         "Cum alegi programul regional pentru investiția propriu-zisă",
         "/fonduri-regionale"
       ],
@@ -5100,6 +5382,22 @@
         [
           "Instrucțiunea 88 din 8 decembrie – coduri și sume pe apel (PDF)",
           "https://regionordvest.ro/wp-content/uploads/2026/12/Instructiune-88-supracontractare-DTE2.pdf"
+        ]
+      ]
+    },
+    "practice": {
+      "label": "Exemplu de modificare",
+      "question": "Cine validează diferența de capacitate?",
+      "answer": "Pentru trecerea de la 120 la 150 de locuri, înregistrează motivul, versiunea propusă și documentul prin care schimbarea este acceptată. Verifică apoi dacă planurile, indicatorii și devizul folosesc aceeași capacitate. Păstrează și varianta de la care ai pornit.",
+      "intent": "exemplu_documentatii_dte2",
+      "links": [
+        [
+          "Registrul modificărilor (PDF completabil)",
+          "/resurse/descarcari/registru-modificari.pdf"
+        ],
+        [
+          "Pregătirea documentației tehnice",
+          "/proiectare-fonduri-europene"
         ]
       ]
     }
@@ -5192,7 +5490,14 @@
       ]
     },
     "description": "Unde depui dosarul în Nord-Est, Sud-Est sau București-Ilfov? Verifică intermediarul, costul creditului și condițiile pentru reducerea principalului.",
-    "example": "Situație verificată la 21 decembrie 2026. BID descrie finanțarea prin intermediari selectați. Pentru fiecare regiune, întreabă intermediarul în ce perioadă primește cereri pentru acest produs. Cere o ofertă datată care identifică produsul FPR, regiunea, dobânda, comisioanele și condițiile reducerii principalului."
+    "example": "Situație verificată la 21 decembrie 2026. BID descrie finanțarea prin intermediari selectați. Pentru fiecare regiune, întreabă intermediarul în ce perioadă primește cereri pentru acest produs. Cere o ofertă datată care identifică produsul FPR, regiunea, dobânda, comisioanele și condițiile reducerii principalului.",
+    "practice": {
+      "label": "Oferta din regiunea mea",
+      "question": "Ce întreb banca înainte de a pregăti dosarul?",
+      "answer": "Solicită denumirea produsului oferit în regiunea investiției, data de la care se primesc cereri, perioada de valabilitate a ofertei și lista costurilor. Notează sursa și data răspunsului. Selecția intermediarului și primirea dosarelor IMM au calendare separate.",
+      "intent": "exemplu_oferta_credit_regional",
+      "links": []
+    }
   },
   "/competitivitate-imm-iti-centru": {
     "question": "Firma are sediul în alt județ. Cum identific apelul ITI Centru 1.4.3?",
@@ -5307,7 +5612,14 @@
     ],
     "description": "Depunerea pentru Centru 1.4.3 s-a încheiat pe 16 decembrie 2026. Identifică teritoriul ITI, codul PRC/1057 sau PRC/1232 și anexa CAEN aplicabilă.",
     "answerSource": "https://www.regiocentru.ro/actiuni/1-4-3-cresterea-competitivitatii-imm-din-cadrul-iti/",
-    "title": "Centru 1.4.3 – apelurile ITI după depunere"
+    "title": "Centru 1.4.3 – apelurile ITI după depunere",
+    "practice": {
+      "label": "Coduri și teritorii",
+      "question": "Ce păstrez în dosar pentru fiecare adresă?",
+      "answer": "Leagă sediul de actele firmei și amplasamentul de dovada dreptului de folosință. Marchează în ghid momentul la care se verifică fiecare condiție. Dacă apare o clarificare teritorială, compară întâi codul acesteia cu cel înscris pe recipisă.",
+      "intent": "exemplu_teritoriu_iti_centru",
+      "links": []
+    }
   },
   "/dr26-afir-irigatii": {
     "question": "Pot primi fonduri DR-26 pentru irigații dacă parcela este lângă un canal?",
@@ -5406,7 +5718,21 @@
     "steps": [
       "Canal în apropiere, fără deservire. Identifică parcela în adeverința ANIF și în studiul de fezabilitate. Verifică sursa și actele necesare pentru captare.",
       "Parcelă deservită de ANIF, FOUAI sau OUAI. Condiția privind lipsa deservirii din proiectul de ghid din 10 decembrie 2026 nu este îndeplinită. Verifică forma finală înainte să bugetezi investiția."
-    ]
+    ],
+    "figures": [
+      [
+        "/assets/dr26-parcele.svg",
+        "Parcela A are o legătură documentată cu rețeaua. Pentru B, apropierea de canal lasă deschisă verificarea deservirii.",
+        356
+      ]
+    ],
+    "practice": {
+      "label": "Bugete și contribuție",
+      "question": "Ce trimit pentru identificarea parcelei?",
+      "answer": "Pregătește o schiță cu suprafața, identificatorul fiecărui lot și traseul propus al apei. Cere confirmarea suprafețelor deservite înainte de dimensionarea pompei. În simulare folosește doar costurile pe care le poți justifica pentru terenul analizat. Valorile provin din proiectul de ghid.",
+      "intent": "exemplu_sprijin_irigatii",
+      "links": []
+    }
   },
   "/instrumente-financiare-imm": {
     "question": "Când pierde un IMM reducerea de 40% din împrumutul pentru investiții productive?",
@@ -5489,7 +5815,14 @@
     },
     "decisionSource": "https://www.bidromania.eu/produse/credite/fondul-de-participare-regional",
     "description": "Când se pierde reducerea de 40% din principal? Compară două scenarii pentru 500.000 lei și verifică termenul contractual de punere în funcțiune.",
-    "example": "La un împrumut de 500.000 lei, reducerea condiționată este de 500.000 × 40% = 200.000 lei. Pentru termenul de 30 iunie, confruntă clauza de finalizare cu data din procesul-verbal de punere în funcțiune acceptat de intermediar. Dacă acesta recunoaște 5 iulie și se aplică situația de întârziere de la art. 12, principalul rămâne 500.000 lei."
+    "example": "La un împrumut de 500.000 lei, reducerea condiționată este de 500.000 × 40% = 200.000 lei. Pentru termenul de 30 iunie, confruntă clauza de finalizare cu data din procesul-verbal de punere în funcțiune acceptat de intermediar. Dacă acesta recunoaște 5 iulie și se aplică situația de întârziere de la art. 12, principalul rămâne 500.000 lei.",
+    "practice": {
+      "label": "Principalul de rambursat",
+      "question": "Ce se întâmplă dacă instalarea întârzie?",
+      "answer": "Pune în calendar data livrării, instalarea, proba de funcționare și semnarea procesului-verbal. Dacă montajul se face după limita contractuală, cere băncii o confirmare scrisă despre aplicarea reducerii. Calculează și rambursarea fără reducere.",
+      "intent": "exemplu_reducere_principal",
+      "links": []
+    }
   },
   "/pap-2-2-1-procesare-peste": {
     "question": "Poate o fermă piscicolă să finanțeze o linie de procesare a peștelui prin PAP 2.2.1?",
@@ -5584,7 +5917,14 @@
       ]
     },
     "decisionSource": "https://ampeste.ro/informari/1835-dgp-am-popam-anunta-publicarea-varianta-consultativa-versiunea-3-a-ghidului-pentru-actiunea-2-2-1-prelucrarea-procesarea-produselor-pescaresti-si-de-acvacultura.html",
-    "title": "PAP 2.2.1 – procesarea peștelui, CAEN 1020 și ghidul V3"
+    "title": "PAP 2.2.1 – procesarea peștelui, CAEN 1020 și ghidul V3",
+    "practice": {
+      "label": "Bilanțul de procesare",
+      "question": "Cum explic diferența de 380 kg?",
+      "answer": "Pentru lotul din exemplu, separă masa subproduselor de pierderile tehnologice. Notează pentru fiecare cantitatea, destinația și documentul care o justifică. Randamentul de 62% este o ipoteză de lucru. Folosește măsurătorile liniei tale pentru proiect.",
+      "intent": "exemplu_bilant_procesare",
+      "links": []
+    }
   },
   "/hg-486-2026-industria-prelucratoare": {
     "question": "Cum verific dacă produsul fabricat se încadrează în HG 486/2026?",
@@ -5613,10 +5953,6 @@
       [
         "Studiu de fezabilitate pentru proiecte cu fonduri europene",
         "/studiu-fezabilitate-fonduri-europene"
-      ],
-      [
-        "Cum justifici capacitatea de producție a unui utilaj",
-        "/investitii-modernizarea-microintreprinderilor-apel-2#justificare-utilaj"
       ],
       [
         "Ordinul MF nr. 1.649/2026 · Ghidul solicitantului, Revizia 2",
@@ -5685,6 +6021,18 @@
     },
     "decisionSource": "https://mfinante.gov.ro/domenii/ajutor-de-stat/anunturi-ajutor-de-stat",
     "example": "Un deviz de 54 milioane lei fără TVA cu 6 milioane lei neeligibili lasă 48 milioane lei eligibili. În acest exemplu lipsesc 2 milioane lei până la pragul de 50 milioane lei.",
-    "title": "HG 486/2026 – prima sesiune închisă și verificarea dosarului"
+    "title": "HG 486/2026 – prima sesiune închisă și verificarea dosarului",
+    "practice": {
+      "label": "De la produs la deviz",
+      "question": "Cum răspund la o clarificare despre capacitate?",
+      "answer": "Exemplu pentru o linie de producție. O ofertă indică 20 de piese pe oră. La șase ore productive pe zi și 200 de zile de lucru, capacitatea teoretică este de 24.000 de piese anual. Justifică programul de lucru și compară capacitatea cu prognoza de vânzări. Păstrează confirmările depunerii cererii și anexelor.",
+      "intent": "exemplu_incadrare_produs",
+      "links": [
+        [
+          "Argumentarea capacității unui utilaj",
+          "/investitii-modernizarea-microintreprinderilor-apel-2#justificare-utilaj"
+        ]
+      ]
+    }
   }
 }

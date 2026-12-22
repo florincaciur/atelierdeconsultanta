@@ -510,6 +510,7 @@ export async function handleContactTriageRequest(request, options = {}) {
       message: "Formularul este temporar indisponibil. Poți contacta direct echipa FABER."
     });
   }
+  let errorCode = "relay_configuration";
   try {
     const parsed = new URL(forwardUrl);
     if (parsed.protocol !== "https:") throw new Error("forward_url_must_use_https");
@@ -520,23 +521,34 @@ export async function handleContactTriageRequest(request, options = {}) {
     if (isFormSubmit) {
       // The relay needs the public form URL. Never pass a visitor-supplied Referer or query string.
       headers.origin = `https://${CANONICAL_HOST}`;
+      headers["user-agent"] = "FABER-Contact/1.0 (+" + headers.origin + CONTACT_PAGE + ")";
       headers.referer = headers.origin + CONTACT_PAGE;
       data._url = headers.referer;
       if (!checked.payload.email) delete data.email;
     }
+    // This Worker predates fetch_redirect_error. A manual 3xx fails the ok check
+    // without forwarding personal data to the redirect destination.
+    errorCode = "relay_connection";
     const forwarded = await forwardFetch(parsed.toString(), {
-      method: "POST", headers, redirect: "error", signal: AbortSignal.timeout(15000),
+      method: "POST", headers, redirect: "manual", signal: AbortSignal.timeout(25000),
       body: JSON.stringify(data)
     });
-    if (!forwarded.ok) throw new Error("forward_failed");
+    if (!forwarded.ok) {
+      errorCode = "relay_http_" + forwarded.status;
+      throw new Error("forward_failed");
+    }
     if (isFormSubmit) {
+      errorCode = "relay_format";
       const result = await forwarded.json();
+      errorCode = "relay_unconfirmed";
       if (result?.success !== true && result?.success !== "true") throw new Error("not_accepted");
     }
     return responseBody(request, 200, { success: true, leadId: data.lead_id });
-  } catch {
+  } catch (error) {
+    // Never echo relay exceptions, addresses or the upstream response to the client.
+    if (error?.name === "TimeoutError") errorCode = "relay_timeout";
     return responseBody(request, 502, {
-      success: false,
+      success: false, errorCode,
       message: "Nu am primit confirmarea trimiterii. Verifică prin telefon sau e-mail înainte de a retrimite cererea."
     });
   }

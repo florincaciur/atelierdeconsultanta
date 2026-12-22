@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="356" viewBox="0 0 600 356" role="img" aria-labelledby="title desc">
+<title id="title">Producție și consum în aceeași oră</title><desc id="desc">Din 80 kWh produși, 50 kWh se consumă direct și rămân 30 kWh surplus, fără baterie.</desc>
+<rect width="600" height="356" rx="14" fill="#f3f6fa"/>
+<g font-family="Arial,sans-serif" fill="#102741" font-size="21">
+<text x="20" y="36" font-weight="bold" font-size="24">Producție și consum în aceeași oră</text>
+
+<text x="21" y="87">Producție solară de 80 kWh</text>
+<rect x="20" y="104" width="350" height="76" rx="4" fill="#126257"/><rect x="370" y="104" width="210" height="76" rx="4" fill="#f5b667"/>
+<text x="195" y="150" text-anchor="middle" fill="#fff" font-weight="bold">50 kWh consumați</text><text x="475" y="150" text-anchor="middle" font-weight="bold">30 kWh surplus</text>
+<text x="20" y="222">Necesarul fabricii în aceeași oră</text><rect x="20" y="238" width="350" height="52" rx="4" fill="#183758"/>
+<text x="195" y="271" fill="white" text-anchor="middle">50 kWh</text>
+<path d="M370 182V291" stroke="#0d1f3c" stroke-dasharray="4 5"/>
+<text x="20" y="336" fill="#47586d" font-size="18">FABER   ·   Simulare fără baterie</text>
+</g></svg>

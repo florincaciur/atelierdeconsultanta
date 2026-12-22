@@ -16,12 +16,14 @@
   function sourceChannel(value, referrer) {
     var source = token(value);
     if (/chatgpt|openai/.test(source)) return "chatgpt";
-    if (/copilot|perplexity|claude|gemini/.test(source)) return "ai_referral";
+    if (/copilot|perplexity|claude|gemini|grok/.test(source)) return "ai_referral";
     if (/calendar_faber|chrome_extension/.test(source)) return "extension";
     if (/google/.test(source)) return "google";
     if (/bing/.test(source)) return "bing";
     if (/facebook|instagram|meta/.test(source)) return "meta";
     if (/linkedin/.test(source)) return "linkedin";
+    if (/youtube|youtu\.be/.test(source)) return "youtube";
+    if (/tiktok/.test(source)) return "tiktok";
     if (/newsletter|email|mail|buletin_faber/.test(source)) return "email";
     if (source) return "campaign";
     try {

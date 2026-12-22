@@ -155,6 +155,10 @@
   padding: 12px 14px;
 }
 
+#contact-triage-form .legal-copy-note a[href="/contact#contact-direct"] {
+  text-decoration: underline;
+  text-underline-offset: .15em;
+}
 .contact-form-alert .contact-alternative a {
   display: inline-block;
   max-width: 100%;
@@ -172,6 +176,36 @@
 
 .contact-form-alert .btn {
   margin-top: 12px;
+}
+#contact-triage-form .contact-form-alert [hidden],
+#contact-triage-form .contact-manual [hidden] {
+  display: none !important;
+}
+#contact-triage-form .contact-manual {
+  padding-block: .75rem;
+  overflow-wrap: anywhere;
+}
+#contact-triage-form .contact-manual summary {
+  cursor: pointer;
+  font-weight: 700;
+  min-height: 44px;
+  padding-block: .75rem;
+}
+#contact-triage-form .contact-manual a {
+  text-decoration: underline;
+  color: inherit;
+}
+#contact-triage-form .contact-manual .btn,
+#contact-triage-form .contact-form-alert .btn {
+  max-width: 100%;
+  white-space: normal;
+  height: auto;
+  min-height: 44px;
+}
+#contact-triage-form textarea[readonly] {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
 }
 
 .contact-error-summary {

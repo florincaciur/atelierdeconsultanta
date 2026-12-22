@@ -48,6 +48,10 @@ function latestVerifiedProgram(programs) {
       (HERO_STATUS_PRIORITY[left.status] ?? 99) - (HERO_STATUS_PRIORITY[right.status] ?? 99)
       || right.verifiedAt.localeCompare(left.verifiedAt)
       || String(right.lastMeaningfulUpdate || "").localeCompare(String(left.lastMeaningfulUpdate || ""))
+      // When both reviews are equally recent, show the closer open deadline first.
+      || (left.status === "apel_deschis" && right.status === "apel_deschis"
+        ? String(left.applicationEnd || "9999-12-31").localeCompare(String(right.applicationEnd || "9999-12-31"))
+        : 0)
       || left.slug.localeCompare(right.slug, "ro")
     ))[0];
 }

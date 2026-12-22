@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="356" viewBox="0 0 600 356" role="img" aria-labelledby="title desc">
+<title id="title">Două parcele lângă același canal</title><desc id="desc">A are traseu de alimentare documentat. Pentru parcela B deservirea trebuie verificată.</desc>
+<rect width="600" height="356" rx="14" fill="#f3f6fa"/>
+<g font-family="Arial,sans-serif" fill="#102741" font-size="21">
+<text x="20" y="36" font-weight="bold" font-size="24">Două parcele lângă același canal</text>
+
+<path d="M18 275H582" stroke="#9cdaf2" stroke-width="52"/>
+<path d="M18 275H582" stroke="#fff" stroke-dasharray="14 12" stroke-width="3"/>
+<rect x="22" y="63" width="258" height="157" rx="5" stroke="#116c56" stroke-width="2" fill="#d4ece0"/>
+<rect x="320" y="63" width="258" height="157" rx="5" stroke="#b65c19" stroke-width="2" stroke-dasharray="8 5" fill="#fff1d9"/>
+<g text-anchor="middle" font-weight="bold"><text x="151" y="98">Parcela A</text><text x="449" y="98">Parcela B</text></g>
+<g text-anchor="middle"><text x="151" y="133">Alimentare</text><text x="151" y="160">documentată</text><text x="449" y="133">Deservire</text><text x="449" y="160">de verificat</text>
+<text x="301" y="283" stroke="#9cdaf2" stroke-width="7" paint-order="stroke">Canal de irigații</text></g>
+<path d="M151 273V186" fill="none" stroke="#0c614b" stroke-width="7"/><path d="M140 196l11-19 11 19Z" fill="#0c614b"/>
+<circle cx="151" cy="275" r="9" fill="#0c614b"/><text x="441" y="211" font-size="39" font-weight="bold" fill="#9d3e09">?</text>
+<text x="20" y="336" fill="#47586d" font-size="18">FABER   ·   Schiță explicativă, fără scară</text>
+</g></svg>

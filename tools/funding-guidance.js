@@ -36,6 +36,14 @@ function formatGuidance(entry, route) {
     '</h3><p>' + escapeText(entry.decision[1]) + '</p>' + detailLink + '</div>' : '';
   const table = entry.table;
   const anchor = table?.id ? ' id="' + escapeText(table.id) + '"' : "";
+  const practice = entry.practice;
+  if (practice && (!table?.id || !practice.label || !practice.question || !practice.answer)) {
+    throw new Error("Exemplu incomplet pe " + route);
+  }
+  const jump = practice ? '<p class="funding-case-link"><a href="#' + escapeText(table.id) + '"' +
+    intentAttributes(practice.intent) + '>' + escapeText(practice.label) + '</a></p>' : '';
+  const extra = practice ? '<div class="funding-case"><h3>' + escapeText(practice.question) + '</h3><p>' +
+    escapeText(practice.answer) + '</p>' + (practice.links?.length ? formatLinks(practice.links) : '') + '</div>' : '';
   const comparison = table ? '<div class="funding-table"' + anchor + ' role="region" tabindex="0" aria-label="' + escapeText(table.caption) + '"><table><caption>' +
     escapeText(table.caption) + '</caption><thead><tr>' + table.columns.map(label => '<th scope="col">' + escapeText(label) + '</th>').join('') +
     '</tr></thead><tbody>' + table.rows.map((row, i) => '<tr><th scope="row">' + escapeText(row[0]) + (table.rowLinks?.[i] ? formatLinks(table.rowLinks[i]) : '') + '</th>' +
@@ -55,8 +63,8 @@ function formatGuidance(entry, route) {
     '<ul><li><a href="' + target + '" data-analytics-event="cta_click" data-analytics-cta-id="program_offer">' + escapeText(entry.offerLabel || "Solicită o ofertă prin formular") + '</a></li>' +
     '<li><a href="/contact" data-whatsapp-dialog-open aria-haspopup="dialog" aria-controls="eligibility-whatsapp-dialog">Discută pe WhatsApp</a></li></ul></section>' : '';
   return '<section class="funding-guidance" id="repere-solicitant" aria-labelledby="repere-solicitant-titlu"><h2 id="repere-solicitant-titlu">' +
-    escapeText(entry.question) + '</h2><p>' + escapeText(entry.answer) + '</p>' + reference + decision +
-    (entry.example ? '<p>' + escapeText(entry.example) + '</p>' : '') + steps + figures + comparison + choices + (related.length ? formatLinks(related) : '') + details + services + '</section>';
+    escapeText(entry.question) + '</h2><p>' + escapeText(entry.answer) + '</p>' + reference + jump + decision +
+    (entry.example ? '<p>' + escapeText(entry.example) + '</p>' : '') + steps + figures + comparison + extra + choices + (related.length ? formatLinks(related) : '') + details + services + '</section>';
 }
 
 // Normalize the display labels only. The AFIR identifier and underlying directory stay unchanged.

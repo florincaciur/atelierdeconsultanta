@@ -150,7 +150,7 @@ async function verifyServerContract() {
   assert.deepEqual(await validResponse.json(), { success: true, leadId: "test-lead-001" });
   assert.equal(forwarded.length, 1);
   assert.equal(forwarded[0].body.email, undefined);
-  assert.equal(forwarded[0].options.redirect, "error");
+  assert.equal(forwarded[0].options.redirect, "manual");
   assert.equal(forwarded[0].options.headers.referer, "https://atelierdeconsultanta.ro/contact");
   assert.equal(forwarded[0].body._url, forwarded[0].options.headers.referer);
   for (const body of ['{"success":"false"}', '{"success":false}', '{}', '<html>Blocked</html>']) {
@@ -160,6 +160,22 @@ async function verifyServerContract() {
     });
     assert.equal(rejected.status, 502);
     assert.equal((await rejected.json()).success, false);
+  }
+  for (const [result, code] of [
+    [new Response("", { status: 307, headers: { Location: "https://example.org/" } }), "relay_http_307"],
+    [new Response("private response", { status: 403 }), "relay_http_403"],
+    [new Response("<html>error</html>"), "relay_format"],
+    [Response.json({ success: false, message: "private response" }), "relay_unconfirmed"]
+  ]) {
+    const failed = await handleRequest(requestFor(basePayload({ lead_id: "" })), fetch, {
+      CONTACT_FORM_FORWARD_URL: "https://formsubmit.co/ajax/approved-destination",
+      forwardFetch: async () => result, now: NOW
+    });
+    const data = await failed.json();
+    assert.equal(failed.status, 502);
+    assert.equal(data.errorCode, code);
+    assert.equal(data.leadId, undefined);
+    assert.doesNotMatch(JSON.stringify(data), /private response|approved-destination/);
   }
   let forwardedId;
   const accepted = await handleRequest(requestFor(basePayload({ lead_id: "" })), null, {

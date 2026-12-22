@@ -94,7 +94,7 @@ function renderContactTriageLayout(programs, aliasesByProgram = {}, { pagePath =
 
             <div class="contact-form-alert" data-form-alert role="alert" aria-live="assertive" tabindex="-1" hidden>
               <p data-form-alert-message></p>
-              <p class="contact-alternative">Contact direct prin <a href="${escapeHtml(contact.phone.href)}">telefon la ${escapeHtml(contact.phone.display)}</a> sau prin <a href="${escapeHtml(contact.email.href)}">${escapeHtml(contact.email.display)}</a>.</p>
+              <p class="contact-alternative">Contact direct prin <a href="${escapeHtml(contact.phone.href)}" data-analytics-event="contact_phone" data-analytics-component="contact_link" data-analytics-cta-id="phone_contact">telefon la ${escapeHtml(contact.phone.display)}</a> sau prin <a href="${escapeHtml(contact.email.href)}" data-analytics-event="contact_email" data-analytics-component="contact_link" data-analytics-cta-id="email_contact">${escapeHtml(contact.email.display)}</a>.</p>
               <button class="btn btn-secondary" type="button" data-retry-submit hidden>Încearcă din nou</button>
             </div>
 
@@ -180,7 +180,7 @@ ${programOptions(programs, aliasesByProgram)}
                   <input id="privacy-notice-acknowledged" name="privacy_notice_acknowledged" type="checkbox" value="true" required aria-describedby="privacy-legal-copy-note privacy-notice-error">
                   <label class="consent-label" for="privacy-notice-acknowledged">${privacy.labelHtml} <span aria-hidden="true">*</span></label>
                   <p id="privacy-legal-copy-note" class="legal-copy-note" data-legal-copy-note>${escapeHtml(privacy.note)}</p>
-                  <p class="legal-copy-note">FormSubmit transmite solicitarea prin e-mail către FABER. Dacă preferi, poți folosi <a href="/contact#contact-direct">datele de contact direct</a>.</p>
+                  <p class="legal-copy-note">FormSubmit transmite solicitarea prin e-mail către FABER. ${pagePath === '/' ? 'Poți folosi și telefonul sau adresa de e-mail de mai sus.' : 'Dacă preferi, poți folosi <a href="/contact#contact-direct" data-analytics-event="cta_click" data-analytics-component="contact_cta" data-analytics-cta-id="contact_contact_1" data-analytics-target="/contact" data-analytics-cta-view="true" data-analytics-copy-variant="default">datele de contact direct</a>.'}</p>
                   <p id="privacy-notice-error" class="error-message" data-field-error-for="privacy-notice-acknowledged" aria-hidden="true" hidden></p>
                 </div>
               </div>

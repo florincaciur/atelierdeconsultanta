@@ -183,7 +183,22 @@ body[data-site-immersive] main:has(> .post-container):has(> .funding-guidance) {
 .funding-table th, .funding-table td { text-align: start; padding: .5rem; border: 1px solid #b1c6c8; }
 .funding-table thead th { background: #193748; color: white; }
 .funding-table:focus-visible { outline: 3px solid #134f72; }
-.funding-table[id] { scroll-margin-block-start: 7rem; }
+.funding-table[id] { scroll-margin-block-start: 8rem; }
+.funding-guidance .funding-case-link a {
+  display: inline-flex; align-items: center; gap: .55rem; min-height: 44px;
+  font-weight: 700; text-decoration: underline; text-underline-offset: .22em;
+}
+.funding-case-link a::before { content: "↓"; font-size: 1.15em; }
+.funding-guidance .funding-case {
+  margin-block: 1rem 1.35rem; padding-inline-start: 1rem;
+  border-inline-start: .22rem solid #b84716;
+}
+.funding-guidance .funding-case h3 { font-size: 1.1rem; line-height: 1.4; margin: 0; color: #0d1f3c; }
+.funding-guidance .funding-case ul { margin-block: .4rem; }
+.funding-guidance .funding-case a { padding-block: .55rem; overflow-wrap: anywhere; }
+.funding-guidance figure { margin: 1rem 0; }
+.funding-guidance figcaption { max-width: 70ch; line-height: 1.55; }
+@media print { .funding-case-link { display: none; } }
 .funding-table[id]:target { outline: 2px solid #147264; outline-offset: 3px; }
 .funding-table[id] th, .funding-table[id] td { vertical-align: top; overflow-wrap: anywhere; }
 @media (max-width: 40rem) {
@@ -244,3 +259,5 @@ body[data-site-immersive] main:has(> .post-container):has(> .funding-guidance) {
 .gal-counties ul {padding-inline-start:1.3rem}
 .gal-counties a {display:inline-block; padding-block:.55rem; overflow-wrap:anywhere; text-decoration:underline}
 @media (max-width:640px) {.gal-counties {columns:1}}
+
+#homepage-method .homepage-method-example { display: inline-block; margin-top: .75rem; color: inherit; text-decoration: underline; text-underline-offset: .2em; font-weight: 600; }

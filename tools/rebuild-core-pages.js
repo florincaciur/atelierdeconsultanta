@@ -504,11 +504,11 @@ function rewriteContact() {
   const file = "contact/index.html";
   const { before, $ } = load(file);
   preparePage($, "/contact", "contact", 400, 6);
-  if (!$('link[href="/assets/contact-triage.css?v=20261222-1"]').length) {
-    $("head").append('<link rel="stylesheet" href="/assets/contact-triage.css?v=20261222-1">');
+  if (!$('link[href="/assets/contact-triage.css?v=20261222-3"]').length) {
+    $("head").append('<link rel="stylesheet" href="/assets/contact-triage.css?v=20261222-3">');
   }
   $('script[src^="/assets/contact-triage.js?"]').remove();
-  $("head").append('<script src="/assets/contact-triage.js?v=20261222-1" defer></script>');
+  $("head").append('<script src="/assets/contact-triage.js?v=20261222-3" defer></script>');
   if (!$('link[href="/assets/site-refresh-2026.css?v=20260809-1"]').length) {
     $("head").append('<link rel="stylesheet" href="/assets/site-refresh-2026.css?v=20260809-1">');
   }
